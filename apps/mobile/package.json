@@ -1,0 +1,11 @@
+{
+  "name": "@hsk/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Initialize Expo here with: pnpm dlx create-expo-app@latest . --template blank-typescript'"
+  },
+  "dependencies": {
+    "@hsk/curriculum": "workspace:*"
+  }
+}

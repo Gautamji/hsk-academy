@@ -1,0 +1,337 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 14,
+  "title_zh": "我看了一个电影",
+  "title_en": "I watched a movie",
+  "objectives": [
+    {
+      "zh": "能听懂并使用动态助词“了（2）”表示动作行为已经发生或完成。",
+      "en": "Be able to understand and use the aspect particle “了 (2)” to express the occurrence or completion of an action."
+    },
+    {
+      "zh": "掌握范围副词“都”的用法。",
+      "en": "Master the use of the scope adverb “都”."
+    },
+    {
+      "zh": "掌握部分离合词的基本用法。",
+      "en": "Master the basic use of some separable words."
+    },
+    {
+      "zh": "了解并能描述学习情况。",
+      "en": "Understand and be able to describe learning process."
+    }
+  ],
+  "vocabulary": [
+    {"hanzi": "上", "pinyin": "shàng", "pos": "v.", "english": "go up; get on; board", "proper_noun": false},
+    {"hanzi": "火车", "pinyin": "huǒchē", "pos": "n.", "english": "train", "proper_noun": false},
+    {"hanzi": "中午", "pinyin": "zhōngwǔ", "pos": "n.", "english": "noon", "proper_noun": false},
+    {"hanzi": "开", "pinyin": "kāi", "pos": "v.", "english": "(of vehicles) depart; leave", "proper_noun": false},
+    {"hanzi": "有些", "pinyin": "yǒuxiē", "pos": "pron.", "english": "(indicating a part) some", "proper_noun": false},
+    {"hanzi": "有的", "pinyin": "yǒude", "pos": "pron.", "english": "some", "proper_noun": false},
+    {"hanzi": "了", "pinyin": "le", "pos": "part.", "english": "used after a verb to indicate the completion of an action", "proper_noun": false},
+    {"hanzi": "写", "pinyin": "xiě", "pos": "v.", "english": "write", "proper_noun": false},
+    {"hanzi": "都", "pinyin": "dōu", "pos": "adv.", "english": "all; both", "proper_noun": false},
+    {"hanzi": "听见", "pinyin": "tīngjiàn", "pos": "v.", "english": "hear", "proper_noun": false},
+    {"hanzi": "不要", "pinyin": "búyào", "pos": "adv.", "english": "don't", "proper_noun": false},
+    {"hanzi": "说话", "pinyin": "shuōhuà", "pos": "v.", "english": "say; speak; talk", "proper_noun": false},
+    {"hanzi": "听", "pinyin": "tīng", "pos": "v.", "english": "listen to; hear", "proper_noun": false},
+    {"hanzi": "哪些", "pinyin": "nǎxiē", "pos": "pron.", "english": "which", "proper_noun": false},
+    {"hanzi": "字", "pinyin": "zì", "pos": "n.", "english": "character; word", "proper_noun": false},
+    {"hanzi": "汉语", "pinyin": "Hànyǔ", "pos": "", "english": "Chinese language", "proper_noun": true},
+    {"hanzi": "汉字", "pinyin": "Hànzì", "pos": "", "english": "Chinese character", "proper_noun": true},
+    {"hanzi": "明年", "pinyin": "míngnián", "pos": "n.", "english": "next year", "proper_noun": false},
+    {"hanzi": "上", "pinyin": "shàng", "pos": "v.", "english": "begin to do sth at a fixed time", "proper_noun": false},
+    {"hanzi": "中学", "pinyin": "zhōngxué", "pos": "n.", "english": "middle school", "proper_noun": false},
+    {"hanzi": "小学", "pinyin": "xiǎoxué", "pos": "n.", "english": "primary school", "proper_noun": false},
+    {"hanzi": "中学生", "pinyin": "zhōngxuéshēng", "pos": "n.", "english": "middle school student", "proper_noun": false},
+    {"hanzi": "小学生", "pinyin": "xiǎoxuéshēng", "pos": "n.", "english": "primary school student; pupil", "proper_noun": false},
+    {"hanzi": "上学", "pinyin": "shàngxué", "pos": "v.", "english": "start school; go to school", "proper_noun": false},
+    {"hanzi": "他们", "pinyin": "tāmen", "pos": "pron.", "english": "they; them", "proper_noun": false},
+    {"hanzi": "她们", "pinyin": "tāmen", "pos": "pron.", "english": "(referring to female people) they; them", "proper_noun": false},
+    {"hanzi": "它们", "pinyin": "tāmen", "pos": "pron.", "english": "(plural of 它) they; them; their", "proper_noun": false},
+    {"hanzi": "晚", "pinyin": "wǎn", "pos": "adj.", "english": "late", "proper_noun": false}
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在教室里，下课后，白家月和陈天中在谈论上一次课外旅行。After class, Bai Jiayue and Chen Tianzhong were talking about their last school trip in the classroom.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "你们上火车后看见王老师了吗？",
+          "pinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?",
+          "english": "Did you see Ms. Wang after boarding the train?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "没看见。中午车开后，有些人在看书，有些人睡觉了。",
+          "pinyin": "Méi kànjiàn. Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kàn shū, yǒuxiē rén shuìjiào le.",
+          "english": "No, we didn't. After the train departed at noon, some people were reading, while others fell asleep."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "你呢？",
+          "pinyin": "Nǐ ne?",
+          "english": "What about you?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我看了一个电影。",
+          "pinyin": "Wǒ kànle yí gè diànyǐng.",
+          "english": "I watched a movie."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在课堂上，王一飞询问学生们的学习情况。In class, Wang Yifei was asking the students about their learning process.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "你们会说汉语了，也会写汉字了吗？",
+          "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+          "english": "You can speak Chinese now. Can you also write Chinese characters?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我们都会写了。",
+          "pinyin": "Wǒmen dōu huì xiě le.",
+          "english": "We can all write them now."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "老师，我听不见。",
+          "pinyin": "Lǎoshī, wǒ tīng bú jiàn.",
+          "english": "Teacher, I can't hear."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "请大家不要说话！请听老师的问题：你们都会写哪些汉字了？",
+          "pinyin": "Qǐng dàjiā búyào shuōhuà! Qǐng tīng lǎoshī de wèntí: Nǐmen dōu huì xiě nǎxiē Hànzì le?",
+          "english": "Everyone, please stop talking! Listen to my question: Which Chinese characters can you write?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我会写这些字了，您看！",
+          "pinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!",
+          "english": "I can write these characters. Look!"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在家里，刘明和王一雪在谈论孩子的升学情况。At home, Liu Ming and Wang Yixue were talking about their children's school admission.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "明年女儿上中学。",
+          "pinyin": "Míngnián nǚ'ér shàng zhōngxué.",
+          "english": "Our daughter will start middle school next year."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "对。儿子也上小学了。",
+          "pinyin": "Duì. Érzi yě shàng xiǎoxué le.",
+          "english": "That's right. Our son will also start primary school."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "我们家有了一个中学生。",
+          "pinyin": "Wǒmen jiā yǒule yí gè zhōngxuéshēng.",
+          "english": "We will have a middle school student in our family."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "还有了一个小学生。",
+          "pinyin": "Hái yǒule yí gè xiǎoxuéshēng.",
+          "english": "And a primary school student."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "上学后，他们都忙了。",
+          "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+          "english": "Once they start school, they will both be busy."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "是的。太晚了，睡觉吧。",
+          "pinyin": "Shì de. Tài wǎn le, shuìjiào ba.",
+          "english": "Yes. It's too late. Let's go to bed."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "动态助词“了（2）”",
+      "title_en": "Aspect Particle “了 (2)”",
+      "explanation": "动态助词“了（2）”在动词后，表示动作行为已经发生或完成。否定时用“没”，不加“了”。The aspect particle “了 (2)” is placed after a verb to indicate that an action has occurred or been completed. When negating, “没” is used instead, and “了” is omitted.",
+      "examples": [
+        {
+          "hanzi": "我看了一个电影。",
+          "pinyin": "Wǒ kànle yí gè diànyǐng.",
+          "english": "I watched a movie."
+        },
+        {
+          "hanzi": "我买了一个新电脑。",
+          "pinyin": "Wǒ mǎile yí gè xīn diànnǎo.",
+          "english": "I bought a new computer."
+        },
+        {
+          "hanzi": "我昨天没去商店买东西。",
+          "pinyin": "Wǒ zuótiān méi qù shāngdiàn mǎi dōngxi.",
+          "english": "I didn't go to the store to buy things yesterday."
+        }
+      ]
+    },
+    {
+      "title_zh": "离合词（1）",
+      "title_en": "Separable Words (1)",
+      "explanation": "本册中的“上课、下课、上班、下班、说话、读书、睡觉、看病、生病”等是一类特殊的动词结构，可分可合，合在一起时是词，中间加其他成分则变成短语，所以被称为离合词。离合词分离时，可插入的成分有限。In this volume, words such as “上课”, “下课”, “上班”, “下班”, “说话”, “读书”, “睡觉”, “看病”, and “生病” belong to a special type of verbal structure. These words can be either combined or separated: When combined, they function as single words; when elements are inserted between their components, they become phrases. Therefore, they are referred to as separable words. When separable words are split, the types of elements that can be inserted are limited.",
+      "examples": [
+        {
+          "hanzi": "睡觉 → 睡了觉；睡了一觉",
+          "pinyin": "shuìjiào → shuìle jiào; shuìle yí jiào",
+          "english": "sleep → slept; had a sleep"
+        },
+        {
+          "hanzi": "上课 → 上了课；上中文课",
+          "pinyin": "shàngkè → shàngle kè; shàng Zhōngwén kè",
+          "english": "attend class → attended class; attend Chinese class"
+        },
+        {
+          "hanzi": "下班 → 下了班",
+          "pinyin": "xiàbān → xiàle bān",
+          "english": "get off work → got off work"
+        },
+        {
+          "hanzi": "生病 → 生了病；生了大病",
+          "pinyin": "shēngbìng → shēngle bìng; shēngle dàbìng",
+          "english": "fall ill → fell ill; had a serious illness"
+        },
+        {
+          "hanzi": "说话 → 说了话；说了很多话",
+          "pinyin": "shuōhuà → shuōle huà; shuōle hěn duō huà",
+          "english": "speak → spoke; spoke a lot"
+        }
+      ]
+    },
+    {
+      "title_zh": "范围副词“都”",
+      "title_en": "Scope Adverb “都”",
+      "explanation": "范围副词“都”表示全部、总括，总括的对象在“都”前。否定时，否定词在“都”后。The scope adverb “都” means “all” or “in general”. The object being generalized is placed before “都”. When negating, the negative word is placed after “都”.",
+      "examples": [
+        {
+          "hanzi": "我们都会写了。",
+          "pinyin": "Wǒmen dōu huì xiě le.",
+          "english": "We can all write them now."
+        },
+        {
+          "hanzi": "我和我的朋友们都去。",
+          "pinyin": "Wǒ hé wǒ de péngyoumen dōu qù.",
+          "english": "My friends and I are all going."
+        },
+        {
+          "hanzi": "同学们都没听见。",
+          "pinyin": "Tóngxuémen dōu méi tīngjiàn.",
+          "english": "None of the classmates heard it."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {"num": "1", "question": "Picture 1 (boy looking through magnifying glass)", "answer": "B 看见 (kànjiàn)", "filled_sentence": "B 看见", "note": "Picture-word matching"},
+        {"num": "2", "question": "Picture 2 (calligraphy character 春)", "answer": "C 汉字 (Hànzì)", "filled_sentence": "C 汉字", "note": "Picture-word matching"},
+        {"num": "3", "question": "Picture 3 (woman listening with earphones)", "answer": "D 听 (tīng)", "filled_sentence": "D 听", "note": "Picture-word matching"},
+        {"num": "4", "question": "Picture 4 (two men talking)", "answer": "F 说话 (shuōhuà)", "filled_sentence": "F 说话", "note": "Picture-word matching"},
+        {"num": "5", "question": "Picture 5 (young girl raising hand at school desk)", "answer": "E 小学生 (xiǎoxuéshēng)", "filled_sentence": "E 小学生", "note": "Picture-word matching"},
+        {"num": "6", "question": "Picture 6 (train on tracks)", "answer": "A 火车 (huǒchē)", "filled_sentence": "A 火车", "note": "Picture-word matching"}
+      ]
+    },
+    {
+      "section": "课文 1 听力选择 Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (14-1)",
+      "items": [
+        {"num": "1", "question": "陈天中（ ）王老师。 A 正在看 B 没看见 C 看见了", "answer": "B 没看见", "filled_sentence": "陈天中没看见王老师。", "note": "Based on Text 1 dialogue"},
+        {"num": "2", "question": "陈天中在火车上（ ）。 A 读书 B 找王老师 C 看了一个电影", "answer": "C 看了一个电影", "filled_sentence": "陈天中在火车上看了一个电影。", "note": "Based on Text 1 dialogue"}
+      ]
+    },
+    {
+      "section": "课文 1 回答问题 Text 1 Comprehension",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {"num": "1", "question": "车开后，大家在做什么？ What was everyone doing after the train departed?", "answer": "有些人在看书，有些人睡觉了，陈天中看了一个电影。", "filled_sentence": "中午车开后，有些人在看书，有些人睡觉了，陈天中看了一个电影。", "note": ""},
+        {"num": "2", "question": "陈天中为什么没看见王老师？ Why didn't Chen Tianzhong see Ms. Wang?", "answer": "课文未具体说明（可能因为车上人多或他在看电影）。", "filled_sentence": "陈天中上火车后没看见王老师，车开后他在看电影。", "note": "Inferred from Text 1"}
+      ]
+    },
+    {
+      "section": "小语讲堂练习 完成对话 Grammar Practice - Complete the Dialogues",
+      "prompt": "完成对话。Complete the dialogues. (Aspect Particle 了 (2))",
+      "items": [
+        {"num": "1", "question": "A: 你去哪儿（ ）？ B: 我今天有课，去学校上（ ）课，还在那儿吃（ ）午饭。", "answer": "了; 了; 了", "filled_sentence": "A: 你去哪儿了？ B: 我今天有课，去学校上了课，还在那儿吃了午饭。", "note": ""},
+        {"num": "2", "question": "A: 我昨天看（ ）电影，（ ）去超市。你呢？ B: 我昨天去（ ）超市，（ ）看电影。", "answer": "了; 没; 了; 没", "filled_sentence": "A: 我昨天看了电影，没去超市。你呢？ B: 我昨天去了超市，没看电影。", "note": ""}
+      ]
+    },
+    {
+      "section": "课文 2 听力选择 Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (14-3)",
+      "items": [
+        {"num": "1", "question": "同学们（ ）汉语了。 A 想说 B 不会说 C 都会说", "answer": "C 都会说", "filled_sentence": "同学们都会说汉语了。", "note": "Based on Text 2 dialogue"},
+        {"num": "2", "question": "陈天中（ ）王老师在说什么。 A 听见了 B 没听见 C 不想听", "answer": "B 没听见", "filled_sentence": "陈天中没听见王老师在说什么。", "note": "Based on Text 2 dialogue"}
+      ]
+    },
+    {
+      "section": "课文 2 回答问题 Text 2 Comprehension",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {"num": "1", "question": "白家月会写汉字了吗？ Can Bai Jiayue write Chinese characters now?", "answer": "会了（他们都会写了）。", "filled_sentence": "白家月会写汉字了。", "note": ""},
+        {"num": "2", "question": "陈天中会写汉字了吗？ Can Chen Tianzhong write Chinese characters now?", "answer": "会了（他会写这些字了）。", "filled_sentence": "陈天中会写这些汉字了。", "note": ""}
+      ]
+    },
+    {
+      "section": "课文 3 听力选择 Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (14-5)",
+      "items": [
+        {"num": "1", "question": "明年刘明和王一雪的女儿（ ）。 A 上小学 B 上中学 C 上大学", "answer": "B 上中学", "filled_sentence": "明年刘明和王一雪的女儿上中学。", "note": "Based on Text 3 dialogue"},
+        {"num": "2", "question": "（ ）孩子们都忙了。 A 上学 B 上学前 C 上学后", "answer": "C 上学后", "filled_sentence": "上学后孩子们都忙了。", "note": "Based on Text 3 dialogue"}
+      ]
+    },
+    {
+      "section": "课文 3 回答问题 Text 3 Comprehension",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {"num": "1", "question": "明年女儿和儿子都上小学吗？ Will both the daughter and the son start primary school next year?", "answer": "不是，明年女儿上中学，儿子上小学。", "filled_sentence": "不是，明年女儿上中学，儿子上小学。", "note": ""},
+        {"num": "2", "question": "上学后，他们忙不忙？ Will they be busy after starting school?", "answer": "忙（上学后，他们都忙了）。", "filled_sentence": "上学后，他们都忙了。", "note": ""}
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 Comprehensive Exercises - Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Options: A 上学, B 了, C 都, D 听见, E 有的)",
+      "items": [
+        {"num": "1", "question": "我写____很多汉字。", "answer": "B 了", "filled_sentence": "我写了很多汉字。", "note": ""},
+        {"num": "2", "question": "他没____老师说什么。", "answer": "D 听见", "filled_sentence": "他没听见老师说什么。", "note": ""},
+        {"num": "3", "question": "白家月：你们昨天在车上做什么了？ 陈天中：我看了一本书，____人在睡觉。", "answer": "E 有的", "filled_sentence": "白家月：你们昨天在车上做什么了？ 陈天中：我看了一本书，有的人在睡觉。", "note": ""},
+        {"num": "4", "question": "刘明：明年____后，他们____忙了。 王一雪：是的。", "answer": "A 上学; C 都", "filled_sentence": "刘明：明年上学后，他们都忙了。 王一雪：是的。", "note": ""}
+      ]
+    },
+    {
+      "section": "综合练习 看图描述 Comprehensive Exercises - Describe the Pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {"num": "1", "question": "Picture 1 (girl and boy with backpacks): 姐姐和弟弟____。", "answer": "去上学了（或：都上学了）", "filled_sentence": "姐姐和弟弟去上学了。", "note": "Sample answer"},
+        {"num": "2", "question": "Picture 2 (students clapping in class): 我们昨天____，没去看电影。", "answer": "上课了（或：上了课）", "filled_sentence": "我们昨天上了课，没去看电影。", "note": "Sample answer"},
+        {"num": "3", "question": "Picture 3 (fried egg on bread): 鸡蛋、面包我____。", "answer": "都吃了（或：都要）", "filled_sentence": "鸡蛋、面包我都吃了。", "note": "Sample answer"},
+        {"num": "4", "question": "Picture 4 (teacher speaking to students in class): 老师说：“____！”", "answer": "请大家不要说话", "filled_sentence": "老师说：“请大家不要说话！”", "note": "Sample answer"}
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 (Xiaoyu's Tip, p. 104): 本课“有些”也可以说“有的”。In this lesson, “有些” can also be expressed as “有的”.",
+    "小语助力 (Xiaoyu's Tip, p. 109): 还有两个近似的代词，一个是“她们”，指称自己和对方以外的若干女性；另一个是“它们”，指称不止一个的事物等。三个词读音一样，但所指意义不同。There are two other similar pronouns: “她们”, referring to a group of females excluding the speaker and the listener, and “它们”, referring to more than one thing or object. These three words share the same pronunciation but differ in meaning.",
+    "课堂活动 双人活动 (Classroom Activity Pair Work): 两人一组，说一说上星期六或星期日你都做了什么。Xiaoyu's Example: 我星期六上午上了中文课，中午吃了饭后休息了一下，下午去商店买了一些东西，晚上和朋友吃了晚饭。……"
+  ]
+}

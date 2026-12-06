@@ -1,0 +1,724 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 7,
+  "title_zh": "他篮球打得很好",
+  "title_en": "He plays basketball very well",
+  "objectives": [
+    {
+      "zh": "能听懂并描述动作进行的状态。",
+      "en": "Be able to understand and describe the state of an ongoing action."
+    },
+    {
+      "zh": "掌握紧缩复句“一……就……”的用法，能表达动作接连发生的意思。",
+      "en": "Master the use of the contracted complex sentence “一……就……” to express the meaning that actions occur in succession."
+    },
+    {
+      "zh": "能谈论常做的运动。",
+      "en": "Be able to talk about regular physical activities."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "pos": "prep.",
+      "english": "from",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "pos": "prep./v.",
+      "english": "towards; go",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "跑",
+      "pinyin": "pǎo",
+      "pos": "v.",
+      "english": "run; go to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "打",
+      "pinyin": "dǎ",
+      "pos": "v.",
+      "english": "play (games); hit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "篮球",
+      "pinyin": "lánqiú",
+      "pos": "n.",
+      "english": "basketball",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "运动",
+      "pinyin": "yùndòng",
+      "pos": "n./v.",
+      "english": "sports; exercise",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "踢",
+      "pinyin": "tī",
+      "pos": "v.",
+      "english": "kick",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "足球",
+      "pinyin": "zúqiú",
+      "pos": "n.",
+      "english": "soccer; football",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "球",
+      "pinyin": "qiú",
+      "pos": "n.",
+      "english": "ball",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "pos": "part.",
+      "english": "used between a verb or an adjective and its complement to indicate the result or degree",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "pos": "v.",
+      "english": "run",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "pos": "v.",
+      "english": "swim",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "游",
+      "pinyin": "yóu",
+      "pos": "v.",
+      "english": "swim",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "爱好",
+      "pinyin": "àihào",
+      "pos": "n./v.",
+      "english": "hobby; be fond of",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "开始",
+      "pinyin": "kāishǐ",
+      "pos": "v./n.",
+      "english": "start; beginning",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在教室，安妮和陈天中在聊天儿。In the classroom, Annie and Chen Tianzhong were chatting.",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "hanzi": "安妮，你是什么时候从北京回来的？",
+          "pinyin": "Ānnī, nǐ shì shénme shíhou cóng Běijīng huílái de?",
+          "english": "Annie, when did you get back from Beijing?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "昨天下午。天中，你怎么一下课就往外跑？",
+          "pinyin": "Zuótiān xiàwǔ. Tiānzhōng, nǐ zěnme yí xiàkè jiù wǎng wài pǎo?",
+          "english": "Yesterday afternoon. Tianzhong, why do you rush out as soon as class ends?"
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "我跟同学说好了，一起去打篮球。",
+          "pinyin": "Wǒ gēn tóngxué shuōhǎo le, yìqǐ qù dǎ lánqiú.",
+          "english": "I made an appointment with my classmates to play basketball together."
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "我也想跟你们一起玩。",
+          "pinyin": "Wǒ yě xiǎng gēn nǐmen yìqǐ wán.",
+          "english": "I want to join you too."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "没问题，走吧。",
+          "pinyin": "Méi wèntí, zǒu ba.",
+          "english": "No problem, let's go!"
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在校园，安妮和陈天中边走边聊。On campus, Annie and Chen Tianzhong were chatting as they walked.",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "hanzi": "天中，你是不是很喜欢打篮球？",
+          "pinyin": "Tiānzhōng, nǐ shì bu shì hěn xǐhuan dǎ lánqiú?",
+          "english": "Tianzhong, do you really like playing basketball?"
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "没错。",
+          "pinyin": "Méi cuò.",
+          "english": "Yes, I do."
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "你还喜欢什么运动？",
+          "pinyin": "Nǐ hái xǐhuan shénme yùndòng?",
+          "english": "What other sports do you enjoy?"
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "我还喜欢踢足球，一到星期天就跟朋友们去踢球。",
+          "pinyin": "Wǒ hái xǐhuan tī zúqiú, yí dào Xīngqītiān jiù gēn péngyoumen qù tī qiú.",
+          "english": "I also enjoy playing soccer. I play with my friends every Sunday."
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "你踢得怎么样？",
+          "pinyin": "Nǐ tī de zěnmeyàng?",
+          "english": "How well do you play?"
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "我踢得还可以。",
+          "pinyin": "Wǒ tī de hái kěyǐ.",
+          "english": "Not bad."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在校园，安妮和陈天中边走边聊。On campus, Annie and Chen Tianzhong were chatting as they walked.",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "hanzi": "你篮球打得怎么样？",
+          "pinyin": "Nǐ lánqiú dǎ de zěnmeyàng?",
+          "english": "How are your basketball skills?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "打得还可以。",
+          "pinyin": "Dǎ de hái kěyǐ.",
+          "english": "Not too bad."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "跑步呢？你跑得快不快？",
+          "pinyin": "Pǎobù ne? Nǐ pǎo de kuài bu kuài?",
+          "english": "What about running? Are you fast?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "我跑得不快，也不太喜欢跑步。",
+          "pinyin": "Wǒ pǎo de bú kuài, yě bú tài xǐhuan pǎobù.",
+          "english": "I'm not very fast, and I don't really like running, either."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "那你喜欢游泳吗？",
+          "pinyin": "Nà nǐ xǐhuan yóuyǒng ma?",
+          "english": "Do you like swimming, then?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "喜欢，但我游泳游得不快。",
+          "pinyin": "Xǐhuan, dàn wǒ yóuyǒng yóu de bú kuài.",
+          "english": "I do, but I'm not very good at it, either."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，陈天中在写日记。In the room, Chen Tianzhong was writing in his diary.",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "hanzi": "我的爱好是运动。从上小学开始，我每天都跟爸爸去运动。现在我篮球打得很好，足球踢得不错，游泳游得也很快。我一有时间就去运动。",
+          "pinyin": "Wǒ de àihào shì yùndòng. Cóng shàng xiǎoxué kāishǐ, wǒ měi tiān dōu gēn bàba qù yùndòng. Xiànzài wǒ lánqiú dǎ de hěn hǎo, zúqiú tī de búcuò, yóuyǒng yóu de yě hěn kuài. Wǒ yì yǒu shíjiān jiù qù yùndòng.",
+          "english": "My hobby is doing sports. Since primary school, I've been exercising with my dad every day. Now I play basketball very well, play football quite well, and swim very fast. Whenever I have time, I go out to play sports."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "紧缩复句“一……就……”",
+      "title_en": "Contracted Complex Sentence “一……就……”",
+      "explanation": "紧缩复句“一……就……”表示后一动作紧跟着前一动作发生，也表示前一动作是条件和原因，后一动作是结果。主语相同时，主语在“一”或“就”前面；主语不同时，两个主语分别在“一”和“就”前面。 (Indicates that the second action occurs immediately after the first; it also means the first action serves as the condition or cause, and the second as the result. When the subjects are the same, the subject is placed before “一” or “就”; when the subjects are different, the two subjects are placed before “一” and “就” respectively.)",
+      "examples": [
+        {
+          "hanzi": "你怎么一下课就往外跑？",
+          "pinyin": "Nǐ zěnme yí xiàkè jiù wǎng wài pǎo?",
+          "english": "Why do you rush out as soon as class ends?"
+        },
+        {
+          "hanzi": "我一到家，妈妈就打来电话了。",
+          "pinyin": "Wǒ yí dào jiā, māma jiù dǎlái diànhuà le.",
+          "english": "As soon as I got home, Mom called."
+        },
+        {
+          "hanzi": "一到星期六，陈天中就跟同学去打篮球。",
+          "pinyin": "Yí dào Xīngqīliù, Chén Tiānzhōng jiù gēn tóngxué qù dǎ lánqiú.",
+          "english": "As soon as Saturday comes, Chen Tianzhong goes to play basketball with his classmates."
+        }
+      ]
+    },
+    {
+      "title_zh": "状态补语（1）",
+      "title_en": "Complement of State (1)",
+      "explanation": "状态补语是在动词后边补充说明动作进行的状态的。基本结构：动词+得+形容词性短语。否定形式是在形容词的前面加“不”。疑问形式有三种：(1) 在句尾加“吗”；(2) 动词+得+形容词+不+形容词；(3) 动词+得+怎么样。 (Follows a verb to supplement the state of the action. Basic structure: Verb+得+Adjectival Phrase. Negative: add “不” before the adjective. Three interrogative forms: add “吗” at the end; Verb+得+Adjective+不+Adjective; Verb+得+怎么样.)",
+      "examples": [
+        {
+          "hanzi": "我踢得还可以。",
+          "pinyin": "Wǒ tī de hái kěyǐ.",
+          "english": "I play (soccer) pretty well."
+        },
+        {
+          "hanzi": "他们玩得很高兴。",
+          "pinyin": "Tāmen wán de hěn gāoxìng.",
+          "english": "They had a great time."
+        },
+        {
+          "hanzi": "白家月跑得不快。",
+          "pinyin": "Bái Jiāyuè pǎo de bú kuài.",
+          "english": "Bai Jiayue doesn't run fast."
+        },
+        {
+          "hanzi": "你跑得快吗？",
+          "pinyin": "Nǐ pǎo de kuài ma?",
+          "english": "Do you run fast?"
+        },
+        {
+          "hanzi": "他来得早不早？",
+          "pinyin": "Tā lái de zǎo bu zǎo?",
+          "english": "Did he arrive early?"
+        },
+        {
+          "hanzi": "他们玩得怎么样？",
+          "pinyin": "Tāmen wán de zěnmeyàng?",
+          "english": "How did they enjoy themselves?"
+        }
+      ]
+    },
+    {
+      "title_zh": "状态补语（2）",
+      "title_en": "Complement of State (2)",
+      "explanation": "带状态补语的句子中，如果动词是离合词，需要重复动词性语素。如果动词有宾语，可以把宾语提前，或者重复动词。 (In sentences with a complement of state: if the verb is a separable word, the verbal morpheme needs to be repeated; if the verb takes an object, the object can be placed before the verb or the verb can be repeated.)",
+      "examples": [
+        {
+          "hanzi": "我游泳游得不快。",
+          "pinyin": "Wǒ yóuyǒng yóu de bú kuài.",
+          "english": "I don't swim fast."
+        },
+        {
+          "hanzi": "你篮球打得怎么样？",
+          "pinyin": "Nǐ lánqiú dǎ de zěnmeyàng?",
+          "english": "How well do you play basketball?"
+        },
+        {
+          "hanzi": "白家月写汉字写得很好看。",
+          "pinyin": "Bái Jiāyuè xiě Hànzì xiě de hěn hǎokàn.",
+          "english": "Bai Jiayue writes Chinese characters very nicely."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Image 1 (basketball)",
+          "answer": "B 篮球",
+          "filled_sentence": "B 篮球 (lánqiú)",
+          "note": "Image 1 shows a basketball."
+        },
+        {
+          "num": "2",
+          "question": "Image 2 (person running)",
+          "answer": "A 跑步",
+          "filled_sentence": "A 跑步 (pǎobù)",
+          "note": "Image 2 shows a man running."
+        },
+        {
+          "num": "3",
+          "question": "Image 3 (person swimming)",
+          "answer": "C 游泳",
+          "filled_sentence": "C 游泳 (yóuyǒng)",
+          "note": "Image 3 shows a person swimming."
+        },
+        {
+          "num": "4",
+          "question": "Image 4 (soccer ball)",
+          "answer": "D 足球",
+          "filled_sentence": "D 足球 (zúqiú)",
+          "note": "Image 4 shows a soccer ball."
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "说说你做完下列事情后马上会做什么。Talk about what you do immediately after finishing each of the following actions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "吃完早饭 -> ________",
+          "answer": "去上学 / 去上班",
+          "filled_sentence": "我一吃完早饭就去上学。",
+          "note": "Sample open-ended response using 一……就……"
+        },
+        {
+          "num": "2",
+          "question": "下课 -> ________",
+          "answer": "去打篮球 / 回家",
+          "filled_sentence": "我一下课就去打篮球。",
+          "note": "Sample open-ended response using 一……就……"
+        },
+        {
+          "num": "3",
+          "question": "回家 -> ________",
+          "answer": "做作业 / 吃饭",
+          "filled_sentence": "我一回家就做作业。",
+          "note": "Sample open-ended response using 一……就……"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮是什么时候回来的？ A 昨天早上  B 昨天上午  C 昨天下午",
+          "answer": "C 昨天下午",
+          "filled_sentence": "安妮是昨天下午回来的。",
+          "note": "From Text 1: 昨天下午。"
+        },
+        {
+          "num": "2",
+          "question": "安妮想跟陈天中去做什么？ A 去教室  B 打篮球  C 去北京",
+          "answer": "B 打篮球",
+          "filled_sentence": "安妮想跟陈天中去打篮球。",
+          "note": "From Text 1: 陈天中要去打篮球，安妮说“我也想跟你们一起玩”。"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "陈天中为什么一下课就往外跑？",
+          "answer": "他跟同学说好了，一起去打篮球。",
+          "filled_sentence": "陈天中跟同学说好了，一下课就一起去打篮球。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "安妮想去做什么？",
+          "answer": "她想跟陈天中他们一起去打篮球（玩）。",
+          "filled_sentence": "安妮想跟陈天中和他的同学一起去打篮球。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你今天早点儿回来。 B: 好的，我______就回来。",
+          "answer": "一下课 / 一下班",
+          "filled_sentence": "好的，我一下课就回来。",
+          "note": "Sample answer using 一……就……"
+        },
+        {
+          "num": "2",
+          "question": "A: 我一下飞机，______。 B: 因为我给她打电话了，让她去接你。",
+          "answer": "妈妈就来接我了 / 她就来接我了",
+          "filled_sentence": "我一下飞机，她就来接我了。",
+          "note": "Different subjects: 我 before 一, 她 before 就."
+        },
+        {
+          "num": "3",
+          "question": "A: 你看，小猫______就过来了。 B: 是啊，因为它爱吃鱼。",
+          "answer": "一看见鱼 / 一闻到鱼",
+          "filled_sentence": "你看，小猫一看见鱼就过来了。",
+          "note": "Sample answer using 一……就……"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "星期天陈天中做什么？ A 学中文  B 踢足球  C 打篮球",
+          "answer": "B 踢足球",
+          "filled_sentence": "星期天陈天中踢足球。",
+          "note": "From Text 2: 一到星期天就跟朋友们去踢球。"
+        },
+        {
+          "num": "2",
+          "question": "星期天陈天中跟谁去玩？ A 李文  B 同学们  C 朋友们",
+          "answer": "C 朋友们",
+          "filled_sentence": "星期天陈天中跟朋友们去玩。",
+          "note": "From Text 2: 跟朋友们去踢球。"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "陈天中喜欢什么运动？",
+          "answer": "他喜欢打篮球和踢足球。",
+          "filled_sentence": "陈天中喜欢打篮球和踢足球。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "陈天中踢球踢得怎么样？",
+          "answer": "他踢得还可以。",
+          "filled_sentence": "陈天中踢球踢得还可以。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你听，她唱得怎么样？ B: ______。",
+          "answer": "她唱得很好听 / 她唱得不错",
+          "filled_sentence": "她唱得很好听。",
+          "note": "Sample answer using complement of state."
+        },
+        {
+          "num": "2",
+          "question": "A: 妹妹喜欢吃这个菜吗？ B: 不太喜欢，她______。",
+          "answer": "吃得很少",
+          "filled_sentence": "不太喜欢，她吃得很少。",
+          "note": "Sample answer using complement of state."
+        },
+        {
+          "num": "3",
+          "question": "A: 你昨天晚上______？（睡） B: ______。",
+          "answer": "睡得怎么样 / 睡得好吗；睡得很好 / 睡得不太好",
+          "filled_sentence": "A: 你昨天晚上睡得怎么样？ B: 睡得很好。",
+          "note": "Sample answer using complement of state with 睡."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮打篮球打得怎么样？ A 很好  B 不好  C 还可以",
+          "answer": "C 还可以",
+          "filled_sentence": "安妮打篮球打得还可以。",
+          "note": "From Text 3: 打得还可以。"
+        },
+        {
+          "num": "2",
+          "question": "安妮喜欢做什么？ A 游泳  B 跑步  C 踢球",
+          "answer": "A 游泳",
+          "filled_sentence": "安妮喜欢游泳。",
+          "note": "From Text 3: 那你喜欢游泳吗？喜欢。"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮跑步跑得怎么样？",
+          "answer": "她跑得不快，也不太喜欢跑步。",
+          "filled_sentence": "安妮跑步跑得不快。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "安妮游泳游得怎么样？",
+          "answer": "她喜欢游泳，但她游泳游得不快。",
+          "filled_sentence": "安妮游泳游得不快。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 安妮唱歌唱得好听吗？ B: ______。",
+          "answer": "她唱得很好听 / 唱得不错",
+          "filled_sentence": "她唱得很好听。",
+          "note": "Sample answer using complement of state."
+        },
+        {
+          "num": "2",
+          "question": "A: 你足球踢得______？ B: ______。",
+          "answer": "怎么样；我踢得还可以",
+          "filled_sentence": "A: 你足球踢得怎么样？ B: 我踢得还可以。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A: 家月中文说得______？ B: ______。",
+          "answer": "怎么样 / 好不好；她说得很好",
+          "filled_sentence": "A: 家月中文说得怎么样？ B: 她说得很好。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "陈天中非常喜欢运动。",
+          "answer": "True (对)",
+          "filled_sentence": "陈天中非常喜欢运动。（对）",
+          "note": "From Text 4: 我的爱好是运动……我一有时间就去运动。"
+        },
+        {
+          "num": "2",
+          "question": "陈天中游泳游得不快。",
+          "answer": "False (错)",
+          "filled_sentence": "陈天中游泳游得不快。（错）",
+          "note": "From Text 4: 游泳游得也很快。"
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "陈天中篮球打得怎么样？ A 很好  B 不好  C 还可以",
+          "answer": "A 很好",
+          "filled_sentence": "陈天中篮球打得很好。",
+          "note": "From Text 4: 现在我篮球打得很好。"
+        },
+        {
+          "num": "2",
+          "question": "陈天中一有时间就做什么？ A 运动  B 休息  C 跟爸爸出去",
+          "answer": "A 运动",
+          "filled_sentence": "陈天中一有时间就去运动。",
+          "note": "From Text 4: 我一有时间就去运动。"
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 跑步  B 运动  C 从  D 开始  E 游泳)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你看过她______吗？游得怎么样？",
+          "answer": "E 游泳",
+          "filled_sentence": "你看过她游泳吗？游得怎么样？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我们9点______上课，你别来晚了。",
+          "answer": "D 开始",
+          "filled_sentence": "我们9点开始上课，你别来晚了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "你______跑得快不快？我想跟你一起去运动。",
+          "answer": "A 跑步",
+          "filled_sentence": "你跑步跑得快不快？我想跟你一起去运动。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 你喜欢什么______？ B: 足球、篮球什么的都喜欢。",
+          "answer": "B 运动",
+          "filled_sentence": "A: 你喜欢什么运动？ B: 足球、篮球什么的都喜欢。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 你喜欢学中文吗？ B: 喜欢，我______8岁就开始学中文了。",
+          "answer": "C 从",
+          "filled_sentence": "A: 你喜欢学中文吗？ B: 喜欢，我从8岁就开始学中文了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Picture Description",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(Picture of a woman holding a painting) 她喜欢画画，______。",
+          "answer": "画得很好看 / 画得不错",
+          "filled_sentence": "她喜欢画画，画得很好看。",
+          "note": "Uses complement of state."
+        },
+        {
+          "num": "2",
+          "question": "(Picture of a girl swimming) 她______有时间就______。",
+          "answer": "一；去游泳",
+          "filled_sentence": "她一有时间就去游泳。",
+          "note": "Uses 一……就…… and 游泳."
+        },
+        {
+          "num": "3",
+          "question": "(Picture of people singing) 我的______是唱歌，一有时间我就去唱歌。",
+          "answer": "爱好",
+          "filled_sentence": "我的爱好是唱歌，一有时间我就去唱歌。",
+          "note": "Uses new word 爱好."
+        },
+        {
+          "num": "4",
+          "question": "(Picture of a woman pointing ahead) 你们______这里______前走，那边更漂亮。",
+          "answer": "从；往",
+          "filled_sentence": "你们从这里往前走，那边更漂亮。",
+          "note": "Uses new words 从 and 往."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": []
+}

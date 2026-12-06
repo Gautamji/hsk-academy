@@ -1,0 +1,749 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 8,
+  "title_zh": "虽然你忘了，但是我记得",
+  "title_en": "Even though you forgot, I remembered",
+  "objectives": [
+    {
+      "zh": "能听懂并谈论生日的庆祝活动。",
+      "en": "Be able to understand and talk about birthday celebrations."
+    },
+    {
+      "zh": "能听懂并使用“比”描述事物之间的差别。",
+      "en": "Be able to understand and use “比” to describe differences between things."
+    },
+    {
+      "zh": "掌握转折复句“虽然……，但是……”的用法，能表达语义的转折。",
+      "en": "Master the use of the adversative complex sentence “虽然……，但是……” to express semantic contrast."
+    },
+    {
+      "zh": "了解中国人对一些数字的喜好。",
+      "en": "Understand Chinese people's preferences for certain numbers."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "手表",
+      "pinyin": "shǒubiǎo",
+      "pos": "n.",
+      "english": "(wrist) watch",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "左边",
+      "pinyin": "zuǒbian",
+      "pos": "n.",
+      "english": "left; left side",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "左",
+      "pinyin": "zuǒ",
+      "pos": "n.",
+      "english": "left",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "pos": "prep./v.",
+      "english": "than; compare",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "右边",
+      "pinyin": "yòubian",
+      "pos": "n.",
+      "english": "right; right side",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "右",
+      "pinyin": "yòu",
+      "pos": "n.",
+      "english": "right",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "pos": "v.",
+      "english": "remember",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "爱情片",
+      "pinyin": "àiqíngpiàn",
+      "pos": "n.",
+      "english": "romantic movie",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有意思",
+      "pinyin": "yǒu yìsi",
+      "pos": "",
+      "english": "interesting",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "v.",
+      "english": "select",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "pos": "conj.",
+      "english": "though; although",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "pos": "conj.",
+      "english": "but; yet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "pos": "v.",
+      "english": "spend",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "妻子",
+      "pinyin": "qīzi",
+      "pos": "n.",
+      "english": "wife",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "丈夫",
+      "pinyin": "zhàngfu",
+      "pos": "n.",
+      "english": "husband",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "饭馆",
+      "pinyin": "fànguǎn",
+      "pos": "n.",
+      "english": "restaurant",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在商场，王一雪和刘明在购物。In the mall, Wang Yixue and Liu Ming were shopping.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "你看，这两块手表怎么样？",
+          "pinyin": "Nǐ kàn, zhè liǎng kuài shǒubiǎo zěnmeyàng?",
+          "english": "Look, what do you think of these two watches?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "都不错！",
+          "pinyin": "Dōu búcuò!",
+          "english": "They're nice!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "我喜欢左边这个。",
+          "pinyin": "Wǒ xǐhuan zuǒbian zhège.",
+          "english": "I prefer the one on the left."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "我也觉得左边的比右边的好看。",
+          "pinyin": "Wǒ yě juéde zuǒbian de bǐ yòubian de hǎokàn.",
+          "english": "I think the one on the left looks better than the one on the right, too."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "你看看要多少钱！",
+          "pinyin": "Nǐ kànkan yào duōshao qián!",
+          "english": "Check the price!"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "真不便宜！八千八！",
+          "pinyin": "Zhēn bù piányi! Bā qiān bā!",
+          "english": "It's not cheap! 8800 yuan!"
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在电影院外面，王一雪和刘明在聊天儿。Outside the cinema, Wang Yixue and Liu Ming were chatting.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "hanzi": "今天有不少电影，我们看个电影吧。",
+          "pinyin": "Jīntiān yǒu bù shǎo diànyǐng, wǒmen kàn ge diànyǐng ba.",
+          "english": "There are quite a few movies showing today. Let's watch one."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "好啊！我们看哪个？",
+          "pinyin": "Hǎo a! Wǒmen kàn nǎge?",
+          "english": "Great! Which one should we watch?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "我记得你喜欢看爱情片，我们看那个爱情片，怎么样？",
+          "pinyin": "Wǒ jìde nǐ xǐhuan kàn àiqíngpiàn, wǒmen kàn nàge àiqíngpiàn, zěnmeyàng?",
+          "english": "I remember you like romantic movies. How about that romantic one?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "还是看这个吧，我看网上说这个电影比那个爱情片更有意思。",
+          "pinyin": "Háishi kàn zhège ba, wǒ kàn wǎngshang shuō zhège diànyǐng bǐ nàge àiqíngpiàn gèng yǒu yìsi.",
+          "english": "Let's watch this one instead. I read online that it's more interesting than that romantic one."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "好。我去买票。",
+          "pinyin": "Hǎo. Wǒ qù mǎi piào.",
+          "english": "Okay. I'll go buy the tickets."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "到网上买吧，网上买比在这里买便宜。",
+          "pinyin": "Dào wǎngshang mǎi ba, wǎngshang mǎi bǐ zài zhèlǐ mǎi piányi.",
+          "english": "Buy them online. It's cheaper to buy tickets online than here."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在饭馆，王一雪和刘明在点菜。At the restaurant, Wang Yixue and Liu Ming were ordering food.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "hanzi": "您好！就要这几个菜吧，谢谢！",
+          "pinyin": "Nín hǎo! Jiù yào zhè jǐ gè cài ba, xièxie!",
+          "english": "Hello! We'll have these dishes, thank you!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "怎么点这么多菜？",
+          "pinyin": "Zěnme diǎn zhème duō cài?",
+          "english": "Why did you order so much?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "你想想，今天是几月几号？",
+          "pinyin": "Nǐ xiǎngxiang, jīntiān shì jǐ yuè jǐ hào?",
+          "english": "Think about it—what's the date today?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "8月27号。啊！我的生日！",
+          "pinyin": "Bā yuè èrshíqī hào. Ā! Wǒ de shēngrì!",
+          "english": "August 27th. Ah! My birthday!"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "生日快乐！虽然你忘了，但是我记得。看看这是什么？",
+          "pinyin": "Shēngrì kuàilè! Suīrán nǐ wàng le, dànshì wǒ jìde. Kànkan zhè shì shénme?",
+          "english": "Happy birthday! Even though you forgot, I remembered. Look, what's this?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "手表！吃饭、看电影、买手表，今天花了不少钱吧？",
+          "pinyin": "Shǒubiǎo! Chī fàn, kàn diànyǐng, mǎi shǒubiǎo, jīntiān huāle bù shǎo qián ba?",
+          "english": "The watch! Having a dinner, watching a movie, and buying the watch. You must have spent quite a lot today, right?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "虽然花了一些钱，但是我们过了一个快乐的生日。",
+          "pinyin": "Suīrán huāle yìxiē qián, dànshì wǒmen guòle yí gè kuàilè de shēngrì.",
+          "english": "Although we spent some money, we celebrated a happy birthday."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "小语在讲述王一雪和刘明的一天。Xiaoyu was telling the story of Wang Yixue and Liu Ming's day.",
+      "lines": [
+        {
+          "speaker": "小语",
+          "hanzi": "虽然妻子忘了今天是自己的生日，但是丈夫记得。丈夫请妻子去饭馆吃饭、去电影院看电影，还给妻子买了一块非常漂亮的手表。妻子觉得今天很快乐。",
+          "pinyin": "Suīrán qīzi wàngle jīntiān shì zìjǐ de shēngrì, dànshì zhàngfu jìde. Zhàngfu qǐng qīzi qù fànguǎn chī fàn, qù diànyǐngyuàn kàn diànyǐng, hái gěi qīzi mǎile yí kuài fēicháng piàoliang de shǒubiǎo. Qīzi juéde jīntiān hěn kuàilè.",
+          "english": "Although the wife forgot that today was her birthday, the husband still remembered. He took her to a restaurant, watched a movie, and even bought her a beautiful watch. She felt truly happy today."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "比较句（1）",
+      "title_en": "Comparative Sentences (1)",
+      "explanation": "本课学习用介词“比”来比较性质和状态差别的比较句。基本结构：A 比 B+形容词或形容词性短语。 (Use the preposition “比” in comparative sentences to compare differences in nature and state. Basic structure: A 比 B + Adjective or Adjectival Phrase.)",
+      "examples": [
+        {
+          "hanzi": "我也觉得左边的比右边的好看。",
+          "pinyin": "Wǒ yě juéde zuǒbian de bǐ yòubian de hǎokàn.",
+          "english": "I also think the one on the left looks better than the one on the right."
+        },
+        {
+          "hanzi": "今天比昨天冷。",
+          "pinyin": "Jīntiān bǐ zuótiān lěng.",
+          "english": "Today is colder than yesterday."
+        },
+        {
+          "hanzi": "他觉得踢足球比打篮球有意思。",
+          "pinyin": "Tā juéde tī zúqiú bǐ dǎ lánqiú yǒu yìsi.",
+          "english": "He thinks playing soccer is more interesting than playing basketball."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句（2）",
+      "title_en": "Comparative Sentences (2)",
+      "explanation": "在用“比”的比较句中，形容词前不能用“很”“非常”等程度副词，可以用“还”和“更”表示程度加深。 (In comparative sentences with “比”, adverbs of degree such as “很” and “非常” cannot be used before the adjective, but “还” and “更” can be used to enhance the degree.)",
+      "examples": [
+        {
+          "hanzi": "我看网上说这个电影比那个爱情片更有意思。",
+          "pinyin": "Wǒ kàn wǎngshang shuō zhège diànyǐng bǐ nàge àiqíngpiàn gèng yǒu yìsi.",
+          "english": "I read online that this movie is even more interesting than that romantic movie."
+        },
+        {
+          "hanzi": "今天比昨天更热。",
+          "pinyin": "Jīntiān bǐ zuótiān gèng rè.",
+          "english": "Today is even hotter than yesterday."
+        },
+        {
+          "hanzi": "我觉得奶茶比牛奶还好喝。",
+          "pinyin": "Wǒ juéde nǎichá bǐ niúnǎi hái hǎohē.",
+          "english": "I think bubble tea tastes even better than milk."
+        }
+      ]
+    },
+    {
+      "title_zh": "转折复句“虽然……，但是……”",
+      "title_en": "Adversative Complex Sentence “虽然……，但是……”",
+      "explanation": "“虽然……，但是……”构成转折复句，“虽然”和“但是”可以成对使用，也可以只用其中一个。 (Forms an adversative complex sentence. The two words can be used in pairs or singly.)",
+      "examples": [
+        {
+          "hanzi": "虽然你忘了，但是我记得。",
+          "pinyin": "Suīrán nǐ wàng le, dànshì wǒ jìde.",
+          "english": "Even though you forgot, I remembered."
+        },
+        {
+          "hanzi": "外边下雪了，但是不太冷。",
+          "pinyin": "Wàibian xià xuě le, dànshì bú tài lěng.",
+          "english": "It's snowing outside, but it's not too cold."
+        },
+        {
+          "hanzi": "虽然觉得有点儿累，我还是走回家了。",
+          "pinyin": "Suīrán juéde yǒudiǎnr lèi, wǒ háishi zǒu huí jiā le.",
+          "english": "Although I felt a bit tired, I still walked home."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Image 1 (older man)",
+          "answer": "D 丈夫",
+          "filled_sentence": "D 丈夫 (zhàngfu)",
+          "note": "Image 1 shows an older man (husband)."
+        },
+        {
+          "num": "2",
+          "question": "Image 2 (arrow pointing right)",
+          "answer": "B 右边",
+          "filled_sentence": "B 右边 (yòubian)",
+          "note": "Image 2 shows an arrow pointing right."
+        },
+        {
+          "num": "3",
+          "question": "Image 3 (arrow pointing left)",
+          "answer": "A 左边",
+          "filled_sentence": "A 左边 (zuǒbian)",
+          "note": "Image 3 shows an arrow pointing left."
+        },
+        {
+          "num": "4",
+          "question": "Image 4 (older woman)",
+          "answer": "C 妻子",
+          "filled_sentence": "C 妻子 (qīzi)",
+          "note": "Image 4 shows an older woman (wife)."
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "说说下列词语的反义词。Give the antonyms of the following words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "贵 ______",
+          "answer": "便宜",
+          "filled_sentence": "贵 — 便宜 (piányi)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "大 ______",
+          "answer": "小",
+          "filled_sentence": "大 — 小 (xiǎo)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "热 ______",
+          "answer": "冷",
+          "filled_sentence": "热 — 冷 (lěng)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "多 ______",
+          "answer": "少",
+          "filled_sentence": "多 — 少 (shǎo)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "早 ______",
+          "answer": "晚",
+          "filled_sentence": "早 — 晚 (wǎn)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘明在看什么？ A 钱  B 手表  C 裤子",
+          "answer": "B 手表",
+          "filled_sentence": "王一雪和刘明在看手表。",
+          "note": "From Text 1: 你看，这两块手表怎么样？"
+        },
+        {
+          "num": "2",
+          "question": "王一雪和刘明看的东西多少钱？ A 5800元  B 6800元  C 8800元",
+          "answer": "C 8800元",
+          "filled_sentence": "王一雪和刘明看的东西8800元。",
+          "note": "From Text 1: 八千八！"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘明觉得哪块手表好看？",
+          "answer": "他们觉得左边的手表好看。",
+          "filled_sentence": "王一雪和刘明觉得左边的手表好看。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪和刘明觉得手表贵不贵？",
+          "answer": "他们觉得手表很贵（真不便宜）。",
+          "filled_sentence": "他们觉得手表很贵。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 这家饭店有包子、饺子和面条儿。你想吃什么？ B: 饺子吧，我觉得______。",
+          "answer": "饺子比包子（和面条儿）好吃",
+          "filled_sentence": "饺子吧，我觉得饺子比包子好吃。",
+          "note": "Sample answer using 比."
+        },
+        {
+          "num": "2",
+          "question": "A: 这家书店______。 B: 对，前边那家书店太小了。",
+          "answer": "比前边那家书店大",
+          "filled_sentence": "这家书店比前边那家书店大。",
+          "note": "Sample answer using 比."
+        },
+        {
+          "num": "3",
+          "question": "A: 这条黑色的裤子______。 B: 是，我也觉得有点儿长，还是买那条白色的吧。",
+          "answer": "比那条白色的长",
+          "filled_sentence": "这条黑色的裤子比那条白色的长。",
+          "note": "Sample answer using 比."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘明要做什么？ A 去吃饭  B 看电影  C 买东西",
+          "answer": "B 看电影",
+          "filled_sentence": "王一雪和刘明要去看电影。",
+          "note": "From Text 2: 我们看个电影吧。"
+        },
+        {
+          "num": "2",
+          "question": "王一雪要在哪儿买票？ A 网上  B 电影院  C 商场里",
+          "answer": "A 网上",
+          "filled_sentence": "王一雪要在网上买票。",
+          "note": "From Text 2: 到网上买吧。"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪喜欢看什么电影？",
+          "answer": "她喜欢看爱情片。",
+          "filled_sentence": "王一雪喜欢看爱情片。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪为什么要到网上买票？",
+          "answer": "因为网上买比在这里买便宜。",
+          "filled_sentence": "因为网上买票比在电影院买便宜。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你想不想喝红茶？我家的红茶很好喝。 B: 我喜欢绿茶，______。",
+          "answer": "我觉得绿茶比红茶更好喝 / 还好喝",
+          "filled_sentence": "我喜欢绿茶，我觉得绿茶比红茶更好喝。",
+          "note": "Sample answer using 比……更/还……."
+        },
+        {
+          "num": "2",
+          "question": "A: 今天晚上真冷啊！ B: ______，你明天早上起床后多穿点儿。",
+          "answer": "明天比今天更冷 / 听说今天晚上比昨天还冷",
+          "filled_sentence": "明天比今天更冷，你明天早上起床后多穿点儿。",
+          "note": "Sample answer using 比……更/还……."
+        },
+        {
+          "num": "3",
+          "question": "A: 妈妈，您的床______。 B: 你觉得我的床更舒服，那你就在这儿睡吧。",
+          "answer": "比我的床更舒服",
+          "filled_sentence": "妈妈，您的床比我的床更舒服。",
+          "note": "Sample answer using 比……更……."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天是几月几号？ A 1月21号  B 1月27号  C 8月27号",
+          "answer": "C 8月27号",
+          "filled_sentence": "今天是8月27号。",
+          "note": "From Text 3: 8月27号。"
+        },
+        {
+          "num": "2",
+          "question": "刘明给王一雪买了什么礼物？ A 手表  B 电影票  C 好吃的",
+          "answer": "A 手表",
+          "filled_sentence": "刘明给王一雪买了手表。",
+          "note": "From Text 3: 手表！"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明为什么点很多菜？",
+          "answer": "因为今天是王一雪的生日。",
+          "filled_sentence": "因为今天是王一雪的生日，所以刘明点了很多菜。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪记得今天是自己的生日吗？",
+          "answer": "她不记得（忘了）。",
+          "filled_sentence": "王一雪忘了今天是自己的生日。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 这儿有到学校的公交车吗？ B: 虽然有，但是______。",
+          "answer": "人很多 / 太慢了 / 很少",
+          "filled_sentence": "虽然有，但是人很多。",
+          "note": "Sample answer using 虽然……，但是……."
+        },
+        {
+          "num": "2",
+          "question": "A: 你喜欢打篮球吗？ B: ______，但是打得不太好。",
+          "answer": "虽然喜欢 / 我很喜欢",
+          "filled_sentence": "虽然喜欢，但是打得不太好。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A: 你觉得这条白色的裤子怎么样？ B: ______。",
+          "answer": "虽然很好看，但是有点儿贵 / 虽然不错，但是有点儿长",
+          "filled_sentence": "虽然很好看，但是有点儿贵。",
+          "note": "Sample answer using 虽然……，但是……."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "丈夫忘了妻子的生日。",
+          "answer": "False (错)",
+          "filled_sentence": "丈夫忘了妻子的生日。（错）",
+          "note": "From Text 4: 妻子忘了今天是自己的生日，但是丈夫记得。"
+        },
+        {
+          "num": "2",
+          "question": "妻子给丈夫买了一块手表。",
+          "answer": "False (错)",
+          "filled_sentence": "妻子给丈夫买了一块手表。（错）",
+          "note": "From Text 4: 丈夫给妻子买了一块非常漂亮的手表。"
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "妻子忘了什么？ A 自己的生日  B 丈夫的生日  C 孩子的生日",
+          "answer": "A 自己的生日",
+          "filled_sentence": "妻子忘了自己的生日。",
+          "note": "From Text 4: 虽然妻子忘了今天是自己的生日。"
+        },
+        {
+          "num": "2",
+          "question": "丈夫没请妻子做什么？ A 去吃饭  B 看电影  C 去唱歌",
+          "answer": "C 去唱歌",
+          "filled_sentence": "丈夫没请妻子去唱歌。",
+          "note": "From Text 4: 丈夫请妻子去饭馆吃饭、去电影院看电影。"
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 左边  B 记得  C 手表  D 有意思  E 花)",
+      "items": [
+        {
+          "num": "1",
+          "question": "我的______在哪儿？你看见了吗？",
+          "answer": "C 手表",
+          "filled_sentence": "我的手表在哪儿？你看见了吗？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我______那个超市卖画笔，我们过去看看。",
+          "answer": "B 记得",
+          "filled_sentence": "我记得那个超市卖画笔，我们过去看看。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我们在商场买了很多东西，______了很多钱。",
+          "answer": "E 花",
+          "filled_sentence": "我们在商场买了很多东西，花了很多钱。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 我昨天看的那个电影很______。 B: 有时间我也去看看。",
+          "answer": "D 有意思",
+          "filled_sentence": "A: 我昨天看的那个电影很有意思。 B: 有时间我也去看看。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: ______这个人是你妹妹吗？ B: 是我姐姐，她比我大。",
+          "answer": "A 左边",
+          "filled_sentence": "A: 左边这个人是你妹妹吗？ B: 是我姐姐，她比我大。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Picture Description",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(Picture of empty plates) 虽然他______，但是都吃完了。",
+          "answer": "点了很多菜 / 觉得很饱",
+          "filled_sentence": "虽然他点了很多菜，但是都吃完了。",
+          "note": "Uses 虽然……，但是……."
+        },
+        {
+          "num": "2",
+          "question": "(Picture of a student studying alone in a classroom) ______很晚了，______他还在教室里学习。",
+          "answer": "虽然；但是",
+          "filled_sentence": "虽然很晚了，但是他还在教室里学习。",
+          "note": "Uses 虽然……，但是……."
+        },
+        {
+          "num": "3",
+          "question": "(Picture of two women in white and black) 这两件衣服都不错，但是我觉得黑色的______白色的______好看。",
+          "answer": "比；更",
+          "filled_sentence": "这两件衣服都不错，但是我觉得黑色的比白色的更好看。",
+          "note": "Uses 比……更……."
+        },
+        {
+          "num": "4",
+          "question": "(Picture of a couple with home-cooked food) 我觉得你做的菜______饭馆的菜还好吃。",
+          "answer": "比",
+          "filled_sentence": "我觉得你做的菜比饭馆的菜还好吃。",
+          "note": "Uses 比……还……."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 (Xiaoyu's Tip): 这里“请”是“请客”的意思。Here, “请” means “to treat someone to a meal or something similar”.",
+    "小语的彩蛋 (Xiaoyu's Bonus Content 8-1): 中国人对数字的喜好 (Chinese People's Preference for Numbers) — 888."
+  ]
+}

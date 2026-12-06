@@ -1,0 +1,181 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 10,
+  "title_zh": "这儿的苹果真便宜！",
+  "title_en": "The apples here are really affordable!",
+  "objectives": [
+    {
+      "zh": "能听懂、看懂并简单谈论商品价格。",
+      "en": "Be able to comprehend and recognize product prices, and talk about them simply."
+    },
+    {
+      "zh": "掌握形容词谓语句的用法。",
+      "en": "Master the use of adjectival-predicate sentences."
+    },
+    {
+      "zh": "掌握疑问代词“怎么样”的用法。",
+      "en": "Master the use of the interrogative pronoun “怎么样”."
+    },
+    {
+      "zh": "认识人民币。",
+      "en": "Recognize Renminbi (RMB)."
+    }
+  ],
+  "vocabulary": [
+    {"hanzi": "杯子", "pinyin": "bēizi", "pos": "n.", "english": "cup; glass", "proper_noun": false},
+    {"hanzi": "售货员", "pinyin": "shòuhuòyuán", "pos": "n.", "english": "shop assistant; salesperson; vendor", "proper_noun": false},
+    {"hanzi": "这边", "pinyin": "zhèbiān", "pos": "pron.", "english": "here; this side", "proper_noun": false},
+    {"hanzi": "钱", "pinyin": "qián", "pos": "n.", "english": "money", "proper_noun": false},
+    {"hanzi": "这些", "pinyin": "zhèxiē", "pos": "pron.", "english": "these", "proper_noun": false},
+    {"hanzi": "块", "pinyin": "kuài", "pos": "m.", "english": "for silver dollars or paper money", "proper_noun": false},
+    {"hanzi": "那些", "pinyin": "nàxiē", "pos": "pron.", "english": "those", "proper_noun": false},
+    {"hanzi": "这儿", "pinyin": "zhèr", "pos": "pron.", "english": "here", "proper_noun": false},
+    {"hanzi": "水果", "pinyin": "shuǐguǒ", "pos": "n.", "english": "fruit", "proper_noun": false},
+    {"hanzi": "少", "pinyin": "shǎo", "pos": "adj.", "english": "few; little", "proper_noun": false},
+    {"hanzi": "斤", "pinyin": "jīn", "pos": "m.", "english": "jin", "proper_noun": false},
+    {"hanzi": "苹果", "pinyin": "píngguǒ", "pos": "n.", "english": "apple", "proper_noun": false},
+    {"hanzi": "便宜", "pinyin": "piányi", "pos": "adj.", "english": "cheap; affordable", "proper_noun": false},
+    {"hanzi": "商店", "pinyin": "shāngdiàn", "pos": "n.", "english": "shop; store", "proper_noun": false},
+    {"hanzi": "衣服", "pinyin": "yīfu", "pos": "n.", "english": "clothes", "proper_noun": false},
+    {"hanzi": "件", "pinyin": "jiàn", "pos": "m.", "english": "piece", "proper_noun": false},
+    {"hanzi": "元", "pinyin": "yuán", "pos": "m.", "english": "yuan", "proper_noun": false},
+    {"hanzi": "怎么样", "pinyin": "zěnmeyàng", "pos": "pron.", "english": "(used to enquire about the nature, condition, manner, etc. of sth) how", "proper_noun": false},
+    {"hanzi": "贵", "pinyin": "guì", "pos": "adj.", "english": "expensive", "proper_noun": false},
+    {"hanzi": "穿", "pinyin": "chuān", "pos": "v.", "english": "wear; put on", "proper_noun": false},
+    {"hanzi": "女", "pinyin": "nǚ", "pos": "adj.", "english": "female; woman", "proper_noun": false},
+    {"hanzi": "男", "pinyin": "nán", "pos": "adj.", "english": "male; man", "proper_noun": false},
+    {"hanzi": "那儿", "pinyin": "nàr", "pos": "pron.", "english": "there; that place", "proper_noun": false}
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在一家小店，王一雪在买杯子。In a small shop, Wang Yixue was buying a cup.",
+      "lines": [
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "请问，有杯子吗？", "pinyin": "Qǐngwèn, yǒu bēizi ma?", "english": "Excuse me, do you have any cups?"},
+        {"speaker": "售货员 (shòuhuòyuán)", "hanzi": "有，杯子在这边。", "pinyin": "Yǒu, bēizi zài zhèbiān.", "english": "Yes, the cups are over here."},
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "多少钱一个？", "pinyin": "Duōshao qián yí gè?", "english": "How much is one?"},
+        {"speaker": "售货员 (shòuhuòyuán)", "hanzi": "这些五块钱一个，那些十块钱一个。", "pinyin": "Zhèxiē wǔ kuài qián yí gè, nàxiē shí kuài qián yí gè.", "english": "These are five yuan each, and those are ten yuan each."},
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "我买这个吧。", "pinyin": "Wǒ mǎi zhège ba.", "english": "I'll take this one, please."}
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在菜市场，王一雪在买水果。At the market, Wang Yixue was buying fruit.",
+      "lines": [
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "这儿的水果真不少！", "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!", "english": "There's so much fruit here!"},
+        {"speaker": "售货员 (shòuhuòyuán)", "hanzi": "您想买什么？", "pinyin": "Nín xiǎng mǎi shénme?", "english": "What would you like to buy?"},
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "我想买两斤苹果。", "pinyin": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.", "english": "I'd like two jin of apples, please."},
+        {"speaker": "售货员 (shòuhuòyuán)", "hanzi": "苹果三块五一斤。这些七块二，七块钱吧。", "pinyin": "Píngguǒ sān kuài wǔ yì jīn. Zhèxiē qī kuài èr, qī kuài qián ba.", "english": "The apples are 3.5 yuan per jin. That's 7.2 yuan in total—let's round it down to 7 yuan."},
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "好的，这儿的苹果真便宜！", "pinyin": "Hǎo de, zhèr de píngguǒ zhēn piányi!", "english": "Great! The apples here are really affordable!"}
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在商场里，刘明和王一雪在给孩子买衣服。In the shopping mall, Liu Ming and Wang Yixue were shopping for clothes for their children.",
+      "lines": [
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "这家商店衣服真多！这件一百元，怎么样？", "pinyin": "Zhè jiā shāngdiàn yīfu zhēn duō! Zhè jiàn yìbǎi yuán, zěnmeyàng?", "english": "There are so many clothes in this store! This one is 100 yuan. What do you think?"},
+        {"speaker": "刘明 (Liú Míng)", "hanzi": "好看，也不贵。", "pinyin": "Hǎokàn, yě bú guì.", "english": "It looks great, and it's not expensive."},
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "小雪能穿，买一件吧。", "pinyin": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.", "english": "Xiaoxue can wear it. Let's get one."},
+        {"speaker": "刘明 (Liú Míng)", "hanzi": "好的。小明能穿吗？", "pinyin": "Hǎo de. Xiǎomíng néng chuān ma?", "english": "Okay. Do you think Xiaoming can wear it too?"},
+        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。", "pinyin": "Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr.", "english": "No. These are girls' clothes. The boys' section is over there."},
+        {"speaker": "刘明 (Liú Míng)", "hanzi": "好的。", "pinyin": "Hǎo de.", "english": "Alright."}
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "钱数的表达",
+      "title_en": "Expression of Amount of Money",
+      "explanation": "China's currency is known as Renminbi (RMB). Its units, ranked from the largest to the smallest, are “元”, “角”, and “分”, which are colloquially referred to as “块”, “毛”, and “分” respectively. The standard order of denomination is: 元/块→角/毛→分。",
+      "examples": [
+        {"hanzi": "0.02元 / 两分", "pinyin": "liǎng fēn", "english": "0.02 yuan / 2 fen"},
+        {"hanzi": "0.2元 / 两毛", "pinyin": "liǎng máo", "english": "0.2 yuan / 2 jiao (mao)"},
+        {"hanzi": "3元 / 三块", "pinyin": "sān kuài", "english": "3 yuan"},
+        {"hanzi": "3.2元 / 三块二", "pinyin": "sān kuài èr", "english": "3.2 yuan"},
+        {"hanzi": "6.02元 / 六块零两分", "pinyin": "liù kuài líng liǎng fēn", "english": "6.02 yuan"},
+        {"hanzi": "202.2元 / 二百零二块两毛", "pinyin": "èrbǎi líng èr kuài liǎng máo", "english": "202.2 yuan"}
+      ]
+    },
+    {
+      "title_zh": "形容词谓语句",
+      "title_en": "Adjectival-Predicate Sentences",
+      "explanation": "Adjectives can be used directly as predicates, with adverbs of degree or negative adverbs optionally placed before them.",
+      "examples": [
+        {"hanzi": "这儿的水果真不少！", "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!", "english": "There's so much fruit here!"},
+        {"hanzi": "我的房间不大。", "pinyin": "Wǒ de fángjiān bú dà.", "english": "My room is not big."},
+        {"hanzi": "那个苹果好吃。", "pinyin": "Nàge píngguǒ hǎochī.", "english": "That apple is delicious."}
+      ]
+    },
+    {
+      "title_zh": "疑问代词“怎么样”",
+      "title_en": "Interrogative Pronoun “怎么样”",
+      "explanation": "The interrogative pronoun “怎么样” is used to ask for opinions or inquire about a situation, and so on. Basic structure: ……怎么样？",
+      "examples": [
+        {"hanzi": "A：这个杯子怎么样？ B：我很喜欢，也不贵。", "pinyin": "A: Zhège bēizi zěnmeyàng? B: Wǒ hěn xǐhuan, yě bú guì.", "english": "A: How is this cup? B: I like it very much, and it's not expensive either."},
+        {"hanzi": "A：这本书怎么样？ B：很好看。", "pinyin": "A: Zhè běn shū zěnmeyàng? B: Hěn hǎokàn.", "english": "A: How is this book? B: It's very good/interesting."},
+        {"hanzi": "A：这个菜怎么样？ B：这个菜不太好吃，我不喜欢。", "pinyin": "A: Zhège cài zěnmeyàng? B: Zhège cài bú tài hǎochī, wǒ bù xǐhuan.", "english": "A: How is this dish? B: This dish is not very delicious; I don't like it."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. (Options: A 衣服 yīfu, B 便宜 piányi, C 苹果 píngguǒ, D 穿 chuān, E 杯子 bēizi, F 商店 shāngdiàn)",
+      "items": [
+        {"num": "1", "question": "Top-left picture (red apples)", "answer": "C", "filled_sentence": "C 苹果 (píngguǒ)", "note": "Picture shows red apples."},
+        {"num": "2", "question": "Top-middle picture (folded clothes)", "answer": "A", "filled_sentence": "A 衣服 (yīfu)", "note": "Picture shows folded clothes."},
+        {"num": "3", "question": "Top-right picture (white cup)", "answer": "E", "filled_sentence": "E 杯子 (bēizi)", "note": "Picture shows a white cup on a table."},
+        {"num": "4", "question": "Bottom-left picture (man helping another man put on a shirt)", "answer": "D", "filled_sentence": "D 穿 (chuān)", "note": "Picture shows wearing/putting on clothes."},
+        {"num": "5", "question": "Bottom-middle picture (interior of a store)", "answer": "F", "filled_sentence": "F 商店 (shāngdiàn)", "note": "Picture shows a shop/store."},
+        {"num": "6", "question": "Bottom-right picture (50% discount sign in a shop)", "answer": "B", "filled_sentence": "B 便宜 (piányi)", "note": "Picture shows a 50% off sale sign."}
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {"num": "1", "question": "这儿的水果（ ）。 A 很少  B 真不少  C 真不多", "answer": "B", "filled_sentence": "这儿的水果真不少。", "note": "Matches Text 2 dialogue."},
+        {"num": "2", "question": "苹果（ ）一斤。 A 三块  B 三块五  C 七块二", "answer": "B", "filled_sentence": "苹果三块五一斤。", "note": "Matches Text 2 dialogue."}
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {"num": "1", "question": "这件衣服（ ）。 A 二十元  B 一百元  C 一百一十元", "answer": "B", "filled_sentence": "这件衣服一百元。", "note": "Matches Text 3 dialogue."},
+        {"num": "2", "question": "这件衣服（ ）。 A 太贵  B 很贵  C 不贵", "answer": "C", "filled_sentence": "这件衣服不贵。", "note": "Matches Text 3 dialogue: '好看，也不贵。'"}
+      ]
+    },
+    {
+      "section": "Text 3 Comprehension",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {"num": "1", "question": "那件衣服王一雪想买几件？ How many pieces of that clothing does Wang Yixue want to buy?", "answer": "一件。", "filled_sentence": "王一雪想买一件。", "note": "Text 3: '小雪能穿，买一件吧。'"},
+        {"num": "2", "question": "男孩子的衣服在哪儿？ Where is the boys' section?", "answer": "在那儿。", "filled_sentence": "男孩子的衣服在那儿。", "note": "Text 3: '男孩子的衣服在那儿。'"}
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks. (Options: A 杯子, B 怎么样, C 多少, D 这些, E 块)",
+      "items": [
+        {"num": "1", "question": "请问，这本书______钱？", "answer": "C 多少", "filled_sentence": "请问，这本书多少钱？", "note": ""},
+        {"num": "2", "question": "这个______不便宜，六十五______钱一个。", "answer": "A 杯子; E 块", "filled_sentence": "这个杯子不便宜，六十五块钱一个。", "note": ""},
+        {"num": "3", "question": "售货员：______苹果很好吃，你买一些吧。 王一雪：好的，我买五个。", "answer": "D 这些", "filled_sentence": "售货员：这些苹果很好吃，你买一些吧。 王一雪：好的，我买五个。", "note": ""},
+        {"num": "4", "question": "安妮：这件衣服______？ 白家月：很好看。", "answer": "B 怎么样", "filled_sentence": "安妮：这件衣服怎么样？ 白家月：很好看。", "note": ""}
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Describe the Pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {"num": "1", "question": "Picture of red apples: 这儿的苹果______。", "answer": "真不少 / 真便宜 / 很好吃", "filled_sentence": "这儿的苹果真不少。", "note": "Open-ended adjectival-predicate sentence; '真不少' or '真便宜' fits lesson text."},
+        {"num": "2", "question": "Picture of an astronaut/movie scene: 这个电影______？", "answer": "怎么样", "filled_sentence": "这个电影怎么样？", "note": "Uses interrogative pronoun '怎么样'."},
+        {"num": "3", "question": "Picture of colorful cups: 那些杯子______，非常______。", "answer": "很好看，便宜 (or 很大，便宜)", "filled_sentence": "那些杯子很好看，非常便宜。", "note": "Open-ended adjectival-predicate sentence describing the cups."},
+        {"num": "4", "question": "Picture of a pink shirt with price tag: 这件衣服______，一件______块。", "answer": "不贵 / 很好看, 五十 / 一百", "filled_sentence": "这件衣服很好看，一件一百块。", "note": "Open-ended sentence describing price and quality."}
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 (Xiaoyu's Bonus Content): 认识人民币 (Getting to Know Renminbi)."
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 8,
+  "title_zh": "我爸爸也在医院工作",
+  "title_en": "My father also works at a hospital",
+  "objectives": [
+    {
+      "zh": "能听懂并描述处所、位置等信息。",
+      "en": "Be able to understand and describe locations, positions, and related details."
+    },
+    {
+      "zh": "掌握介词“在”表示方位的用法。",
+      "en": "Master the use of the preposition “在” to indicate direction/location."
+    },
+    {
+      "zh": "掌握能愿动词“能”的用法。",
+      "en": "Master the use of the modal verb “能”."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "pos": "n.",
+      "english": "room",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "外",
+      "pinyin": "wài",
+      "pos": "n.",
+      "english": "outside",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "pos": "m.",
+      "english": "for certain animals",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "pos": "adj.",
+      "english": "small; little",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "pos": "n.",
+      "english": "cat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "pos": "adv.",
+      "english": "no; not; not yet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "pos": "v.",
+      "english": "see; catch sight of",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "pos": "n.",
+      "english": "table; desk",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "pos": "n.",
+      "english": "low position or rank",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "pos": "adj.",
+      "english": "pretty; beautiful",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "prep.",
+      "english": "at/in",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "pos": "n.",
+      "english": "school",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "pos": "n.",
+      "english": "bookstore",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "前",
+      "pinyin": "qián",
+      "pos": "n.",
+      "english": "front",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "pos": "mod.",
+      "english": "can; be able to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "pos": "v.",
+      "english": "arrive; reach",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "pos": "n.",
+      "english": "lunch",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "pos": "n.",
+      "english": "meal",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "pos": "adj.",
+      "english": "big; large",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "病人",
+      "pinyin": "bìngrén",
+      "pos": "n.",
+      "english": "patient",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "pos": "adj.",
+      "english": "many; much",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "pos": "n.",
+      "english": "doctor",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "pos": "v.",
+      "english": "work",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "胡医生",
+      "pinyin": "Hú yīshēng",
+      "pos": "n.",
+      "english": "Dr. Hu",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在王一飞家，白家月和陈天中来做客。At Wang Yifei's home, Bai Jiayue and Chen Tianzhong came over for a visit.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "房间外有一只小猫。",
+          "pinyin": "Fángjiān wài yǒu yì zhī xiǎo māo.",
+          "english": "There is a little cat outside the room."
+        },
+        {
+          "speaker": "陈天中 (Chén Tiānzhōng)",
+          "hanzi": "我没看见，它在哪儿呢？",
+          "pinyin": "Wǒ méi kànjiàn, tā zài nǎr ne?",
+          "english": "I don't see it. Where is it?"
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "它在桌子下呢。",
+          "pinyin": "Tā zài zhuōzi xià ne.",
+          "english": "It's under the table."
+        },
+        {
+          "speaker": "陈天中 (Chén Tiānzhōng)",
+          "hanzi": "这只小猫真漂亮！",
+          "pinyin": "Zhè zhī xiǎo māo zhēn piàoliang!",
+          "english": "This little cat is so beautiful!"
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在教室里，下课后，白家月给李文打电话。After class, Bai Jiayue was calling Li Wen in the classroom.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "我们在哪儿见呢？",
+          "pinyin": "Wǒmen zài nǎr jiàn ne?",
+          "english": "Where shall we meet?"
+        },
+        {
+          "speaker": "李文 (Lǐ Wén)",
+          "hanzi": "在学校书店前见吧。",
+          "pinyin": "Zài xuéxiào shūdiàn qián jiàn ba.",
+          "english": "Let's meet in front of the school bookstore."
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "好的。下午两点你能到吗？",
+          "pinyin": "Hǎo de. Xiàwǔ liǎng diǎn nǐ néng dào ma?",
+          "english": "Okay. Can you arrive at 2:00 in the afternoon?"
+        },
+        {
+          "speaker": "李文 (Lǐ Wén)",
+          "hanzi": "我能到。我在学校吃午饭。",
+          "pinyin": "Wǒ néng dào. Wǒ zài xuéxiào chī wǔfàn.",
+          "english": "Yes, I can. I'll have lunch at school."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在医院里，刘明和同事胡医生在聊天儿。In the hospital, Liu Ming was chatting with Dr. Hu, his colleague.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "小胡，还没吃饭呢？",
+          "pinyin": "Xiǎo Hú, hái méi chī fàn ne?",
+          "english": "Xiao Hu, haven't you eaten yet?"
+        },
+        {
+          "speaker": "胡医生 (Hú yīshēng)",
+          "hanzi": "没吃呢。",
+          "pinyin": "Méi chī ne.",
+          "english": "No, I haven't."
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "大医院病人多，医生非常忙。",
+          "pinyin": "Dà yīyuàn bìngrén duō, yīshēng fēicháng máng.",
+          "english": "There are a lot of patients in big hospitals, and doctors are very busy."
+        },
+        {
+          "speaker": "胡医生 (Hú yīshēng)",
+          "hanzi": "是的。我爸爸也在医院工作，他也非常忙。",
+          "pinyin": "Shì de. Wǒ bàba yě zài yīyuàn gōngzuò, tā yě fēicháng máng.",
+          "english": "True. My father also works at a hospital, and he's extremely busy too."
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "你家有两个医生？",
+          "pinyin": "Nǐ jiā yǒu liǎng gè yīshēng?",
+          "english": "So there are two doctors in your family?"
+        },
+        {
+          "speaker": "胡医生 (Hú yīshēng)",
+          "hanzi": "对。",
+          "pinyin": "Duì.",
+          "english": "Yes."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "方位词",
+      "title_en": "Positional Words",
+      "explanation": "本册学习的表达方向、位置的方位词有：上、下、里、外、前、后、外边。The positional words expressing direction and location introduced in this volume are: 上, 下, 里, 外, 前, 后, and 外边。",
+      "examples": [
+        {
+          "hanzi": "房间里有一只小猫。",
+          "pinyin": "Fángjiān li yǒu yì zhī xiǎo māo.",
+          "english": "There is a little cat in the room."
+        },
+        {
+          "hanzi": "我们去书店外吧。",
+          "pinyin": "Wǒmen qù shūdiàn wài ba.",
+          "english": "Let's go outside the bookstore."
+        },
+        {
+          "hanzi": "小雪的手机在桌子上呢。",
+          "pinyin": "Xiǎoxuě de shǒujī zài zhuōzi shang ne.",
+          "english": "Xiaoxue's mobile phone is on the table."
+        }
+      ]
+    },
+    {
+      "title_zh": "介词“在”",
+      "title_en": "Preposition “在”",
+      "explanation": "介词“在”和表示位置、处所的词语组合，在动词前，表示在什么位置、处所做什么。The preposition “在” combines with words or phrases that indicate a location or place. This structure is placed before the verb to show where an action takes place.",
+      "examples": [
+        {
+          "hanzi": "我在学校吃午饭。",
+          "pinyin": "Wǒ zài xuéxiào chī wǔfàn.",
+          "english": "I eat lunch at school."
+        },
+        {
+          "hanzi": "他爸爸在医院工作。",
+          "pinyin": "Tā bàba zài yīyuàn gōngzuò.",
+          "english": "His father works at a hospital."
+        },
+        {
+          "hanzi": "你在哪儿买菜？",
+          "pinyin": "Nǐ zài nǎr mǎi cài?",
+          "english": "Where do you buy vegetables?"
+        }
+      ]
+    },
+    {
+      "title_zh": "能愿动词“能”",
+      "title_en": "Modal Verb “能”",
+      "explanation": "能愿动词“能”位于动词前，表示有能力、有条件或可能做某事。The modal verb “能” is placed before the verb to indicate the ability, condition, or possibility of doing something.",
+      "examples": [
+        {
+          "hanzi": "下午两点你能到吗？",
+          "pinyin": "Xiàwǔ liǎng diǎn nǐ néng dào ma?",
+          "english": "Can you arrive at 2:00 in the afternoon?"
+        },
+        {
+          "hanzi": "爸爸能去。",
+          "pinyin": "Bàba néng qù.",
+          "english": "Dad can go."
+        },
+        {
+          "hanzi": "我不能去学校吃午饭。",
+          "pinyin": "Wǒ bù néng qù xuéxiào chī wǔfàn.",
+          "english": "I cannot go to school to eat lunch."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures. (A 小猫, B 学校, C 书店, D 医生, E 桌子, F 房间)",
+      "items": [
+        {
+          "num": "1",
+          "question": "Top-left picture (a bookstore)",
+          "answer": "C 书店",
+          "filled_sentence": "C 书店 (shūdiàn)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Top-middle picture (a room)",
+          "answer": "F 房间",
+          "filled_sentence": "F 房间 (fángjiān)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Top-right picture (a school)",
+          "answer": "B 学校",
+          "filled_sentence": "B 学校 (xuéxiào)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Bottom-left picture (a kitten)",
+          "answer": "A 小猫",
+          "filled_sentence": "A 小猫 (xiǎo māo)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Bottom-middle picture (two doctors)",
+          "answer": "D 医生",
+          "filled_sentence": "D 医生 (yīshēng)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Bottom-right picture (a table)",
+          "answer": "E 桌子",
+          "filled_sentence": "E 桌子 (zhuōzi)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听两遍对话，选择正确答案",
+      "prompt": "Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月和李文在（ ）见。 A 家里 B 书店里 C 书店前",
+          "answer": "C 书店前",
+          "filled_sentence": "白家月和李文在书店前见。",
+          "note": "Based on Text 2 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "李文下午（ ）能到。 A 两点 B 两点半 C 三点后",
+          "answer": "A 两点",
+          "filled_sentence": "李文下午两点能到。",
+          "note": "Based on Text 2 dialogue"
+        }
+      ]
+    },
+    {
+      "section": "课文3 听两遍对话，选择正确答案",
+      "prompt": "Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "大医院里（ ）。 A 人很少 B 病人多 C 医生不忙",
+          "answer": "B 病人多",
+          "filled_sentence": "大医院里病人多。",
+          "note": "Based on Text 3 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "胡医生家有（ ）医生。 A 一个 B 两个 C 三个",
+          "answer": "B 两个",
+          "filled_sentence": "胡医生家有两个医生。",
+          "note": "Based on Text 3 dialogue"
+        }
+      ]
+    },
+    {
+      "section": "课文3 根据课文内容回答问题",
+      "prompt": "Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "胡医生的爸爸在哪儿工作？Where does Dr. Hu's father work?",
+          "answer": "他在医院工作。",
+          "filled_sentence": "胡医生的爸爸在医院工作。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "胡医生的爸爸工作忙吗？Is Dr. Hu's father busy with his job?",
+          "answer": "他非常忙。",
+          "filled_sentence": "胡医生的爸爸工作非常忙。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空",
+      "prompt": "Choose the proper words to fill in the blanks. (A 哪儿 B 在 C 桌子 D 书店 E 能)",
+      "items": [
+        {
+          "num": "1",
+          "question": "胡医生的爸爸________医院工作。",
+          "answer": "B 在",
+          "filled_sentence": "胡医生的爸爸在医院工作。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我下午两点________到学校。",
+          "answer": "E 能",
+          "filled_sentence": "我下午两点能到学校。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "陈天中：小猫在________呢？ 白家月：小猫在________下。",
+          "answer": "A 哪儿 / C 桌子",
+          "filled_sentence": "陈天中：小猫在哪儿呢？ 白家月：小猫在桌子下。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "白家月：我们去________，你去吗？ 李文：我现在有事，不能去。",
+          "answer": "D 书店",
+          "filled_sentence": "白家月：我们去书店，你去吗？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 用本课新学的词语和语言点描述图片",
+      "prompt": "Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "医生________。(Picture of two doctors)",
+          "answer": "很忙 (or 非常忙)",
+          "filled_sentence": "医生非常忙。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我们在________见吧。(Picture of a bookstore)",
+          "answer": "书店前 (or 书店里)",
+          "filled_sentence": "我们在书店前见吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "你________去________吗？(Picture of a woman shopping at a store/supermarket)",
+          "answer": "能 / 店里买菜 (or 超市)",
+          "filled_sentence": "你能去店里买菜吗？",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "桌子上________。(Picture of a cat on a table)",
+          "answer": "有一只小猫",
+          "filled_sentence": "桌子上有一只小猫。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: 量词可以和指示代词直接组合。Measure words can directly combine with demonstrative pronouns. (e.g., 这只小猫)",
+    "小语助力 Xiaoyu's Tip: “小+姓氏”是对年纪比自己小的人的亲切称呼。“小+surname” is a term of endearment used to address someone younger than oneself. (e.g., 小胡)"
+  ]
+}

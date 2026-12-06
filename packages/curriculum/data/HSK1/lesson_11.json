@@ -1,0 +1,178 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 11,
+  "title_zh": "我读大学呢",
+  "title_en": "I'm studying at university",
+  "objectives": [
+    {
+      "zh": "能听懂并使用三种结构表达正在做的事情。",
+      "en": "Be able to understand and use three structures to express actions in progress."
+    },
+    {
+      "zh": "能听懂并使用正反问格式进行提问。",
+      "en": "Be able to understand and form questions using the affirmative-negative question pattern."
+    },
+    {
+      "zh": "掌握能愿动词“要”表达想做、打算做的用法。",
+      "en": "Master the use of the modal verb “要” to express the desire or intention to do something."
+    }
+  ],
+  "vocabulary": [
+    {"hanzi": "时候", "pinyin": "shíhou", "pos": "n.", "english": "(a point in) time", "proper_noun": false},
+    {"hanzi": "饭店", "pinyin": "fàndiàn", "pos": "n.", "english": "restaurant", "proper_noun": false},
+    {"hanzi": "知道", "pinyin": "zhīdào", "pos": "v.", "english": "know; realize", "proper_noun": false},
+    {"hanzi": "正在", "pinyin": "zhèngzài", "pos": "adv.", "english": "in the process of", "proper_noun": false},
+    {"hanzi": "找", "pinyin": "zhǎo", "pos": "v.", "english": "look for", "proper_noun": false},
+    {"hanzi": "开车", "pinyin": "kāichē", "pos": "v.", "english": "drive (a vehicle)", "proper_noun": false},
+    {"hanzi": "车", "pinyin": "chē", "pos": "n.", "english": "vehicle", "proper_noun": false},
+    {"hanzi": "在", "pinyin": "zài", "pos": "adv.", "english": "used to indicate an action in progress", "proper_noun": false},
+    {"hanzi": "读", "pinyin": "dú", "pos": "v.", "english": "attend school; study", "proper_noun": false},
+    {"hanzi": "大学", "pinyin": "dàxué", "pos": "n.", "english": "university; college", "proper_noun": false},
+    {"hanzi": "大学生", "pinyin": "dàxuéshēng", "pos": "n.", "english": "college/university student", "proper_noun": false},
+    {"hanzi": "学", "pinyin": "xué", "pos": "v.", "english": "study; learn", "proper_noun": false},
+    {"hanzi": "医", "pinyin": "yī", "pos": "n.", "english": "medicine", "proper_noun": false},
+    {"hanzi": "弟弟", "pinyin": "dìdi", "pos": "n.", "english": "younger brother", "proper_noun": false},
+    {"hanzi": "起床", "pinyin": "qǐchuáng", "pos": "v.", "english": "get up; get out of bed", "proper_noun": false},
+    {"hanzi": "睡觉", "pinyin": "shuìjiào", "pos": "v.", "english": "sleep", "proper_noun": false},
+    {"hanzi": "睡", "pinyin": "shuì", "pos": "v.", "english": "sleep", "proper_noun": false},
+    {"hanzi": "那里", "pinyin": "nàlǐ", "pos": "pron.", "english": "there; that place", "proper_noun": false},
+    {"hanzi": "哪里", "pinyin": "nǎlǐ", "pos": "pron.", "english": "where", "proper_noun": false},
+    {"hanzi": "昨天", "pinyin": "zuótiān", "pos": "n.", "english": "yesterday", "proper_noun": false},
+    {"hanzi": "问", "pinyin": "wèn", "pos": "v.", "english": "ask", "proper_noun": false},
+    {"hanzi": "对", "pinyin": "duì", "pos": "prep.", "english": "to; towards", "proper_noun": false},
+    {"hanzi": "说", "pinyin": "shuō", "pos": "v.", "english": "speak; talk; say", "proper_noun": false},
+    {"hanzi": "要", "pinyin": "yào", "pos": "mod.", "english": "want; wish", "proper_noun": false},
+    {"hanzi": "小朋友", "pinyin": "xiǎopéngyǒu", "pos": "n.", "english": "child; kid", "proper_noun": false}
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在路上，李文在找饭店，王一飞给他打电话。On the road, while Li Wen was looking for the restaurant, Wang Yifei called him.",
+      "lines": [
+        {"speaker": "王一飞 (Wáng Yīfēi)", "hanzi": "喂，李文，你什么时候能到饭店？", "pinyin": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?", "english": "Hello, Li Wen. When will you arrive at the restaurant?"},
+        {"speaker": "李文 (Lǐ Wén)", "hanzi": "还不知道，正在找呢。它是不是在超市后边？", "pinyin": "Hái bù zhīdào, zhèngzài zhǎo ne. Tā shì bu shì zài chāoshì hòubian?", "english": "Not sure yet. I'm looking for it now. Is it behind the supermarket?"},
+        {"speaker": "王一飞 (Wáng Yīfēi)", "hanzi": "是的。你开车没开车？", "pinyin": "Shì de. Nǐ kāichē méi kāichē?", "english": "Yes, it is. Are you driving or not?"},
+        {"speaker": "李文 (Lǐ Wén)", "hanzi": "我没开车，坐车呢。", "pinyin": "Wǒ méi kāichē, zuò chē ne.", "english": "No, I'm not driving. I'm taking a taxi."}
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在饭店里，王一飞和李文见面后聊天儿。After meeting at the restaurant, Wang Yifei and Li Wen were chatting.",
+      "lines": [
+        {"speaker": "王一飞 (Wáng Yīfēi)", "hanzi": "你还在读大学吗？", "pinyin": "Nǐ hái zài dú dàxué ma?", "english": "Are you still studying at university?"},
+        {"speaker": "李文 (Lǐ Wén)", "hanzi": "对，我读大学呢，还是大学生。", "pinyin": "Duì, wǒ dú dàxué ne, hái shì dàxuéshēng.", "english": "Yes. I'm studying at university, and I'm still an undergraduate."},
+        {"speaker": "王一飞 (Wáng Yīfēi)", "hanzi": "你们学习忙不忙？", "pinyin": "Nǐmen xuéxí máng bu máng?", "english": "Are you busy with your studies?"},
+        {"speaker": "李文 (Lǐ Wén)", "hanzi": "非常忙，我学医，我们的课很多。", "pinyin": "Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō.", "english": "Very busy. I major in medicine, and we have a lot of classes."}
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "星期六早上，刘明要去医院加班，出门前和女儿对话。On Saturday morning, Liu Ming was going to the hospital to work overtime. Before leaving, he talked with his daughter.",
+      "lines": [
+        {"speaker": "刘明 (Liú Míng)", "hanzi": "弟弟起床没起床呢？", "pinyin": "Dìdi qǐchuáng méi qǐchuáng ne?", "english": "Has your younger brother gotten up yet?"},
+        {"speaker": "刘小雪 (Liú Xiǎoxuě)", "hanzi": "没起床呢，还在睡觉。", "pinyin": "Méi qǐchuáng ne, hái zài shuìjiào.", "english": "No, he hasn't gotten up yet. He's still sleeping."},
+        {"speaker": "刘明 (Liú Míng)", "hanzi": "还睡呢？他今天去不去那里？", "pinyin": "Hái shuì ne? Tā jīntiān qù bu qù nàlǐ?", "english": "Still sleeping? Is he going there today?"},
+        {"speaker": "刘小雪 (Liú Xiǎoxuě)", "hanzi": "去哪里？", "pinyin": "Qù nǎlǐ?", "english": "Where?"},
+        {"speaker": "刘明 (Liú Míng)", "hanzi": "去超市。", "pinyin": "Qù chāoshì.", "english": "To the supermarket."},
+        {"speaker": "刘小雪 (Liú Xiǎoxuě)", "hanzi": "我昨天问他，他对我说，他不去，他今天要和小朋友玩。", "pinyin": "Wǒ zuótiān wèn tā, tā duì wǒ shuō, tā bú qù, tā jīntiān yào hé xiǎopéngyǒu wán.", "english": "I asked him yesterday. He told me he wasn't going. He's going to play with his friends today."}
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "正反问",
+      "title_en": "Affirmative-Negative Questions",
+      "explanation": "Affirmative-negative questions follow the pattern “×+不/没+×”, where “×” is a verb or an adjective. “不/没” is used in verb affirmative-negative questions, while “不” is used in adjective affirmative-negative questions.",
+      "examples": [
+        {"hanzi": "它是不是在超市后边？", "pinyin": "Tā shì bu shì zài chāoshì hòubian?", "english": "Is it behind the supermarket?"},
+        {"hanzi": "你去没去学校？", "pinyin": "Nǐ qù méi qù xuéxiào?", "english": "Did you go to school?"},
+        {"hanzi": "这件衣服好看不好看？", "pinyin": "Zhè jiàn yīfu hǎokàn bu hǎokàn?", "english": "Does this piece of clothing look good?"},
+        {"hanzi": "A：他去哪儿了？你知道不知道？ B：我不知道。", "pinyin": "A: Tā qù nǎr le? Nǐ zhīdào bu zhīdào? B: Wǒ bù zhīdào.", "english": "A: Where did he go? Do you know? B: I don't know."},
+        {"hanzi": "A：昨天你去没去书店？ B：我没去。", "pinyin": "A: Zuótiān nǐ qù méi qù shūdiàn? B: Wǒ méi qù.", "english": "A: Did you go to the bookstore yesterday? B: I didn't go."},
+        {"hanzi": "A：这件衣服贵不贵？ B：不贵。", "pinyin": "A: Zhè jiàn yīfu guì bu guì? B: Bú guì.", "english": "A: Is this piece of clothing expensive? B: Not expensive."}
+      ]
+    },
+    {
+      "title_zh": "时间副词“在/正在”",
+      "title_en": "Temporal Adverbs “在/正在”",
+      "explanation": "The temporal adverbs “在/正在” are placed before a verb, expressing that an action is ongoing or a situation is continuing. This lesson introduces two forms: (1) 在/正在+Verb; (2) 在/正在+Verb+呢. Additionally, there is a third form to express an ongoing action: (3) Verb+呢. For negative responses, the adverb “没(有)” is used.",
+      "examples": [
+        {"hanzi": "你还在读大学吗？", "pinyin": "Nǐ hái zài dú dàxué ma?", "english": "Are you still studying at university?"},
+        {"hanzi": "学生们在/正在上课呢。", "pinyin": "Xuéshengmen zài/zhèngzài shàngkè ne.", "english": "The students are having class."},
+        {"hanzi": "我们读书呢。", "pinyin": "Wǒmen dúshū ne.", "english": "We are reading/studying."},
+        {"hanzi": "A：你在做什么呢？ B：我正在看电视。", "pinyin": "A: Nǐ zài zuò shénme ne? B: Wǒ zhèngzài kàn diànshì.", "english": "A: What are you doing? B: I'm watching TV."},
+        {"hanzi": "A：我去看电影，你去不去？ B：我在学习呢，不想去。", "pinyin": "A: Wǒ qù kàn diànyǐng, nǐ qù bu qù? B: Wǒ zài xuéxí ne, bù xiǎng qù.", "english": "A: I'm going to watch a movie, are you going? B: I'm studying, I don't want to go."},
+        {"hanzi": "A：你在买菜吗？ B：我没买菜，买水果呢。", "pinyin": "A: Nǐ zài mǎi cài ma? B: Wǒ méi mǎi cài, mǎi shuǐguǒ ne.", "english": "A: Are you buying vegetables? B: I'm not buying vegetables, I'm buying fruit."}
+      ]
+    },
+    {
+      "title_zh": "能愿动词“要”",
+      "title_en": "Modal Verb “要”",
+      "explanation": "When used before a verb, the modal verb “要” indicates the desire or intention to do something.",
+      "examples": [
+        {"hanzi": "他今天要和小朋友玩。", "pinyin": "Tā jīntiān yào hé xiǎopéngyǒu wán.", "english": "He is going to play with his friends today."},
+        {"hanzi": "妈妈要去超市。", "pinyin": "Māma yào qù chāoshì.", "english": "Mom is going to the supermarket."},
+        {"hanzi": "白家月要在家里学中文。", "pinyin": "Bái Jiāyuè yào zài jiālǐ xué Zhōngwén.", "english": "Bai Jiayue wants to study Chinese at home."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. (Options: A 开车 kāichē, B 睡觉 shuìjiào, C 问 wèn, D 饭店 fàndiàn, E 找 zhǎo, F 大学生 dàxuéshēng)",
+      "items": [
+        {"num": "1", "question": "Top-left picture (restaurant dining room)", "answer": "D", "filled_sentence": "D 饭店 (fàndiàn)", "note": "Picture shows a restaurant."},
+        {"num": "2", "question": "Top-middle picture (college students talking)", "answer": "F", "filled_sentence": "F 大学生 (dàxuéshēng)", "note": "Picture shows college students."},
+        {"num": "3", "question": "Top-right picture (woman driving a car)", "answer": "A", "filled_sentence": "A 开车 (kāichē)", "note": "Picture shows driving a car."},
+        {"num": "4", "question": "Bottom-left picture (woman looking for something in her bag)", "answer": "E", "filled_sentence": "E 找 (zhǎo)", "note": "Picture shows looking for something."},
+        {"num": "5", "question": "Bottom-middle picture (man asking a woman at a counter)", "answer": "C", "filled_sentence": "C 问 (wèn)", "note": "Picture shows asking a question."},
+        {"num": "6", "question": "Bottom-right picture (woman sleeping next to a clock)", "answer": "B", "filled_sentence": "B 睡觉 (shuìjiào)", "note": "Picture shows sleeping."}
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {"num": "1", "question": "李文（ ）读大学。 A 不  B 没  C 在", "answer": "C", "filled_sentence": "李文在读大学。", "note": "Matches Text 2 dialogue: '你还在读大学吗？ 对，我读大学呢'."},
+        {"num": "2", "question": "李文很忙，有很多（ ）。 A 课  B 书  C 椅子", "answer": "A", "filled_sentence": "李文很忙，有很多课。", "note": "Matches Text 2 dialogue: '我们的课很多。'"}
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {"num": "1", "question": "弟弟正在（ ）。 A 玩  B 起床  C 睡觉", "answer": "C", "filled_sentence": "弟弟正在睡觉。", "note": "Matches Text 3 dialogue: '没起床呢，还在睡觉。'"},
+        {"num": "2", "question": "爸爸问姐姐，弟弟（ ）超市。 A 在  B 去  C 去不去", "answer": "C", "filled_sentence": "爸爸问姐姐，弟弟去不去超市。", "note": "Matches Text 3 dialogue: '他今天去不去那里？ 去超市。'"}
+      ]
+    },
+    {
+      "section": "Text 3 Comprehension",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {"num": "1", "question": "弟弟起床没起床？ Has the younger brother gotten up yet?", "answer": "没起床呢，还在睡觉。", "filled_sentence": "弟弟没起床呢，还在睡觉。", "note": "Matches Text 3."},
+        {"num": "2", "question": "弟弟今天要做什么？ What is the younger brother going to do today?", "answer": "他今天要和小朋友玩。", "filled_sentence": "弟弟今天要和小朋友玩。", "note": "Matches Text 3."}
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks. (Options: A 那里, B 睡觉, C 去不去, D 要, E 正在)",
+      "items": [
+        {"num": "1", "question": "你______超市？", "answer": "C 去不去", "filled_sentence": "你去不去超市？", "note": ""},
+        {"num": "2", "question": "她没在看电视，______学习呢。", "answer": "E 正在", "filled_sentence": "她没在看电视，正在学习呢。", "note": ""},
+        {"num": "3", "question": "弟弟：姐姐，我们去______玩吧，好不好？ 姐姐：我不去，我______读书。", "answer": "A 那里; D 要", "filled_sentence": "弟弟：姐姐，我们去那里玩吧，好不好？ 姐姐：我不去，我要读书。", "note": ""},
+        {"num": "4", "question": "妈妈：爸爸在做什么？ 孩子：他在______呢。", "answer": "B 睡觉", "filled_sentence": "妈妈：爸爸在做什么？ 孩子：他在睡觉呢。", "note": ""}
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Describe the Pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {"num": "1", "question": "Picture of mother and child in a supermarket: 我们______。", "answer": "在超市买东西呢 / 要去超市", "filled_sentence": "我们在买东西呢。", "note": "Open-ended sentence using '在……呢' or '要'."},
+        {"num": "2", "question": "Picture of an empty table: 桌子上______书？", "answer": "有没有", "filled_sentence": "桌子上有没有书？", "note": "Uses affirmative-negative question pattern."},
+        {"num": "3", "question": "Picture of a boy studying at a desk: 弟弟______睡觉，在学习呢，他明天______。", "answer": "没在 (or 没), 要去学校 (or 要考试)", "filled_sentence": "弟弟没睡觉，在学习呢，他明天要去学校。", "note": "Uses negative progressive '没' and modal verb '要'."},
+        {"num": "4", "question": "Picture of a girl reading a book: 她______看电视，______。", "answer": "没在 (or 没), 在读书呢 (or 在看书呢)", "filled_sentence": "她没在看电视，在读书呢。", "note": "Uses negative '没在' and ongoing action '在……呢'."}
+      ]
+    }
+  ],
+  "tips_and_culture": []
+}

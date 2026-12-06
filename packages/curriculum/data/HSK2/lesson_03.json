@@ -1,0 +1,733 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 3,
+  "title_zh": "我想去西安旅游",
+  "title_en": "I want to visit Xi'an",
+  "objectives": [
+    {
+      "zh": "能听懂并询问事情的原因。",
+      "en": "Be able to understand and ask about the reasons for something."
+    },
+    {
+      "zh": "掌握结果补语的用法，能描述动作的结果。",
+      "en": "Master the use of the complement of result to describe the results of actions."
+    },
+    {
+      "zh": "掌握动词重叠的用法，能用来表达动作时间短、数量少、尝试等意义。",
+      "en": "Master the use of verb reduplication to express brief actions, limited repetitions, or simple attempts."
+    },
+    {
+      "zh": "了解西安的旅游景点。",
+      "en": "Learn about the tourist attractions in Xi'an."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "回来",
+      "pinyin": "huílái",
+      "pos": "v.",
+      "english": "come back",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "pos": "pron.",
+      "english": "so",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "pos": "v.",
+      "english": "end; complete",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "pos": "adv.",
+      "english": "together",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出去",
+      "pinyin": "chūqù",
+      "pos": "v.",
+      "english": "go/get out",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "pos": "v.",
+      "english": "wash",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "pos": "pron.",
+      "english": "oneself",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "pos": "v.",
+      "english": "take; hold",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "pos": "n.",
+      "english": "hand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "pos": "",
+      "english": "why",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不错",
+      "pinyin": "búcuò",
+      "pos": "adj.",
+      "english": "not bad; pretty good",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "pos": "v.",
+      "english": "accompany sb to his destination; give (as a gift)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "回去",
+      "pinyin": "huíqù",
+      "pos": "v.",
+      "english": "return; go back",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "每",
+      "pinyin": "měi",
+      "pos": "pron.",
+      "english": "each; every",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "pos": "adj.",
+      "english": "tired; weary",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家门口，刘明开门进到家里。At the doorway, Liu Ming opened the door and went into the house.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "今天回来这么晚啊！",
+          "pinyin": "Jīntiān huílái zhème wǎn a!",
+          "english": "You're back so late today!"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "工作太多了，下班的时候没做完。",
+          "pinyin": "Gōngzuò tài duō le, xiàbān de shíhou méi zuòwán.",
+          "english": "I had too much work to do, and I hadn't finished it when it was time to get off work."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "菜都做好了，过来吃饭吧。",
+          "pinyin": "Cài dōu zuòhǎo le, guòlái chī fàn ba.",
+          "english": "Dinner's ready. Come and eat."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "我想休息一下，喝杯水。",
+          "pinyin": "Wǒ xiǎng xiūxi yíxià, hē bēi shuǐ.",
+          "english": "I'd like to take a break and have a glass of water first."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "好的。",
+          "pinyin": "Hǎo de.",
+          "english": "Okay."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在客厅，刘明和王一雪在聊天儿。In the living room, Liu Ming and Wang Yixue were chatting.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "hanzi": "我们找个时间去旅游，怎么样？",
+          "pinyin": "Wǒmen zhǎo ge shíjiān qù lǚyóu, zěnmeyàng?",
+          "english": "Why don't we find some time to go on a trip?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "好啊，我也很想一起出去玩。",
+          "pinyin": "Hǎo a, wǒ yě hěn xiǎng yìqǐ chūqù wán.",
+          "english": "Great! I also really want to go traveling with you."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "你想去哪儿？",
+          "pinyin": "Nǐ xiǎng qù nǎr?",
+          "english": "Where do you want to go?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "我还没想好呢。",
+          "pinyin": "Wǒ hái méi xiǎnghǎo ne.",
+          "english": "I haven't figured it out yet."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "那你再想一想，你想好了，我来买票。",
+          "pinyin": "Nà nǐ zài xiǎng yi xiǎng, nǐ xiǎnghǎo le, wǒ lái mǎi piào.",
+          "english": "Then think about it further. Once you've made up your mind, I'll buy the tickets."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在客厅，刘明和王一雪在聊天儿。In the living room, Liu Ming and Wang Yixue were chatting.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "hanzi": "吃个苹果吧，我都洗好了。",
+          "pinyin": "Chī ge píngguǒ ba, wǒ dōu xǐhǎo le.",
+          "english": "Have an apple. I've already washed them."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "好的。",
+          "pinyin": "Hǎo de.",
+          "english": "Okay."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "就在桌子上，你自己拿。",
+          "pinyin": "Jiù zài zhuōzi shang, nǐ zìjǐ ná.",
+          "english": "They're on the table. Help yourself."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "我去洗洗手。对了，我们去西安旅游，怎么样？",
+          "pinyin": "Wǒ qù xǐxi shǒu. Duìle, wǒmen qù Xī'ān lǚyóu, zěnmeyàng?",
+          "english": "I'm going to wash my hands first. By the way, how about taking a trip to Xi'an?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "为什么想去西安？",
+          "pinyin": "Wèi shénme xiǎng qù Xī'ān?",
+          "english": "Why do you want to go to Xi'an?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "我看了看网上的介绍，这个时候去西安很不错！",
+          "pinyin": "Wǒ kànle kan wǎngshang de jièshào, zhège shíhou qù Xī'ān hěn búcuò!",
+          "english": "I read some introductions online—it's a great time to visit Xi'an!"
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，王一雪给好朋友打电话。At home, Wang Yixue was calling her best friend.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "早上，刘明开车送孩子去学校，送完孩子回家后，医院就来电话了，让他回去上班。我觉得他这个月每天都很累，真想让他休息休息。",
+          "pinyin": "Zǎoshang, Liú Míng kāichē sòng háizi qù xuéxiào, sòngwán háizi huí jiā hòu, yīyuàn jiù lái diànhuà le, ràng tā huíqù shàngbān. Wǒ juéde tā zhège yuè měi tiān dōu hěn lèi, zhēn xiǎng ràng tā xiūxi xiūxi.",
+          "english": "In the morning, Liu Ming drove the child to school. But just after he got home, the hospital called—they asked him to go back to work. I think he's been very tired every day this month. I really wish he could get some rest."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "结果补语",
+      "title_en": "Complement of Result",
+      "explanation": "一些动词或者形容词用在动词后面，表示动作的结果。否定形式是在动词前面加“没（有）”，同时要去掉“了”。疑问形式有三种：（1）在句尾加“了吗”；（2）在句尾加“（了）没有”；（3）动词+没+动词+结果补语。Some verbs or adjectives can be placed after a verb to indicate the result of the action. The negative form is formed by adding “没（有）” before the verb and removing “了”. There are three types of interrogative forms: (1) add “了吗” at the end of the sentence; (2) add “（了）没有” at the end of the sentence; and (3) Verb + 没 + Verb + Complement of Result.",
+      "examples": [
+        {
+          "hanzi": "菜都做好了。",
+          "pinyin": "Cài dōu zuòhǎo le.",
+          "english": "The dishes are all ready."
+        },
+        {
+          "hanzi": "我没吃完饭。",
+          "pinyin": "Wǒ méi chīwán fàn.",
+          "english": "I haven't finished eating."
+        },
+        {
+          "hanzi": "你学没学会？",
+          "pinyin": "Nǐ xué méi xuéhuì?",
+          "english": "Have you learned it?"
+        }
+      ]
+    },
+    {
+      "title_zh": "动词重叠（1）",
+      "title_en": "Verb Reduplication (1)",
+      "explanation": "动作性比较强、能重复或持续的动词重叠使用，表示时间短、数量少、尝试等意思，语气比较轻松、随意，多用于口语。单音节动词的重叠形式是“A（一）A”，双音节动词的重叠形式是“ABAB”，离合词的重叠形式是“AAB”。Action verbs that are dynamic, repeatable or continuous may appear in a reduplicated form. Such reduplication usually indicates brief actions, limited repetitions, or simple attempts. It conveys a relaxed and casual tone and is mostly used in spoken Chinese. The reduplicated form of a monosyllabic verb is “A（一）A”; that of a disyllabic verb is “ABAB”; and that of a separable word is “AAB”.",
+      "examples": [
+        {
+          "hanzi": "那你再想一想，你想好了，我来买票。",
+          "pinyin": "Nà nǐ zài xiǎng yi xiǎng, nǐ xiǎnghǎo le, wǒ lái mǎi piào.",
+          "english": "Then think about it a bit more; once you've decided, I'll buy the tickets."
+        },
+        {
+          "hanzi": "我有点儿累，现在想休息休息。",
+          "pinyin": "Wǒ yǒudiǎnr lèi, xiànzài xiǎng xiūxi xiūxi.",
+          "english": "I'm a bit tired and want to rest for a bit now."
+        },
+        {
+          "hanzi": "你能过来帮帮忙吗？",
+          "pinyin": "Nǐ néng guòlái bāngbang máng ma?",
+          "english": "Could you come over and help out a bit?"
+        }
+      ]
+    },
+    {
+      "title_zh": "动词重叠（2）",
+      "title_en": "Verb Reduplication (2)",
+      "explanation": "表达已经发生的情况时，单音节动词的重叠形式是“A了A”；双音节动词一般不能用重叠形式，只能用“AB了一下”；离合词的重叠形式是“A了AB”。When describing an action that has already taken place, the reduplicated form of a monosyllabic verb is “A了A”. Generally, a disyllabic verb cannot be used in its reduplicated form; instead, “AB了一下” is used. The reduplicated form of a separable word is “A了AB”.",
+      "examples": [
+        {
+          "hanzi": "我看了看网上的介绍。",
+          "pinyin": "Wǒ kànle kan wǎngshang de jièshào.",
+          "english": "I had a look at the introductions online."
+        },
+        {
+          "hanzi": "我休息了一下，现在觉得不累了。",
+          "pinyin": "Wǒ xiūxile yíxià, xiànzài juéde bú lèi le.",
+          "english": "I rested for a bit and don't feel tired now."
+        },
+        {
+          "hanzi": "他昨天来帮了帮忙。",
+          "pinyin": "Tā zuótiān lái bāngle bāngmáng.",
+          "english": "He came to help out yesterday."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. (A 洗, B 累, C 拿, D 不错)",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1: Smiling man giving a thumbs up",
+          "answer": "D 不错",
+          "filled_sentence": "不错 (búcuò)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2: Person washing a car",
+          "answer": "A 洗",
+          "filled_sentence": "洗 (xǐ)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3: Tired woman resting her head at a laptop",
+          "answer": "B 累",
+          "filled_sentence": "累 (lèi)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4: Hand holding a coffee cup",
+          "answer": "C 拿",
+          "filled_sentence": "拿 (ná)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "给下面的动词加上合适的名词。Add appropriate nouns to the following verbs.",
+      "items": [
+        {
+          "num": "1",
+          "question": "送______",
+          "answer": "朋友 / 孩子 / 礼物",
+          "filled_sentence": "送孩子 / 送礼物",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "拿______",
+          "answer": "东西 / 苹果 / 书",
+          "filled_sentence": "拿苹果 / 拿东西",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "做______",
+          "answer": "饭 / 菜 / 工作",
+          "filled_sentence": "做饭 / 做菜",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "吃______",
+          "answer": "饭 / 苹果 / 北京烤鸭",
+          "filled_sentence": "吃饭 / 吃苹果",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "洗______",
+          "answer": "手 / 苹果 / 衣服",
+          "filled_sentence": "洗手 / 洗苹果",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "看______",
+          "answer": "书 / 电影 / 介绍",
+          "filled_sentence": "看书 / 看电影",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明为什么回来晚了？ A 没做完工作  B 去外边吃饭  C 在公司休息",
+          "answer": "A 没做完工作",
+          "filled_sentence": "刘明因为下班的时候没做完工作，所以回来晚了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘明现在要做什么？ A 吃饭  B 喝水  C 工作",
+          "answer": "B 喝水",
+          "filled_sentence": "刘明现在想休息一下，喝杯水。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天刘明的工作多不多？",
+          "answer": "多，今天刘明的工作太多了。",
+          "filled_sentence": "今天刘明的工作太多了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪已经做好什么了？",
+          "answer": "她已经做好菜了。",
+          "filled_sentence": "王一雪已经做好菜了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice (结果补语)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 小明，你______衣服没有？ B: 我穿好了。",
+          "answer": "穿好",
+          "filled_sentence": "A: 小明，你穿好衣服没有？ B: 我穿好了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 老师，我写完了。 B: 很好，这几个字都______了。（对）",
+          "answer": "写对",
+          "filled_sentence": "B: 很好，这几个字都写对了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 这本书你______？ B: 没看懂，我有很多问题。",
+          "answer": "看懂了吗（或：看懂了没有）",
+          "filled_sentence": "A: 这本书你看懂了吗？ B: 没看懂，我有很多问题。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明想找时间做什么？ A 去吃饭  B 去旅游  C 买东西",
+          "answer": "B 去旅游",
+          "filled_sentence": "刘明想找个时间去旅游。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘明让王一雪做什么？ A 去买票  B 看一下时间  C 想想去哪儿玩",
+          "answer": "C 想想去哪儿玩",
+          "filled_sentence": "刘明让王一雪再想一想去哪儿玩。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪想好去哪儿了吗？",
+          "answer": "没有，她还没想好呢。",
+          "filled_sentence": "王一雪还没想好去哪儿。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "谁来买票？",
+          "answer": "刘明来买票。",
+          "filled_sentence": "刘明来买票。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice (动词重叠 1)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 家月，学校里有没有超市？ B: 我也不知道，你去______老师吧。",
+          "answer": "问问（或：问一问）",
+          "filled_sentence": "B: 我也不知道，你去问问老师吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 那个人是谁？ B: 你不认识？那我给你______。",
+          "answer": "介绍一下",
+          "filled_sentence": "B: 你不认识？那我给你介绍一下。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 他的歌真好听！ B: 是吗？让我______。",
+          "answer": "听听（或：听一听）",
+          "filled_sentence": "B: 是吗？让我听听。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明让王一雪做什么？ A 洗手  B 洗苹果  C 吃苹果",
+          "answer": "C 吃苹果",
+          "filled_sentence": "刘明让王一雪吃苹果。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪想去哪儿旅游？ A 西安  B 北京  C 上海",
+          "answer": "A 西安",
+          "filled_sentence": "王一雪想去西安旅游。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "苹果在哪儿？",
+          "answer": "苹果在桌子上。",
+          "filled_sentence": "苹果就在桌子上。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪为什么想去西安旅游？",
+          "answer": "因为她看了看网上的介绍，觉得这个时候去西安很不错。",
+          "filled_sentence": "因为她看了看网上的介绍，这个时候去西安很不错。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice (动词重叠 2)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 昨天你在家吗？ B: 我有点儿事，______了一下。",
+          "answer": "出去",
+          "filled_sentence": "B: 我有点儿事，出去了一下。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 你的手机是不是在桌子上？ B: 我在桌子上______，但没有。",
+          "answer": "找了找（或：看了看）",
+          "filled_sentence": "B: 我在桌子上找了找，但没有。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 昨天下午你做什么了？ B: 我在房间______书，______字。",
+          "answer": "看了看 / 写了写",
+          "filled_sentence": "B: 我在房间看了看书，写了写字。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明今天没去医院上班。",
+          "answer": "False (×)",
+          "filled_sentence": "送完孩子回家后，医院就来电话了，让他回去上班。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "今天早上是刘明送孩子去学校的。",
+          "answer": "True (√)",
+          "filled_sentence": "早上，刘明开车送孩子去学校。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Post-Reading",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明是怎么送的孩子？ A 打车  B 开车  C 坐公交车",
+          "answer": "B 开车",
+          "filled_sentence": "刘明开车送孩子去学校。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "医院来电话有什么事？ A 让刘明休息  B 让刘明去上班  C 让刘明去开车",
+          "answer": "B 让刘明去上班",
+          "filled_sentence": "医院来电话让他回去上班。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 一起, B 送, C 回去, D 拿, E 累)",
+      "items": [
+        {
+          "num": "1",
+          "question": "已经下班了，你为什么还不______？",
+          "answer": "C 回去",
+          "filled_sentence": "已经下班了，你为什么还不回去？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他每天早上都______女朋友去上班。",
+          "answer": "B 送",
+          "filled_sentence": "他每天早上都送女朋友去上班。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "爸爸______了一些水果给孩子们吃。",
+          "answer": "D 拿",
+          "filled_sentence": "爸爸拿了一些水果给孩子们吃。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 我昨天晚上没睡好，今天觉得很______。 B: 那你休息休息吧。",
+          "answer": "E 累",
+          "filled_sentence": "我昨天晚上没睡好，今天觉得很累。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 你认识家月吗？ B: 认识啊，我们每天______坐公交车来学校。",
+          "answer": "A 一起",
+          "filled_sentence": "认识啊，我们每天一起坐公交车来学校。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你吃苹果吗？我去给你______。（Picture: hands washing a red apple under tap）",
+          "answer": "洗洗（或：洗一洗）",
+          "filled_sentence": "你吃苹果吗？我去给你洗洗。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "每天回家后他就想______。（Picture: tired man lying on sofa）",
+          "answer": "休息休息",
+          "filled_sentence": "每天回家后他就想休息休息。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "这本书她还没______。（Picture: woman reading a book with a cup of coffee）",
+          "answer": "看完",
+          "filled_sentence": "这本书她还没看完。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "饭菜______，你们来吃饭吧。（Picture: woman setting dishes on dining table）",
+          "answer": "做好了",
+          "filled_sentence": "饭菜做好了，你们来吃饭吧。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "Xiaoyu's Tip (p. 24): “对了”表示突然想起另外一件事或提出另一个话题。“对了” is used when you suddenly remember something else or bring up another topic.",
+    "Classroom Activity (p. 27): Pair Work—ask each other whether you want to travel, where you want to go, why you chose that destination, etc.",
+    "Xiaoyu's Bonus Content 3-1 (p. 27): 西安的旅游景点 (Tourist Attractions in Xi'an).",
+    "Learning Summary (pp. 27-28): Self-assessment checklist for Lessons 1–3 covering vocabulary and all 9 grammar points."
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 2,
+  "title_zh": "我叫李文",
+  "title_en": "My name is Li Wen",
+  "objectives": [
+    {
+      "zh": "能听懂并使用中文姓名自我介绍。",
+      "en": "Be able to understand others' self-introductions and introduce oneself using a Chinese name."
+    },
+    {
+      "zh": "能听懂并使用致歉语，用“对不起”和“没关系”表达歉意和回应。",
+      "en": "Be able to understand and use expressions of apology, including saying “对不起” to apologize and responding with “没关系”."
+    },
+    {
+      "zh": "掌握汉语的基本语序。",
+      "en": "Master the basic word order in Chinese."
+    },
+    {
+      "zh": "了解中文姓名的构成。",
+      "en": "Understand the structure of Chinese names."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "pos": "v.",
+      "english": "excuse me",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "pos": "pron.",
+      "english": "(singular) you",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "pos": "v.",
+      "english": "be called as",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "pos": "pron.",
+      "english": "what",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "pos": "n.",
+      "english": "name",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pos": "pron.",
+      "english": "I; me",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "pos": "adv.",
+      "english": "not; no",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "pos": "v.",
+      "english": "be",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "pos": "v.",
+      "english": "sorry",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "pos": "",
+      "english": "that's all right; never mind",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "没事",
+      "pinyin": "méishì",
+      "pos": "v.",
+      "english": "it doesn't matter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "pos": "adv.",
+      "english": "very",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "pos": "adj.",
+      "english": "glad; happy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "pos": "v.",
+      "english": "know; become acquainted with",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "pos": "adv.",
+      "english": "also; too",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在教室里，王一飞在认识学生。Wang Yifei was getting to know the students in the classroom.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "请问，你叫什么名字？",
+          "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+          "english": "May I ask, what's your name?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我叫陈天中。",
+          "pinyin": "Wǒ jiào Chén Tiānzhōng.",
+          "english": "My name is Chen Tianzhong."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在校园里，陈天中和白家月打招呼时认错了人。On campus, Chen Tianzhong greeted Bai Jiayue but mistook her for someone else.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "你好，安妮！",
+          "pinyin": "Nǐ hǎo, Ānnī!",
+          "english": "Hello, Annie!"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "你好，陈天中！我不是安妮，我是白家月。",
+          "pinyin": "Nǐ hǎo, Chén Tiānzhōng! Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.",
+          "english": "Hello, Chen Tianzhong! I'm not Annie—I'm Bai Jiayue."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "english": "Sorry!"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "没关系！",
+          "pinyin": "Méi guānxi!",
+          "english": "It's okay!"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在校园里，李文和白家月第一次相遇。Li Wen and Bai Jiayue met for the first time on campus.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "你好！我叫李文。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Lǐ Wén.",
+          "english": "Hello! My name is Li Wen."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "你好！我叫白家月。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Bái Jiāyuè.",
+          "english": "Hello! My name is Bai Jiayue."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "很高兴认识你。",
+          "pinyin": "Hěn gāoxìng rènshi nǐ.",
+          "english": "Nice to meet you."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "认识你我也很高兴。",
+          "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng.",
+          "english": "Nice to meet you too."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "汉语的基本语序",
+      "title_en": "Basic Word Order in Chinese",
+      "explanation": "汉语的基本语序是：主语+谓语+宾语。例如：我（主语）叫（谓语）陈天中（宾语）。The basic word order in Chinese is: Subject+Predicate+Object. For example: 我 (Subject) 叫 (Predicate) 陈天中 (Object).",
+      "examples": [
+        {
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "english": "What is your name?"
+        },
+        {
+          "hanzi": "我叫白家月。",
+          "pinyin": "Wǒ jiào Bái Jiāyuè.",
+          "english": "My name is Bai Jiayue."
+        },
+        {
+          "hanzi": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "english": "I am a student."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Text 1 Practice",
+      "prompt": "分角色朗读对话。两人一组，用自己的名字互相问答。Role-play the dialogue. Work in pairs. Ask and answer questions using your own names.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Ask and answer names in pairs.",
+          "answer": "请问，你叫什么名字？ / 我叫[Name]。",
+          "filled_sentence": "A：请问，你叫什么名字？ B：我叫[Name]。",
+          "note": "Oral pair practice."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Practice",
+      "prompt": "分角色朗读对话。两人一组，用真实姓名对话。Role-play the dialogue. Work in pairs and have a dialogue using your real names.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Practice mistaking someone's name, apologizing, and responding.",
+          "answer": "对不起！/ 没关系！",
+          "filled_sentence": "A：你好，[Wrong Name]！ B：你好，我不是[Wrong Name]，我是[Real Name]。 A：对不起！ B：没关系！",
+          "note": "Oral pair practice."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Practice",
+      "prompt": "分角色朗读对话。两人一组，用自己的名字自我介绍。Role-play the dialogue. Work in pairs and introduce yourselves using your own names.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Introduce yourselves and say nice to meet you.",
+          "answer": "你好！我叫[Name]。很高兴认识你。/ 认识你我也很高兴。",
+          "filled_sentence": "A：你好！我叫[Name A]。 B：你好！我叫[Name B]。 A：很高兴认识你。 B：认识你我也很高兴。",
+          "note": "Oral pair practice."
+        }
+      ]
+    },
+    {
+      "section": "跟读绕口令 Shadow the Tongue Twister",
+      "prompt": "跟读绕口令 Shadow the Tongue Twister",
+      "items": [
+        {
+          "num": "1",
+          "question": "七加一，再减一，加完减完等于几？加完减完还是七。",
+          "answer": "Qī jiā yī, zài jiǎn yī, jiāwán jiǎnwán děngyú jǐ? Jiāwán jiǎnwán hái shì qī.",
+          "filled_sentence": "七加一，再减一，加完减完等于几？加完减完还是七。",
+          "note": "Seven plus one, minus one again. Add it up. Take it down. What's the gain? Add it up. Take it down. Still just seven!"
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: 敬辞，请求对方回答问题。It's a polite expression used to request someone to answer a question. (referring to 请问)",
+    "小语助力 Xiaoyu's Tip: 在口语中也说“没事”或“没事没事”。In colloquial speech, people also say “没事” or “没事没事”.",
+    "小语助力 Xiaoyu's Tip: 中国人的姓名：姓+名 Chinese names: surname+given name",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 世界各国的中文名称 The Chinese Names of Countries Around the World"
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 12,
+  "title_zh": "这里比北京冷多了",
+  "title_en": "It's much colder here than in Beijing",
+  "objectives": [
+    {
+      "zh": "能听懂并谈论天气情况。",
+      "en": "Be able to understand and talk about weather conditions."
+    },
+    {
+      "zh": "能听懂并描述动作状态之间的差别。",
+      "en": "Be able to understand and describe the differences between states of an action."
+    },
+    {
+      "zh": "掌握比较句的用法，能说明事物之间的差别很大。",
+      "en": "Master the use of comparative sentences to explain significant differences between things."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "pos": "n.",
+      "english": "affair; matter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "pos": "adj.",
+      "english": "sunny",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "pos": "adv.",
+      "english": "indicating an action just happening or a state just continuing",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "外面",
+      "pinyin": "wàimiàn",
+      "pos": "n.",
+      "english": "outside",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "阴",
+      "pinyin": "yīn",
+      "pos": "adj.",
+      "english": "cloudy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "从小",
+      "pinyin": "cóngxiǎo",
+      "pos": "adv.",
+      "english": "since childhood",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "pos": "n.",
+      "english": "subway",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "楼",
+      "pinyin": "lóu",
+      "pos": "n.",
+      "english": "building",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "pos": "n.",
+      "english": "stop; station",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "小时候",
+      "pinyin": "xiǎoshíhou",
+      "pos": "n.",
+      "english": "childhood",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "pos": "adv.",
+      "english": "very; quite",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在房间，王一雪接到白家月的电话。In the room, Wang Yixue was receiving a call from Bai Jiayue.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "喂，家月，是你啊！有什么事情吗？",
+          "pinyin": "Wèi, Jiāyuè, shì nǐ a! Yǒu shénme shìqing ma?",
+          "english": "Hello, Jiayue, it's you! Is there anything you need?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "没什么事，就想跟您说说话。",
+          "pinyin": "Méi shénme shì, jiù xiǎng gēn nín shuōshuo huà.",
+          "english": "Nothing important. I just want to talk to you."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "好啊。你今天没课吗？",
+          "pinyin": "Hǎo a. Nǐ jīntiān méi kè ma?",
+          "english": "Alright. Don't you have class today?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "下午有课。您那里天气怎么样？",
+          "pinyin": "Xiàwǔ yǒu kè. Nín nàlǐ tiānqì zěnmeyàng?",
+          "english": "The class is in the afternoon. How's the weather in your place?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "北京这几天虽然是晴天，但是有点儿冷。",
+          "pinyin": "Běijīng zhè jǐ tiān suīrán shì qíng tiān, dànshì yǒudiǎnr lěng.",
+          "english": "Although it's sunny in Beijing these days, it's a bit cold."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "我这里比北京冷多了，外边还正下着雪呢！",
+          "pinyin": "Wǒ zhèlǐ bǐ Běijīng lěngduō le, wàibian hái zhèng xiàzhe xuě ne!",
+          "english": "It's much colder here than in Beijing, and it's snowing outside right now!"
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在客厅，王一雪给王一飞打电话。In the living room, Wang Yixue was making a call to Wang Yifei.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "喂，一飞，听家月说你那边下雪了，下得大不大？",
+          "pinyin": "Wèi, Yìfēi, tīng Jiāyuè shuō nǐ nàbiān xià xuě le, xià de dà bu dà?",
+          "english": "Hello, Yifei! I heard from Jiayue that it was snowing over there. Is it heavy?"
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "今天不大，昨天比今天下得大。",
+          "pinyin": "Jīntiān bú dà, zuótiān bǐ jīntiān xià de dà.",
+          "english": "Not heavy today. Yesterday's snow was heavier than today's."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "天气不好，你去外面的时候多穿点儿衣服。",
+          "pinyin": "Tiānqì bù hǎo, nǐ qù wàimiàn de shíhou duō chuān diǎnr yīfu.",
+          "english": "The weather isn't good. Wear more clothes when you go outside."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "这几天我在网上上课，没出去过。",
+          "pinyin": "Zhè jǐ tiān wǒ zài wǎngshang shàngkè, méi chūqùguo.",
+          "english": "I've been teaching online these days, so I haven't gone out."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "那就好，有事记得给我打电话。",
+          "pinyin": "Nà jiù hǎo, yǒu shì jìde gěi wǒ dǎ diànhuà.",
+          "english": "Alright, call me if you need any help."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "好的。现在不下雪了，我出去买点儿吃的。",
+          "pinyin": "Hǎo de. Xiànzài bú xià xuě le, wǒ chūqù mǎi diǎnr chī de.",
+          "english": "Alright. It's not snowing now, so I'll go out to buy some food."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "一次多买点儿，阴天下雪什么的就少出去吧。",
+          "pinyin": "Yí cì duō mǎi diǎnr, yīn tiān xià xuě shénmede jiù shǎo chūqù ba.",
+          "english": "Buy more at once, and try to go out less when it's cloudy or snowy."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在房间，李文给白家月打电话。In the room, Li Wen was making a call to Bai Jiayue.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "hanzi": "喂，家月，今天天气不错，我们去跑步吧！",
+          "pinyin": "Wèi, Jiāyuè, jīntiān tiānqì búcuò, wǒmen qù pǎobù ba!",
+          "english": "Hello, Jiayue! The weather is nice today. Let's go for a run!"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "你跑步跑得比我快，我们能一起跑吗？",
+          "pinyin": "Nǐ pǎobù pǎo de bǐ wǒ kuài, wǒmen néng yìqǐ pǎo ma?",
+          "english": "You run faster than me. Can we run together?"
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "可以的，我慢慢跑，等着你。",
+          "pinyin": "Kěyǐ de, wǒ mànman pǎo, děngzhe nǐ.",
+          "english": "It's OK. I'll run slowly and wait for you."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "好吧。你真爱跑步啊！",
+          "pinyin": "Hǎo ba. Nǐ zhēn ài pǎobù a!",
+          "english": "Alright. You really love running!"
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "我从小就经常跟爸爸跑步，跑步能让人快乐！",
+          "pinyin": "Wǒ cóngxiǎo jiù jīngcháng gēn bàba pǎobù, pǎobù néng ràng rén kuàilè!",
+          "english": "I've been running with my dad since I was a child. Running makes people happy!"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "好，那我准备一下。",
+          "pinyin": "Hǎo, nà wǒ zhǔnbèi yíxià.",
+          "english": "Okay, I'll get ready."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "我现在坐地铁去找你，一会儿楼下见。",
+          "pinyin": "Wǒ xiànzài zuò dìtiě qù zhǎo nǐ, yìhuìr lóu xià jiàn.",
+          "english": "I'm taking the subway to meet you now. See you downstairs in a bit."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，白家月在写日记。In the room, Bai Jiayue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "前几天天气不好，我没走路，每天坐两站地铁去学校。今天是个大晴天，李文让我跟他去外面跑步。他小时候经常跑步，跑得比我快，但是他会等我。跟李文一起跑步，我好高兴啊！",
+          "pinyin": "Qián jǐ tiān tiānqì bù hǎo, wǒ méi zǒulù, měi tiān zuò liǎng zhàn dìtiě qù xuéxiào. Jīntiān shì gè dà qíng tiān, Lǐ Wén ràng wǒ gēn tā qù wàimiàn pǎobù. Tā xiǎoshíhou jīngcháng pǎobù, pǎo de bǐ wǒ kuài, dànshì tā huì děng wǒ. Gēn Lǐ Wén yìqǐ pǎobù, wǒ hǎo gāoxìng a!",
+          "english": "The weather had been bad over the past few days, so I didn't walk to school; I took the subway for two stops to school every day. Today was a sunny day, and Li Wen asked me to go running outside with him. He often ran when he was a child. He ran faster than me, but he waited for me. Running with Li Wen made me so happy!"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "比较句（4）",
+      "title_en": "Comparative Sentences (4)",
+      "explanation": "用“比”表示的比较句中，“多了”或“得多”用在形容词后面，表示差别很大。基本结构：A比B+形容词+多了/得多。 In comparative sentences with “比”, “多了” or “得多” is placed after the adjective to indicate a significant difference. Basic structure: A 比 B + Adjective + 多了/得多.",
+      "examples": [
+        {
+          "hanzi": "我这里比北京冷多了。",
+          "pinyin": "Wǒ zhèlǐ bǐ Běijīng lěngduō le.",
+          "english": "It's much colder here than in Beijing."
+        },
+        {
+          "hanzi": "坐飞机比坐火车快得多。",
+          "pinyin": "Zuò fēijī bǐ zuò huǒchē kuài de duō.",
+          "english": "Taking a plane is much faster than taking a train."
+        },
+        {
+          "hanzi": "他觉得红茶比绿茶好喝得多。",
+          "pinyin": "Tā juéde hóngchá bǐ lǜchá hǎohē de duō.",
+          "english": "He thinks black tea tastes much better than green tea."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句（5）",
+      "title_en": "Comparative Sentences (5)",
+      "explanation": "用“比”表示的比较句中，如果动词带状态补语，“比”用在动词前后都可以。 In comparative sentences with “比”, if the verb is followed by a complement of state, “比” can be placed either before or after the verb.",
+      "examples": [
+        {
+          "hanzi": "昨天比今天下得大。",
+          "pinyin": "Zuótiān bǐ jīntiān xià de dà.",
+          "english": "Yesterday's snow was heavier than today's."
+        },
+        {
+          "hanzi": "妈妈比我睡得晚。",
+          "pinyin": "Māma bǐ wǒ shuì de wǎn.",
+          "english": "Mom goes to bed later than I do."
+        },
+        {
+          "hanzi": "李文跑得比白家月快。",
+          "pinyin": "Lǐ Wén pǎo de bǐ Bái Jiāyuè kuài.",
+          "english": "Li Wen runs faster than Bai Jiayue."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句（6）",
+      "title_en": "Comparative Sentences (6)",
+      "explanation": "用“比”表示的比较句中，如果动词既带宾语，又带状态补语，可以把宾语提前，或者重复动词。如果动词是离合词，需要重复动词性语素。 In comparative sentences with “比”, if the verb takes both an object and a complement of state, the object can be moved to the beginning of the sentence or the verb can be repeated. If the verb is a separable word, the verbal morpheme needs to be repeated.",
+      "examples": [
+        {
+          "hanzi": "你跑步跑得比我快。",
+          "pinyin": "Nǐ pǎobù pǎo de bǐ wǒ kuài.",
+          "english": "You run faster than me."
+        },
+        {
+          "hanzi": "白家月汉字写得比陈天中好。",
+          "pinyin": "Bái Jiāyuè Hànzì xiě de bǐ Chén Tiānzhōng hǎo.",
+          "english": "Bai Jiayue writes Chinese characters better than Chen Tianzhong."
+        },
+        {
+          "hanzi": "他踢足球比我踢得好。",
+          "pinyin": "Tā tī zúqiú bǐ wǒ tī de hǎo.",
+          "english": "He plays soccer better than I do."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (subway train at platform)",
+          "answer": "C 地铁 (dìtiě)",
+          "filled_sentence": "C 地铁",
+          "note": "subway"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (bright sunny blue sky)",
+          "answer": "A 晴 (qíng)",
+          "filled_sentence": "A 晴",
+          "note": "sunny"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (dark cloudy/overcast sky over city)",
+          "answer": "D 阴 (yīn)",
+          "filled_sentence": "D 阴",
+          "note": "cloudy"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (tall buildings)",
+          "answer": "B 楼 (lóu)",
+          "filled_sentence": "B 楼",
+          "note": "building"
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "小调查：四人一组，完成下面的表格。Mini survey: Work in groups of four to complete the table below. (几点起床？几点睡觉？跑步快不快？)",
+      "items": [
+        {
+          "num": "1",
+          "question": "几点起床？",
+          "answer": "我：7点；A：6点半；B：7点半；C：8点 (Open-ended survey)",
+          "filled_sentence": "我7点起床。",
+          "note": "Group survey"
+        },
+        {
+          "num": "2",
+          "question": "几点睡觉？",
+          "answer": "我：11点；A：10点半；B：11点半；C：12点 (Open-ended survey)",
+          "filled_sentence": "我11点睡觉。",
+          "note": "Group survey"
+        },
+        {
+          "num": "3",
+          "question": "跑步快不快？",
+          "answer": "我：比较快；A：很快；B：不太快；C：慢 (Open-ended survey)",
+          "filled_sentence": "我跑步比较快。",
+          "note": "Group survey"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月今天什么时候有课？ A 上午  B 下午  C 晚上",
+          "answer": "B 下午",
+          "filled_sentence": "白家月今天下午有课。",
+          "note": "From Text 1: 下午有课。"
+        },
+        {
+          "num": "2",
+          "question": "北京天气怎么样？ A 不是晴天  B 正下着雪  C 有点儿冷",
+          "answer": "C 有点儿冷",
+          "filled_sentence": "北京天气有点儿冷。",
+          "note": "From Text 1: 北京这几天虽然是晴天，但是有点儿冷。"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月为什么打电话？",
+          "answer": "没什么事，就想跟王一雪说说话。",
+          "filled_sentence": "没什么事，她就想跟王一雪说说话。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月那里的天气怎么样？",
+          "answer": "比北京冷多了，外边还正下着雪呢。",
+          "filled_sentence": "白家月那里比北京冷多了，外边还正下着雪。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 1 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 左边这块手表好看还是右边那块好看？ B: 左边这块，但是它_______。",
+          "answer": "比右边那块贵多了 (or 贵多了)",
+          "filled_sentence": "B: 左边这块，但是它比右边那块贵多了。",
+          "note": "Comparative sentence with 多了/得多"
+        },
+        {
+          "num": "2",
+          "question": "A: 走，我请你喝咖啡。 B: 喝奶茶吧，奶茶店_______。我有点儿累，不想走太远。",
+          "answer": "比咖啡店近多了",
+          "filled_sentence": "B: 喝奶茶吧，奶茶店比咖啡店近多了。我有点儿累，不想走太远。",
+          "note": "Comparative sentence with 多了/得多"
+        },
+        {
+          "num": "3",
+          "question": "A: 几年没见你女儿了，她个子很高了吧？ B: 是啊，个子_______。",
+          "answer": "比以前高多了 (or 比我高多了)",
+          "filled_sentence": "B: 是啊，个子比以前高多了。",
+          "note": "Comparative sentence with 多了/得多"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞那里的天气怎么样？ A 晴  B 阴  C 下雪",
+          "answer": "C 下雪",
+          "filled_sentence": "王一飞那里下雪了。",
+          "note": "From Text 2: 听家月说你那边下雪了。"
+        },
+        {
+          "num": "2",
+          "question": "王一飞现在要去做什幺？ A 上课  B 穿衣服  C 买吃的",
+          "answer": "C 买吃的",
+          "filled_sentence": "王一飞现在要出去买点儿吃的。",
+          "note": "From Text 2: 我出去买点儿吃的。"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞这几天怎么给学生们上课？",
+          "answer": "在网上上课。",
+          "filled_sentence": "王一飞这几天在网上上课。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪为什么让王一飞多买点儿吃的？",
+          "answer": "因为阴天下雪什么的就少出去吧。",
+          "filled_sentence": "因为阴天下雪什么的可以少出去。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 家月，你今天来得真早！ B: 老师，天中_______，他去外面跑步了。",
+          "answer": "比我来得早 (or 比我起得早)",
+          "filled_sentence": "B: 老师，天中比我来得早，他去外面跑步了。",
+          "note": "Comparative sentence with complement of state"
+        },
+        {
+          "num": "2",
+          "question": "A: 小明，你中午没吃饭吧？晚上吃得这么多！ B: 多吗？您看看姐姐，她_______。",
+          "answer": "比我吃得多 (or 吃得比我多)",
+          "filled_sentence": "B: 多吗？您看看姐姐，她比我吃得多。",
+          "note": "Comparative sentence with complement of state"
+        },
+        {
+          "num": "3",
+          "question": "A: 一飞，这些汉字是外国人写的吗？ B: 是啊！ A: 真好看！我觉得_______。",
+          "answer": "他们写得比我好 (or 他们比我写得好)",
+          "filled_sentence": "A: 真好看！我觉得他们写得比我好。",
+          "note": "Comparative sentence with complement of state"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文找白家月做什么？ A 一起去跑步  B 一起坐地铁  C 一起见朋友",
+          "answer": "A 一起去跑步",
+          "filled_sentence": "李文找白家月一起去跑步。",
+          "note": "From Text 3: 我们去跑步吧！"
+        },
+        {
+          "num": "2",
+          "question": "李文怎么去找白家月？ A 跑步  B 打车  C 坐地铁",
+          "answer": "C 坐地铁",
+          "filled_sentence": "李文坐地铁去找白家月。",
+          "note": "From Text 3: 我现在坐地铁去找你。"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文是从什么时候开始跑步的？",
+          "answer": "从小（小时候）。",
+          "filled_sentence": "李文是从小就开始跑步的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文和白家月在哪儿见？",
+          "answer": "在白家月楼下见。",
+          "filled_sentence": "他们一会儿在楼下见。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你们几个谁打篮球打得好？ B: 李文，他_______。",
+          "answer": "打篮球打得比我们好 (or 打得比我们好)",
+          "filled_sentence": "B: 李文，他打篮球打得比我们好。",
+          "note": "Comparative with object + complement of state"
+        },
+        {
+          "num": "2",
+          "question": "A: 你会做菜吗？ B: 会，但_______，所以我更喜欢吃妈妈做的菜。",
+          "answer": "我做菜做得没有妈妈好 (or 妈妈做菜做得比我好)",
+          "filled_sentence": "B: 会，但妈妈做菜做得比我好，所以我更喜欢吃妈妈做的菜。",
+          "note": "Comparative with object + complement of state"
+        },
+        {
+          "num": "3",
+          "question": "A: 你唱歌唱得怎么样？ B: 还可以，但家月_______。",
+          "answer": "唱歌唱得比我好 (or 唱得比我好)",
+          "filled_sentence": "B: 还可以，但家月唱歌唱得比我好。",
+          "note": "Separable verb 唱歌 repeats verbal morpheme 唱"
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天是个晴天，白家月去外面跑步了。",
+          "answer": "True",
+          "filled_sentence": "今天是个大晴天，李文让白家月跟他去外面跑步了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月很喜欢跟李文一起跑步。",
+          "answer": "True",
+          "filled_sentence": "跟李文一起跑步，白家月好高兴啊！",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "这几天白家月是怎么去学校的？ A 跑步  B 走路  C 坐地铁",
+          "answer": "C 坐地铁",
+          "filled_sentence": "这几天白家月每天坐两站地铁去学校。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文让白家月跟他去做什么？ A 跑步  B 坐地铁  C 等朋友",
+          "answer": "A 跑步",
+          "filled_sentence": "李文让白家月跟他去外面跑步。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 事情  B 正  C 从小  D 外面  E 好)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你看，前边的那个人_______高啊！",
+          "answer": "E 好",
+          "filled_sentence": "你看，前边的那个人好高啊！",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "今天的天气没有昨天好，_______正下着雨呢。",
+          "answer": "D 外面",
+          "filled_sentence": "今天的天气没有昨天好，外面正下着雨呢。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "对不起，公司这几天_______很多，太忙了，所以忘了你的生日。",
+          "answer": "A 事情",
+          "filled_sentence": "对不起，公司这几天事情很多，太忙了，所以忘了你的生日。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 我_______就爱动，经常跟朋友一起踢球、跑步。 B: 所以你身体这么好！",
+          "answer": "C 从小",
+          "filled_sentence": "A: 我从小就爱动，经常跟朋友一起踢球、跑步。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 小雪在做什么呢？ B: 快要考试了，她_______看书呢。",
+          "answer": "B 正",
+          "filled_sentence": "B: 快要考试了，她正看书呢。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (older brother taller than younger brother): _______我比弟弟高多了，但现在没有他高了。",
+          "answer": "小时候",
+          "filled_sentence": "小时候我比弟弟高多了，但现在没有他高了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (today 19°C rainy, tomorrow 26°C sunny): 明天的天气会_______今天_______得多。",
+          "answer": "比 ... 热",
+          "filled_sentence": "明天的天气会比今天热得多。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (younger brother running faster than older sister): 弟弟跑得_______姐姐_______。",
+          "answer": "比 ... 快",
+          "filled_sentence": "弟弟跑得比姐姐快。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (woman singing on stage): 她_______唱得_______。",
+          "answer": "歌 ... 很好 (or 唱歌 ... 很好听)",
+          "filled_sentence": "她歌唱得很好。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 (Xiaoyu's Tip): “大晴天”的意思是天气很晴朗。The term “大晴天” means the weather is very sunny.",
+    "学习小结 (Learning Summary): Self-assessment checklist for Lessons 10–12 covering 主谓谓语句, 选择问句, 固定格式“要/快/快要/就要……了”, 动态助词“着”(1)(2), 程度副词“最”, 比较句(4)(5)(6)."
+  ]
+}

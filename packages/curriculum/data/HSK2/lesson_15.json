@@ -1,0 +1,710 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 15,
+  "title_zh": "我想再去一次中国",
+  "title_en": "I want to go to China again",
+  "objectives": [
+    {
+      "zh": "能听懂并谈论旅游的计划。",
+      "en": "Be able to understand and talk about travel plans."
+    },
+    {
+      "zh": "能听懂并使用动量补语表达动作或事情发生的次数。",
+      "en": "Be able to understand and use complements of frequency to express the number of times an action or an event occurs."
+    },
+    {
+      "zh": "掌握“有”字句（2）的用法，能说明达到了一定的数量。",
+      "en": "Master the use of \"有\" sentence (2) to indicate reaching a certain quantity."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "姓名",
+      "pinyin": "xìngmíng",
+      "pos": "n.",
+      "english": "name",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出国",
+      "pinyin": "chūguó",
+      "pos": "v.",
+      "english": "go abroad",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "门票",
+      "pinyin": "ménpiào",
+      "pos": "n.",
+      "english": "entrance ticket",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "高中",
+      "pinyin": "gāozhōng",
+      "pos": "n.",
+      "english": "high school",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出门",
+      "pinyin": "chūmén",
+      "pos": "v.",
+      "english": "leave home",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "路",
+      "pinyin": "lù",
+      "pos": "n.",
+      "english": "road; way",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "颐和园",
+      "pinyin": "Yíhé Yuán",
+      "pos": "",
+      "english": "Summer Palace (in Beijing)",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "pos": "n.",
+      "english": "airport",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "机票",
+      "pinyin": "jīpiào",
+      "pos": "n.",
+      "english": "air ticket",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "pos": "v.",
+      "english": "fly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "v.",
+      "english": "be like",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "pos": "n.",
+      "english": "bird",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在教室，同学们在考试。In the classroom, the students were taking an exam.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "hanzi": "考试就要开始了，请大家写上姓名，写好后就可以做题了。",
+          "pinyin": "Kǎoshì jiù yào kāishǐ le, qǐng dàjiā xiě shàng xìngmíng, xiěhǎo hòu jiù kěyǐ zuò tí le.",
+          "english": "The exam is about to begin. Please write down your name, and once you're done, you can start answering the questions."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "老师，我做完了。",
+          "pinyin": "Lǎoshī, wǒ zuòwán le.",
+          "english": "Teacher, I'm finished."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "老师，我也做完了。",
+          "pinyin": "Lǎoshī, wǒ yě zuòwán le.",
+          "english": "Teacher, I'm finished too."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "……对了，你们考完试想做什么？",
+          "pinyin": "... Duìle, nǐmen kǎowán shì xiǎng zuò shénme?",
+          "english": "... Oh, what are you going to do after the exam?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "我很想去中国，虽然去过一次，但是很想再去一次。",
+          "pinyin": "Wǒ hěn xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì.",
+          "english": "I want to go to China. I've been there once, but I really want to go again."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "不错，到中国后你就可以经常说中文了。",
+          "pinyin": "Búcuò, dào Zhōngguó hòu nǐ jiù kěyǐ jīngcháng shuō Zhōngwén le.",
+          "english": "Good, you can often speak Chinese in China."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在咖啡店，李文和白家月在聊天儿。In the café, Li Wen and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "考完试了，我现在可以出国旅游了。",
+          "pinyin": "Kǎowán shì le, wǒ xiànzài kěyǐ chūguó lǚyóu le.",
+          "english": "The exam is over, so now I can travel abroad."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "你要去哪儿？",
+          "pinyin": "Nǐ yào qù nǎr?",
+          "english": "Where are you planning to go?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "我要再去一次北京。",
+          "pinyin": "Wǒ yào zài qù yí cì Běijīng.",
+          "english": "I want to go to Beijing again."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "为什么还去北京？",
+          "pinyin": "Wèi shénme hái qù Běijīng?",
+          "english": "Why Beijing again?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "因为我想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影……",
+          "pinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá, zài qù Běijīng Dàxué kàn yí cì diànyǐng...",
+          "english": "Because I want to eat Peking Duck again, drink bubble tea again, and watch a movie at Peking University again..."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "你想做的事情很多啊！",
+          "pinyin": "Nǐ xiǎng zuò de shìqing hěn duō a!",
+          "english": "You want to do a lot of things!"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "是啊，你看，我还在网上买好颐和园的门票了呢。",
+          "pinyin": "Shì a, nǐ kàn, wǒ hái zài wǎngshàng mǎihǎo Yíhé Yuán de ménpiào le ne.",
+          "english": "Yes, look, I've already bought a ticket for the Summer Palace online."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "我的高中同学就在颐和园上班，可以让他给你好好介绍介绍。",
+          "pinyin": "Wǒ de gāozhōng tóngxué jiù zài Yíhé Yuán shàngbān, kěyǐ ràng tā gěi nǐ hǎohāo jièshào jièshào.",
+          "english": "One of my high school classmates works at the Summer Palace, and he can give you a great tour."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "太好了！出门旅游，多个朋友多条路。",
+          "pinyin": "Tài hǎo le! Chūmén lǚyóu, duō gè péngyou duō tiáo lù.",
+          "english": "That's amazing! When you travel, the more friends you have, the more paths you have."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在咖啡店，李文和白家月在聊天儿。In the café, Li Wen and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "李文，你有一年没回国了吧？",
+          "pinyin": "Lǐ Wén, nǐ yǒu yì nián méi huí guó le ba?",
+          "english": "Li Wen, you haven't been back to China for a year, right?"
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "不到一年。我六月的时候回去了一次。",
+          "pinyin": "Bú dào yì nián. Wǒ Liùyuè de shíhou huíqùle yí cì.",
+          "english": "Not quite a year. I went back once this June."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "我怎么忘了？还是我送你去的机场呢。",
+          "pinyin": "Wǒ zěnme wàng le? Hái shì wǒ sòng nǐ qù de jīchǎng ne.",
+          "english": "How could I forget? I was the one who took you to the airport."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "是啊。",
+          "pinyin": "Shì a.",
+          "english": "Yes."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "我记得你那次的机票很便宜。",
+          "pinyin": "Wǒ jìde nǐ nà cì de jīpiào hěn piányi.",
+          "english": "I remember your air ticket was very cheap."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "没错，可能因为那个时候去北京的人不多吧。",
+          "pinyin": "Méicuò, kěnéng yīnwèi nàge shíhou qù Běijīng de rén bù duō ba.",
+          "english": "Exactly. Maybe it was because there weren't many people going to Beijing at that time."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "这次的机票虽然有点儿贵，但想到就要飞北京了，我还是很高兴的。",
+          "pinyin": "Zhè cì de jīpiào suīrán yǒudiǎnr guì, dàn xiǎngdào jiù yào fēi Běijīng le, wǒ hái shì hěn gāoxìng de.",
+          "english": "The air ticket is a little expensive this time, but I am so happy thinking about going to Beijing."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，李文在写日记。In the room, Li Wen was writing in his diary.",
+      "lines": [
+        {
+          "speaker": "李文（日记）",
+          "hanzi": "我六月的时候回过一次北京，现在有半年多没回去了，我有点儿想家。就要过年了，我要回家过年。家月这次也要去北京，我们都是星期五的飞机。家月说我们好像小鸟，一起飞到北京，再一起飞回这里。",
+          "pinyin": "Wǒ Liùyuè de shíhou huíguo yí cì Běijīng, xiànzài yǒu bàn nián duō méi huíqù le, wǒ yǒudiǎnr xiǎng jiā. Jiù yào guònián le, wǒ yào huí jiā guònián. Jiāyuè zhè cì yě yào qù Běijīng, wǒmen dōu shì Xīngqīwǔ de fēijī. Jiāyuè shuō wǒmen hǎoxiàng xiǎoniǎo, yìqǐ fēidào Běijīng, zài yìqǐ fēihuí zhèlǐ.",
+          "english": "I went back to Beijing once this June, and now it has been over six months since I last went back. I miss home a bit. The Spring Festival is coming, and I'll be going back to celebrate it. Jiayue is also going to Beijing—we're both on the same flight this Friday. Jiayue said we are like little birds, flying to Beijing together and then flying back here together."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "动量补语（1）",
+      "title_en": "Complement of Frequency (1)",
+      "explanation": "\"Numeral + 次\" is used after a verb to form a complement of frequency, indicating the number of times an action occurs. When the verb is followed by an object, if the object is a person's name or a place name, it can be placed either before or after the complement of frequency.",
+      "examples": [
+        {
+          "hanzi": "我想去中国，虽然去过一次，但是很想再去一次。",
+          "pinyin": "Wǒ xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì.",
+          "english": "I want to go to China. Even though I've been there once, I really want to go again."
+        },
+        {
+          "hanzi": "安妮去过一次北京。",
+          "pinyin": "Ānnī qùguo yí cì Běijīng.",
+          "english": "Annie has been to Beijing once."
+        },
+        {
+          "hanzi": "李文见了杨同乐两次。",
+          "pinyin": "Lǐ Wén jiànle Yáng Tónglè liǎng cì.",
+          "english": "Li Wen met Yang Tongle twice."
+        }
+      ]
+    },
+    {
+      "title_zh": "动量补语（2）",
+      "title_en": "Complement of Frequency (2)",
+      "explanation": "When a verb is followed by both a complement of frequency and an object: if the object is a thing noun, it is generally placed after the complement of frequency; if the object is a pronoun, it is placed before the complement of frequency.",
+      "examples": [
+        {
+          "hanzi": "因为我想再吃一次烤鸭，再喝一次奶茶。",
+          "pinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá.",
+          "english": "Because I want to eat Peking Duck again and drink bubble tea again."
+        },
+        {
+          "hanzi": "我想找他一次。",
+          "pinyin": "Wǒ xiǎng zhǎo tā yí cì.",
+          "english": "I want to look for him once."
+        },
+        {
+          "hanzi": "安妮来过这儿两次。",
+          "pinyin": "Ānnī láiguo zhèr liǎng cì.",
+          "english": "Annie has been here twice."
+        }
+      ]
+    },
+    {
+      "title_zh": "“有”字句（2）",
+      "title_en": "\"有\" Sentence (2)",
+      "explanation": "\"有 + Numeral-Measure Word Phrase\" indicates reaching a certain quantity.",
+      "examples": [
+        {
+          "hanzi": "你有一年没回国了吧？",
+          "pinyin": "Nǐ yǒu yì nián méi huí guó le ba?",
+          "english": "You haven't been back to China for a year, right?"
+        },
+        {
+          "hanzi": "你女儿今年有10岁了吗？",
+          "pinyin": "Nǐ nǚ'ér jīnnián yǒu shí suì le ma?",
+          "english": "Is your daughter 10 years old this year?"
+        },
+        {
+          "hanzi": "我有一个月没给家里打电话了。",
+          "pinyin": "Wǒ yǒu yí gè yuè méi gěi jiāli dǎ diànhuà le.",
+          "english": "I haven't called home for a month."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. (Options: A 路 lù, B 鸟 niǎo, C 机场 jīchǎng, D 出门 chūmén)",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (two birds perched on a branch)",
+          "answer": "B 鸟 (niǎo)",
+          "filled_sentence": "B 鸟",
+          "note": "Birds."
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (a straight road/highway)",
+          "answer": "A 路 (lù)",
+          "filled_sentence": "A 路",
+          "note": "Road."
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (a mother and child leaving home through a door)",
+          "answer": "D 出门 (chūmén)",
+          "filled_sentence": "D 出门",
+          "note": "Leave home."
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (airport terminal with an airplane visible through the window)",
+          "answer": "C 机场 (jīchǎng)",
+          "filled_sentence": "C 机场",
+          "note": "Airport."
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "根据自己的实际情况，说说下列行为发生的频率。Based on your own situation, talk about the frequency of the following actions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "运动 | 时间: 一个星期 | 次数: ______次",
+          "answer": "三次 (sample; open-ended)",
+          "filled_sentence": "我一个星期运动三次。",
+          "note": "Open-ended frequency practice."
+        },
+        {
+          "num": "2",
+          "question": "看电影 | 时间: 一个月 | 次数: ______次",
+          "answer": "两次 (sample; open-ended)",
+          "filled_sentence": "我一个月看两次电影。",
+          "note": "Open-ended frequency practice."
+        },
+        {
+          "num": "3",
+          "question": "去旅游 | 时间: 一年 | 次数: ______次",
+          "answer": "一次 (sample; open-ended)",
+          "filled_sentence": "我一年去一次旅游。",
+          "note": "Open-ended frequency practice."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "同学们要开始做什么？ (A 学习 / B 考试 / C 跑步)",
+          "answer": "B 考试",
+          "filled_sentence": "同学们要开始考试。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "2",
+          "question": "白家月去过几次中国？ (A 一次 / B 两次 / C 七次)",
+          "answer": "A 一次",
+          "filled_sentence": "白家月去过一次中国。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "Q1",
+          "question": "考试开始前，王一飞让同学们做什么？",
+          "answer": "请大家写上姓名。",
+          "filled_sentence": "考试开始前，王一飞让同学们写上姓名。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "王一飞说到中国后可以经常做什么？",
+          "answer": "可以经常说中文。",
+          "filled_sentence": "王一飞说到中国后就可以经常说中文了。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 1 Practice (Complement of Frequency 1)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你去过__________上海，觉得怎么样？ B: 很不错，吃得好，玩得好。",
+          "answer": "几次",
+          "filled_sentence": "A: 你去过几次上海，觉得怎么样？",
+          "note": "Uses 几次 before place name 上海."
+        },
+        {
+          "num": "2",
+          "question": "A: 安妮来过__________我们家，她知道怎么走。 B: 好，我跟安妮一起过去。",
+          "answer": "一次 (or 两次 / 几次)",
+          "filled_sentence": "A: 安妮来过一次我们家，她知道怎么走。",
+          "note": "Uses Numeral + 次."
+        },
+        {
+          "num": "3",
+          "question": "A: 你吃过北京烤鸭吗？ B: 我吃过__________，很好吃。",
+          "answer": "一次 (or 两次)",
+          "filled_sentence": "B: 我吃过一次，很好吃。",
+          "note": "Uses Numeral + 次."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月要去哪儿？ (A 北京 / B 学校 / C 同学家)",
+          "answer": "A 北京",
+          "filled_sentence": "白家月要再去一次北京。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "李文的高中同学在哪儿工作？ (A 饭店 / B 电影院 / C 颐和园)",
+          "answer": "C 颐和园",
+          "filled_sentence": "李文的高中同学就在颐和园上班。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "Q1",
+          "question": "白家月为什么还要去北京？",
+          "answer": "因为她想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影，还要去颐和园。",
+          "filled_sentence": "因为她想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "白家月在哪儿买的门票？",
+          "answer": "她在网上买的颐和园的门票。",
+          "filled_sentence": "白家月是在网上买好颐和园的门票的。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 2 Practice (Complement of Frequency 2)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你们去北京的时候见到一雪姐姐了吗？ B: 我们见了__________两次，还去了一次她家。",
+          "answer": "她",
+          "filled_sentence": "B: 我们见了她两次，还去了一次她家。",
+          "note": "Pronoun object 她 placed before complement of frequency 两次."
+        },
+        {
+          "num": "2",
+          "question": "A: __________？ B: 我每个星期给家里打两次电话。",
+          "answer": "你每个星期给家里打几次电话？",
+          "filled_sentence": "A: 你每个星期给家里打几次电话？",
+          "note": "Asking about frequency with 几次."
+        },
+        {
+          "num": "3",
+          "question": "A: __________？ B: 就下过一次雪。我觉得今年没有去年冷。",
+          "answer": "今年下过几次雪？",
+          "filled_sentence": "A: 今年下过几次雪？",
+          "note": "Asking about frequency with 几次."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文多长时间没回国了？ (A 一年 / B 六个月 / C 不到一年)",
+          "answer": "C 不到一年",
+          "filled_sentence": "李文不到一年没回国了（他六月的时候回去了一次）。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "白家月这次买的机票怎么样？ (A 很贵 / B 很便宜 / C 有点儿贵)",
+          "answer": "C 有点儿贵",
+          "filled_sentence": "白家月这次的机票有点儿贵。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "Q1",
+          "question": "上次回国，是谁送李文去机场的？",
+          "answer": "是白家月送李文去机场的。",
+          "filled_sentence": "上次回国，是白家月送李文去机场的。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "白家月为什么很高兴？",
+          "answer": "因为想到就要飞北京了。",
+          "filled_sentence": "因为想到就要飞北京了，所以白家月很高兴。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 3 Practice (\"有\" Sentence 2)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 飞北京的机票__________8000块钱吗？ B: 没有，现在机票便宜。",
+          "answer": "有",
+          "filled_sentence": "A: 飞北京的机票有8000块钱吗？",
+          "note": "Uses 有 + quantity."
+        },
+        {
+          "num": "2",
+          "question": "A: 你男朋友__________？ B: 没有，他今年29岁，比我还小一岁呢。",
+          "answer": "有30岁了吗",
+          "filled_sentence": "A: 你男朋友有30岁了吗？",
+          "note": "Matches B's reply '没有，他今年29岁'."
+        },
+        {
+          "num": "3",
+          "question": "A: 我们两个__________？ B: 是啊，一年没见，你还是那样。",
+          "answer": "有一年没见了吧",
+          "filled_sentence": "A: 我们两个有一年没见了吧？",
+          "note": "Matches B's reply '是啊，一年没见'."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 True/False & Reading Comprehension",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false. & 朗读课文，读后选择正确答案。",
+      "items": [
+        {
+          "num": "TF1",
+          "question": "李文经常回北京，所以不想家。",
+          "answer": "错 (False / ×)",
+          "filled_sentence": "李文有半年多没回去了，他有点儿想家。",
+          "note": "Text 4."
+        },
+        {
+          "num": "TF2",
+          "question": "李文、白家月跟鸟一起回北京。",
+          "answer": "错 (False / ×)",
+          "filled_sentence": "家月只是说她们好像小鸟，一起飞到北京，不是真的跟鸟一起回北京。",
+          "note": "Text 4."
+        },
+        {
+          "num": "MC1",
+          "question": "李文坐什么时候的飞机？ (A 星期五 / B 星期六 / C 星期天)",
+          "answer": "A 星期五",
+          "filled_sentence": "李文和白家月都是星期五的飞机。",
+          "note": "Text 4."
+        },
+        {
+          "num": "MC2",
+          "question": "白家月要做什么？ (A 回国 / B 去北京 / C 去朋友家)",
+          "answer": "B 去北京",
+          "filled_sentence": "白家月这次也要去北京。",
+          "note": "Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1 (Fill in the Blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Options: A 出国, B 姓名, C 门票, D 鸟, E 机票)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你看，那只小__________多漂亮啊！",
+          "answer": "D 鸟",
+          "filled_sentence": "你看，那只小鸟多漂亮啊！",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我记得这里的__________不到10块钱，现在怎么这么贵了？",
+          "answer": "C 门票",
+          "filled_sentence": "我记得这里的门票不到10块钱，现在怎么这么贵了？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "儿子就要__________上大学了，你给他准备了什么东西啊？",
+          "answer": "A 出国",
+          "filled_sentence": "儿子就要出国上大学了，你给他准备了什么东西啊？",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 你买的是什么时候的__________？ B: 明天早上的，下午就到北京了。",
+          "answer": "E 机票",
+          "filled_sentence": "A: 你买的是什么时候的机票？",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 请您说一下他的__________，我看看有没有这个人。 B: 王大明。 A: 不好意思，他没住在我们酒店。",
+          "answer": "B 姓名",
+          "filled_sentence": "A: 请您说一下他的姓名，我看看有没有这个人。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2 (Picture Description)",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "她一个星期__________三次法国。",
+          "answer": "飞",
+          "filled_sentence": "她一个星期飞三次法国。",
+          "note": "Picture shows a flight attendant on an airplane."
+        },
+        {
+          "num": "2",
+          "question": "你的__________同学有50个人吗？",
+          "answer": "高中",
+          "filled_sentence": "你的高中同学有50个人吗？",
+          "note": "Picture shows high school students in uniform in a classroom."
+        },
+        {
+          "num": "3",
+          "question": "我走过这条到__________的__________。",
+          "answer": "机场 / 路",
+          "filled_sentence": "我走过这条到机场的路。",
+          "note": "Picture shows a road leading to an airport."
+        },
+        {
+          "num": "4",
+          "question": "他们喜欢踢球，每个星期踢__________次。",
+          "answer": "两 (or 三 / 一)",
+          "filled_sentence": "他们喜欢踢球，每个星期踢两次。",
+          "note": "Picture shows kids playing soccer."
+        }
+      ]
+    },
+    {
+      "section": "Classroom Activity (Pair Work)",
+      "prompt": "双人活动 Pair Work: 两人一组，谈论旅游经历，介绍去过哪里、去过几次、吃得怎么样、玩得怎么样以及旅游的感受，等等。尽可能使用本课所学生词和语法。",
+      "items": [
+        {
+          "num": "1",
+          "question": "Sample dialogue: A: 你去过北京吗？ B: 去过。……",
+          "answer": "Open-ended pair work using 去过几次, 出国, 机票, 门票, etc.",
+          "filled_sentence": "A: 你去过北京吗？ B: 去过，我去过两次。",
+          "note": "Xiaoyu's Example."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content 15-1: 中国240小时过境免签政策 (240-Hour Visa-Free Transit Policy of China).",
+    "学习小结 Learning Summary (Lessons 13-15): Reviews vocabulary and grammar points: 双宾语句(2), 比较句(7), 比较句(8), 存现句(2), 程度副词“多”, 复合趋向补语, 动量补语(1), 动量补语(2), “有”字句(2)."
+  ]
+}

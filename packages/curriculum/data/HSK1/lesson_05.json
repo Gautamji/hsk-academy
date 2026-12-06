@@ -1,0 +1,549 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 5,
+  "title_zh": "今天我休息",
+  "title_en": "I’m off today",
+  "objectives": [
+    {
+      "zh": "能听懂、看懂并按照中文习惯描述事件、行为发生的日期。",
+      "en": "Be able to understand, read and describe the dates of events or actions according to Chinese conventions."
+    },
+    {
+      "zh": "能听懂并使用能愿动词“会”表达懂得或有能力做事情。",
+      "en": "Be able to understand and use the modal verb “会” to express the knowledge or ability to perform an action."
+    },
+    {
+      "zh": "掌握名词谓语句的用法。",
+      "en": "Master the use of nominal-predicate sentences."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "pos": "n.",
+      "english": "today",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": "m.",
+      "english": "date",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "pos": "n.",
+      "english": "month",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "pos": "m.",
+      "english": "day",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "pos": "n.",
+      "english": "week",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "星期日",
+      "pinyin": "Xīngqīrì",
+      "pos": "n.",
+      "english": "Sunday",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "星期天",
+      "pinyin": "Xīngqītiān",
+      "pos": "n.",
+      "english": "Sunday",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "pos": "v.",
+      "english": "have a rest",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "pos": "mod.",
+      "english": "can; be able to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "做饭",
+      "pinyin": "zuò fàn",
+      "pos": "",
+      "english": "cook",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "pos": "v.",
+      "english": "make; produce",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "面条儿",
+      "pinyin": "miàntiáor",
+      "pos": "n.",
+      "english": "noodles",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "pos": "n.",
+      "english": "jiaozi",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一些",
+      "pinyin": "yìxiē",
+      "pos": "num.-m.",
+      "english": "some",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "pos": "n.",
+      "english": "dish; course",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下班",
+      "pinyin": "xiàbān",
+      "pos": "v.",
+      "english": "get off work",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "pos": "adj.",
+      "english": "new",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "pos": "n.",
+      "english": "computer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "pos": "adv.",
+      "english": "really; truly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "pos": "adj.",
+      "english": "good-looking; nice",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "pos": "v.",
+      "english": "like",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "pos": "pron.",
+      "english": "it",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，刘明和王一雪在聊天儿。At home, Liu Ming and Wang Yixue were chatting.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "今天几号？",
+          "pinyin": "Jīntiān jǐ hào?",
+          "english": "What’s the date today?"
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "今天9月8号。",
+          "pinyin": "Jīntiān jiǔ yuè bā hào.",
+          "english": "It’s September 8."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "星期几？",
+          "pinyin": "Xīngqī jǐ?",
+          "english": "What day is it today?"
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "星期日。今天我休息。",
+          "pinyin": "Xīngqīrì. Jīntiān wǒ xiūxi.",
+          "english": "It’s Sunday. I’m off today."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在公司里，王一雪和杨同乐休息时聊天儿。At the company, Wang Yixue and Yang Tongle were chatting during a break.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "你会做饭吗？",
+          "pinyin": "Nǐ huì zuò fàn ma?",
+          "english": "Do you know how to cook?"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "我会做。",
+          "pinyin": "Wǒ huì zuò.",
+          "english": "Yes, I do."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "你会做什么？",
+          "pinyin": "Nǐ huì zuò shénme?",
+          "english": "What dishes can you make?"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "我会做面条儿、饺子，也会做一些菜。星期天我也做饭。",
+          "pinyin": "Wǒ huì zuò miàntiáor, jiǎozi, yě huì zuò yìxiē cài. Xīngqītiān wǒ yě zuò fàn.",
+          "english": "I can make noodles, jiaozi, and some other dishes. I also cook on Sundays."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在公司里，王一雪和杨同乐下班时聊天儿。At the company, Wang Yixue and Yang Tongle were chatting after work.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "同乐，下班吗？",
+          "pinyin": "Tónglè, xiàbān ma?",
+          "english": "Tongle, are you off work?"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "下班。",
+          "pinyin": "Xiàbān.",
+          "english": "Yes, I am."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "这是你的新电脑吗？",
+          "pinyin": "Zhè shì nǐ de xīn diànnǎo ma?",
+          "english": "Is this your new computer?"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "是的，是我的新电脑。",
+          "pinyin": "Shì de, shì wǒ de xīn diànnǎo.",
+          "english": "Yes, it’s my new computer."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "真好看！",
+          "pinyin": "Zhēn hǎokàn!",
+          "english": "It looks really nice!"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "我也很喜欢它。",
+          "pinyin": "Wǒ yě hěn xǐhuan tā.",
+          "english": "I really like it too."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "时间的表达（1）",
+      "title_en": "Expression of Time (1)",
+      "explanation": "本课学习日期、星期的表达。汉语日期、星期的表达顺序是：年→月→日/号→星期。This lesson focuses on how to express dates and days of the week in Chinese. The sequence for stating dates and days of the week is: 年→月→日/号→星期. Includes months 一月–十二月 and days of the week 星期一–星期六, 星期日/星期天.",
+      "examples": [
+        {
+          "hanzi": "1992年5月16日/号，星期六",
+          "pinyin": "yī jiǔ jiǔ èr nián wǔ yuè shíliù rì / hào, Xīngqīliù",
+          "english": "Saturday, May 16, 1992"
+        },
+        {
+          "hanzi": "2024年10月22日/号，星期二",
+          "pinyin": "èr líng èr sì nián shí yuè èrshí'èr rì / hào, Xīngqī'èr",
+          "english": "Tuesday, October 22, 2024"
+        },
+        {
+          "hanzi": "今天9月8号。",
+          "pinyin": "Jīntiān jiǔ yuè bā hào.",
+          "english": "Today is September 8."
+        },
+        {
+          "hanzi": "今天是2025年5月22号。",
+          "pinyin": "Jīntiān shì èr líng èr wǔ nián wǔ yuè èrshí'èr hào.",
+          "english": "Today is May 22, 2025."
+        },
+        {
+          "hanzi": "明天是2024年8月18号，星期天。",
+          "pinyin": "Míngtiān shì èr líng èr sì nián bā yuè shíbā hào, Xīngqītiān.",
+          "english": "Tomorrow is Sunday, August 18, 2024."
+        }
+      ]
+    },
+    {
+      "title_zh": "名词谓语句",
+      "title_en": "Nominal-Predicate Sentences",
+      "explanation": "名词谓语句谓语部分只有名词或名词性成分，这部分词语一般是表达时间、日期、年龄等的词语。In a nominal-predicate sentence, the predicate consists only of a noun or a nominal phrase, usually used to indicate time, date, age, and so on.",
+      "examples": [
+        {
+          "hanzi": "A: 今天几号？ B: 今天5月1号。",
+          "pinyin": "A: Jīntiān jǐ hào? B: Jīntiān wǔ yuè yī hào.",
+          "english": "A: What's the date today? B: Today is May 1."
+        },
+        {
+          "hanzi": "我妹妹12岁。",
+          "pinyin": "Wǒ mèimei shí'èr suì.",
+          "english": "My younger sister is 12 years old."
+        }
+      ]
+    },
+    {
+      "title_zh": "能愿动词“会”",
+      "title_en": "Modal Verb “会”",
+      "explanation": "“会”用在动词前，表示通过学习后，懂得怎样做或有能力做。The word “会” placed before a verb indicates the knowledge or ability to perform an action that is acquired through learning.",
+      "examples": [
+        {
+          "hanzi": "你会做饭吗？",
+          "pinyin": "Nǐ huì zuò fàn ma?",
+          "english": "Do you know how to cook?"
+        },
+        {
+          "hanzi": "我会做面条儿。",
+          "pinyin": "Wǒ huì zuò miàntiáor.",
+          "english": "I can make noodles."
+        },
+        {
+          "hanzi": "我不会做菜。",
+          "pinyin": "Wǒ bú huì zuò cài.",
+          "english": "I can't cook dishes."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures. Options: A 2025年5月 (èr líng èr wǔ nián wǔ yuè), B 星期一 (Xīngqīyī), C 电脑 (diànnǎo), D 做饭 (zuò fàn), E 休息 (xiūxi), F 饺子 (jiǎozi)",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Calendar 2025/05]",
+          "answer": "A 2025年5月 (èr líng èr wǔ nián wǔ yuè)",
+          "filled_sentence": "2025年5月",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Woman resting at desk]",
+          "answer": "E 休息 (xiūxi)",
+          "filled_sentence": "休息",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Plate of dumplings]",
+          "answer": "F 饺子 (jiǎozi)",
+          "filled_sentence": "饺子",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture 4: Desktop computer]",
+          "answer": "C 电脑 (diànnǎo)",
+          "filled_sentence": "电脑",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "[Picture 5: Cooking in a kitchen]",
+          "answer": "D 做饭 (zuò fàn)",
+          "filled_sentence": "做饭",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "[Picture 6: Wooden blocks spelling 星期一]",
+          "answer": "B 星期一 (Xīngqīyī)",
+          "filled_sentence": "星期一",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力选择",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐（ ）做饭。 A 会  B 不  C 不会",
+          "answer": "A 会",
+          "filled_sentence": "杨同乐会做饭。",
+          "note": "Based on Text 2 dialogue."
+        },
+        {
+          "num": "2",
+          "question": "杨同乐（ ）也做饭。 A 星期三  B 星期六  C 星期日",
+          "answer": "C 星期日",
+          "filled_sentence": "杨同乐星期日也做饭。",
+          "note": "Based on Text 2 dialogue (星期天 = 星期日)."
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力选择",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐也（ ）。 A 上班 (go to work)  B 下班  C 休息",
+          "answer": "B 下班",
+          "filled_sentence": "杨同乐也下班。",
+          "note": "Based on Text 3 dialogue."
+        },
+        {
+          "num": "2",
+          "question": "杨同乐有一个新（ ）。 A 名字  B 工作  C 电脑",
+          "answer": "C 电脑",
+          "filled_sentence": "杨同乐有一个新电脑。",
+          "note": "Based on Text 3 dialogue."
+        }
+      ]
+    },
+    {
+      "section": "课文3 根据课文内容回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐的新电脑怎么样？ How is Yang Tongle's new computer?",
+          "answer": "杨同乐的新电脑真好看。",
+          "filled_sentence": "杨同乐的新电脑真好看。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "杨同乐喜欢他的新电脑吗？ Does Yang Tongle like his new computer?",
+          "answer": "杨同乐很喜欢他的新电脑。",
+          "filled_sentence": "杨同乐很喜欢他的新电脑。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 - 选词填空",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks. Options: A 菜  B 喜欢  C 6月22号  D 新  E 真",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天________。",
+          "answer": "C 6月22号",
+          "filled_sentence": "今天6月22号。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "杨同乐有一个________电脑。",
+          "answer": "D 新",
+          "filled_sentence": "杨同乐有一个新电脑。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "王一雪：你会做这两个________吗？\n杨同乐：我会做。",
+          "answer": "A 菜",
+          "filled_sentence": "王一雪：你会做这两个菜吗？\n杨同乐：我会做。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "王一雪：你的电脑________好看！\n杨同乐：我也很________。",
+          "answer": "E 真；B 喜欢",
+          "filled_sentence": "王一雪：你的电脑真好看！\n杨同乐：我也很喜欢。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 - 看图描述",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture: Calendar 2025/09 with Sunday the 7th circled] 今天________。",
+          "answer": "9月7号（或星期日/星期天）",
+          "filled_sentence": "今天9月7号。",
+          "note": "Can also say 今天星期日 or 今天9月7号，星期日."
+        },
+        {
+          "num": "2",
+          "question": "[Picture: Yang Tongle chopping tomatoes in kitchen] 杨同乐会________。",
+          "answer": "做饭",
+          "filled_sentence": "杨同乐会做饭。",
+          "note": "Can also say 做菜."
+        },
+        {
+          "num": "3",
+          "question": "[Picture: Two cooked dishes] 我________两个菜。",
+          "answer": "会做",
+          "filled_sentence": "我会做两个菜。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture: Calendar 2025/05 with Thursday the 1st circled] 今天是________年________月1号，________。",
+          "answer": "2025；5；星期四",
+          "filled_sentence": "今天是2025年5月1号，星期四。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 - 小组游戏",
+      "prompt": "一个人拿着词语卡片，询问其他人会不会做这件事，其他人抢答。抢答最少者成为下一轮的提问者。A student holds word cards and asks others whether they can do the actions on the cards. The others race to answer, and the one who gives the fewest answers becomes the next questioner.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你们会做饭吗？\nB: 我会。\nA: 你们会做这个菜吗？\nC: 我不会做。",
+          "answer": "Open-ended group game using 会 / 不会.",
+          "filled_sentence": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 (Xiaoyu's Tip): 也说“9月8日”。(It can also be expressed as “9月8日”.)",
+    "小语助力 (Xiaoyu's Tip): 也说“星期天”。(It can also be expressed as “星期天”.)",
+    "小语的彩蛋 (Xiaoyu's Bonus Content): 中国美食——饺子 (Chinese Food—Jiaozi)."
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 3,
+  "title_zh": "我是中国人",
+  "title_en": "I'm Chinese",
+  "objectives": [
+    {
+      "zh": "能听懂并使用“是”字句表达等同或类属。",
+      "en": "Be able to understand and use the “是” sentence to express equivalence or categorization."
+    },
+    {
+      "zh": "掌握结构助词“的”的用法。",
+      "en": "Master the use of the structural particle “的”."
+    },
+    {
+      "zh": "掌握用“吗”的是非问句的用法。",
+      "en": "Master the use of the yes-no question with “吗”."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "pos": "n.",
+      "english": "human; person",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "pos": "part.",
+      "english": "used after an attributive",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "pos": "",
+      "english": "China",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "法国",
+      "pinyin": "Fǎguó",
+      "pos": "",
+      "english": "France",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "中文",
+      "pinyin": "Zhōngwén",
+      "pos": "",
+      "english": "Chinese language",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "pos": "pron.",
+      "english": "this",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi/shuí",
+      "pos": "pron.",
+      "english": "who",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "女朋友",
+      "pinyin": "nǚpéngyou",
+      "pos": "n.",
+      "english": "girlfriend",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "pos": "pron.",
+      "english": "which",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "国",
+      "pinyin": "guó",
+      "pos": "n.",
+      "english": "country",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "pos": "pron.",
+      "english": "she; her",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "泰国",
+      "pinyin": "Tàiguó",
+      "pos": "",
+      "english": "Thailand",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "pos": "int.",
+      "english": "hello; hey",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "pos": "n.",
+      "english": "elder sister",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "pos": "n.",
+      "english": "job",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "pos": "adv.",
+      "english": "still",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "pos": "adj.",
+      "english": "busy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "pos": "part.",
+      "english": "used at the end of a question",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "pos": "adj.",
+      "english": "right",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "太",
+      "pinyin": "tài",
+      "pos": "adv.",
+      "english": "too; excessively",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "pos": "pron.",
+      "english": "we; us",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "pos": "v.",
+      "english": "miss",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在校园里，李文和白家月第一次相遇，两人继续聊天儿。On campus, Li Wen and Bai Jiayue met for the first time and continued chatting.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我是中国人。",
+          "pinyin": "Wǒ shì Zhōngguó rén.",
+          "english": "I'm Chinese."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我是法国人。我的中文老师也是中国人。",
+          "pinyin": "Wǒ shì Fǎguó rén. Wǒ de Zhōngwén lǎoshī yě shì Zhōngguó rén.",
+          "english": "I'm French. My Chinese language teacher is also Chinese."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在教室里，下课后，安妮在看陈天中手机里的照片。After class, Annie was looking at the photos on Chen Tianzhong's cell phone in the classroom.",
+      "lines": [
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "这是谁？",
+          "pinyin": "Zhè shì shéi?",
+          "english": "Who is this?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "这是我女朋友。",
+          "pinyin": "Zhè shì wǒ nǚpéngyou.",
+          "english": "This is my girlfriend."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "你女朋友是哪国人？",
+          "pinyin": "Nǐ nǚpéngyou shì nǎ guó rén?",
+          "english": "What nationality is your girlfriend?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "她也是泰国人。",
+          "pinyin": "Tā yě shì Tàiguó rén.",
+          "english": "She is also Thai."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在家里，王一雪给王一飞打视频电话。At home, Wang Yixue was making a video call to Wang Yifei.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "喂，一飞！",
+          "pinyin": "Wèi, Yīfēi!",
+          "english": "Hi, Yifei!"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "姐姐！",
+          "pinyin": "Jiějie!",
+          "english": "Sister!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "你工作还忙吗？",
+          "pinyin": "Nǐ gōngzuò hái máng ma?",
+          "english": "Are you still busy with work?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "对，还很忙。你也很忙吗？",
+          "pinyin": "Duì, hái hěn máng. Nǐ yě hěn máng ma?",
+          "english": "Yes, I'm still very busy. Are you busy too?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我不太忙。我们很想你。",
+          "pinyin": "Wǒ bú tài máng. Wǒmen hěn xiǎng nǐ.",
+          "english": "I'm not too busy. We miss you a lot."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "我也想你们。",
+          "pinyin": "Wǒ yě xiǎng nǐmen.",
+          "english": "I miss you all too."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "“是”字句",
+      "title_en": "“是” Sentence",
+      "explanation": "表示人或事物等同什么或类属什么，否定形式是“不是”。The “是” sentence is used to indicate what somebody or something equals or belongs to. The negative form is “不是”.",
+      "examples": [
+        {
+          "hanzi": "我是法国人。",
+          "pinyin": "Wǒ shì Fǎguó rén.",
+          "english": "I am French."
+        },
+        {
+          "hanzi": "她是中文老师。",
+          "pinyin": "Tā shì Zhōngwén lǎoshī.",
+          "english": "She is a Chinese teacher."
+        },
+        {
+          "hanzi": "我老师不是法国人。",
+          "pinyin": "Wǒ lǎoshī bú shì Fǎguó rén.",
+          "english": "My teacher is not French."
+        }
+      ]
+    },
+    {
+      "title_zh": "结构助词“的”",
+      "title_en": "Structural Particle “的”",
+      "explanation": "结构助词“的”在定语和中心语之间，表达领属关系。如果“的”前边是人称代词，后边是亲属称谓或指人的名词，“的”可省略。The structural particle “的” is placed between the attributive and the head noun/nominal phrase to express a possessive relationship. If the word “的” is preceded by a personal pronoun and followed by a kinship term or a noun referring to a person, “的” can be omitted.",
+      "examples": [
+        {
+          "hanzi": "白家月的中文老师",
+          "pinyin": "Bái Jiāyuè de Zhōngwén lǎoshī",
+          "english": "Bai Jiayue's Chinese teacher"
+        },
+        {
+          "hanzi": "你的名字",
+          "pinyin": "nǐ de míngzi",
+          "english": "your name"
+        },
+        {
+          "hanzi": "我老师",
+          "pinyin": "wǒ lǎoshī",
+          "english": "my teacher"
+        },
+        {
+          "hanzi": "我学生",
+          "pinyin": "wǒ xuésheng",
+          "english": "my student"
+        },
+        {
+          "hanzi": "你同学",
+          "pinyin": "nǐ tóngxué",
+          "english": "your classmate"
+        },
+        {
+          "hanzi": "我妈妈",
+          "pinyin": "wǒ māma",
+          "english": "my mother"
+        }
+      ]
+    },
+    {
+      "title_zh": "用“吗”的是非问句",
+      "title_en": "Yes-No Question with “吗”",
+      "explanation": "“吗”是语气助词，通常在句子末尾，表示疑问。基本结构：……吗？The word “吗” is a modal particle typically placed at the end of a sentence to indicate a yes-no question with “吗”. Basic structure: ……吗？",
+      "examples": [
+        {
+          "hanzi": "你也很忙吗？",
+          "pinyin": "Nǐ yě hěn máng ma?",
+          "english": "Are you also very busy?"
+        },
+        {
+          "hanzi": "你是他的中文老师吗？",
+          "pinyin": "Nǐ shì tā de Zhōngwén lǎoshī ma?",
+          "english": "Are you his/her Chinese teacher?"
+        },
+        {
+          "hanzi": "你有姐姐吗？",
+          "pinyin": "Nǐ yǒu jiějie ma?",
+          "english": "Do you have an elder sister?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "小语讲堂练习 (Grammar Practice): 完成对话 Complete the dialogues",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这是我（　）。 B：老师，您好！",
+          "answer": "老师",
+          "filled_sentence": "A：这是我老师。 B：老师，您好！",
+          "note": "Omits 的 between personal pronoun 我 and person noun 老师."
+        },
+        {
+          "num": "2",
+          "question": "李文：请问，你（　）叫什么名字？ 白家月：我（　）叫王一飞。",
+          "answer": "老师；老师",
+          "filled_sentence": "李文：请问，你老师叫什么名字？ 白家月：我老师叫王一飞。",
+          "note": "Wang Yifei is the teacher in the textbook; omits 的 between personal pronoun and 老师 (other person nouns like 朋友/姐姐 also fit grammatically)."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises: 选词填空",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks. (A 哪  B 吗  C 谁  D 中国人  E 想)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你工作忙______？",
+          "answer": "B 吗",
+          "filled_sentence": "你工作忙吗？",
+          "note": "Modal particle 吗 at the end of a yes-no question."
+        },
+        {
+          "num": "2",
+          "question": "我很______你们。",
+          "answer": "E 想",
+          "filled_sentence": "我很想你们。",
+          "note": "Verb 想 (miss)."
+        },
+        {
+          "num": "3",
+          "question": "白家月：你是______国人？ 李文：我是______。",
+          "answer": "A 哪；D 中国人",
+          "filled_sentence": "白家月：你是哪国人？ 李文：我是中国人。",
+          "note": "哪国人 asks nationality; Li Wen is Chinese (中国人)."
+        },
+        {
+          "num": "4",
+          "question": "白家月：她是______？ 安妮：她是陈天中的女朋友。",
+          "answer": "C 谁",
+          "filled_sentence": "白家月：她是谁？ 安妮：她是陈天中的女朋友。",
+          "note": "Question pronoun 谁 (who)."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises: 看图描述 Describe the pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他______陈天中，是泰国人，他______也______泰国人。",
+          "answer": "叫；女朋友；是",
+          "filled_sentence": "他叫陈天中，是泰国人，他女朋友也是泰国人。",
+          "note": "Based on Text 2: Chen Tianzhong and his girlfriend are both Thai."
+        },
+        {
+          "num": "2",
+          "question": "王一飞是______中文老师，她______很______。",
+          "answer": "我们的（或：我的 / 白家月的）；工作（或：还）；忙",
+          "filled_sentence": "王一飞是我们的中文老师，她工作很忙。",
+          "note": "Based on Texts 1 & 3: Wang Yifei is their Chinese teacher and is very busy with work (她还很忙 also fits)."
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 Classroom Activity",
+      "prompt": "3~4人一组，互相介绍，然后请一组同学展示。Work in groups of 3-4 to introduce yourselves and your group members. Then, one group will present to the class.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Group self-introduction and introducing group members.",
+          "answer": "我叫白家月，我是法国人。陈天中是我同学，他是泰国人。",
+          "filled_sentence": "我叫[Name]，我是[Nationality]。[Member Name]是我同学，他是[Nationality]。",
+          "note": "Oral group activity."
+        }
+      ]
+    },
+    {
+      "section": "跟读绕口令 Shadow the Tongue Twister",
+      "prompt": "跟读绕口令 Shadow the Tongue Twister",
+      "items": [
+        {
+          "num": "1",
+          "question": "四是四，十是十。十四是十四，四十是四十。",
+          "answer": "Sì shì sì, shí shì shí. Shísì shì shísì, sìshí shì sìshí.",
+          "filled_sentence": "四是四，十是十。十四是十四，四十是四十。",
+          "note": "Four is four. Ten is ten. Fourteen is fourteen. Forty is forty."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “谁”也可以读成“shuí”。“谁” can also be pronounced as “shuí”.",
+    "小语的例子 Xiaoyu's Example: 我叫白家月，我是法国人。陈天中是我同学，他是……。……",
+    "学习小结 Learning Summary (Lessons 1–3): Self-assessment checklist covering 汉语的基本语序, 招呼语, 致谢语, 告别语, 致歉语, 自我介绍、互相介绍, “是”字句, 结构助词“的”, and 用“吗”的是非问句."
+  ]
+}

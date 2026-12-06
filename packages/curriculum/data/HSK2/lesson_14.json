@@ -1,0 +1,713 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 14,
+  "title_zh": "一个人过年多没意思啊",
+  "title_en": "It's boring to celebrate the Spring Festival alone",
+  "objectives": [
+    {
+      "zh": "能听懂并描述某处存在某人或某物。",
+      "en": "Be able to understand and describe the presence of a person or an object in a certain place."
+    },
+    {
+      "zh": "能听懂并使用复合趋向补语表达动作的方向。",
+      "en": "Be able to understand and use compound complements of direction to express the direction of an action."
+    },
+    {
+      "zh": "掌握程度副词“多”的用法，能表达程度很高的意思。",
+      "en": "Master the use of the adverb of degree \"多\" to express a high degree of something."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "pos": "v.",
+      "english": "stand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "包",
+      "pinyin": "bāo",
+      "pos": "n./v./m.",
+      "english": "bag; wrap; bundle",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "过年",
+      "pinyin": "guònián",
+      "pos": "v.",
+      "english": "celebrate the Spring Festival",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "没意思",
+      "pinyin": "méi yìsi",
+      "pos": "",
+      "english": "boring",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "pos": "m.",
+      "english": "used in deferential reference to people",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "前面",
+      "pinyin": "qiánmiàn",
+      "pos": "n.",
+      "english": "front",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "pos": "n.",
+      "english": "house",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "小孩儿",
+      "pinyin": "xiǎoháir",
+      "pos": "n.",
+      "english": "child; kid",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "女孩儿",
+      "pinyin": "nǚháir",
+      "pos": "n.",
+      "english": "girl",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "姓",
+      "pinyin": "xìng",
+      "pos": "v.",
+      "english": "be surnamed",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing",
+      "pos": "n.",
+      "english": "eye",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "pos": "v.",
+      "english": "dance",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在回家路上，李文和王一飞边走边聊。On their way home, Li Wen and Wang Yifei were walking and chatting.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "hanzi": "王老师，你家楼下站着一个人。",
+          "pinyin": "Wáng lǎoshī, nǐ jiā lóu xià zhànzhe yí gè rén.",
+          "english": "Ms. Wang, there's someone standing downstairs at your building."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "我家楼下？我看看。",
+          "pinyin": "Wǒ jiā lóu xià? Wǒ kànkan.",
+          "english": "Downstairs at my building? Let me take a look."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "那个人穿着黑色的裤子，手里还拿着一个黑色的包。",
+          "pinyin": "Nàge rén chuānzhe hēisè de kùzi, shǒuli hái názhe yí gè hēisè de bāo.",
+          "english": "That person is wearing black pants and holding a black bag."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "我看见那个人了，他是我男朋友。",
+          "pinyin": "Wǒ kànjiàn nàge rén le, tā shì wǒ nánpéngyou.",
+          "english": "I see him. He is my boyfriend."
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "那我们快过去吧。",
+          "pinyin": "Nà wǒmen kuài guòqù ba.",
+          "english": "Let's go over quickly then."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在楼下，王一飞见到杨同乐。Downstairs, Wang Yifei met Yang Tongle.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "hanzi": "同乐，真是你啊！上次打电话，你说有时间过来看我，没想到这么快就来了！",
+          "pinyin": "Tónglè, zhēn shì nǐ a! Shàng cì dǎ diànhuà, nǐ shuō yǒu shíjiān guòlái kàn wǒ, méi xiǎngdào zhème kuài jiù lái le!",
+          "english": "Tongle, it really is you! Last time we talked on the phone, you said you'd visit me when you had time. I didn't expect you to come so soon!"
+        },
+        {
+          "speaker": "杨同乐",
+          "hanzi": "就要过年了，你一个人在这儿多没意思啊，所以我就早早过来了。",
+          "pinyin": "Jiù yào guònián le, nǐ yí gè rén zài zhèr duō méi yìsi a, suǒyǐ wǒ jiù zǎozǎo guòlái le.",
+          "english": "The Spring Festival is almost here. It's no fun for you to be here all alone, so I came here as soon as possible."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "你能来，我太高兴了！",
+          "pinyin": "Nǐ néng lái, wǒ tài gāoxìng le!",
+          "english": "I'm so happy you could come!"
+        },
+        {
+          "speaker": "杨同乐",
+          "hanzi": "一飞，你旁边这位是？",
+          "pinyin": "Yìfēi, nǐ pángbiān zhè wèi shì?",
+          "english": "Yifei, who's this next to you?"
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "同乐，这是李文，他在我们学校学医。李文，这是我男朋友杨同乐。",
+          "pinyin": "Tónglè, zhè shì Lǐ Wén, tā zài wǒmen xuéxiào xué yī. Lǐ Wén, zhè shì wǒ nánpéngyou Yáng Tónglè.",
+          "english": "Tongle, this is Li Wen. He's studying medicine at our school. Li Wen, this is my boyfriend, Yang Tongle."
+        },
+        {
+          "speaker": "杨同乐",
+          "hanzi": "李文，很高兴认识你！",
+          "pinyin": "Lǐ Wén, hěn gāoxìng rènshi nǐ!",
+          "english": "Li Wen, nice to meet you!"
+        },
+        {
+          "speaker": "李文",
+          "hanzi": "认识你我也很高兴！我家就在前面那个楼，有时间来玩。",
+          "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng! Wǒ jiā jiù zài qiánmiàn nàge lóu, yǒu shíjiān lái wán.",
+          "english": "Nice to meet you too! My home is just in that building up ahead. Feel free to come over when you have time."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在王一飞家里，王一飞和杨同乐在客厅聊天儿。At Wang Yifei's home, Wang Yifei and Yang Tongle were chatting in the living room.",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "hanzi": "一飞，你住的房子真不错，很大，离学校也不远。",
+          "pinyin": "Yìfēi, nǐ zhù de fángzi zhēn búcuò, hěn dà, lí xuéxiào yě bù yuǎn.",
+          "english": "Yifei, your house is really nice, very big, and not far from school."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "是啊！我楼下还住着一家中国人，他们人很好。",
+          "pinyin": "Shì a! Wǒ lóu xià hái zhùzhe yì jiā Zhōngguó rén, tāmen rén hěn hǎo.",
+          "english": "Yes! There's a Chinese family living downstairs, and they are very nice."
+        },
+        {
+          "speaker": "杨同乐",
+          "hanzi": "这样你有事情就可以找他们帮忙。",
+          "pinyin": "Zhèyàng nǐ yǒu shìqing jiù kěyǐ zhǎo tāmen bāngmáng.",
+          "english": "Then you can ask them for help if you ever need anything."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "对，我也帮他们家的小孩儿学中文。",
+          "pinyin": "Duì, wǒ yě bāng tāmen jiā de xiǎoháir xué Zhōngwén.",
+          "english": "Yes, I also help their child learn Chinese."
+        },
+        {
+          "speaker": "杨同乐",
+          "hanzi": "我记得你跟我说过，是个女孩儿，学得也很好。",
+          "pinyin": "Wǒ jìde nǐ gēn wǒ shuōguo, shì gè nǚháir, xué de yě hěn hǎo.",
+          "english": "I remember you told me that child was a girl, and she learned so well."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "没错，她经常跑上来找我玩。",
+          "pinyin": "Méicuò, tā jīngcháng pǎo shànglái zhǎo wǒ wán.",
+          "english": "Exactly, she often comes upstairs to play with me."
+        },
+        {
+          "speaker": "杨同乐",
+          "hanzi": "你问问他们什么时候有时间，我请他们吃个饭。",
+          "pinyin": "Nǐ wènwen tāmen shénme shíhou yǒu shíjiān, wǒ qǐng tāmen chī gè fàn.",
+          "english": "You can ask them when they're free, and I'll treat them to a meal."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，王一飞在写日记。In the room, Wang Yifei was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "王一飞（日记）",
+          "hanzi": "我男朋友姓杨，叫杨同乐。他高个子、大眼睛，唱歌唱得很好，跳舞跳得也不错。他和姐姐一起工作，是姐姐介绍我们认识的。他告诉我，从见到我的第一天开始，他就喜欢上我了。",
+          "pinyin": "Wǒ nánpéngyou xìng Yáng, jiào Yáng Tónglè. Tā gāo gèzi, dà yǎnjing, chànggē chàng de hěn hǎo, tiàowǔ tiào de yě búcuò. Tā hé wǒ jiějie yìqǐ gōngzuò, shì jiějie jièshào wǒmen rènshi de. Tā gàosu wǒ, cóng jiàndào wǒ de dì-yī tiān kāishǐ, tā jiù xǐhuan shàng wǒ le.",
+          "english": "My boyfriend's last name is Yang, and his full name is Yang Tongle. He is tall, has big eyes, sings very well, and is also good at dancing. He and my cousin work together, and it was my cousin who introduced us. He told me that he liked me from the very first day he met me."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "存现句（2）",
+      "title_en": "Existential Sentences (2)",
+      "explanation": "The aspect particle \"着\" is placed after a verb to form an existential sentence. The phrase before the verb usually indicates a location, and the phrase after the verb generally refers to unspecified people or things. Basic structure: Location + Verb + 着 + People/Things.",
+      "examples": [
+        {
+          "hanzi": "你家楼下站着一个人。",
+          "pinyin": "Nǐ jiā lóu xià zhànzhe yí gè rén.",
+          "english": "There is someone standing downstairs at your building."
+        },
+        {
+          "hanzi": "爸爸手里拿着一杯咖啡。",
+          "pinyin": "Bàba shǒuli názhe yì bēi kāfēi.",
+          "english": "Dad is holding a cup of coffee in his hand."
+        },
+        {
+          "hanzi": "那间教室里坐着不少学生。",
+          "pinyin": "Nà jiān jiàoshì li zuòzhe bùshǎo xuésheng.",
+          "english": "There are quite a few students sitting in that classroom."
+        }
+      ]
+    },
+    {
+      "title_zh": "程度副词“多”",
+      "title_en": "Adverb of Degree \"多\"",
+      "explanation": "\"多\" is used in exclamatory sentences to express a high degree.",
+      "examples": [
+        {
+          "hanzi": "你一个人在这儿多没意思啊！",
+          "pinyin": "Nǐ yí gè rén zài zhèr duō méi yìsi a!",
+          "english": "How boring it is for you to be here all alone!"
+        },
+        {
+          "hanzi": "我们一起去多好啊！",
+          "pinyin": "Wǒmen yìqǐ qù duō hǎo a!",
+          "english": "How great it would be if we went together!"
+        },
+        {
+          "hanzi": "多好看啊！买这件吧。",
+          "pinyin": "Duō hǎokàn a! Mǎi zhè jiàn ba.",
+          "english": "How pretty! Let's buy this one."
+        }
+      ]
+    },
+    {
+      "title_zh": "复合趋向补语",
+      "title_en": "Compound Complement of Direction",
+      "explanation": "Verbs \"上\", \"下\", \"进\", \"出\", \"回\", and \"过\", combined with \"来\", \"去\", and \"起来\", are used after a verb to form compound complements of direction, indicating the direction of an action. When the verb takes an object, there are two cases: (1) if the object is a location noun, it is placed before \"来/去\"; (2) if the object is a thing noun, it can be placed either before or after \"来/去\".",
+      "examples": [
+        {
+          "hanzi": "她经常跑上来找我玩。",
+          "pinyin": "Tā jīngcháng pǎo shànglái zhǎo wǒ wán.",
+          "english": "She often runs upstairs to play with me."
+        },
+        {
+          "hanzi": "楼不高，我们走上去吧。",
+          "pinyin": "Lóu bù gāo, wǒmen zǒu shàngqù ba.",
+          "english": "The building isn't tall; let's walk up."
+        },
+        {
+          "hanzi": "一听到老师叫他的名字，他就站起来了。",
+          "pinyin": "Yì tīngdào lǎoshī jiào tā de míngzi, tā jiù zhàn qǐlái le.",
+          "english": "As soon as he heard the teacher call his name, he stood up."
+        },
+        {
+          "hanzi": "同学们都走出教室去了。",
+          "pinyin": "Tóngxuémen dōu zǒu chū jiàoshì qù le.",
+          "english": "The students all walked out of the classroom."
+        },
+        {
+          "hanzi": "妈妈让我买回一些菜来。",
+          "pinyin": "Māmā ràng wǒ mǎi huí yìxiē cài lái.",
+          "english": "Mom asked me to buy some groceries and bring them back."
+        },
+        {
+          "hanzi": "白家月从书包里找出来一个漂亮的本子。",
+          "pinyin": "Bái Jiāyuè cóng shūbāo li zhǎo chūlái yí gè piàoliang de běnzi.",
+          "english": "Bai Jiayue found and took out a pretty notebook from her backpack."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. (Options: A 包 bāo, B 女孩儿 nǚháir, C 跳舞 tiàowǔ, D 眼睛 yǎnjing)",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (ballet dancers)",
+          "answer": "C 跳舞 (tiàowǔ)",
+          "filled_sentence": "C 跳舞",
+          "note": "Dancing."
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (close-up of an eye)",
+          "answer": "D 眼睛 (yǎnjing)",
+          "filled_sentence": "D 眼睛",
+          "note": "Eye."
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (a young girl smiling)",
+          "answer": "B 女孩儿 (nǚháir)",
+          "filled_sentence": "B 女孩儿",
+          "note": "Girl."
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (a black handbag)",
+          "answer": "A 包 (bāo)",
+          "filled_sentence": "A 包",
+          "note": "Bag."
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "看图片，说一说画面中有什么。Look at the pictures and talk about what you can see in these pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "车里 (chēli): __________",
+          "answer": "车里坐着几个人 / 有四个人。",
+          "filled_sentence": "车里坐着四个人。",
+          "note": "Picture shows four people sitting inside a car."
+        },
+        {
+          "num": "2",
+          "question": "手里 (shǒuli): __________",
+          "answer": "手里拿着一个电脑。",
+          "filled_sentence": "手里拿着一个电脑。",
+          "note": "Picture shows a young man holding a laptop."
+        },
+        {
+          "num": "3",
+          "question": "本子上 (běnzi shang): __________",
+          "answer": "本子上写着很多汉字。",
+          "filled_sentence": "本子上写着很多汉字。",
+          "note": "Picture shows a notebook with Chinese characters written on it."
+        },
+        {
+          "num": "4",
+          "question": "门外 (mén wài): __________",
+          "answer": "门外站着一个人。",
+          "filled_sentence": "门外站着一个人。",
+          "note": "Picture shows a man standing outside a doorway."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文看见哪儿有一个人？ (A 教室外面 / B 王一飞家里 / C 王一飞家楼下)",
+          "answer": "C 王一飞家楼下",
+          "filled_sentence": "李文看见王一飞家楼下站着一个人。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "2",
+          "question": "那个人手里拿着什么？ (A 黑色的包 / B 黑色的裤子 / C 黑色的本子)",
+          "answer": "A 黑色的包",
+          "filled_sentence": "那个人手里还拿着一个黑色的包。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "Q1",
+          "question": "那个人穿着什么？",
+          "answer": "他穿着黑色的裤子。",
+          "filled_sentence": "那个人穿着黑色的裤子。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "那个人是来找谁的？",
+          "answer": "他是来找王一飞的。",
+          "filled_sentence": "他是王一飞的男朋友，是来找王一飞的。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 1 Practice (Existential Sentences 2)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 楼下__________，他说他是来找你的。 B: 好，我下去看看。",
+          "answer": "站着一个人",
+          "filled_sentence": "A: 楼下站着一个人，他说他是来找你的。",
+          "note": "Location + Verb + 着 + People."
+        },
+        {
+          "num": "2",
+          "question": "A: 本子上面写着什么？ B: __________。",
+          "answer": "本子上面写着他的名字。(or 写着很多新词。)",
+          "filled_sentence": "B: 本子上面写着他的名字。",
+          "note": "Open-ended existential sentence."
+        },
+        {
+          "num": "3",
+          "question": "A: 天中，你的椅子上__________，你认识他吗？ B: 不认识，我们过去问问他。",
+          "answer": "坐着一个人",
+          "filled_sentence": "A: 天中，你的椅子上坐着一个人，你认识他吗？",
+          "note": "Location + 坐着 + 一个人."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐为什么来找王一飞？ (A 跟她一起过年 / B 来见她的朋友 / C 送给她新年礼物)",
+          "answer": "A 跟她一起过年",
+          "filled_sentence": "就要过年了，杨同乐来找王一飞，跟她一起过年。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "李文住在哪儿？ (A 这个楼 / B 前面那个楼 / C 旁边那个楼)",
+          "answer": "B 前面那个楼",
+          "filled_sentence": "李文家就在前面那个楼。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "Q1",
+          "question": "杨同乐来了，王一飞高兴吗？",
+          "answer": "很高兴（她说“你能来，我太高兴了！”）。",
+          "filled_sentence": "杨同乐来了，王一飞非常高兴。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "王一飞是怎么给他们介绍的？",
+          "answer": "王一飞介绍说李文在她们学校学医，杨同乐是她的男朋友。",
+          "filled_sentence": "王一飞介绍李文是在她们学校学医的同学，杨同乐是她的男朋友。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 2 Practice (Adverb of Degree \"多\")",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你这本书__________啊！ B: 是很新，可能没人爱看吧。",
+          "answer": "多新",
+          "filled_sentence": "A: 你这本书多新啊！",
+          "note": "Matches B's reply '是很新'."
+        },
+        {
+          "num": "2",
+          "question": "A: 你看，孩子们__________啊！ B: 是啊，他们最喜欢在外边玩了。",
+          "answer": "多高兴 (or 多开心)",
+          "filled_sentence": "A: 你看，孩子们多高兴啊！",
+          "note": "Exclamatory sentence with 多."
+        },
+        {
+          "num": "3",
+          "question": "A: 别买了，这块手表__________！ B: 没关系，你喜欢就买。",
+          "answer": "多贵啊",
+          "filled_sentence": "A: 别买了，这块手表多贵啊！",
+          "note": "Exclamatory sentence with 多 + Adj + 啊."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞的房子怎么样？ (A 很不错 / B 不太大 / C 离学校不近)",
+          "answer": "A 很不错",
+          "filled_sentence": "王一飞住的房子真不错，很大，离学校也不远。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "王一飞教楼下的小孩儿做什么？ (A 打篮球 / B 学中文 / C 做中国菜)",
+          "answer": "B 学中文",
+          "filled_sentence": "王一飞帮他们家的小孩儿学中文。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "Q1",
+          "question": "王一飞家楼下住着什么人？",
+          "answer": "住着一家中国人。",
+          "filled_sentence": "王一飞家楼下住着一家中国人，他们人很好。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "杨同乐要请楼下的人做什么？",
+          "answer": "他要请他们吃个饭。",
+          "filled_sentence": "杨同乐要请楼下那家中国人吃个饭。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 3 Practice (Compound Complement of Direction)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 小雪呢？她不去商场吗？ B: 她早都__________了，在楼下等我们呢。",
+          "answer": "下去",
+          "filled_sentence": "B: 她早都下去了，在楼下等我们呢。",
+          "note": "Compound complement of direction: 下去."
+        },
+        {
+          "num": "2",
+          "question": "A: 包里是什么东西，快__________吧。 B: 就是些吃的、喝的，还能有什么？",
+          "answer": "拿出来",
+          "filled_sentence": "A: 包里是什么东西，快拿出来吧。",
+          "note": "Compound complement of direction: 拿出来."
+        },
+        {
+          "num": "3",
+          "question": "A: 家月病了，我买了点儿药，现在给她__________。 B: 你等我一下，我跟你一起过去。",
+          "answer": "送过去",
+          "filled_sentence": "A: 家月病了，我买了点儿药，现在给她送过去。",
+          "note": "Compound complement of direction: 送过去 (matches B's '跟你一起过去')."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 True/False & Reading Comprehension",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false. & 朗读课文，读后选择正确答案。",
+      "items": [
+        {
+          "num": "TF1",
+          "question": "王一飞很喜欢唱歌跳舞。",
+          "answer": "错 (False / ×)",
+          "filled_sentence": "课文说的是王一飞的男朋友杨同乐唱歌唱得很好、跳舞跳得也不错，不是王一飞。",
+          "note": "Text 4."
+        },
+        {
+          "num": "TF2",
+          "question": "王一飞认识杨同乐的姐姐。",
+          "answer": "错 (False / ×)",
+          "filled_sentence": "杨同乐是和王一飞的姐姐一起工作，不是杨同乐的姐姐。",
+          "note": "Text 4: 他和我姐姐一起工作。"
+        },
+        {
+          "num": "MC1",
+          "question": "杨同乐跟谁一起工作？ (A 王一飞 / B 王一飞的姐姐 / C 王一飞的朋友)",
+          "answer": "B 王一飞的姐姐",
+          "filled_sentence": "杨同乐跟王一飞的姐姐一起工作。",
+          "note": "Text 4."
+        },
+        {
+          "num": "MC2",
+          "question": "是谁介绍王一飞和杨同乐认识的？ (A 他们的朋友 / B 王一飞的姐姐 / C 杨同乐的姐姐)",
+          "answer": "B 王一飞的姐姐",
+          "filled_sentence": "是王一飞的姐姐介绍他们认识的。",
+          "note": "Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1 (Fill in the Blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Options: A 位, B 过年, C 跳舞, D 姓, E 眼睛)",
+      "items": [
+        {
+          "num": "1",
+          "question": "他儿子的__________大大的，很漂亮。",
+          "answer": "E 眼睛",
+          "filled_sentence": "他儿子的眼睛大大的，很漂亮。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他已经几年没回国了，今年想回国__________。",
+          "answer": "B 过年",
+          "filled_sentence": "他已经几年没回国了，今年想回国过年。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我从小就跟老师学__________，学了十多年了。",
+          "answer": "C 跳舞",
+          "filled_sentence": "我从小就跟老师学跳舞，学了十多年了。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 请你介绍一下自己。 B: 我__________李，叫李明，是从上海来的。",
+          "answer": "D 姓",
+          "filled_sentence": "B: 我姓李，叫李明，是从上海来的。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 您好！请问，就您一__________吗？ B: 还有个朋友，他一来我们就点菜。",
+          "answer": "A 位",
+          "filled_sentence": "A: 您好！请问，就您一位吗？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2 (Picture Description)",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "上课前，她__________给大家唱了个歌。",
+          "answer": "站起来",
+          "filled_sentence": "上课前，她站起来给大家唱了个歌。",
+          "note": "Picture shows a girl standing in front of the class."
+        },
+        {
+          "num": "2",
+          "question": "跟好朋友一起玩，他__________高兴啊！",
+          "answer": "多",
+          "filled_sentence": "跟好朋友一起玩，他多高兴啊！",
+          "note": "Picture shows children running happily together."
+        },
+        {
+          "num": "3",
+          "question": "他的本子上__________一个房子。",
+          "answer": "画着 (or 写着)",
+          "filled_sentence": "他的本子上画着一个房子。",
+          "note": "Picture shows a boy drawing a house on his notebook."
+        },
+        {
+          "num": "4",
+          "question": "房子__________站着几个人。",
+          "answer": "前面",
+          "filled_sentence": "房子前面站着几个人。",
+          "note": "Picture shows a family standing in front of a house."
+        }
+      ]
+    },
+    {
+      "section": "Classroom Activity (Pair Work)",
+      "prompt": "双人活动 Pair Work: 两人一组，模拟帮朋友看房子的场景，互相说明房子的优点、缺点，等等。尽可能使用本课所学生词和语法。",
+      "items": [
+        {
+          "num": "1",
+          "question": "Sample dialogue: A: 你帮我看看，这个房子怎么样？ B: 不错，房子很大，还有两个洗手间。",
+          "answer": "Open-ended pair work using 房子, 前面, 多……啊, etc.",
+          "filled_sentence": "A: 你帮我看看，这个房子怎么样？ B: 不错，房子很大，还有两个洗手间。",
+          "note": "Xiaoyu's Example."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “喜欢上”表示开始喜欢，并一直喜欢下去。“喜欢上” means to start liking something and continue to like it."
+  ]
+}

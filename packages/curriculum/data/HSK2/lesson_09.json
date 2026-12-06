@@ -1,0 +1,704 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 9,
+  "title_zh": "我去买杯奶茶",
+  "title_en": "I'm going to buy a cup of bubble tea",
+  "objectives": [
+    {
+      "zh": "能听懂并使用“没有”描述事物之间的差别。",
+      "en": "Be able to understand and use “没有” to describe differences between things."
+    },
+    {
+      "zh": "掌握动词“离”的用法，能表达处所或时间的距离。",
+      "en": "Master the use of the verb “离” to express spatial or temporal distance."
+    },
+    {
+      "zh": "掌握时量补语（1）的用法，能描述动作持续的时间。",
+      "en": "Master the use of the complement of duration (1) to describe how long an action lasts."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "pos": "adj.",
+      "english": "bad; ruined",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "pos": "n.",
+      "english": "side; adjacent place",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "男孩儿",
+      "pinyin": "nánháir",
+      "pos": "n.",
+      "english": "boy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "pos": "pron.",
+      "english": "such; like this; so",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "个子",
+      "pinyin": "gèzi",
+      "pos": "n.",
+      "english": "height",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "pos": "pron.",
+      "english": "like that",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "pos": "adj.",
+      "english": "tall; high",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "门口",
+      "pinyin": "ménkǒu",
+      "pos": "n.",
+      "english": "doorway; entrance",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "pos": "n.",
+      "english": "coffee",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "pos": "v.",
+      "english": "be apart/away from",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "pos": "adj.",
+      "english": "close; nearby",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "走路",
+      "pinyin": "zǒulù",
+      "pos": "v.",
+      "english": "walk",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "周",
+      "pinyin": "zhōu",
+      "pos": "n.",
+      "english": "week",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在商店，王一雪和刘明在看裤子。In the store, Wang Yixue and Liu Ming were looking at pants.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "儿子的裤子坏了，我们给他买条新的吧。",
+          "pinyin": "Érzi de kùzi huài le, wǒmen gěi tā mǎi tiáo xīn de ba.",
+          "english": "Our son's pants are torn. Let's buy him a new pair."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "好啊。",
+          "pinyin": "Hǎo a.",
+          "english": "Okay."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "你看这条黑色的怎么样？",
+          "pinyin": "Nǐ kàn zhè tiáo hēisè de zěnmeyàng?",
+          "english": "How about this pair of black ones?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "没有你上次买的那条好看。",
+          "pinyin": "Méiyǒu nǐ shàng cì mǎi de nà tiáo hǎokàn.",
+          "english": "They're not as nice as the ones you bought last time."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "旁边那个男孩儿就穿了这样的裤子，我觉得很好看啊！",
+          "pinyin": "Pángbiān nàge nánháir jiù chuānle zhèyàng de kùzi, wǒ juéde hěn hǎokàn a!",
+          "english": "The boy next to us is wearing pants like these, and I think they look great!"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "儿子的个子没有他那么高，穿上就不会太好看。",
+          "pinyin": "Érzi de gèzi méiyǒu tā nàme gāo, chuānshàng jiù bú huì tài hǎokàn.",
+          "english": "Our son isn't as tall as him, so they wouldn't look so good on him."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "好吧，我们再去那边看看。",
+          "pinyin": "Hǎo ba, wǒmen zài qù nàbiān kànkan.",
+          "english": "Alright, let's go over there and take another look."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在商店门口，王一雪和刘明往外走。At the entrance of the store, Wang Yixue and Liu Ming were walking out.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "门口有家奶茶店。你想喝杯奶茶吗？",
+          "pinyin": "Ménkǒu yǒu jiā nǎichádiàn. Nǐ xiǎng hē bēi nǎichá ma?",
+          "english": "There's a bubble tea shop at the entrance. Do you want a cup of bubble tea?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "我想喝咖啡，还是去咖啡店吧。",
+          "pinyin": "Wǒ xiǎng hē kāfēi, háishi qù kāfēidiàn ba.",
+          "english": "I'd prefer coffee. Let's go to a coffee shop."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "咖啡店离这儿有点儿远。",
+          "pinyin": "Kāfēidiàn lí zhèr yǒudiǎnr yuǎn.",
+          "english": "The coffee shop is a bit far from here."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "没关系，那家店的咖啡很好喝。",
+          "pinyin": "Méi guānxi, nà jiā diàn de kāfēi hěn hǎohē.",
+          "english": "That's fine. The coffee in that shop is very good."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "那你等一下，我去买杯奶茶。",
+          "pinyin": "Nà nǐ děng yíxià, wǒ qù mǎi bēi nǎichá.",
+          "english": "Then wait here for a moment while I go and buy a cup of bubble tea."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "你不想喝咖啡吗？",
+          "pinyin": "Nǐ bù xiǎng hē kāfēi ma?",
+          "english": "Don't you want to drink coffee?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "喝了咖啡，晚上就别想睡觉了。",
+          "pinyin": "Hēle kāfēi, wǎnshang jiù bié xiǎng shuìjiào le.",
+          "english": "I can't fall asleep if I drink coffee."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在咖啡店门口，王一雪和刘明在聊天儿。At the entrance of a coffee shop, Wang Yixue and Liu Ming were chatting.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "hanzi": "我们打车回去吧。",
+          "pinyin": "Wǒmen dǎchē huíqù ba.",
+          "english": "Let's take a taxi home."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "这里离家很近，还是走路吧。",
+          "pinyin": "Zhèlǐ lí jiā hěn jìn, háishi zǒulù ba.",
+          "english": "It's close to home. Let's walk."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "要走多长时间？",
+          "pinyin": "Yào zǒu duō cháng shíjiān?",
+          "english": "How long will it take?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "走半个多小时就到了。",
+          "pinyin": "Zǒu bàn gè duō xiǎoshí jiù dào le.",
+          "english": "Walking will take a little more than half an hour."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "好的。每天上下班都坐车，今天运动运动吧。",
+          "pinyin": "Hǎo de. Měi tiān shàng xià bān dōu zuò chē, jīntiān yùndòng yùndòng ba.",
+          "english": "Alright. I take the car to and from work every day, so I'll get some exercise today."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，王一雪在写日记。In the room, Wang Yixue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "这周刘明休息，我下班后跟他去了一家商店。商店里边的衣服没有大商场里的好看。我们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐。因为想运动运动，所以喝完东西，我们就走回家了。",
+          "pinyin": "Zhè zhōu Liú Míng xiūxi, wǒ xiàbān hòu gēn tā qùle yì jiā shāngdiàn. Shāngdiàn lǐbian de yīfu méiyǒu dà shāngchǎng lǐ de hǎokàn. Wǒmen méiyǒu mǎidào xǐhuan de yīfu, cóng shāngdiàn chūlái jiù dào kāfēidiàn zuòle zuò. Yīnwèi xiǎng yùndòng yùndòng, suǒyǐ hēwán dōngxi, wǒmen jiù zǒu huí jiā le.",
+          "english": "Liu Ming has the whole week off, so I went to a store with him after work. The clothes in the store weren't as nice as those in big shopping malls. We didn't find any clothes we liked, so after leaving the store, we went to a coffee shop to sit for a while. Since we wanted to get some exercise, we walked home after finishing our drinks."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "比较句（3）",
+      "title_en": "Comparative Sentences (3)",
+      "explanation": "本课学习用“没有”表示比较的比较句，意思是“不如”“不及”。基本结构：A没有B+形容词或形容词性短语。形容词前面可以加“这么”或者“那么”，表示B的程度更高。“没有”的肯定形式“有”常用在表示比较的疑问句中。 (Use “没有” in comparative sentences to express “not as...as” or “inferior to”. Basic structure: A没有B + Adjective or Adjectival Phrase. “这么” or “那么” can precede the adjective to indicate B has a higher degree. The affirmative form “有” is often used in interrogative comparison sentences.)",
+      "examples": [
+        {
+          "hanzi": "儿子的个子没有他那么高。",
+          "pinyin": "Érzi de gèzi méiyǒu tā nàme gāo.",
+          "english": "Our son isn't as tall as him."
+        },
+        {
+          "hanzi": "昨天没有今天这么冷。",
+          "pinyin": "Zuótiān méiyǒu jīntiān zhème lěng.",
+          "english": "Yesterday wasn't as cold as today."
+        },
+        {
+          "hanzi": "这块手表没有那块好看。",
+          "pinyin": "Zhè kuài shǒubiǎo méiyǒu nà kuài hǎokàn.",
+          "english": "This watch doesn't look as nice as that one."
+        },
+        {
+          "hanzi": "妹妹有姐姐高吗？",
+          "pinyin": "Mèimei yǒu jiějie gāo ma?",
+          "english": "Is the younger sister as tall as the older sister?"
+        },
+        {
+          "hanzi": "那件衣服有这件好看吗？",
+          "pinyin": "Nà jiàn yīfu yǒu zhè jiàn hǎokàn ma?",
+          "english": "Does that piece of clothing look as nice as this one?"
+        }
+      ]
+    },
+    {
+      "title_zh": "动词“离”",
+      "title_en": "Verb “离”",
+      "explanation": "动词“离”表示处所、时间的距离。基本结构：A离B……。 (Used to indicate spatial or temporal distance. Basic structure: A 离 B…….)",
+      "examples": [
+        {
+          "hanzi": "咖啡店离这儿有点儿远。",
+          "pinyin": "Kāfēidiàn lí zhèr yǒudiǎnr yuǎn.",
+          "english": "The coffee shop is a bit far from here."
+        },
+        {
+          "hanzi": "学校离医院不远。",
+          "pinyin": "Xuéxiào lí yīyuàn bù yuǎn.",
+          "english": "The school is not far from the hospital."
+        },
+        {
+          "hanzi": "现在离我的生日还有三天。",
+          "pinyin": "Xiànzài lí wǒ de shēngrì hái yǒu sān tiān.",
+          "english": "There are still three days until my birthday."
+        }
+      ]
+    },
+    {
+      "title_zh": "时量补语（1）",
+      "title_en": "Complement of Duration (1)",
+      "explanation": "表示时间段的词语用在动词后面构成时量补语，说明动作或状态持续的时间。基本结构：主语+动词+时量补语。(1) 宾语是事物名词，一般在时量补语后；(2) 宾语是称呼或代词，一般在时量补语前；(3) 也可重复动词后再加时量补语；(4) 离合词需重复动词性语素再加时量补语；(5) 动词后有“了”，句尾还有语气助词“了”，表示动作仍在进行。 (Time expressions after verbs form complements of duration. Basic structure: Subject+Verb+Complement of Duration.)",
+      "examples": [
+        {
+          "hanzi": "走半个多小时就到了。",
+          "pinyin": "Zǒu bàn gè duō xiǎoshí jiù dào le.",
+          "english": "Walking will take a little more than half an hour."
+        },
+        {
+          "hanzi": "他们学了两年。",
+          "pinyin": "Tāmen xuéle liǎng nián.",
+          "english": "They studied for two years."
+        },
+        {
+          "hanzi": "我看了一个晚上电视。",
+          "pinyin": "Wǒ kànle yí gè wǎnshang diànshì.",
+          "english": "I watched TV for a whole evening."
+        },
+        {
+          "hanzi": "李文等了她一个小时。",
+          "pinyin": "Lǐ Wén děngle tā yí gè xiǎoshí.",
+          "english": "Li Wen waited for her for an hour."
+        },
+        {
+          "hanzi": "陈天中跑步跑了两个小时了。",
+          "pinyin": "Chén Tiānzhōng pǎobù pǎole liǎng gè xiǎoshí le.",
+          "english": "Chen Tianzhong has been running for two hours (and is still running)."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Image 1 (cup of coffee)",
+          "answer": "C 咖啡",
+          "filled_sentence": "C 咖啡 (kāfēi)",
+          "note": "Image 1 shows a cup of coffee."
+        },
+        {
+          "num": "2",
+          "question": "Image 2 (doorway/entrance)",
+          "answer": "D 门口",
+          "filled_sentence": "D 门口 (ménkǒu)",
+          "note": "Image 2 shows a doorway."
+        },
+        {
+          "num": "3",
+          "question": "Image 3 (measuring height)",
+          "answer": "A 个子",
+          "filled_sentence": "A 个子 (gèzi)",
+          "note": "Image 3 shows measuring a child's height."
+        },
+        {
+          "num": "4",
+          "question": "Image 4 (person walking)",
+          "answer": "B 走路",
+          "filled_sentence": "B 走路 (zǒulù)",
+          "note": "Image 4 shows a man walking."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪为什么想给儿子买裤子？ A 儿子的裤子坏了  B 儿子喜欢新裤子  C 儿子明天过生日",
+          "answer": "A 儿子的裤子坏了",
+          "filled_sentence": "因为儿子的裤子坏了，所以王一雪想给儿子买裤子。",
+          "note": "From Text 1: 儿子的裤子坏了。"
+        },
+        {
+          "num": "2",
+          "question": "刘明觉得哪条裤子好看？ A 黑色的裤子  B 白色的裤子  C 上次买的裤子",
+          "answer": "C 上次买的裤子",
+          "filled_sentence": "刘明觉得上次买的裤子好看。",
+          "note": "From Text 1: 没有你上次买的那条好看。"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明觉得儿子穿这条裤子好看吗？为什么？",
+          "answer": "不好看。因为儿子的个子没有旁边那个男孩儿那么高，穿上就不会太好看。",
+          "filled_sentence": "刘明觉得儿子穿这条裤子不会太好看，因为儿子的个子没有那个男孩儿那么高。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪和刘明给儿子买裤子了吗？",
+          "answer": "没有，他们再去那边看看。",
+          "filled_sentence": "他们没有买，再去那边看看。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 我女儿今年六岁多了，你儿子几岁了？ B: 四岁多，没有______。",
+          "answer": "你女儿那么大",
+          "filled_sentence": "四岁多，没有你女儿那么大。",
+          "note": "Uses 没有……那么……."
+        },
+        {
+          "num": "2",
+          "question": "A: 这件黑色的衣服好看吗？ B: 好看，但______，还是买那件白色的吧。",
+          "answer": "没有那件白色的好看",
+          "filled_sentence": "好看，但没有那件白色的好看，还是买那件白色的吧。",
+          "note": "Uses 没有……."
+        },
+        {
+          "num": "3",
+          "question": "A: 今天______昨天那么______吗？ B: 没有，我觉得昨天更热。",
+          "answer": "有；热",
+          "filled_sentence": "A: 今天有昨天那么热吗？ B: 没有，我觉得昨天更热。",
+          "note": "Uses affirmative 有 for comparison question."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪想喝什么？ A 牛奶  B 奶茶  C 咖啡",
+          "answer": "B 奶茶",
+          "filled_sentence": "王一雪想喝奶茶。",
+          "note": "From Text 2: 我去买杯奶茶。"
+        },
+        {
+          "num": "2",
+          "question": "刘明现在想去哪儿？ A 家里  B 奶茶店  C 咖啡店",
+          "answer": "C 咖啡店",
+          "filled_sentence": "刘明现在想去咖啡店。",
+          "note": "From Text 2: 还是去咖啡店吧。"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "咖啡店离这儿远不远？",
+          "answer": "咖啡店离这儿有点儿远。",
+          "filled_sentence": "咖啡店离这儿有点儿远。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪为什么不想喝咖啡？",
+          "answer": "因为喝了咖啡，晚上就别想睡觉了。",
+          "filled_sentence": "因为喝了咖啡，她晚上就睡不着觉了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你每天都开车去上班吗？ B: 是啊，公司______。",
+          "answer": "离我家很远",
+          "filled_sentence": "是啊，公司离我家很远。",
+          "note": "Uses 离."
+        },
+        {
+          "num": "2",
+          "question": "A: 我们酒店______。 B: 太好了，我很想去商场看看。",
+          "answer": "离商场很近",
+          "filled_sentence": "我们酒店离商场很近。",
+          "note": "Uses 离."
+        },
+        {
+          "num": "3",
+          "question": "A: 现在______还有一个小时。 B: 那想想下班后我们去哪儿吃饭吧。",
+          "answer": "离下班",
+          "filled_sentence": "现在离下班还有一个小时。",
+          "note": "Uses 离 for temporal distance."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明想怎么回家？ A 打车  B 走路  C 跑步",
+          "answer": "A 打车",
+          "filled_sentence": "刘明想打车回家。",
+          "note": "From Text 3: 我们打车回去吧。"
+        },
+        {
+          "num": "2",
+          "question": "走路回家要多长时间？ A 半个多小时  B 一个多小时  C 一个半小时",
+          "answer": "A 半个多小时",
+          "filled_sentence": "走路回家要半个多小时。",
+          "note": "From Text 3: 走半个多小时就到了。"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪为什么想走路回家？",
+          "answer": "因为这里离家很近。",
+          "filled_sentence": "因为这里离家很近，所以王一雪想走路回家。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘明每天怎么上下班？",
+          "answer": "他每天上下班都坐车。",
+          "filled_sentence": "刘明每天上下班都坐车。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 儿子今天出去打了______。（一下午） B: 这是他的爱好，一有时间就去打球。",
+          "answer": "一下午球",
+          "filled_sentence": "儿子今天出去打了一下午球。",
+          "note": "Complement of duration before object 球."
+        },
+        {
+          "num": "2",
+          "question": "A: 你______，我去给你拿杯水来。（一会儿） B: 你别忙了，我说完话就回去了。",
+          "answer": "坐一会儿 / 等一会儿",
+          "filled_sentence": "你坐一会儿，我去给你拿杯水来。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 你的小猫找到了吗？ B: 没有，我都找______。（一天）",
+          "answer": "了一天了",
+          "filled_sentence": "没有，我都找了一天了。",
+          "note": "Uses 了……了 for ongoing action."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘明给儿子买了几件衣服。",
+          "answer": "False (错)",
+          "filled_sentence": "王一雪和刘明给儿子买了几件衣服。（错）",
+          "note": "From Text 4: 我们没有买到喜欢的衣服。"
+        },
+        {
+          "num": "2",
+          "question": "因为想运动，所以王一雪和刘明是走回家的。",
+          "answer": "True (对)",
+          "filled_sentence": "因为想运动，所以王一雪和刘明是走回家的。（对）",
+          "note": "From Text 4: 因为想运动运动，所以喝完东西，我们就走回家了。"
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘明没有买到什么？ A 衣服  B 水果  C 咖啡",
+          "answer": "A 衣服",
+          "filled_sentence": "王一雪和刘明没有买到衣服。",
+          "note": "From Text 4: 我们没有买到喜欢的衣服。"
+        },
+        {
+          "num": "2",
+          "question": "王一雪和刘明去哪儿坐了坐？ A 商店  B 商场  C 咖啡店",
+          "answer": "C 咖啡店",
+          "filled_sentence": "王一雪和刘明去咖啡店坐了坐。",
+          "note": "From Text 4: 就到咖啡店坐了坐。"
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 旁边  B 走路  C 那么  D 个子  E 这样)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你女儿十多岁，______这么高啊！",
+          "answer": "D 个子",
+          "filled_sentence": "你女儿十多岁，个子这么高啊！",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "咖啡店不远，我们是______过去的。",
+          "answer": "B 走路",
+          "filled_sentence": "咖啡店不远，我们是走路过去的。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我们住的酒店______有个公交站，那儿有到火车站的公交车。",
+          "answer": "A 旁边",
+          "filled_sentence": "我们住的酒店旁边有个公交站，那儿有到火车站的公交车。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 我也喜欢______的茶杯，你是在哪儿买的？ B: 我是在公司门口那家商店买的。",
+          "answer": "E 这样",
+          "filled_sentence": "A: 我也喜欢这样的茶杯，你是在哪儿买的？ B: 我是在公司门口那家商店买的。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 虽然今天的工作也不少，但是我觉得没有昨天______累。 B: 那我们出去走一走吧。",
+          "answer": "C 那么",
+          "filled_sentence": "A: 虽然今天的工作也不少，但是我觉得没有昨天那么累。 B: 那我们出去走一走吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises - Picture Description",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(Picture of desks near a classroom door) 我的桌子______教室门口很近。",
+          "answer": "离",
+          "filled_sentence": "我的桌子离教室门口很近。",
+          "note": "Uses verb 离."
+        },
+        {
+          "num": "2",
+          "question": "(Picture of a supermarket) 你看，超市______这儿______。",
+          "answer": "离；很近 / 不远",
+          "filled_sentence": "你看，超市离这儿很近。",
+          "note": "Uses 离……很近/不远."
+        },
+        {
+          "num": "3",
+          "question": "(Picture of a woman looking at clothes) 她觉得那件衣服______这件衣服好看。",
+          "answer": "没有",
+          "filled_sentence": "她觉得那件衣服没有这件衣服好看。",
+          "note": "Uses 没有 for comparison."
+        },
+        {
+          "num": "4",
+          "question": "(Picture of two boys measuring height) 左边的孩子______右边的孩子______。",
+          "answer": "没有；高 / 那么高",
+          "filled_sentence": "左边的孩子没有右边的孩子高。",
+          "note": "Uses 没有 for comparison."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 (Xiaoyu's Tip, Text 1): 这里“会”是“可能”的意思。Here, “会” expresses the meaning of possibility.",
+    "小语助力 (Xiaoyu's Tip, Text 4): “动词+到”表示动作达到了目的。“Verb+到” indicates that an action has achieved its purpose.",
+    "小语的彩蛋 (Xiaoyu's Bonus Content 9-1): 新中式茶饮 (New Chinese Tea Drink)."
+  ]
+}

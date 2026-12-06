@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}

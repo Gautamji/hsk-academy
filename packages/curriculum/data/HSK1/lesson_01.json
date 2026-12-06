@@ -1,0 +1,236 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 1,
+  "title_zh": "AI小语，你好！",
+  "title_en": "Hello, AI Xiaoyu!",
+  "objectives": [
+    {
+      "zh": "能听懂并使用礼貌用语打招呼、致谢、告别。",
+      "en": "Be able to understand and use polite expressions for greetings, thanks, and farewells."
+    },
+    {
+      "zh": "了解中文交际礼仪，能听懂并使用第二人称代词敬称“您”。",
+      "en": "Understand Chinese communication etiquette, and be able to understand and use the honorific second-person pronoun “您”."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "pos": "",
+      "english": "hello",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "王老师",
+      "pinyin": "Wáng lǎoshī",
+      "pos": "",
+      "english": "Ms. Wang",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "pos": "pron.",
+      "english": "everybody",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "pos": "adj.",
+      "english": "good; fine",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "学生",
+      "pinyin": "xuésheng",
+      "pos": "n.",
+      "english": "student",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "们",
+      "pinyin": "men",
+      "pos": "suf.",
+      "english": "used after a personal pronoun or a noun to show plural number",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "pos": "n.",
+      "english": "teacher",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "pos": "pron.",
+      "english": "you",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "pos": "pron.",
+      "english": "(plural) you",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "pos": "v.",
+      "english": "thank you",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "pos": "",
+      "english": "you're welcome",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "pos": "n.",
+      "english": "classmate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "pos": "v.",
+      "english": "goodbye",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "开学第一天，在办公室里，王一飞和AI助教小语打招呼。On the first day of school, in the office, Wang Yifei was greeting the AI assistant Xiaoyu.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "AI小语，你好！",
+          "pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+          "english": "Hello, AI Xiaoyu!"
+        },
+        {
+          "speaker": "小语 (Xiaoyu)",
+          "hanzi": "王老师，你好！",
+          "pinyin": "Wáng lǎoshī, nǐ hǎo!",
+          "english": "Hello, Ms. Wang!"
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "开学第一天，课堂上，学生们学习打招呼用语。On the first day of school, in class, the students were learning greeting expressions.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "大家好！",
+          "pinyin": "Dàjiā hǎo!",
+          "english": "Hello, everyone!"
+        },
+        {
+          "speaker": "学生们 (Students)",
+          "hanzi": "老师，您好！",
+          "pinyin": "Lǎoshī, nín hǎo!",
+          "english": "Hello, teacher!"
+        },
+        {
+          "speaker": "小语 (Xiaoyu)",
+          "hanzi": "你们好！",
+          "pinyin": "Nǐmen hǎo!",
+          "english": "Hello, all!"
+        },
+        {
+          "speaker": "学生们 (Students)",
+          "hanzi": "你好，小语！",
+          "pinyin": "Nǐ hǎo, Xiǎoyǔ!",
+          "english": "Hello, Xiaoyu!"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "开学第一天，课堂上，学生们学习致谢语、告别语。On the first day of school, in class, the students were learning expressions of gratitude and farewell.",
+      "lines": [
+        {
+          "speaker": "学生们 (Students)",
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!",
+          "english": "Thank you!"
+        },
+        {
+          "speaker": "小语 (Xiaoyu)",
+          "hanzi": "不客气！",
+          "pinyin": "Bú kèqi!",
+          "english": "You're welcome!"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "同学们，再见！",
+          "pinyin": "Tóngxuémen, zàijiàn!",
+          "english": "Goodbye, class!"
+        },
+        {
+          "speaker": "学生们 (Students)",
+          "hanzi": "老师，再见！",
+          "pinyin": "Lǎoshī, zàijiàn!",
+          "english": "Goodbye, teacher!"
+        }
+      ]
+    }
+  ],
+  "grammar": [],
+  "exercises": [
+    {
+      "section": "Text 2 Practice",
+      "prompt": "分角色朗读对话。两人一组或多人一组，用真实姓名对话。Role-play the dialogue. Work in pairs or groups and have a dialogue using your real names.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Use real names to greet each other in pairs or groups.",
+          "answer": "大家好！/ 老师，您好！/ 你们好！/ 你好，[Name]！",
+          "filled_sentence": "A：大家好！ B：老师，您好！",
+          "note": "Oral speaking practice."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Practice",
+      "prompt": "分角色朗读对话。两人一组，用对方的名字对话。Role-play the dialogue. Work in pairs and have a dialogue using each other's names.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Practice thanking and saying goodbye using each other's names.",
+          "answer": "谢谢！/ 不客气！/ [Name]，再见！",
+          "filled_sentence": "A：谢谢！ B：不客气！ A：[Name]，再见！ B：再见！",
+          "note": "Oral speaking practice."
+        }
+      ]
+    },
+    {
+      "section": "跟读绕口令 Shadow the Tongue Twister",
+      "prompt": "跟读绕口令 Shadow the Tongue Twister",
+      "items": [
+        {
+          "num": "1",
+          "question": "妈种麻，我放马。马吃麻，妈骂马。",
+          "answer": "Mā zhòng má, wǒ fàng mǎ. Mǎ chī má, mā mà mǎ.",
+          "filled_sentence": "妈种麻，我放马。马吃麻，妈骂马。",
+          "note": "Mom plants flax. I tend the horse. The horse eats the flax. Mom scolds the horse. Focuses on the four tones of ma."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “您”，敬称，对年长者或尊敬的人使用。“您” is an honorific pronoun used to address elders or individuals you respect.",
+    "小语助力 Xiaoyu's Tip: 你还想学习更多的汉语拼音知识吗？那就去敲敲“小语的彩蛋”吧，惊喜等着你。Would you like to learn more about Pinyin? Then go to “Xiaoyu's Bonus Content”. A surprise awaits you.",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 汉语拼音 Pinyin (你 好 nǐ hǎo)"
+  ]
+}

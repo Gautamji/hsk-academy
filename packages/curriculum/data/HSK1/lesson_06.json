@@ -1,0 +1,550 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 6,
+  "title_zh": "你的手机号是多少？",
+  "title_en": "What’s your cell phone number?",
+  "objectives": [
+    {
+      "zh": "能听懂手机号码并使用号码拨打手机。",
+      "en": "Be able to understand cell phone numbers and use them to make calls."
+    },
+    {
+      "zh": "能听懂并使用两个或多个动词性短语表达动作的目的或方式。",
+      "en": "Be able to understand and use two or more verbal phrases to express the purpose or manner of an action."
+    },
+    {
+      "zh": "掌握能愿动词“想”的用法。",
+      "en": "Master the use of the modal verb “想”."
+    },
+    {
+      "zh": "掌握疑问代词“怎么”询问方式的用法。",
+      "en": "Master the use of the interrogative pronoun “怎么” to ask about the manner or method of an action."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "pos": "n.",
+      "english": "cell phone",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "pos": "n.",
+      "english": "telephone (set); (telephone/phone) call",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": "n.",
+      "english": "number",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "pos": "n.",
+      "english": "tomorrow",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "pos": "v.",
+      "english": "go to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "pos": "pron.",
+      "english": "where",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "pos": "mod.",
+      "english": "want; would like",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "pos": "n.",
+      "english": "supermarket",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "pos": "v.",
+      "english": "buy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "pos": "n.",
+      "english": "thing",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "pos": "m.",
+      "english": "some; a few",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "pos": "n.",
+      "english": "(cow’s) milk",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "pos": "v.",
+      "english": "eat; have",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "pos": "n.",
+      "english": "dinner; supper",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "那边",
+      "pinyin": "nàbiān",
+      "pos": "pron.",
+      "english": "there",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "pos": "n.",
+      "english": "steamed stuffed bun",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "pos": "adv.",
+      "english": "very; extremely",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "pos": "adj.",
+      "english": "tasty; delicious",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "pos": "n.",
+      "english": "(cooked) rice",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "pos": "pron.",
+      "english": "(indicating nature, condition or manner, etc.) how",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "pos": "v.",
+      "english": "take; travel by or on",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "pos": "n.",
+      "english": "taxi",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "西安饭店",
+      "pinyin": "Xī'ān Fàndiàn",
+      "pos": "",
+      "english": "Xi’an Restaurant",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在校园里，李文向白家月要手机号。On campus, Li Wen was asking Bai Jiayue for her cell phone number.",
+      "lines": [
+        {
+          "speaker": "李文 (Lǐ Wén)",
+          "hanzi": "家月，你的手机号是多少？",
+          "pinyin": "Jiāyuè, nǐ de shǒujīhào shì duōshao?",
+          "english": "Jiayue, what’s your cell phone number?"
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "我的手机号是+33 601493190。",
+          "pinyin": "Wǒ de shǒujīhào shì sān sān liù líng yāo sì jiǔ sān yāo jiǔ líng.",
+          "english": "My cell phone number is +33 601493190."
+        },
+        {
+          "speaker": "李文 (Lǐ Wén)",
+          "hanzi": "我的手机号是+86 13552721160。",
+          "pinyin": "Wǒ de shǒujīhào shì bā liù yāo sān wǔ wǔ èr qī èr yāo yāo liù líng.",
+          "english": "My cell phone number is +86 13552721160."
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "好的。",
+          "pinyin": "Hǎo de.",
+          "english": "Alright."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在教室里，下课后，白家月和陈天中在聊天儿。After class, Bai Jiayue and Chen Tianzhong were chatting in the classroom.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chén Tiānzhōng)",
+          "hanzi": "家月，明天你去哪儿？",
+          "pinyin": "Jiāyuè, míngtiān nǐ qù nǎr?",
+          "english": "Jiayue, where are you going tomorrow?"
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "我想去超市买东西。",
+          "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+          "english": "I want to go to the supermarket to buy groceries."
+        },
+        {
+          "speaker": "陈天中 (Chén Tiānzhōng)",
+          "hanzi": "你去超市买什么？",
+          "pinyin": "Nǐ qù chāoshì mǎi shénme?",
+          "english": "What are you going to buy at the supermarket?"
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "我想买些牛奶。",
+          "pinyin": "Wǒ xiǎng mǎi xiē niúnǎi.",
+          "english": "I want to buy some milk."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在家里，王一雪全家在讨论周末晚餐安排。At home, Wang Yixue’s family was discussing their plans for the weekend dinner.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "星期天我们去哪儿吃晚饭？",
+          "pinyin": "Xīngqītiān wǒmen qù nǎr chī wǎnfàn?",
+          "english": "Where are we going for dinner on Sunday?"
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "我还想去西安饭店。",
+          "pinyin": "Wǒ hái xiǎng qù Xī'ān Fàndiàn.",
+          "english": "I’d like to go to Xi’an Restaurant again."
+        },
+        {
+          "speaker": "刘小雪 (Liú Xiǎoxuě)",
+          "hanzi": "那边的包子非常好吃，我想吃包子。",
+          "pinyin": "Nàbiān de bāozi fēicháng hǎochī, wǒ xiǎng chī bāozi.",
+          "english": "The steamed stuffed buns there are very delicious—I’d love to eat some."
+        },
+        {
+          "speaker": "刘小明 (Liú Xiǎomíng)",
+          "hanzi": "妈妈，我想吃米饭，不想吃包子。",
+          "pinyin": "Māma, wǒ xiǎng chī mǐfàn, bù xiǎng chī bāozi.",
+          "english": "Mom, I’d rather have rice—not steamed stuffed buns."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "好的。我们怎么去？",
+          "pinyin": "Hǎo de. Wǒmen zěnme qù?",
+          "english": "Alright. How shall we get there?"
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "坐出租车去。",
+          "pinyin": "Zuò chūzūchē qù.",
+          "english": "Let’s take a taxi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "能愿动词“想”",
+      "title_en": "Modal Verb “想”",
+      "explanation": "能愿动词“想”用在动词前，表示希望、打算。The modal verb “想”, when used before a verb, indicates desire or intention.",
+      "examples": [
+        {
+          "hanzi": "我想去超市。",
+          "pinyin": "Wǒ xiǎng qù chāoshì.",
+          "english": "I want to go to the supermarket."
+        },
+        {
+          "hanzi": "我哥哥不想休息。",
+          "pinyin": "Wǒ gēge bù xiǎng xiūxi.",
+          "english": "My elder brother doesn't want to rest."
+        }
+      ]
+    },
+    {
+      "title_zh": "连动句（1）",
+      "title_en": "Serial Verb Sentences (1)",
+      "explanation": "连动句的谓语部分由两个或两个以上动词性短语构成。连动句有两种意义：（1）表示动作的目的；（2）表示动作的方式。A serial verb sentence consists of two or more verbal phrases in the predicate. It typically expresses two types of meanings: (1) Indicating the purpose of an action; (2) Indicating the manner of an action.",
+      "examples": [
+        {
+          "hanzi": "我想去超市买东西。",
+          "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+          "english": "I want to go to the supermarket to buy things. (purpose)"
+        },
+        {
+          "hanzi": "我们去西安饭店吃晚饭。",
+          "pinyin": "Wǒmen qù Xī'ān Fàndiàn chī wǎnfàn.",
+          "english": "We are going to Xi'an Restaurant to eat dinner. (purpose)"
+        },
+        {
+          "hanzi": "我们坐出租车去西安饭店。",
+          "pinyin": "Wǒmen zuò chūzūchē qù Xī'ān Fàndiàn.",
+          "english": "We are taking a taxi to Xi'an Restaurant. (manner)"
+        },
+        {
+          "hanzi": "她坐出租车去超市。",
+          "pinyin": "Tā zuò chūzūchē qù chāoshì.",
+          "english": "She takes a taxi to the supermarket. (manner)"
+        }
+      ]
+    },
+    {
+      "title_zh": "疑问代词“怎么”",
+      "title_en": "Interrogative Pronoun “怎么”",
+      "explanation": "疑问代词“怎么”用在动词前，询问方式。The interrogative pronoun “怎么” is used before a verb to ask about the manner or method of an action.",
+      "examples": [
+        {
+          "hanzi": "我们怎么去？",
+          "pinyin": "Wǒmen zěnme qù?",
+          "english": "How shall we go?"
+        },
+        {
+          "hanzi": "她怎么去超市？",
+          "pinyin": "Tā zěnme qù chāoshì?",
+          "english": "How does she go to the supermarket?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. Options: A 手机 (shǒujī), B 晚饭 (wǎnfàn), C 超市 (chāoshì), D 牛奶 (niúnǎi), E 出租车 (chūzūchē), F 米饭 (mǐfàn)",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Supermarket aisle]",
+          "answer": "C 超市 (chāoshì)",
+          "filled_sentence": "超市",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Hand holding smartphone]",
+          "answer": "A 手机 (shǒujī)",
+          "filled_sentence": "手机",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Milk pouring into glass]",
+          "answer": "D 牛奶 (niúnǎi)",
+          "filled_sentence": "牛奶",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture 4: Bowl of cooked rice]",
+          "answer": "F 米饭 (mǐfàn)",
+          "filled_sentence": "米饭",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "[Picture 5: Taxi on street]",
+          "answer": "E 出租车 (chūzūchē)",
+          "filled_sentence": "出租车",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "[Picture 6: Family having dinner]",
+          "answer": "B 晚饭 (wǎnfàn)",
+          "filled_sentence": "晚饭",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力选择",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月（ ）想去超市。 A 现在 (now)  B 今天  C 明天",
+          "answer": "C 明天",
+          "filled_sentence": "白家月明天想去超市。",
+          "note": "Based on Text 2 dialogue."
+        },
+        {
+          "num": "2",
+          "question": "白家月想买（ ）。 A 菜 (vegetable)  B 牛奶  C 面条儿和牛奶",
+          "answer": "B 牛奶",
+          "filled_sentence": "白家月想买牛奶。",
+          "note": "Based on Text 2 dialogue."
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力选择",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪一家人想去西安饭店（ ）。 A 吃早饭 (breakfast)  B 吃午饭 (lunch)  C 吃晚饭",
+          "answer": "C 吃晚饭",
+          "filled_sentence": "王一雪一家人想去西安饭店吃晚饭。",
+          "note": "Based on Text 3 dialogue."
+        },
+        {
+          "num": "2",
+          "question": "刘小明不想吃（ ）。 A 米饭  B 包子  C 面条儿",
+          "answer": "B 包子",
+          "filled_sentence": "刘小明不想吃包子。",
+          "note": "Based on Text 3 dialogue."
+        }
+      ]
+    },
+    {
+      "section": "课文3 根据课文内容回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "西安饭店的包子好吃吗？ Are the steamed stuffed buns at Xi'an Restaurant delicious?",
+          "answer": "西安饭店的包子非常好吃。",
+          "filled_sentence": "西安饭店的包子非常好吃。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他们怎么去西安饭店？ How will they go to Xi'an Restaurant?",
+          "answer": "他们坐出租车去西安饭店。",
+          "filled_sentence": "他们坐出租车去西安饭店。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 - 选词填空",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 多少  B 买  C 米饭  D 坐  E 去",
+      "items": [
+        {
+          "num": "1",
+          "question": "我想________超市________牛奶。",
+          "answer": "E 去；B 买",
+          "filled_sentence": "我想去超市买牛奶。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我们________出租车去西安饭店吃晚饭。",
+          "answer": "D 坐",
+          "filled_sentence": "我们坐出租车去西安饭店吃晚饭。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "妈妈：你想吃什么？孩子：我想吃________。",
+          "answer": "C 米饭",
+          "filled_sentence": "妈妈：你想吃什么？孩子：我想吃米饭。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "老师：你的手机号是________？\n学生：我的手机号是13126975002。",
+          "answer": "A 多少",
+          "filled_sentence": "老师：你的手机号是多少？\n学生：我的手机号是13126975002。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 - 看图描述",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture: Hands holding a smartphone] 她的________是多少？",
+          "answer": "手机号",
+          "filled_sentence": "她的手机号是多少？",
+          "note": "Can also use 电话号."
+        },
+        {
+          "num": "2",
+          "question": "[Picture: Shopping cart in supermarket] 我想________超市________牛奶。",
+          "answer": "去；买",
+          "filled_sentence": "我想去超市买牛奶。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture: A taxi] 王一雪想________去超市。",
+          "answer": "坐出租车",
+          "filled_sentence": "王一雪想坐出租车去超市。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture: Steamed stuffed buns] 这些包子非常________。",
+          "answer": "好吃",
+          "filled_sentence": "这些包子非常好吃。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 - 填写表格",
+      "prompt": "两人一组，填写星期一、星期二和星期六早饭吃什么，填好后分享。Work in pairs to choose what you would have for breakfast on Monday, Tuesday, and Saturday, and then share your answers. Options: A 包子 (bāozi), B 面条儿 (miàntiáor), C 饺子 (jiǎozi), D 米饭 (mǐfàn)",
+      "items": [
+        {
+          "num": "1",
+          "question": "星期一、星期二、星期六早饭吃什么？",
+          "answer": "Open-ended pair activity (Example: 小语: 星期一 C, 星期二 A, 星期六 B).",
+          "filled_sentence": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 (Xiaoyu's Tip): 现在人们有时也用“电话”指代“手机”。(Nowadays, people sometimes use “电话” to refer to cell phones.)",
+    "小语助力 (Xiaoyu's Tip): 手机号要一位一位地读，而且数字“1”要读成“yāo”。(Cell phone numbers are pronounced digit by digit. The number “1” should be pronounced as “yāo”.)",
+    "学习小结 (Learning Summary, Lessons 4–6): Self-assessment checklist for vocabulary and grammar points across Lessons 4–6."
+  ]
+}

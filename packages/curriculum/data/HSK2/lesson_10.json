@@ -1,0 +1,748 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 10,
+  "title_zh": "就要考试了",
+  "title_en": "The exam is coming",
+  "objectives": [
+    {
+      "zh": "能听懂并使用主谓谓语句对人、事物或情况进行说明。",
+      "en": "Be able to understand and use sentences with a subject-predicate phrase as the predicate to describe people, things, or situations."
+    },
+    {
+      "zh": "能听懂并使用选择问句表示疑问。",
+      "en": "Be able to understand and use alternative questions to express inquiries."
+    },
+    {
+      "zh": "掌握固定格式“要/快/快要/就要……了”的用法，能表达某事即将发生。",
+      "en": "Master the use of the fixed pattern “要/快/快要/就要……了” to express that something is about to happen."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "开学",
+      "pinyin": "kāixué",
+      "pos": "v.",
+      "english": "(of a school) begin",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "pos": "n.",
+      "english": "door",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "后面",
+      "pinyin": "hòumiàn",
+      "pos": "n.",
+      "english": "back",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "pos": "n.",
+      "english": "pen; pencil",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "pos": "v.",
+      "english": "help",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "pos": "v./n.",
+      "english": "take an examination; examination",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "词",
+      "pinyin": "cí",
+      "pos": "n.",
+      "english": "word",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "本子",
+      "pinyin": "běnzi",
+      "pos": "n.",
+      "english": "notebook",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "pos": "adj.",
+      "english": "wrong; mistaken",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "题",
+      "pinyin": "tí",
+      "pos": "n.",
+      "english": "question; problem",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "pos": "conj.",
+      "english": "or",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "pos": "v.",
+      "english": "take an examination",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "快要",
+      "pinyin": "kuàiyào",
+      "pos": "adv.",
+      "english": "on the verge of; about to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "pos": "v.",
+      "english": "smile; laugh",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在房间，刘明在帮刘小明准备东西。In the room, Liu Ming was helping Liu Xiaoming prepare things.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "hanzi": "小明，你们明天开学，你准备好了吗？",
+          "pinyin": "Xiǎomíng, nǐmen míngtiān kāixué, nǐ zhǔnbèi hǎo le ma?",
+          "english": "Xiaoming, school will start tomorrow. Are you ready?"
+        },
+        {
+          "speaker": "刘小明",
+          "hanzi": "明天就开学啊？爸爸，我的书包你看见了吗？",
+          "pinyin": "Míngtiān jiù kāixué a? Bàba, wǒ de shūbāo nǐ kànjiànle ma?",
+          "english": "School starts tomorrow? Dad, did you see my schoolbag?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "书包在门后面。",
+          "pinyin": "Shūbāo zài mén hòumiàn.",
+          "english": "It's behind the door."
+        },
+        {
+          "speaker": "刘小明",
+          "hanzi": "书在哪儿呢？笔呢？",
+          "pinyin": "Shū zài nǎr ne? Bǐ ne?",
+          "english": "Where are my books? And my pens?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "书在床上，笔在桌子上。",
+          "pinyin": "Shū zài chuáng shang, bǐ zài zhuōzi shang.",
+          "english": "The books are on the bed, and the pens are on the table."
+        },
+        {
+          "speaker": "刘小明",
+          "hanzi": "太好了！现在都准备好了。",
+          "pinyin": "Tài hǎo le! Xiànzài dōu zhǔnbèi hǎo le.",
+          "english": "Great! Everything is ready now."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "这次爸爸帮你，下次你自己准备，好不好？",
+          "pinyin": "Zhè cì bàba bāng nǐ, xià cì nǐ zìjǐ zhǔnbèi, hǎo bu hǎo?",
+          "english": "Dad helped you this time. Next time, you prepare it by yourself, okay?"
+        },
+        {
+          "speaker": "刘小明",
+          "hanzi": "好！",
+          "pinyin": "Hǎo!",
+          "english": "Okay!"
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在房间，王一雪和刘小雪在聊学习。In the room, Wang Yixue and Liu Xiaoxue were talking about studying.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "小雪，你在做什么呢？",
+          "pinyin": "Xiǎoxuě, nǐ zài zuò shénme ne?",
+          "english": "Xiaoxue, what are you doing?"
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "明天考试，我在看书呢。",
+          "pinyin": "Míngtiān kǎoshì, wǒ zài kàn shū ne.",
+          "english": "I have an exam tomorrow, so I'm reading."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "这些词要好好看看。",
+          "pinyin": "Zhèxiē cí yào hǎohǎo kànkan.",
+          "english": "You should review these words carefully."
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "我看过了，意思也都懂了。",
+          "pinyin": "Wǒ kànguo le, yìsi yě dōu dǒng le.",
+          "english": "I've already reviewed them, and I understand their meanings."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "你的本子呢？本子上做错的题也要看一看。",
+          "pinyin": "Nǐ de běnzi ne? Běnzi shang zuòcuò de tí yě yào kàn yi kàn.",
+          "english": "Where's your notebook? You should also go over the questions you got wrong in it."
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "妈妈，是您准备考试还是我准备考试？",
+          "pinyin": "Māma, shì nín zhǔnbèi kǎoshì háishi wǒ zhǔnbèi kǎoshì?",
+          "english": "Mom! Are you the one preparing for the exam or am I?"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在客厅，王一雪和孩子们在聊天儿。In the living room, Wang Yixue was chatting with the children.",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "hanzi": "妈妈，我回来了！",
+          "pinyin": "Māma, wǒ huílái le!",
+          "english": "Mom, I'm back!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "我买了奶茶，就在桌子上，自己去拿吧。",
+          "pinyin": "Wǒ mǎile nǎichá, jiù zài zhuōzi shang, zìjǐ qù ná ba.",
+          "english": "I bought you a cup of bubble tea; it's on the table, get it by yourself."
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "谢谢妈妈！",
+          "pinyin": "Xièxie māma!",
+          "english": "Thank you, Mom!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "今天考试考得怎么样？",
+          "pinyin": "Jīntiān kǎoshì kǎo de zěnmeyàng?",
+          "english": "How was your exam today?"
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "我觉得比上次好。",
+          "pinyin": "Wǒ juéde bǐ shàng cì hǎo.",
+          "english": "I think I did better than last time."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "真不错！饭菜快要做好了，你叫弟弟一起去洗手吧。",
+          "pinyin": "Zhēn búcuò! Fàncài kuàiyào zuòhǎo le, nǐ jiào dìdi yìqǐ qù xǐshǒu ba.",
+          "english": "You are amazing! The food is almost ready. Go ask your little brother to wash his hands together with you."
+        },
+        {
+          "speaker": "刘小明",
+          "hanzi": "妈妈，我是第一名，姐姐还没洗完呢。",
+          "pinyin": "Māma, wǒ shì dì-yī míng, jiějie hái méi xǐwán ne.",
+          "english": "Mom, I'm the first one done; my sister hasn't finished yet."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "你洗得真快啊！",
+          "pinyin": "Nǐ xǐ de zhēn kuài a!",
+          "english": "You washed your hands so quickly!"
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，刘小雪在写日记。In the room, Liu Xiaoxue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "hanzi": "快要开学了，爸爸帮弟弟准备书包、本子和笔。我就要考试了，妈妈让我看书、看做错的题。我们上学，爸爸、妈妈比我们还忙。我问他们：“是我和弟弟上学还是你们上学？”我问完，他们都笑了。",
+          "pinyin": "Kuàiyào kāixué le, bàba bāng dìdi zhǔnbèi shūbāo, běnzi hé bǐ. Wǒ jiù yào kǎoshì le, māma ràng wǒ kàn shū, kàn zuòcuò de tí. Wǒmen shàngxué, bàba, māma bǐ wǒmen hái máng. Wǒ wèn tāmen: “Shì wǒ hé dìdi shàngxué háishi nǐmen shàngxué?” Wǒ wènwán, tāmen dōu xiào le.",
+          "english": "School is about to start, and dad is helping my younger brother prepare his schoolbag, notebooks, and pens. I'm about to take an exam, and mom asked me to read the books and review the questions I got wrong. It feels like our parents are even busier than us when it comes to school. I asked them, \"Is it my younger brother and me going to school, or is it you?\" After I asked, they both burst out laughing."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "主谓谓语句",
+      "title_en": "Sentences with a Subject-Predicate Phrase as the Predicate",
+      "explanation": "主谓短语可以作谓语，对主语加以说明或描写，构成主谓谓语句。一般来说，主谓短语中的主语是全句主语的一部分或跟它相关。基本结构：主语+主谓短语。 A subject-predicate phrase can function as a predicate, providing an explanation or description of the subject, thereby forming a sentence with a subject-predicate phrase as the predicate. Generally speaking, the subject in the subject-predicate phrase is either a part of the whole sentence's subject or related to it. Basic structure: Subject + Subject-Predicate Phrase.",
+      "examples": [
+        {
+          "hanzi": "我的书包你看见了吗？",
+          "pinyin": "Wǒ de shūbāo nǐ kànjiànle ma?",
+          "english": "Did you see my schoolbag?"
+        },
+        {
+          "hanzi": "弟弟手很小。",
+          "pinyin": "Dìdi shǒu hěn xiǎo.",
+          "english": "My younger brother's hands are very small."
+        },
+        {
+          "hanzi": "这件事他知道。",
+          "pinyin": "Zhè jiàn shì tā zhīdào.",
+          "english": "He knows about this matter."
+        }
+      ]
+    },
+    {
+      "title_zh": "选择问句",
+      "title_en": "Alternative Questions",
+      "explanation": "连词“还是”用在疑问句中，表示选择。基本结构：（是）A还是B。 The conjunction “还是” is used in interrogative sentences to indicate a choice. Basic structure: (是) A 还是 B.",
+      "examples": [
+        {
+          "hanzi": "妈妈，是您准备考试还是我准备考试？",
+          "pinyin": "Māma, shì nín zhǔnbèi kǎoshì háishi wǒ zhǔnbèi kǎoshì?",
+          "english": "Mom! Are you the one preparing for the exam or am I?"
+        },
+        {
+          "hanzi": "你更喜欢打篮球、踢足球还是游泳？",
+          "pinyin": "Nǐ gèng xǐhuan dǎ lánqiú, tī zúqiú háishi yóuyǒng?",
+          "english": "Do you prefer playing basketball, playing soccer, or swimming?"
+        },
+        {
+          "hanzi": "我们什么时候去看电影？今天还是明天？",
+          "pinyin": "Wǒmen shénme shíhou qù kàn diànyǐng? Jīntiān háishi míngtiān?",
+          "english": "When are we going to see a movie? Today or tomorrow?"
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“要/快/快要/就要……了”",
+      "title_en": "Fixed Pattern “要/快/快要/就要……了”",
+      "explanation": "固定格式“要/快/快要/就要……了”表示某事将要发生。如果句子中有时间状语，一般用“就要……了”。 The fixed pattern “要/快/快要/就要……了” is used to indicate that something is about to happen. If the sentence includes a time adverbial, “就要……了” is typically used.",
+      "examples": [
+        {
+          "hanzi": "饭菜快要做好了。",
+          "pinyin": "Fàncài kuàiyào zuòhǎo le.",
+          "english": "The food is almost ready."
+        },
+        {
+          "hanzi": "火车快开了。",
+          "pinyin": "Huǒchē kuài kāi le.",
+          "english": "The train is about to leave."
+        },
+        {
+          "hanzi": "我们下星期就要考试了。",
+          "pinyin": "Wǒmen xià xīngqī jiùyào kǎoshì le.",
+          "english": "We are going to have an exam next week."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (two students taking a test at desks)",
+          "answer": "E 考试 (kǎoshì)",
+          "filled_sentence": "E 考试",
+          "note": "exam"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (red X mark in a circle)",
+          "answer": "D 错 (cuò)",
+          "filled_sentence": "D 错",
+          "note": "wrong"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (math problems on a sheet of paper)",
+          "answer": "B 题 (tí)",
+          "filled_sentence": "B 题",
+          "note": "question; problem"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (pink notebooks)",
+          "answer": "F 本子 (běnzi)",
+          "filled_sentence": "F 本子",
+          "note": "notebook"
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (white door on a blue wall)",
+          "answer": "A 门 (mén)",
+          "filled_sentence": "A 门",
+          "note": "door"
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (two women smiling/laughing at a phone)",
+          "answer": "C 笑 (xiào)",
+          "filled_sentence": "C 笑",
+          "note": "smile; laugh"
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "根据实际情况互相问答。Ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "爷爷买了奶茶、咖啡和牛奶，你想喝什么？",
+          "answer": "我想喝奶茶。(Open-ended; e.g., 奶茶 / 咖啡 / 牛奶)",
+          "filled_sentence": "我想喝奶茶。",
+          "note": "Real-life Q&A"
+        },
+        {
+          "num": "2",
+          "question": "商场有白色的裤子，也有黑色的裤子，你买哪条？",
+          "answer": "我买黑色的裤子。(Open-ended; e.g., 白色的 / 黑色的)",
+          "filled_sentence": "我买黑色的裤子。",
+          "note": "Real-life Q&A"
+        },
+        {
+          "num": "3",
+          "question": "明天星期六，可以在家看电视，也可以去看电影，你想做什么？",
+          "answer": "我想去看电影。(Open-ended)",
+          "filled_sentence": "我想去看电影。",
+          "note": "Real-life Q&A"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "书包在哪儿？ A 床上  B 桌子上  C 门后面",
+          "answer": "C 门后面",
+          "filled_sentence": "书包在门后面。",
+          "note": "From Text 1: 书包在门后面。"
+        },
+        {
+          "num": "2",
+          "question": "笔在哪儿？ A 床上  B 桌子上  C 门后面",
+          "answer": "B 桌子上",
+          "filled_sentence": "笔在桌子上。",
+          "note": "From Text 1: 书在床上，笔在桌子上。"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小明什么时候开学？",
+          "answer": "明天。",
+          "filled_sentence": "刘小明明天开学。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘小明准备好了吗？为什么？",
+          "answer": "准备好了，因为爸爸帮他找到了书包、书和笔。",
+          "filled_sentence": "准备好了，因为爸爸帮他找到了书包、书和笔。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 1 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 刘明工作忙吗？ B: _______。",
+          "answer": "他工作很忙 (or 他工作不太忙)",
+          "filled_sentence": "B: 他工作很忙。",
+          "note": "Subject-predicate phrase as predicate"
+        },
+        {
+          "num": "2",
+          "question": "A: 你知道哪个电影好看吗？ B: 这个电影_______，很好看。",
+          "answer": "我看过",
+          "filled_sentence": "B: 这个电影我看过，很好看。",
+          "note": "Subject-predicate phrase as predicate"
+        },
+        {
+          "num": "3",
+          "question": "A: 陈天中学习怎么样？ B: _______。",
+          "answer": "他学习很好",
+          "filled_sentence": "B: 他学习很好。",
+          "note": "Subject-predicate phrase as predicate"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小雪在做什么？ A 看书  B 考试  C 找本子",
+          "answer": "A 看书",
+          "filled_sentence": "刘小雪在看书。",
+          "note": "From Text 2: 明天考试，我在看书呢。"
+        },
+        {
+          "num": "2",
+          "question": "做错的题在哪儿？ A 书上  B 本子上  C 书包里",
+          "answer": "B 本子上",
+          "filled_sentence": "做错的题在本子上。",
+          "note": "From Text 2: 本子上做错的题也要看一看。"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小雪明天要做什么？",
+          "answer": "明天要考试。",
+          "filled_sentence": "刘小雪明天要考试。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "这些词的意思刘小雪都懂了吗？",
+          "answer": "都懂了。",
+          "filled_sentence": "这些词的意思刘小雪都懂了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你吃_______？ B: 饺子，我觉得饺子比包子更好吃。",
+          "answer": "饺子还是包子",
+          "filled_sentence": "A: 你吃饺子还是包子？",
+          "note": "Alternative question with 还是"
+        },
+        {
+          "num": "2",
+          "question": "A: 你想_______？ B: 打车吧，坐公交车没有打车快。",
+          "answer": "坐公交车还是打车",
+          "filled_sentence": "A: 你想坐公交车还是打车？",
+          "note": "Alternative question with 还是"
+        },
+        {
+          "num": "3",
+          "question": "A: 你喝_______？ B: 奶茶吧，我觉得奶茶比茶和咖啡好喝。",
+          "answer": "茶、咖啡还是奶茶",
+          "filled_sentence": "A: 你喝茶、咖啡还是奶茶？",
+          "note": "Alternative question with 还是"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小雪考试考得怎么样？ A 很不好  B 没上次好  C 比上次好",
+          "answer": "C 比上次好",
+          "filled_sentence": "刘小雪考试考得比上次好。",
+          "note": "From Text 3: 我觉得比上次好。"
+        },
+        {
+          "num": "2",
+          "question": "王一雪正在做什么？ A 考试  B 做菜  C 洗手",
+          "answer": "B 做菜",
+          "filled_sentence": "王一雪正在做菜。",
+          "note": "From Text 3: 饭菜快要做好了。"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪叫刘小雪做什么？",
+          "answer": "叫弟弟一起去洗手。",
+          "filled_sentence": "王一雪叫刘小雪叫弟弟一起去洗手。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "孩子们洗完手了吗？",
+          "answer": "弟弟洗完了，姐姐还没洗完。",
+          "filled_sentence": "弟弟洗完了，姐姐还没洗完。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: _______，你别出去吃了。 B: 那不好，小王还在饭馆等我呢。",
+          "answer": "饭菜快要做好了 (or 快要吃饭了)",
+          "filled_sentence": "A: 饭菜快要做好了，你别出去吃了。",
+          "note": "Fixed pattern 要/快/快要/就要……了"
+        },
+        {
+          "num": "2",
+          "question": "A: _______，陈天中怎么还没来？ B: 他说今天不舒服，不来上课了。",
+          "answer": "快要上课了 (or 就要上课了)",
+          "filled_sentence": "A: 快要上课了，陈天中怎么还没来？",
+          "note": "Fixed pattern 要/快/快要/就要……了"
+        },
+        {
+          "num": "3",
+          "question": "A: 儿子10号过生日，今天都7号了。 B: 是啊，_______。(3天)",
+          "answer": "还有3天就要过生日了 (or 过3天儿子就要过生日了)",
+          "filled_sentence": "B: 是啊，还有3天就要过生日了。",
+          "note": "Time adverbial + 就要……了"
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小雪考试前，爸爸帮她准备考试。",
+          "answer": "False",
+          "filled_sentence": "刘小雪考试前，妈妈帮她准备考试（爸爸帮弟弟准备开学）。",
+          "note": "From Text 4: 我就要考试了，妈妈让我看书、看做错的题。"
+        },
+        {
+          "num": "2",
+          "question": "刘小雪和弟弟上学，爸爸、妈妈比他们还忙。",
+          "answer": "True",
+          "filled_sentence": "刘小雪和弟弟上学，爸爸、妈妈比他们还忙。",
+          "note": "From Text 4: 我们上学，爸爸、妈妈比我们还忙。"
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "爸爸为什么帮弟弟准备书包、本子和笔？ A 快要上课了  B 快要开学了  C 快要考试了",
+          "answer": "B 快要开学了",
+          "filled_sentence": "因为快要开学了，爸爸帮弟弟准备书包、本子和笔。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "爸爸、妈妈为什么笑了？ A 孩子们去上学了  B 孩子们考试考得很好  C 孩子上学，他们比孩子还忙",
+          "answer": "C 孩子上学，他们比孩子还忙",
+          "filled_sentence": "因为孩子上学，他们比孩子还忙，小雪问“是我和弟弟上学还是你们上学？”。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 后面  B 错  C 帮  D 考试  E 笑)",
+      "items": [
+        {
+          "num": "1",
+          "question": "看到生日礼物，儿子高兴地_______了。",
+          "answer": "E 笑",
+          "filled_sentence": "看到生日礼物，儿子高兴地笑了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "小雪，你们什么时候_______？你准备好了吗？",
+          "answer": "D 考试",
+          "filled_sentence": "小雪，你们什么时候考试？你准备好了吗？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我们公司_______有一个商店，下班后我就去那儿买东西。",
+          "answer": "A 后面",
+          "filled_sentence": "我们公司后面有一个商店，下班后我就去那儿买东西。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 不好意思，你能_______我叫（to call）一下白家月吗？ B: 没问题，你等一下。",
+          "answer": "C 帮",
+          "filled_sentence": "A: 不好意思，你能帮我叫一下白家月吗？",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 这个字写_______了，左边是“口”，不是“日”。 B: 好的，我知道了。",
+          "answer": "B 错",
+          "filled_sentence": "A: 这个字写错了，左边是“口”，不是“日”。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (person at a fork in the road): 往左边走_______往右边走？",
+          "answer": "还是",
+          "filled_sentence": "往左边走还是往右边走？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (washing fruit/tomato under tap): _______我都_______了。",
+          "answer": "水果 ... 洗好 (or 苹果 ... 洗好)",
+          "filled_sentence": "水果我都洗好了。",
+          "note": "Subject-predicate phrase as predicate"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (two children on beach under dark sky): _______下雨_______，别玩了，我们回家吧。",
+          "answer": "快要 ... 了 (or 要/快 ... 了)",
+          "filled_sentence": "快要下雨了，别玩了，我们回家吧。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (people in movie theater, woman on phone): 电影_______开始_______，你到哪儿了？",
+          "answer": "快要 ... 了 (or 就要 ... 了)",
+          "filled_sentence": "电影快要开始了，你到哪儿了？",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 (Xiaoyu's Tip): 这里“呢”表示提醒或深究的语气。Here, “呢” indicates a tone of reminder or inquiry. (Example: 书在哪儿呢？笔呢？)"
+  ]
+}

@@ -1,0 +1,820 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 5,
+  "title_zh": "第一次去中国朋友家",
+  "title_en": "Visiting a Chinese friend's home for the first time",
+  "objectives": [
+    {
+      "zh": "能听懂并使用趋向补语表达动作的方向。",
+      "en": "Be able to understand and use complements of direction to express the direction of an action."
+    },
+    {
+      "zh": "掌握固定格式“都……了”，能表达已经或者达到的意思。",
+      "en": "Master the use of the fixed pattern “都……了” to express the meaning of “already” or “up to a certain point”."
+    },
+    {
+      "zh": "了解中国人见面时的称呼方式。",
+      "en": "Understand how Chinese people address each other when they meet."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "pos": "adv./adj.",
+      "english": "hurry up; fast",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下来",
+      "pinyin": "xiàlái",
+      "pos": "v.",
+      "english": "come down",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "上来",
+      "pinyin": "shànglái",
+      "pos": "v.",
+      "english": "come up",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "上去",
+      "pinyin": "shàngqù",
+      "pos": "v.",
+      "english": "go up",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下面",
+      "pinyin": "xiàmiàn",
+      "pos": "n.",
+      "english": "downstairs",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "pos": "suf.",
+      "english": "used to form a noun of locality",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "pos": "v.",
+      "english": "wait for",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一会儿",
+      "pinyin": "yíhuìr",
+      "pos": "num.-m.",
+      "english": "soon",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下去",
+      "pinyin": "xiàqù",
+      "pos": "v.",
+      "english": "go down",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "进来",
+      "pinyin": "jìnlái",
+      "pos": "v.",
+      "english": "come/get in",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "爷爷",
+      "pinyin": "yéye",
+      "pos": "n.",
+      "english": "grandfather",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "奶奶",
+      "pinyin": "nǎinai",
+      "pos": "n.",
+      "english": "grandmother",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "pos": "n.",
+      "english": "gift; present",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "pos": "v.",
+      "english": "prepare",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "奶茶",
+      "pinyin": "nǎichá",
+      "pos": "n.",
+      "english": "bubble tea",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "pos": "prep./conj.",
+      "english": "with; and",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "pos": "v.",
+      "english": "walk; go",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "酒店",
+      "pinyin": "jiǔdiàn",
+      "pos": "n.",
+      "english": "hotel",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在宾馆楼下，安妮给白家月打电话。Downstairs in the hotel, Annie was calling Bai Jiayue.",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "hanzi": "家月，快下来吧，第一次去中国朋友家，别晚了。",
+          "pinyin": "Jiāyuè, kuài xiàlái ba, dì-yī cì qù Zhōngguó péngyou jiā, bié wǎn le.",
+          "english": "Jiayue, come down quickly. It's our first time visiting a Chinese friend's home. Don't be late."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "还有时间，你上来吧。",
+          "pinyin": "Hái yǒu shíjiān, nǐ shànglái ba.",
+          "english": "We still have time. Why don't you come up?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "我不上去了，就在下面等你。",
+          "pinyin": "Wǒ bú shàngqù le, jiù zài xiàmiàn děng nǐ.",
+          "english": "I'm not going up. I'll wait for you downstairs."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "那我一会儿就下去。",
+          "pinyin": "Nà wǒ yíhuìr jiù xiàqù.",
+          "english": "Okay, I'll come down in a few minutes."
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "你快点儿吧。",
+          "pinyin": "Nǐ kuài diǎnr ba.",
+          "english": "Hurry up."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "没事，一雪姐说11点前到就可以。",
+          "pinyin": "Méishì, Yīxuě jiě shuō shíyī diǎn qián dào jiù kěyǐ.",
+          "english": "It's fine. Sister Yixue said we just need to get there before 11 o'clock."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在王一雪家，白家月和安妮来做客。Bai Jiayue and Annie were visiting Wang Yixue at home.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "家月、安妮，快进来！我给你们介绍一下，这是孩子们的爷爷、奶奶。",
+          "pinyin": "Jiāyuè, Ānnī, kuài jìnlái! Wǒ gěi nǐmen jièshào yíxià, zhè shì háizimen de yéye, nǎinai.",
+          "english": "Jiayue, Annie, come on in! Let me introduce everyone. These are the children's grandfather and grandmother."
+        },
+        {
+          "speaker": "白家月、安妮",
+          "hanzi": "你们好！",
+          "pinyin": "Nǐmen hǎo!",
+          "english": "Hello!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "爸，妈，这是白家月，这是安妮。她们都是一飞的学生。",
+          "pinyin": "Bà, mā, zhè shì Bái Jiāyuè, zhè shì Ānnī. Tāmen dōu shì Yīfēi de xuésheng.",
+          "english": "Dad, Mom, this is Bai Jiayue, and this is Annie. They're both Yifei's students."
+        },
+        {
+          "speaker": "刘爷爷",
+          "hanzi": "家月、安妮，你们好！",
+          "pinyin": "Jiāyuè, Ānnī, nǐmen hǎo!",
+          "english": "Hello, Jiayue! Hello, Annie!"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "这是送你们的礼物。",
+          "pinyin": "Zhè shì sòng nǐmen de lǐwù.",
+          "english": "These gifts are for you."
+        },
+        {
+          "speaker": "刘爷爷",
+          "hanzi": "你们太客气了，还拿这么多礼物来！",
+          "pinyin": "Nǐmen tài kèqi le, hái ná zhème duō lǐwù lái!",
+          "english": "You're too kind! You didn't have to bring so many gifts."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "一雪姐，这是给孩子们准备的礼物。",
+          "pinyin": "Yīxuě jiě, zhè shì gěi háizimen zhǔnbèi de lǐwù.",
+          "english": "Sister Yixue, here's the gift we prepared for the children."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "谢谢！你们别客气，快坐吧！",
+          "pinyin": "Xièxie! Nǐmen bié kèqi, kuài zuò ba!",
+          "english": "Thank you very much! Please make yourselves at home and have a seat!"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在王一雪家，白家月和安妮在吃饭。At Wang Yixue's home, Bai Jiayue and Annie were having a meal.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "都12点了，我们吃饭吧。",
+          "pinyin": "Dōu shí'èr diǎn le, wǒmen chī fàn ba.",
+          "english": "It's already 12 o'clock. Let's eat."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "这么多好吃的，您太客气了！",
+          "pinyin": "Zhème duō hǎochī de, nín tài kèqi le!",
+          "english": "There are so many delicious dishes. You're really too kind!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "都是我自己做的，你们多吃点儿。",
+          "pinyin": "Dōu shì wǒ zìjǐ zuò de, nǐmen duō chī diǎnr.",
+          "english": "I cooked all of these myself. Please help yourselves and eat as much as you like."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "奶茶也很好喝，是您自己做的吗？",
+          "pinyin": "Nǎichá yě hěn hǎohē, shì nín zìjǐ zuò de ma?",
+          "english": "The bubble tea tastes amazing. Did you make it yourself?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "不是，奶茶是爷爷买的。",
+          "pinyin": "Bú shì, nǎichá shì yéye mǎi de.",
+          "english": "No, Grandpa bought it."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "在哪儿买的？我还没喝过这么好喝的奶茶。",
+          "pinyin": "Zài nǎr mǎi de? Wǒ hái méi hēguo zhème hǎohē de nǎichá.",
+          "english": "Where did he buy it? I've never had bubble tea this good before."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "就在前边的商场，吃完饭你们可以跟我去看看。",
+          "pinyin": "Jiù zài qiánbian de shāngchǎng, chīwán fàn nǐmen kěyǐ gēn wǒ qù kànkan.",
+          "english": "He bought it from the mall up ahead. After we finish eating, you can come with me to check it out."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在宾馆，白家月给李文发信息。At the hotel, Bai Jiayue was sending a message to Li Wen.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "回国前一天，我们去一雪姐家了。到她家的时候，饭菜都做好了。刘爷爷还准备了奶茶。因为吃了太多东西，我们吃完饭是走回酒店的。",
+          "pinyin": "Huí guó qián yì tiān, wǒmen qù Yīxuě jiě jiā le. Dào tā jiā de shíhou, fàncài dōu zuòhǎo le. Liú yéye hái zhǔnbèile nǎichá. Yīnwèi chīle tài duō dōngxi, wǒmen chīwán fàn shì zǒuhuí jiǔdiàn de.",
+          "english": "The day before we returned to our countries, we visited Sister Yixue's home. When we arrived, the food was already prepared. Grandpa Liu had also prepared bubble tea for us. Since we ate so much, we walked back to the hotel after the meal."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "简单趋向补语（1）",
+      "title_en": "Simple Complement of Direction (1)",
+      "explanation": "简单趋向补语的基本结构是“动词+来/去”。其中，“来”表示动作朝着说话人的方向进行，“去”表示动作背离说话人的方向进行，最常用的动词有“上、下、进、出（chū, get out）、回、过”。另外，“叫、开、买、拿、请、送、要、找、走”等动词也可以用在这个结构中。“起来（qǐlái, get up）”是一种比较特殊的用法，它表示起床或动作向上的趋向。The basic structure of simple complements of direction is “Verb+来/去”. Here, “来” indicates that the action is moving toward the speaker, while “去” indicates that the action is moving away from the speaker. The most commonly used verbs include “上”, “下”, “进”, “出”, “回”, and “过”. Additionally, verbs such as “叫”, “开”, “买”, “拿”, “请”, “送”, “要”, “找”, and “走” can also be used in this structure. “起来” is a special expression meaning “to get up (from bed)” or indicating an upward directional movement.",
+      "examples": [
+        {
+          "hanzi": "我不上去了，就在下面等你。",
+          "pinyin": "Wǒ bú shàngqù le, jiù zài xiàmiàn děng nǐ.",
+          "english": "I'm not going up; I'll wait for you downstairs. (Speaker is downstairs, listener is upstairs.)"
+        },
+        {
+          "hanzi": "家月到下边了，你下去接她吧。",
+          "pinyin": "Jiāyuè dào xiàbian le, nǐ xiàqù jiē tā ba.",
+          "english": "Jiayue is downstairs; go down and meet her. (Speaker and listener are upstairs.)"
+        },
+        {
+          "hanzi": "我在外边呢，你出来吧。",
+          "pinyin": "Wǒ zài wàibian ne, nǐ chūlái ba.",
+          "english": "I'm outside; come out. (Speaker is outside, listener is inside.)"
+        },
+        {
+          "hanzi": "她拿来一本中文书。",
+          "pinyin": "Tā nálái yì běn Zhōngwén shū.",
+          "english": "She brought a Chinese book over."
+        },
+        {
+          "hanzi": "你别过来拿了，我给你送去。",
+          "pinyin": "Nǐ bié guòlái ná le, wǒ gěi nǐ sòngqù.",
+          "english": "Don't come over to get it; I'll bring it to you."
+        },
+        {
+          "hanzi": "今天早上5点她就起来了。",
+          "pinyin": "Jīntiān zǎoshang wǔ diǎn tā jiù qǐlái le.",
+          "english": "She got up at 5 o'clock this morning."
+        },
+        {
+          "hanzi": "你起来吧，让小妹妹坐这儿。",
+          "pinyin": "Nǐ qǐlái ba, ràng xiǎo mèimei zuò zhèr.",
+          "english": "Get up and let your little sister sit here."
+        }
+      ]
+    },
+    {
+      "title_zh": "简单趋向补语（2）",
+      "title_en": "Simple Complement of Direction (2)",
+      "explanation": "动词既带简单趋向补语，又带宾语时，如果宾语是地点名词，放在“来/去”前面；宾语是事物名词，放在“来/去”前后都可以。另外，动词“开、买、拿、请、送、要、找、走”等也可以加上“上、下、进、出、回、过”等简单趋向补语。这种情况下，动词一般带宾语，并且放在“上、下、进、出、回、过”后面。When a verb takes both a simple complement of direction and an object: if the object is a location noun, place it before “来/去”; if the object is a thing noun, it can be placed either before or after “来/去”. In addition, verbs such as “开、买、拿、请、送、要、找、走” can combine with “上、下、进、出、回、过”, with the object placed after the directional complement.",
+      "examples": [
+        {
+          "hanzi": "你们太客气了，还拿这么多礼物来！",
+          "pinyin": "Nǐmen tài kèqi le, hái ná zhème duō lǐwù lái!",
+          "english": "You're too kind, bringing so many gifts!"
+        },
+        {
+          "hanzi": "家月给我送来了一本书。",
+          "pinyin": "Jiāyuè gěi wǒ sòngláile yì běn shū.",
+          "english": "Jiayue brought me a book."
+        },
+        {
+          "hanzi": "上课了，你们快进教室来吧。",
+          "pinyin": "Shàng kè le, nǐmen kuài jìn jiàoshì lái ba.",
+          "english": "Class is starting; come into the classroom quickly."
+        },
+        {
+          "hanzi": "爸爸今天买回了很多水果。",
+          "pinyin": "Bàba jīntiān mǎihuíle hěn duō shuǐguǒ.",
+          "english": "Dad bought and brought back a lot of fruit today."
+        },
+        {
+          "hanzi": "妈妈拿出了二十块钱，让小雪自己去买点儿吃的。",
+          "pinyin": "Māma náchūle èrshí kuài qián, ràng Xiǎoxuě zìjǐ qù mǎi diǎnr chī de.",
+          "english": "Mom took out 20 yuan and let Xiaoxue go buy something to eat by herself."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“都……了”",
+      "title_en": "Fixed Pattern “都……了”",
+      "explanation": "固定格式“都……了”表示已经、达到，一般含有强调或者不满的语气。The fixed pattern “都……了” conveys meanings such as “already” or “up to a certain point”, and generally carries a tone of emphasis or dissatisfaction.",
+      "examples": [
+        {
+          "hanzi": "都12点了，我们吃饭吧。",
+          "pinyin": "Dōu shí'èr diǎn le, wǒmen chī fàn ba.",
+          "english": "It's already 12 o'clock; let's eat."
+        },
+        {
+          "hanzi": "都8点半了，你还不起床吗？",
+          "pinyin": "Dōu bā diǎn bàn le, nǐ hái bù qǐ chuáng ma?",
+          "english": "It's already 8:30; aren't you getting up yet?"
+        },
+        {
+          "hanzi": "我都去过北京了，不想再去了。",
+          "pinyin": "Wǒ dōu qùguo Běijīng le, bù xiǎng zài qù le.",
+          "english": "I've already been to Beijing; I don't want to go again."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (gift box with red ribbon)",
+          "answer": "C 礼物 (lǐwù)",
+          "filled_sentence": "C 礼物 (lǐwù)",
+          "note": "gift; present"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (smiling elderly woman)",
+          "answer": "B 奶奶 (nǎinai)",
+          "filled_sentence": "B 奶奶 (nǎinai)",
+          "note": "grandmother"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (hotel room)",
+          "answer": "D 酒店 (jiǔdiàn)",
+          "filled_sentence": "D 酒店 (jiǔdiàn)",
+          "note": "hotel"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (laughing elderly man)",
+          "answer": "A 爷爷 (yéye)",
+          "filled_sentence": "A 爷爷 (yéye)",
+          "note": "grandfather"
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (man entering through doorway toward viewer)",
+          "answer": "C 进来 (jìnlái)",
+          "filled_sentence": "C 进来 (jìnlái)",
+          "note": "come in"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (two women walking along a street)",
+          "answer": "A 过来 (guòlái)",
+          "filled_sentence": "A 过来 (guòlái)",
+          "note": "come over"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (two people walking into a house doorway)",
+          "answer": "D 进去 (jìnqù)",
+          "filled_sentence": "D 进去 (jìnqù)",
+          "note": "go in"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (woman coming down steps toward a man)",
+          "answer": "E 下来 (xiàlái)",
+          "filled_sentence": "E 下来 (xiàlái)",
+          "note": "come down"
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (father and child walking across a crosswalk)",
+          "answer": "B 过去 (guòqù)",
+          "filled_sentence": "B 过去 (guòqù)",
+          "note": "go over"
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (man going down stairs away from woman at top)",
+          "answer": "F 下去 (xiàqù)",
+          "filled_sentence": "F 下去 (xiàqù)",
+          "note": "go down"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月要去哪儿？ A 安妮家  B 男朋友家  C 中国朋友家",
+          "answer": "C",
+          "filled_sentence": "白家月要去中国朋友家。",
+          "note": "From Text 1"
+        },
+        {
+          "num": "2",
+          "question": "王一雪让她们什么时候到？ A 1点前  B 10点前  C 11点前",
+          "answer": "C",
+          "filled_sentence": "王一雪让她们11点前到。",
+          "note": "From Text 1"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮在等谁？",
+          "answer": "安妮在等白家月。",
+          "filled_sentence": "安妮在下面等白家月。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "安妮为什么让白家月快点儿？",
+          "answer": "因为她们第一次去中国朋友家，别晚了。",
+          "filled_sentence": "因为她们第一次去中国朋友家，安妮怕晚了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice",
+      "prompt": "完成对话。Complete the dialogues. (简单趋向补语 1)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 这就是我家，______看看吧。 B: 你家真漂亮！",
+          "answer": "进来",
+          "filled_sentence": "A: 这就是我家，进来看看吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 这些人都是你______的吗？ B: 对，他们都是我的朋友，你有事可以让他们帮忙。",
+          "answer": "请来（或：找来）",
+          "filled_sentence": "A: 这些人都是你请来的吗？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 喂！刘小雪，你什么时候______？我们都在下面等你呢。 B: 不好意思，我现在就______。",
+          "answer": "A: 下来 / B: 下去",
+          "filled_sentence": "A: 喂！刘小雪，你什么时候下来？我们都在下面等你呢。 B: 不好意思，我现在就下去。",
+          "note": "Speaker A is downstairs (下来); Speaker B is upstairs (下去)."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪给白家月和安妮介绍谁了？ A 她的孩子们  B 孩子们的爸爸  C 孩子们的爷爷和奶奶",
+          "answer": "C",
+          "filled_sentence": "王一雪给白家月和安妮介绍了孩子们的爷爷和奶奶。",
+          "note": "From Text 2"
+        },
+        {
+          "num": "2",
+          "question": "王一雪觉得白家月和安妮怎么样？ A 很漂亮  B 很客气  C 很不好意思",
+          "answer": "B",
+          "filled_sentence": "王一雪觉得白家月和安妮很客气。",
+          "note": "From Text 2"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月和安妮准备什么了？",
+          "answer": "她们准备了送给爷爷奶奶和孩子们的礼物。",
+          "filled_sentence": "白家月和安妮准备了礼物。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘爷爷觉得白家月和安妮怎么样？",
+          "answer": "刘爷爷觉得她们太客气了。",
+          "filled_sentence": "刘爷爷觉得白家月和安妮太客气了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues. (简单趋向补语 2)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 小李没来吃饭吗？ B: 他吃完了，已经______公司______了。（回）",
+          "answer": "回 ... 去",
+          "filled_sentence": "B: 他吃完了，已经回公司去了。",
+          "note": "Location noun 公司 goes before 去."
+        },
+        {
+          "num": "2",
+          "question": "A: 这么多水果是谁______的？（送） B: 家月和李文。你现在想吃吗？我去洗一洗。",
+          "answer": "送来",
+          "filled_sentence": "A: 这么多水果是谁送来的？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 你看见天中了吗？ B: 我看见他______书店了。（走）",
+          "answer": "走进",
+          "filled_sentence": "B: 我看见他走进书店了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天的菜是谁做的？ A 爷爷  B 奶奶  C 王一雪",
+          "answer": "C",
+          "filled_sentence": "今天的菜是王一雪自己做的。",
+          "note": "From Text 3"
+        },
+        {
+          "num": "2",
+          "question": "爷爷买什么了？ A 奶茶  B 绿茶  C 牛奶",
+          "answer": "A",
+          "filled_sentence": "爷爷买奶茶了。",
+          "note": "From Text 3"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "奶茶是在哪儿买的？",
+          "answer": "奶茶是在前边的商场买的。",
+          "filled_sentence": "奶茶是在前边的商场买的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "吃完饭，白家月她们要做什么？",
+          "answer": "她们要跟王一雪去前边的商场看看。",
+          "filled_sentence": "吃完饭，白家月她们可以跟王一雪去前边的商场看看。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues. (固定格式“都……了”)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: ______，我们快走吧。 B: 没事，9点前到就不晚。",
+          "answer": "都8点半了",
+          "filled_sentence": "A: 都8点半了，我们快走吧。",
+          "note": "Sample time before 9:00"
+        },
+        {
+          "num": "2",
+          "question": "A: 你这么晚回来，我们______。 B: 没关系，我在公司吃饭了。",
+          "answer": "都吃完了",
+          "filled_sentence": "A: 你这么晚回来，我们都吃完了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 你的病______，为什么还不去上班？ B: 我想再休息休息。",
+          "answer": "都好了",
+          "filled_sentence": "A: 你的病都好了，为什么还不去上班？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "回国前，白家月请王一雪到饭店吃饭。",
+          "answer": "× (False)",
+          "filled_sentence": "回国前一天，白家月和安妮去了王一雪家吃饭。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "因为白家月喜欢喝奶茶，所以爷爷准备了奶茶。",
+          "answer": "× (False)",
+          "filled_sentence": "课文只说刘爷爷准备了奶茶，没有说是因为白家月喜欢喝奶茶。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月和安妮是什么时候去的王一雪家？ A 回国前一天  B 买好礼物那天  C 到北京第一天",
+          "answer": "A",
+          "filled_sentence": "回国前一天，她们去的王一雪家。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月和安妮为什么是走回酒店的？ A 没有公交车  B 要去买杯奶茶  C 吃了太多东西",
+          "answer": "C",
+          "filled_sentence": "因为吃了太多东西，她们吃完饭是走回酒店的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 奶茶  B 下面  C 等  D 走  E 跟)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你喝过______吗？好不好喝？",
+          "answer": "A 奶茶",
+          "filled_sentence": "你喝过奶茶吗？好不好喝？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "桌子______有一个绿色的书包。",
+          "answer": "B 下面",
+          "filled_sentence": "桌子下面有一个绿色的书包。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "同学们，______我来。看，这是我们的新教室。",
+          "answer": "E 跟",
+          "filled_sentence": "同学们，跟我来。看，这是我们的新教室。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 家月，我不想打车，想______回学校。 B: 好啊，没问题。",
+          "answer": "D 走",
+          "filled_sentence": "A: 家月，我不想打车，想走回学校。 B: 好啊，没问题。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 公交车还没来，我们还是打车去吧。 B: 再______一下吧。",
+          "answer": "C 等",
+          "filled_sentence": "A: 公交车还没来，我们还是打车去吧。 B: 再等一下吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "______，你还不起来？",
+          "answer": "都8点了",
+          "filled_sentence": "都8点了，你还不起来？",
+          "note": "Picture shows an alarm clock at 8:00 and a person sleeping."
+        },
+        {
+          "num": "2",
+          "question": "他们要看电影，现在已经______。",
+          "answer": "进去了（或：进电影院去了）",
+          "filled_sentence": "他们要看电影，现在已经进去了。",
+          "note": "Picture shows people walking into a movie theater."
+        },
+        {
+          "num": "3",
+          "question": "晚饭______就做好了，你去洗洗手，准备吃饭吧。",
+          "answer": "一会儿",
+          "filled_sentence": "晚饭一会儿就做好了，你去洗洗手，准备吃饭吧。",
+          "note": "Picture shows a parent cooking with a child watching."
+        },
+        {
+          "num": "4",
+          "question": "她______一个苹果。",
+          "answer": "拿出（或：拿来）",
+          "filled_sentence": "她拿出一个苹果。",
+          "note": "Picture shows a woman taking an apple out of a refrigerator."
+        }
+      ]
+    },
+    {
+      "section": "Classroom Activity",
+      "prompt": "角色扮演 Role-Play: 四人一组，一人扮演主人，两人扮演家庭成员，一人扮演客人。客人来家里做客，大家互相打招呼，主人给家里人介绍客人，主人招待客人，等等。尽可能使用本课所学生词和语法。",
+      "items": [
+        {
+          "num": "1",
+          "question": "Xiaoyu's Example: A: 天中，快进来！ B: 谢谢，你家真漂亮啊！……",
+          "answer": "[Role-play dialogue practice]",
+          "filled_sentence": "A: 天中，快进来！ B: 谢谢，你家真漂亮啊！",
+          "note": "Group of four"
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content 5-1: 中国人打招呼的方式 The Way Chinese People Greet Each Other"
+  ]
+}

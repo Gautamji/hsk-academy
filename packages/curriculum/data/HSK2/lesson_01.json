@@ -1,0 +1,723 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 1,
+  "title_zh": "她请我们吃了北京烤鸭",
+  "title_en": "She treated us to Peking Duck",
+  "objectives": [
+    {
+      "zh": "能听懂并使用“请”“让”“叫”表达请求。",
+      "en": "Be able to understand and use “请”, “让”, and “叫” to express requests."
+    },
+    {
+      "zh": "掌握语气助词“吧”（2）的用法，能表达揣测、估计的语气。",
+      "en": "Master the use of the modal particle “吧” (2) to express a tone of speculation or estimation."
+    },
+    {
+      "zh": "掌握“是……的”句，能以此强调事情发生的时间、地点、方式等信息。",
+      "en": "Master the use of the “是……的” sentence to emphasize details such as the time, place, and manner of events."
+    },
+    {
+      "zh": "了解北京名菜烤鸭及其吃法。",
+      "en": "Learn about Peking Duck, a famous Beijing specialty, and the proper way to enjoy it."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "pos": "adv.",
+      "english": "exactly; precisely",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "pos": "prep.",
+      "english": "(used to introduce the recipient of an action) to; for",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "pos": "v.",
+      "english": "let; allow",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": "v.",
+      "english": "meet; welcome; receive",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "次",
+      "pinyin": "cì",
+      "pos": "m.",
+      "english": "(indicating how many times or which time something happens) time; occurrence",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "旅游",
+      "pinyin": "lǚyóu",
+      "pos": "v.",
+      "english": "travel; make a tour",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "pos": "v.",
+      "english": "help",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不好意思",
+      "pinyin": "bù hǎoyisi",
+      "pos": "",
+      "english": "find it embarrassing (to do sth)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "pos": "adv.",
+      "english": "already",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": "conj.",
+      "english": "then",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "pos": "v.",
+      "english": "introduce",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有时",
+      "pinyin": "yǒushí",
+      "pos": "adv.",
+      "english": "sometimes",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "pos": "v.",
+      "english": "understand; know",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "pos": "n.",
+      "english": "meaning; idea",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "北京烤鸭",
+      "pinyin": "Běijīng Kǎoyā",
+      "pos": "n.",
+      "english": "Peking Duck",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在机场，王一雪接到了白家月和安妮。At the airport, Wang Yixue picked up Bai Jiayue and Annie.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "请问，您是王一飞老师的姐姐吗？",
+          "pinyin": "Qǐngwèn, nín shì Wáng Yīfēi lǎoshī de jiějie ma?",
+          "english": "Excuse me, are you Ms. Wang Yifei's cousin?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "是的，你们就是她的学生吧？",
+          "pinyin": "Shì de, nǐmen jiù shì tā de xuésheng ba?",
+          "english": "Yes, I am. You two must be her students, right?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "对。我是白家月，她是安妮。",
+          "pinyin": "Duì. Wǒ shì Bái Jiāyuè, tā shì Ānnī.",
+          "english": "Exactly. I'm Bai Jiayue, and this is Annie."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "你们好，我叫王一雪。一飞给我打电话了，让我来接你们。",
+          "pinyin": "Nǐmen hǎo, wǒ jiào Wáng Yīxuě. Yīfēi gěi wǒ dǎ diànhuà le, ràng wǒ lái jiē nǐmen.",
+          "english": "Hello, I'm Wang Yixue. Yifei called me and asked me to pick you up."
+        },
+        {
+          "speaker": "白家月、安妮",
+          "hanzi": "谢谢您。",
+          "pinyin": "Xièxie nín.",
+          "english": "Thank you very much."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "english": "You're welcome."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在王一雪的车里，白家月、安妮和王一雪在聊天儿。In Wang Yixue's car, Bai Jiayue, Annie, and Wang Yixue were chatting.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "你们是第一次来北京吗？",
+          "pinyin": "Nǐmen shì dì-yī cì lái Běijīng ma?",
+          "english": "Is this your first visit to Beijing?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "是的，我们都是第一次来。",
+          "pinyin": "Shì de, wǒmen dōu shì dì-yī cì lái.",
+          "english": "Yes, it's the first time for both of us."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "你们是来学中文的吗？",
+          "pinyin": "Nǐmen shì lái xué Zhōngwén de ma?",
+          "english": "Are you here to learn Chinese?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "不是，我们是来旅游的。",
+          "pinyin": "Bú shì, wǒmen shì lái lǚyóu de.",
+          "english": "No, we're here for sightseeing."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "我这几天都不忙，你们有事就找我。",
+          "pinyin": "Wǒ zhè jǐ tiān dōu bù máng, nǐmen yǒu shì jiù zhǎo wǒ.",
+          "english": "I'm not busy these days. If you need anything, just let me know."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "好的，谢谢您。",
+          "pinyin": "Hǎo de, xièxie nín.",
+          "english": "Okay, thank you."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在王一雪的车上，白家月接了个电话。In Wang Yixue's car, Bai Jiayue was receiving a phone call.",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "hanzi": "喂，家月，你明天有时间吗？我想请你帮个忙。",
+          "pinyin": "Wèi, Jiāyuè, nǐ míngtiān yǒu shíjiān ma? Wǒ xiǎng qǐng nǐ bāng ge máng.",
+          "english": "Hello, Jiayue. Do you have time tomorrow? I'd like to ask you for a favor."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "不好意思，天中，我已经到北京了。",
+          "pinyin": "Bù hǎoyisi, Tiānzhōng, wǒ yǐjīng dào Běijīng le.",
+          "english": "Sorry, Tianzhong. I'm already in Beijing."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "你是什么时候到的？",
+          "pinyin": "Nǐ shì shénme shíhou dào de?",
+          "english": "When did you get there?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。",
+          "pinyin": "Wǒ shì jīntiān zǎoshang dào de. Nǐ yǒu shì kěyǐ jiào Lǐ Wén bāngmáng, tā hái zài xuéxiào ne.",
+          "english": "I arrived this morning. If you need anything, you can ask Li Wen for help—he's still at school."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "好的，那我给他打个电话。",
+          "pinyin": "Hǎo de, nà wǒ gěi tā dǎ ge diànhuà.",
+          "english": "Okay. Then I'll give him a call."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "好，再见！",
+          "pinyin": "Hǎo, zàijiàn!",
+          "english": "All right. Goodbye!"
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在酒店，白家月给王一飞发信息。At the hotel, Bai Jiayue was sending a message to Wang Yifei.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "王老师，我们已经到北京了，是您姐姐来接的我们。她请我们吃了北京烤鸭，还给我们介绍了很多东西。我们的中文不太好，有时不太懂她的意思。",
+          "pinyin": "Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le, shì nín jiějie lái jiē de wǒmen. Tā qǐng wǒmen chīle Běijīng Kǎoyā, hái gěi wǒmen jièshàole hěn duō dōngxi. Wǒmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng tā de yìsi.",
+          "english": "Ms. Wang, we've already arrived in Beijing. Your cousin came to pick us up, treated us to Peking Duck, and told us about many things. Our Chinese isn't very good, so sometimes we don't quite understand her."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "语气助词“吧”（2）",
+      "title_en": "Modal Particle “吧” (2)",
+      "explanation": "语气助词“吧”用在疑问句末尾，表达揣测、估计的语气。The modal particle “吧” is used at the end of an interrogative sentence to express a tone of speculation or estimation.",
+      "examples": [
+        {
+          "hanzi": "你们就是她的学生吧？",
+          "pinyin": "Nǐmen jiù shì tā de xuésheng ba?",
+          "english": "You must be her students, right?"
+        },
+        {
+          "hanzi": "她唱歌很好听吧？",
+          "pinyin": "Tā chànggē hěn hǎotīng ba?",
+          "english": "She sings very well, doesn't she?"
+        },
+        {
+          "hanzi": "陈天中是泰国人吧？",
+          "pinyin": "Chén Tiānzhōng shì Tàiguórén ba?",
+          "english": "Chen Tianzhong is Thai, isn't he?"
+        }
+      ]
+    },
+    {
+      "title_zh": "“是……的”句",
+      "title_en": "“是……的” Sentence",
+      "explanation": "“是……的”句用来强调事情发生的时间、地点、方式、动作者、目的等。肯定句和疑问句中可以省略“是”，否定句中不能省略“是”。The “是……的” sentence can be used to emphasize the time, place, manner, agent, purpose, etc., of an event. In affirmative and interrogative sentences, “是” can be omitted, but it cannot be omitted in negative sentences.",
+      "examples": [
+        {
+          "hanzi": "我们是来旅游的。",
+          "pinyin": "Wǒmen shì lái lǚyóu de.",
+          "english": "We came here to travel."
+        },
+        {
+          "hanzi": "苹果在哪儿买的？",
+          "pinyin": "Píngguǒ zài nǎr mǎi de?",
+          "english": "Where did you buy the apples?"
+        },
+        {
+          "hanzi": "我们不是坐出租车去的。",
+          "pinyin": "Wǒmen bú shì zuò chūzūchē qù de.",
+          "english": "We didn't go by taxi."
+        }
+      ]
+    },
+    {
+      "title_zh": "兼语句",
+      "title_en": "Pivotal Sentences",
+      "explanation": "兼语句的谓语由两个动词短语组成，前一个动词的宾语是第二个动词的主语。前一个动词是“请、让、叫”时，表示让某人做某事。基本结构：主语+请/让/叫+宾语（→主语）+动词或动词性短语。A pivotal sentence consists of two verbal phrases, in which the object of the first verb serves as the subject of the second verb. When the preceding verb is “请”, “让”, or “叫”, it indicates asking or having someone do something. Basic structure: Subject + 请/让/叫 + Object (→Subject) + Verb or Verbal Phrase.",
+      "examples": [
+        {
+          "hanzi": "我想请你帮个忙。",
+          "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng.",
+          "english": "I'd like to ask you to do me a favor."
+        },
+        {
+          "hanzi": "王老师让我们说中文。",
+          "pinyin": "Wáng lǎoshī ràng wǒmen shuō Zhōngwén.",
+          "english": "Ms. Wang asks us to speak Chinese."
+        },
+        {
+          "hanzi": "妈妈叫孩子们回家。",
+          "pinyin": "Māma jiào háizimen huí jiā.",
+          "english": "Mom tells the children to go home."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures. (A 不好意思, B 旅游, C 介绍, D 帮忙)",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1: Man helping an elderly man carry bags",
+          "answer": "D 帮忙",
+          "filled_sentence": "帮忙 (bāngmáng)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2: Woman looking embarrassed/apologetic",
+          "answer": "A 不好意思",
+          "filled_sentence": "不好意思 (bù hǎoyisi)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3: Family taking a selfie while sightseeing at Temple of Heaven",
+          "answer": "B 旅游",
+          "filled_sentence": "旅游 (lǚyóu)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4: Woman introducing two people to each other",
+          "answer": "C 介绍",
+          "filled_sentence": "介绍 (jièshào)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "回忆自己上次出行的经历，完成下面的调查表。Recall your last travel experience and complete the following survey.",
+      "items": [
+        {
+          "num": "1",
+          "question": "出发时间 Departure Time (什么时候去的)",
+          "answer": "我是去年夏天去的。",
+          "filled_sentence": "我是去年夏天去的。",
+          "note": "Open-ended sample answer using 是……的."
+        },
+        {
+          "num": "2",
+          "question": "同伴 Companions (和谁去的)",
+          "answer": "我是和朋友一起去的。",
+          "filled_sentence": "我是和朋友一起去的。",
+          "note": "Open-ended sample answer."
+        },
+        {
+          "num": "3",
+          "question": "旅行方式 Travel Method (怎么去的)",
+          "answer": "我是坐飞机去的。",
+          "filled_sentence": "我是坐飞机去的。",
+          "note": "Open-ended sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "谁来接白家月了？ A 王一飞  B 王一雪  C 她的姐姐",
+          "answer": "B 王一雪",
+          "filled_sentence": "王一雪来接白家月了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一飞给谁打电话了？ A 安妮  B 白家月  C 王一雪",
+          "answer": "C 王一雪",
+          "filled_sentence": "王一飞给王一雪打电话了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "来北京前，白家月认识王一雪吗？",
+          "answer": "不认识。",
+          "filled_sentence": "来北京前，白家月不认识王一雪。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪在做什么？",
+          "answer": "她在机场接白家月和安妮。",
+          "filled_sentence": "王一雪在机场接白家月和安妮。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice (吧)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 这是______？ B: 对，是我的手机，谢谢你！",
+          "answer": "你的手机吧",
+          "filled_sentence": "A: 这是你的手机吧？ B: 对，是我的手机，谢谢你！",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 你______？认识你很高兴。 B: 是。认识你，我也很高兴。",
+          "answer": "是安妮吧",
+          "filled_sentence": "A: 你是安妮吧？认识你很高兴。 B: 是。认识你，我也很高兴。",
+          "note": "Any appropriate name/identity with 吧."
+        },
+        {
+          "num": "3",
+          "question": "A: 很晚了，老师______？ B: 那我们明天再去学校找她。",
+          "answer": "回家了吧",
+          "filled_sentence": "A: 很晚了，老师回家了吧？ B: 那我们明天再去学校找她。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月是第几次来北京？ A 第一次  B 第四次  C 第七次",
+          "answer": "A 第一次",
+          "filled_sentence": "白家月是第一次来北京。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月和安妮是来北京做什么的？ A 旅游  B 学中文  C 找王一雪",
+          "answer": "A 旅游",
+          "filled_sentence": "白家月和安妮是来北京旅游的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪这几天忙不忙？",
+          "answer": "不忙，她这几天都不忙。",
+          "filled_sentence": "王一雪这几天都不忙。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月有事可以找谁？",
+          "answer": "可以找王一雪。",
+          "filled_sentence": "白家月有事可以找王一雪。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice (是……的)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你是坐车来学校的吗？ B: ______。",
+          "answer": "是的，我是坐车来学校的。（或：不是，我是走路来的。）",
+          "filled_sentence": "A: 你是坐车来学校的吗？ B: 是的，我是坐车来学校的。",
+          "note": "Open-ended sample answer."
+        },
+        {
+          "num": "2",
+          "question": "A: 你今天是几点到学校的？ B: ______。",
+          "answer": "我今天是八点到学校的。",
+          "filled_sentence": "A: 你今天是几点到学校的？ B: 我今天是八点到学校的。",
+          "note": "Open-ended sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A: ______？ B: 我是在书店看见安妮的。",
+          "answer": "你是在哪儿看见安妮的",
+          "filled_sentence": "A: 你是在哪儿看见安妮的？ B: 我是在书店看见安妮的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "陈天中为什么给白家月打电话？ A 找她帮忙  B 请她吃饭  C 让她接个朋友",
+          "answer": "A 找她帮忙",
+          "filled_sentence": "陈天中给白家月打电话是找她帮忙。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月是什么时候到北京的？ A 昨天中午  B 昨天晚上  C 今天早上",
+          "answer": "C 今天早上",
+          "filled_sentence": "白家月是今天早上到北京的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月现在在哪儿？",
+          "answer": "她已经在北京了（在王一雪的车上）。",
+          "filled_sentence": "白家月现在已经在北京了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月让陈天中找谁帮忙？为什么？",
+          "answer": "让他找李文帮忙，因为李文还在学校。",
+          "filled_sentence": "白家月让陈天中找李文帮忙，因为李文还在学校。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice (兼语句)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 明天我想请______来______。 B: 好的，我下班后去买点儿菜。",
+          "answer": "你 / 我家吃饭",
+          "filled_sentence": "A: 明天我想请你来我家吃饭。 B: 好的，我下班后去买点儿菜。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 家月，王老师让______去______。 B: 好的，我现在就去找她。",
+          "answer": "你 / 办公室找她",
+          "filled_sentence": "A: 家月，王老师让你去办公室找她。 B: 好的，我现在就去找她。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 小雪，你去哪儿？ B: 我去超市。妈妈叫______。",
+          "answer": "我去买点儿东西",
+          "filled_sentence": "B: 我去超市。妈妈叫我去买点儿东西。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王老师到北京了，是她姐姐来接的她。",
+          "answer": "False (×)",
+          "filled_sentence": "白家月和安妮到北京了，是王老师的姐姐来接的她们。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月现在要去饭店吃北京烤鸭。",
+          "answer": "False (×)",
+          "filled_sentence": "王老师的姐姐已经请她们吃了北京烤鸭。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Post-Reading",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王老师的姐姐请白家月吃什么了？ A 面包  B 饺子  C 北京烤鸭",
+          "answer": "C 北京烤鸭",
+          "filled_sentence": "王老师的姐姐请白家月吃北京烤鸭了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月为什么不懂王老师姐姐的意思？ A 她不会中文  B 她的中文不太好  C 没有王老师帮忙",
+          "answer": "B 她的中文不太好",
+          "filled_sentence": "因为她的中文不太好，所以有时不太懂王老师姐姐的意思。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 帮忙, B 已经, C 意思, D 介绍, E 有时)",
+      "items": [
+        {
+          "num": "1",
+          "question": "我______去电影院看个电影。",
+          "answer": "E 有时",
+          "filled_sentence": "我有时去电影院看个电影。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "上课要多听、多说，你懂我的______吗？",
+          "answer": "C 意思",
+          "filled_sentence": "上课要多听、多说，你懂我的意思吗？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我很喜欢北京，这______是我第三次来北京了。",
+          "answer": "B 已经",
+          "filled_sentence": "我很喜欢北京，这已经是我第三次来北京了。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 安妮，我给你______一下，这是我的中国朋友李文。 B: 你好，李文。认识你很高兴。",
+          "answer": "D 介绍",
+          "filled_sentence": "安妮，我给你介绍一下，这是我的中国朋友李文。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 今天的工作太多了！ B: 那你找个人来______吧。",
+          "answer": "A 帮忙",
+          "filled_sentence": "那你找个人来帮忙吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们是开车______。（Picture: family with camper van and luggage）",
+          "answer": "去旅游的",
+          "filled_sentence": "他们是开车去旅游的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "妈妈______孩子们______。（Picture: mother bringing food to children at table）",
+          "answer": "叫 / 吃饭（或：让 / 吃饭）",
+          "filled_sentence": "妈妈叫孩子们吃饭。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他们______去的。（Picture: two people walking toward an airplane with suitcases）",
+          "answer": "是坐飞机",
+          "filled_sentence": "他们是坐飞机去的。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "她______7点______。（Picture: woman stretching in bed with alarm clock showing 7:00）",
+          "answer": "是 / 起床的",
+          "filled_sentence": "她是7点起床的。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "Xiaoyu's Tip: 此处“多听、多说”表示反复多次地听和说。Here, “多听、多说” denotes repeated listening and speaking.",
+    "Classroom Activity (Role-Play): Work in pairs. One student plays the person picking up a friend at the train station, and the other plays the friend who has just got out of the station. Ask about the purpose of the visit, the place the friend is going to, etc.",
+    "Xiaoyu's Bonus Content 1-1: 北京烤鸭的吃法 (The Proper Way to Enjoy Peking Duck)."
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 6,
+  "title_zh": "小雪，生日快乐！",
+  "title_en": "Happy birthday, Xiaoxue!",
+  "objectives": [
+    {
+      "zh": "能听懂并使用形容词重叠形式描述性质或状态。",
+      "en": "Be able to understand and use reduplicated adjectives to describe qualities or states."
+    },
+    {
+      "zh": "掌握固定短语“什么的”的用法，能表达列举未尽的意思。",
+      "en": "Master the use of the set phrase “什么的” to express incomplete enumeration."
+    },
+    {
+      "zh": "掌握结构助词“地”的用法，能描述动作进行的方式或状态。",
+      "en": "Master the use of the structural particle “地” to describe the manner or state in which an action is carried out."
+    },
+    {
+      "zh": "了解中国人庆祝生日的习俗。",
+      "en": "Understand how Chinese people celebrate birthdays and their related customs."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "生日",
+      "pinyin": "shēngrì",
+      "pos": "n.",
+      "english": "birthday",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "pos": "v.",
+      "english": "forget",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "画",
+      "pinyin": "huà",
+      "pos": "v./n.",
+      "english": "draw; painting",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "画笔",
+      "pinyin": "huàbǐ",
+      "pos": "n.",
+      "english": "color pen; paintbrush",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "pos": "n.",
+      "english": "cake",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "pos": "adj.",
+      "english": "happy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "打开",
+      "pinyin": "dǎkāi",
+      "pos": "v.",
+      "english": "open",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "pos": "adj.",
+      "english": "long",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "pos": "n.",
+      "english": "fish",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "肉",
+      "pinyin": "ròu",
+      "pos": "n.",
+      "english": "meat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guò",
+      "pos": "v.",
+      "english": "spend time",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "de",
+      "pos": "part.",
+      "english": "used with an adverb or adverbial phrase",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "床",
+      "pinyin": "chuáng",
+      "pos": "n.",
+      "english": "bed",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "pos": "adj.",
+      "english": "comfortable",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，刘明和王一雪在聊天儿。At home, Liu Ming and Wang Yixue were chatting.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "明天就是女儿的生日了。",
+          "pinyin": "Míngtiān jiù shì nǚ'ér de shēngrì le.",
+          "english": "Tomorrow is our daughter's birthday."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "你不说，我还真忘了。我们给她准备个什么礼物呢？",
+          "pinyin": "Nǐ bù shuō, wǒ hái zhēn wàng le. Wǒmen gěi tā zhǔnbèi gè shénme lǐwù ne?",
+          "english": "I would have totally forgotten if you hadn't reminded me. What should we get her as a gift?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "她喜欢画画，你觉得画笔怎么样？",
+          "pinyin": "Tā xǐhuan huà huà, nǐ juéde huàbǐ zěnmeyàng?",
+          "english": "She likes drawing. How about some color pens?"
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "就送画笔吧！",
+          "pinyin": "Jiù sòng huàbǐ ba!",
+          "english": "Let's get her color pens!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "那我明天上午就去买。",
+          "pinyin": "Nà wǒ míngtiān shàngwǔ jiù qù mǎi.",
+          "english": "I'll go buy them tomorrow morning."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "好的！我再给她买个大大的生日蛋糕。",
+          "pinyin": "Hǎo de! Wǒ zài gěi tā mǎi gè dàdà de shēngrì dàngāo.",
+          "english": "Sure! I'll also get her a big birthday cake."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在客厅，刘明一家人在聊天儿。In the living room, Liu Ming and his family were chatting.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "hanzi": "小雪，生日快乐！",
+          "pinyin": "Xiǎoxuě, shēngrì kuàilè!",
+          "english": "Happy birthday, Xiaoxue!"
+        },
+        {
+          "speaker": "刘小明",
+          "hanzi": "姐姐，生日快乐！",
+          "pinyin": "Jiějie, shēngrì kuàilè!",
+          "english": "Happy birthday, sister!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "小雪，这是爸爸、妈妈送你的礼物。",
+          "pinyin": "Xiǎoxuě, zhè shì bàba, māma sòng nǐ de lǐwù.",
+          "english": "Xiaoxue, here's a gift from dad and mom."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "你打开看看喜欢不喜欢。",
+          "pinyin": "Nǐ dǎkāi kànkan xǐhuan bu xǐhuan.",
+          "english": "Go ahead and open it—see if you like it."
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "画笔！我很喜欢！",
+          "pinyin": "Huàbǐ! Wǒ hěn xǐhuan!",
+          "english": "Color pens! I love them!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "那你想画点儿什么？",
+          "pinyin": "Nà nǐ xiǎng huà diǎnr shénme?",
+          "english": "What would you like to draw?"
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "画我们的家！有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫什么的。",
+          "pinyin": "Huà wǒmen de jiā! Yǒu bàba, māma, dìdi, hái yǒu hēisè de gǒu, báisè de māo shénmede.",
+          "english": "Our home! With dad, mom, my little brother, and our black dog, white cat, and all the others."
+        },
+        {
+          "speaker": "刘小明",
+          "hanzi": "那我要画一个穿白色衣服的姐姐。",
+          "pinyin": "Nà wǒ yào huà yí gè chuān báisè yīfu de jiějie.",
+          "english": "Then I'll draw a sister in white clothes."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在客厅，刘明一家人在给刘小雪过生日。In the living room, Liu Ming and his family were celebrating Liu Xiaoxue's birthday.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "hanzi": "小雪，看看今天有什么好吃的。",
+          "pinyin": "Xiǎoxuě, kànkan jīntiān yǒu shénme hǎochī de.",
+          "english": "Xiaoxue, take a look at all the delicious food we have today."
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "长长的面条儿，大大的蛋糕。",
+          "pinyin": "Chángcháng de miàntiáor, dàdà de dàngāo.",
+          "english": "Long noodles and a big cake."
+        },
+        {
+          "speaker": "刘明",
+          "hanzi": "你看，还有鱼啊肉啊什么的，都是你喜欢吃的。",
+          "pinyin": "Nǐ kàn, hái yǒu yú a ròu a shénmede, dōu shì nǐ xǐhuan chī de.",
+          "english": "Look, there's fish, meat, and other dishes too. They're all your favorites."
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "谢谢爸爸、妈妈！",
+          "pinyin": "Xièxie bàba, māma!",
+          "english": "Thank you, Dad and Mom!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "快去叫弟弟过来吃饭吧，吃完饭我们还要出去玩呢。",
+          "pinyin": "Kuài qù jiào dìdi guòlái chī fàn ba, chīwán fàn wǒmen hái yào chūqù wán ne.",
+          "english": "Go call your little brother to come and eat. After dinner, we'll go out and have some fun!"
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "过生日真好啊！",
+          "pinyin": "Guò shēngrì zhēn hǎo a!",
+          "english": "Birthdays are so wonderful!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "是的，过生日就要吃好吃的，还要高高兴兴地玩。",
+          "pinyin": "Shì de, guò shēngrì jiù yào chī hǎochī de, hái yào gāogāoxìngxìng de wán.",
+          "english": "That's right! On your birthday, you should enjoy good food and have lots of fun."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，王一雪在写日记。In the room, Wang Yixue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "hanzi": "今天是女儿的生日。我们买了蛋糕，做了面条儿，还做了鱼啊肉啊什么的。吃完晚饭，一家人去看了个电影。回家后，孩子们早早地就上床了。明天不上学，他们说要舒舒服服地睡一觉，让我们晚点儿叫他们起床。这是很忙、很累，但很快乐的一天。",
+          "pinyin": "Jīntiān shì nǚ'ér de shēngrì. Wǒmen mǎile dàngāo, zuòle miàntiáor, hái zuòle yú a ròu a shénmede. Chīwán wǎnfàn, yì jiā rén qù kànle gè diànyǐng. Huí jiā hòu, háizimen zǎozǎo de jiù shàng chuáng le. Míngtiān bú shàngxué, tāmen shuō yào shūshūfúfú de shuì yí jiào, ràng wǒmen wǎn diǎnr jiào tāmen qǐchuáng. Zhè shì hěn máng, hěn lèi, dàn hěn kuàilè de yì tiān.",
+          "english": "Today was our daughter's birthday. We bought a cake, made noodles, and prepared dishes such as fish, meat, and others. After dinner, our whole family went to watch a movie. When we got home, the children went to bed early. Since there's no school tomorrow, they said they wanted to sleep soundly and comfortably, and asked us to wake them up later. It was a busy and tiring day, but full of joy."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "形容词重叠",
+      "title_en": "Adjective Reduplication",
+      "explanation": "单音节形容词“A”的重叠形式为“AA”，双音节形容词“AB”的重叠形式一般为“AABB”。形容词重叠表示程度深或者表达喜爱的情感。The reduplicated form of a monosyllabic adjective “A” is “AA”, while the reduplicated form of a disyllabic adjective “AB” is generally “AABB”. Adjective reduplication is often used to intensify the degree of the adjective or to express feelings of fondness or affection.",
+      "examples": [
+        {
+          "hanzi": "我再给她买个大大的生日蛋糕。",
+          "pinyin": "Wǒ zài gěi tā mǎi gè dàdà de shēngrì dàngāo.",
+          "english": "I'll also buy her a big birthday cake."
+        },
+        {
+          "hanzi": "这只猫小小的，真让人喜欢。",
+          "pinyin": "Zhè zhī māo xiǎoxiǎo de, zhēn ràng rén xǐhuan.",
+          "english": "This cat is so tiny and adorable."
+        },
+        {
+          "hanzi": "一雪的女儿每天都漂漂亮亮的。",
+          "pinyin": "Yīxuě de nǚ'ér měitiān dōu piàopiàoliàngliàng de.",
+          "english": "Yixue's daughter looks pretty every day."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定短语“什么的”",
+      "title_en": "Set Phrase “什么的”",
+      "explanation": "固定短语“什么的”表示“……之类”的意思。基本结构：……什么的。The set phrase “什么的” indicates “and so on” or “and the like”. Basic structure: ……什么的.",
+      "examples": [
+        {
+          "hanzi": "画我们的家！有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫什么的。",
+          "pinyin": "Huà wǒmen de jiā! Yǒu bàba, māma, dìdi, hái yǒu hēisè de gǒu, báisè de māo shénmede.",
+          "english": "Draw our home! There's Dad, Mom, little brother, and the black dog, white cat, and so on."
+        },
+        {
+          "hanzi": "桌子上有电脑、杯子、书和画笔什么的。",
+          "pinyin": "Zhuōzi shàng yǒu diànnǎo, bēizi, shū hé huàbǐ shénmede.",
+          "english": "On the desk there are a computer, cups, books, color pens, and the like."
+        },
+        {
+          "hanzi": "她拿来了一些水、面包和苹果什么的。",
+          "pinyin": "Tā náláile yìxiē shuǐ, miànbāo hé píngguǒ shénmede.",
+          "english": "She brought some water, bread, apples, and the like."
+        }
+      ]
+    },
+    {
+      "title_zh": "结构助词“地”",
+      "title_en": "Structural Particle “地”",
+      "explanation": "结构助词“地”一般用在形容词和动词中间，表示动作行为的状态或方式。The structural particle “地” is generally placed between an adjective and a verb to indicate the manner or state in which an action is performed.",
+      "examples": [
+        {
+          "hanzi": "过生日就要吃好吃的，还要高高兴兴地玩。",
+          "pinyin": "Guò shēngrì jiù yào chī hǎochī de, hái yào gāogāoxìngxìng de wán.",
+          "english": "On your birthday, you should eat delicious food and play happily."
+        },
+        {
+          "hanzi": "老师早早地到了教室。",
+          "pinyin": "Lǎoshī zǎozǎo de dàole jiàoshì.",
+          "english": "The teacher arrived at the classroom early."
+        },
+        {
+          "hanzi": "爸爸很快地吃完早饭，就去上班了。",
+          "pinyin": "Bàba hěn kuài de chīwán zǎofàn, jiù qù shàngbān le.",
+          "english": "Dad finished breakfast quickly and went to work."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (three happy smiling children)",
+          "answer": "D 快乐 (kuàilè)",
+          "filled_sentence": "D 快乐 (kuàilè)",
+          "note": "happy"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (row of colorful markers/pens)",
+          "answer": "B 画笔 (huàbǐ)",
+          "filled_sentence": "B 画笔 (huàbǐ)",
+          "note": "color pen; paintbrush"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (a fish)",
+          "answer": "A 鱼 (yú)",
+          "filled_sentence": "A 鱼 (yú)",
+          "note": "fish"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (white bed)",
+          "answer": "C 床 (chuáng)",
+          "filled_sentence": "C 床 (chuáng)",
+          "note": "bed"
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (woman opening a gift box)",
+          "answer": "D 打开礼物 (dǎkāi lǐwù)",
+          "filled_sentence": "D 打开礼物 (dǎkāi lǐwù)",
+          "note": "open a gift"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (child drawing)",
+          "answer": "A 画画 (huà huà)",
+          "filled_sentence": "A 画画 (huà huà)",
+          "note": "draw; paint"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (children celebrating birthday with cake and party hats)",
+          "answer": "B 过生日 (guò shēngrì)",
+          "filled_sentence": "B 过生日 (guò shēngrì)",
+          "note": "celebrate a birthday"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (man relaxing comfortably in a lounge chair)",
+          "answer": "C 很舒服 (hěn shūfu)",
+          "filled_sentence": "C 很舒服 (hěn shūfu)",
+          "note": "very comfortable"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘明要准备什么礼物？ A 画  B 衣服  C 画笔",
+          "answer": "C",
+          "filled_sentence": "王一雪和刘明要准备画笔。",
+          "note": "From Text 1"
+        },
+        {
+          "num": "2",
+          "question": "王一雪什么时候去买礼物？ A 明天早上  B 明天上午  C 明天晚上",
+          "answer": "B",
+          "filled_sentence": "王一雪明天上午去买礼物。",
+          "note": "From Text 1"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "明天是谁的生日？",
+          "answer": "明天是女儿（刘小雪）的生日。",
+          "filled_sentence": "明天是王一雪和刘明的女儿（刘小雪）的生日。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他们为什么觉得画笔是很好的礼物？",
+          "answer": "因为女儿喜欢画画。",
+          "filled_sentence": "因为小雪喜欢画画，所以他们觉得画笔是很好的礼物。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice",
+      "prompt": "完成对话。Complete the dialogues. (形容词重叠)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 今天买的苹果______。 B: 我吃了一个，也很好吃。",
+          "answer": "红红的（或：大大的）",
+          "filled_sentence": "A: 今天买的苹果红红的。",
+          "note": "Monosyllabic adjective reduplication AA + 的"
+        },
+        {
+          "num": "2",
+          "question": "A: 这家饭店的饺子______，我一次能吃二十个。 B: 吃吧，我知道你爱吃饺子。",
+          "answer": "小小的（或：香香的）",
+          "filled_sentence": "A: 这家饭店的饺子小小的，我一次能吃二十个。",
+          "note": "Monosyllabic adjective reduplication AA + 的"
+        },
+        {
+          "num": "3",
+          "question": "A: 这几天你在家______休息，别出去了。 B: 好的，我也觉得太累了。",
+          "answer": "好好（或：舒舒服服地）",
+          "filled_sentence": "A: 这几天你在家舒舒服服地休息，别出去了。",
+          "note": "Reduplicated adjective modifying 休息"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小雪想画什么？ A 黑色的狗  B 黑色的猫  C 白色的衣服",
+          "answer": "A",
+          "filled_sentence": "刘小雪想画黑色的狗（还有白色的猫、爸爸、妈妈、弟弟）。",
+          "note": "From Text 2"
+        },
+        {
+          "num": "2",
+          "question": "刘小明想画什么？ A 爸爸  B 妈妈  C 姐姐",
+          "answer": "C",
+          "filled_sentence": "刘小明想画一个穿白色衣服的姐姐。",
+          "note": "From Text 2"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "爸爸、妈妈送了小雪什么礼物？",
+          "answer": "画笔。",
+          "filled_sentence": "爸爸、妈妈送了小雪画笔。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "小雪喜欢这个礼物吗？",
+          "answer": "喜欢，她很喜欢。",
+          "filled_sentence": "小雪很喜欢这个礼物。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues. (固定短语“什么的”)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你爱吃什么？ B: ______，我都爱吃。",
+          "answer": "鱼啊肉啊什么的（或：苹果、香蕉什么的）",
+          "filled_sentence": "B: 鱼啊肉啊什么的，我都爱吃。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 那间教室里有些什么？ B: ______。",
+          "answer": "有桌子、椅子什么的。",
+          "filled_sentence": "B: 那间教室里有桌子、椅子什么的。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 休息的时候，你喜欢做些什么？ B: ______。",
+          "answer": "我喜欢看书、看电影什么的。",
+          "filled_sentence": "B: 我喜欢听音乐、看电影什么的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天的东西都是谁爱吃的？ A 爸爸  B 妈妈  C 小雪",
+          "answer": "C",
+          "filled_sentence": "今天的东西都是小雪喜欢吃的。",
+          "note": "From Text 3"
+        },
+        {
+          "num": "2",
+          "question": "他们吃完饭要做什么？ A 休息  B 买蛋糕  C 出去玩",
+          "answer": "C",
+          "filled_sentence": "吃完饭他们还要出去玩。",
+          "note": "From Text 3"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明和王一雪准备了哪些吃的？",
+          "answer": "准备了长长的面条儿、大大的蛋糕，还有鱼啊肉啊什么的。",
+          "filled_sentence": "他们准备了面条儿、蛋糕，还有鱼啊肉啊什么的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘小雪为什么觉得过生日真好？",
+          "answer": "因为过生日可以吃好吃的，还可以高高兴兴地玩。",
+          "filled_sentence": "因为过生日有好吃的东西，还可以出去玩。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues. (结构助词“地”)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你姐姐去哪儿了？ B: 她生病了，______回房间休息了。（早）",
+          "answer": "早早地",
+          "filled_sentence": "B: 她生病了，早早地回房间休息了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 你回家______睡一觉，明天也别来上班了。（好） B: 好的，您也别太累了。",
+          "answer": "好好地",
+          "filled_sentence": "A: 你回家好好地睡一觉，明天也别来上班了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 小明喜欢你送的礼物吗？ B: 喜欢，他拿到礼物______说：“这个礼物太好了！”（高兴）",
+          "answer": "高高兴兴地",
+          "filled_sentence": "B: 喜欢，他拿到礼物高高兴兴地说：“这个礼物太好了！”",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "女儿学会做面条儿了。",
+          "answer": "× (False)",
+          "filled_sentence": "是爸爸妈妈做了面条儿，不是女儿做的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪今天高高兴兴地过了个生日。",
+          "answer": "× (False)",
+          "filled_sentence": "今天是女儿（刘小雪）的生日，不是王一雪过生日。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天他们一起做什么了？ A 看电影  B 做蛋糕  C 出去吃饭",
+          "answer": "A",
+          "filled_sentence": "吃完晚饭，一家人去看了个电影。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "孩子们明天为什么要晚点儿起床？ A 太累了  B 不上学  C 过生日",
+          "answer": "B",
+          "filled_sentence": "因为明天不上学，所以孩子们要晚点儿起床。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 忘  B 快乐  C 打开  D 画  E 床)",
+      "items": [
+        {
+          "num": "1",
+          "question": "明天10点去小雪家，你别______了。",
+          "answer": "A 忘",
+          "filled_sentence": "明天10点去小雪家，你别忘了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "衣服在______上，你看看想穿哪一件？",
+          "answer": "E 床",
+          "filled_sentence": "衣服在床上，你看看想穿哪一件？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "看，这是我妹妹______的，漂亮不漂亮？",
+          "answer": "D 画",
+          "filled_sentence": "看，这是我妹妹画的，漂亮不漂亮？",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 这是什么？ B: 送你的礼物，快______看看。",
+          "answer": "C 打开",
+          "filled_sentence": "A: 这是什么？ B: 送你的礼物，快打开看看。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 今天我过了一个非常______的生日，谢谢爸爸、妈妈！ B: 不客气！我们都很爱你！",
+          "answer": "B 快乐",
+          "filled_sentence": "A: 今天我过了一个非常快乐的生日，谢谢爸爸、妈妈！ B: 不客气！我们都很爱你！",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "大家高高兴兴地给他______。",
+          "answer": "过生日",
+          "filled_sentence": "大家高高兴兴地给他过生日。",
+          "note": "Picture shows friends gathered around a man blowing out birthday cake candles."
+        },
+        {
+          "num": "2",
+          "question": "桌子上有电脑、杯子______。",
+          "answer": "什么的",
+          "filled_sentence": "桌子上有电脑、杯子什么的。",
+          "note": "Picture shows a desk with a laptop, mug, notebook, lamp, and plant."
+        },
+        {
+          "num": "3",
+          "question": "爷爷过生日，爸爸给他做了______的面条儿。",
+          "answer": "长长的",
+          "filled_sentence": "爷爷过生日，爸爸给他做了长长的面条儿。",
+          "note": "Picture shows long noodles on a plate."
+        },
+        {
+          "num": "4",
+          "question": "下班了，他______在家休息。",
+          "answer": "舒舒服服地",
+          "filled_sentence": "下班了，他舒舒服服地在家休息。",
+          "note": "Picture shows a man resting comfortably on a sofa."
+        }
+      ]
+    },
+    {
+      "section": "Classroom Activity",
+      "prompt": "角色扮演 Role-Play: 三人一组，一人扮演过生日的人，两人扮演朋友，三人一起庆祝生日。朋友们说生日祝福、送礼物、问生日愿望。过生日的人表达想吃什么、想去哪儿玩，等等。尽可能使用本课所学生词和语法。",
+      "items": [
+        {
+          "num": "1",
+          "question": "Xiaoyu's Example: A: 明明，今天是你的生日！ B: 生日快乐！……",
+          "answer": "[Role-play dialogue practice]",
+          "filled_sentence": "A: 明明，今天是你的生日！ B: 生日快乐！",
+          "note": "Group of three"
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: 中国人过生日的时候一般要吃面条儿，因为面条儿长长的，寓意“长寿”。When celebrating birthdays, Chinese people usually eat noodles, as their length symbolizes longevity.",
+    "小语的彩蛋 Xiaoyu's Bonus Content 6-1: 生日特色食物 Special Foods for Birthdays"
+  ]
+}

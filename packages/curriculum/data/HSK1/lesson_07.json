@@ -1,0 +1,655 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 7,
+  "title_zh": "我晚上六点半下班",
+  "title_en": "I'll finish work at 6:30 in the evening",
+  "objectives": [
+    {
+      "zh": "能听懂并描述事情发生的时间。",
+      "en": "Be able to understand and describe the timing of events."
+    },
+    {
+      "zh": "掌握语气助词“吧”（1）表达建议、商量等的用法。",
+      "en": "Master the use of the modal particle “吧” (1) to express suggestions, consultations, and so on."
+    },
+    {
+      "zh": "掌握语气助词“呢”（2）表达确认的事实的用法。",
+      "en": "Master the use of the modal particle “呢” (2) to express confirmed facts."
+    },
+    {
+      "zh": "掌握副词、时间词语作状语的位置。",
+      "en": "Master the position of adverbs and time expressions as adverbials."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "pos": "n.",
+      "english": "now",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "m.",
+      "english": "o'clock",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "pos": "n.",
+      "english": "(early) morning",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "pos": "n.",
+      "english": "morning",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "pos": "m.",
+      "english": "minute",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "课",
+      "pinyin": "kè",
+      "pos": "n.",
+      "english": "class; lesson",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "pos": "n.",
+      "english": "afternoon",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "pos": "v.",
+      "english": "meet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "pos": "part.",
+      "english": "used at the end of a sentence to express suggestions, consultations, advice, or requests",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "pos": "n.",
+      "english": "cinema",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "pos": "v.",
+      "english": "watch; see; read; look at",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "pos": "n.",
+      "english": "movie; film",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "pos": "n.",
+      "english": "thing; affair",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "上课",
+      "pinyin": "shàngkè",
+      "pos": "v.",
+      "english": "attend a class",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "pos": "part.",
+      "english": "marker of a declarative sentence",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "pos": "num.",
+      "english": "half",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下课",
+      "pinyin": "xiàkè",
+      "pos": "v.",
+      "english": "dismiss a class",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "v.",
+      "english": "be at/in/on",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": "n.",
+      "english": "home",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "li/lǐ",
+      "pos": "n.",
+      "english": "inner; inside",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "pos": "n.",
+      "english": "evening",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "pos": "n.",
+      "english": "hospital",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "pos": "v.",
+      "english": "go to work",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "店",
+      "pinyin": "diàn",
+      "pos": "n.",
+      "english": "shop; store",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "pos": "n.",
+      "english": "vegetable; greens",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "pos": "m.",
+      "english": "minute",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "pos": "n.",
+      "english": "after; later",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "白家月和安妮在打电话。Bai Jiayue and Annie were talking on the phone.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "english": "What time is it now?"
+        },
+        {
+          "speaker": "安妮 (Ānnī)",
+          "hanzi": "早上八点四十。",
+          "pinyin": "Zǎoshang bā diǎn sìshí.",
+          "english": "It's 8:40 in the morning."
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "我上午十点十分有课。",
+          "pinyin": "Wǒ shàngwǔ shí diǎn shí fēn yǒu kè.",
+          "english": "I have a class at 10:10 in the morning."
+        },
+        {
+          "speaker": "安妮 (Ānnī)",
+          "hanzi": "好的，我们下午两点见吧。",
+          "pinyin": "Hǎo de, wǒmen xiàwǔ liǎng diǎn jiàn ba.",
+          "english": "Alright, let's meet at 2:00 in the afternoon."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在校园里，李文遇到白家月。On campus, Li Wen came across Bai Jiayue.",
+      "lines": [
+        {
+          "speaker": "李文 (Lǐ Wén)",
+          "hanzi": "下午我想去电影院看电影，你去吗？",
+          "pinyin": "Xiàwǔ wǒ xiǎng qù diànyǐngyuàn kàn diànyǐng, nǐ qù ma?",
+          "english": "I want to go to the cinema to watch a movie this afternoon. Are you going?"
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "我不想去，下午还有事。",
+          "pinyin": "Wǒ bù xiǎng qù, xiàwǔ hái yǒu shì.",
+          "english": "I don't want to go. I still have something to do this afternoon."
+        },
+        {
+          "speaker": "李文 (Lǐ Wén)",
+          "hanzi": "好的。明天呢？",
+          "pinyin": "Hǎo de. Míngtiān ne?",
+          "english": "Okay. How about tomorrow?"
+        },
+        {
+          "speaker": "白家月 (Bái Jiāyuè)",
+          "hanzi": "我明天下午两点还上课呢，四点半下课。",
+          "pinyin": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne, sì diǎn bàn xiàkè.",
+          "english": "I have a class tomorrow afternoon at 2:00 and it finishes at 4:30."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "王一雪在办公室给刘明打电话。Wang Yixue was calling Liu Ming at the office.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "喂，你在哪儿呢？",
+          "pinyin": "Wéi, nǐ zài nǎr ne?",
+          "english": "Hey, where are you?"
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "我在家里呢。",
+          "pinyin": "Wǒ zài jiā li ne.",
+          "english": "I'm at home."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "我晚上六点半下班。",
+          "pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān.",
+          "english": "I'll finish work at 6:30 in the evening."
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "我八点去医院上班。",
+          "pinyin": "Wǒ bā diǎn qù yīyuàn shàngbān.",
+          "english": "I'll go to work at the hospital at 8:00."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "好的，你去店里买些菜吧。",
+          "pinyin": "Hǎo de, nǐ qù diàn li mǎi xiē cài ba.",
+          "english": "Alright, could you go to the store to buy some vegetables?"
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "好，我十分钟后去。",
+          "pinyin": "Hǎo, wǒ shí fēnzhōng hòu qù.",
+          "english": "Okay, I'll go in ten minutes."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "时间的表达（2）：使用“点、分”表达时间点",
+      "title_en": "Expression of Time (2): Using “点” and “分” to express specific times",
+      "explanation": "“点、分”表示具体时间点，整点使用“点”，不是整点使用“分”，“分”可以省略。但是，当时间为“十分”时，不能省略“分”；当时间为十分以下时，要读出“零”。The words “点” and “分” are used to indicate specific points in time. “点” is used for whole hours, while “分” is used when minutes are involved. The word “分” can be omitted. However, when the time is exactly ten minutes, “分” cannot be omitted. For times less than ten minutes, “零” must be pronounced.",
+      "examples": [
+        {
+          "hanzi": "九点",
+          "pinyin": "jiǔ diǎn",
+          "english": "9:00"
+        },
+        {
+          "hanzi": "二十点",
+          "pinyin": "èrshí diǎn",
+          "english": "20:00"
+        },
+        {
+          "hanzi": "十五点四十",
+          "pinyin": "shíwǔ diǎn sìshí",
+          "english": "15:40"
+        },
+        {
+          "hanzi": "二十一点十分",
+          "pinyin": "èrshíyī diǎn shí fēn",
+          "english": "21:10"
+        },
+        {
+          "hanzi": "二十二点零五",
+          "pinyin": "èrshí'èr diǎn líng wǔ",
+          "english": "22:05"
+        }
+      ]
+    },
+    {
+      "title_zh": "时间的表达（2）：使用“上午、中午、下午、晚上”等时间名词表达时间段",
+      "title_en": "Expression of Time (2): Using time nouns such as “上午”, “中午”, “下午”, and “晚上” to express time periods",
+      "explanation": "“上午、中午、下午、晚上”等时间名词可以表达时间段。这些时间名词后还可以直接加时间点。Time nouns such as “上午”, “中午”, “下午”, and “晚上” can be used to express time periods, and they can be directly followed by a specific time.",
+      "examples": [
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ",
+          "english": "morning"
+        },
+        {
+          "hanzi": "中午十二点",
+          "pinyin": "zhōngwǔ shí'èr diǎn",
+          "english": "12:00 noon"
+        },
+        {
+          "hanzi": "下午两点半",
+          "pinyin": "xiàwǔ liǎng diǎn bàn",
+          "english": "2:30 in the afternoon"
+        },
+        {
+          "hanzi": "晚上九点十分",
+          "pinyin": "wǎnshang jiǔ diǎn shí fēn",
+          "english": "9:10 in the evening"
+        }
+      ]
+    },
+    {
+      "title_zh": "语气助词“吧”（1）",
+      "title_en": "Modal Particle “吧” (1)",
+      "explanation": "本课语气助词“吧”读轻声（ba），在句子末尾，表示建议、商量、劝告、请求。The modal particle “吧” in this lesson is pronounced with a neutral tone (ba) at the end of a sentence. It is used to express suggestions, consultations, advice, or requests.",
+      "examples": [
+        {
+          "hanzi": "我们下午三点见吧。",
+          "pinyin": "Wǒmen xiàwǔ sān diǎn jiàn ba.",
+          "english": "Let's meet at 3:00 in the afternoon."
+        },
+        {
+          "hanzi": "你去超市买吧。",
+          "pinyin": "Nǐ qù chāoshì mǎi ba.",
+          "english": "Why don't you go to the supermarket to buy it?"
+        },
+        {
+          "hanzi": "我们去西安饭店吃晚饭吧。",
+          "pinyin": "Wǒmen qù Xī'ān Fàndiàn chī wǎnfàn ba.",
+          "english": "Let's go to Xi'an Restaurant for dinner."
+        }
+      ]
+    },
+    {
+      "title_zh": "副词、时间词语作状语的位置",
+      "title_en": "Position of Adverbs and Time Expressions as Adverbials",
+      "explanation": "在汉语中，副词、时间词语作状语时，一般都要在动词或形容词前。In Chinese, when adverbs and time expressions function as adverbials, they are generally placed before verbs or adjectives.",
+      "examples": [
+        {
+          "hanzi": "我不想去。",
+          "pinyin": "Wǒ bù xiǎng qù.",
+          "english": "I don't want to go."
+        },
+        {
+          "hanzi": "妹妹很高兴。",
+          "pinyin": "Mèimei hěn gāoxìng.",
+          "english": "My younger sister is very happy."
+        },
+        {
+          "hanzi": "她上午十点半上课。",
+          "pinyin": "Tā shàngwǔ shí diǎn bàn shàngkè.",
+          "english": "She has a class at 10:30 in the morning."
+        }
+      ]
+    },
+    {
+      "title_zh": "语气助词“呢”（2）",
+      "title_en": "Modal Particle “呢” (2)",
+      "explanation": "本课语气助词“呢”位于句子末尾，表示确认的事实。基本结构：……呢。The modal particle “呢” in this lesson is placed at the end of a sentence to indicate confirmed facts. Basic structure: ……呢。",
+      "examples": [
+        {
+          "hanzi": "我明天下午两点还上课呢。",
+          "pinyin": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne.",
+          "english": "I still have a class at 2:00 tomorrow afternoon."
+        },
+        {
+          "hanzi": "妹妹会做两个菜呢。",
+          "pinyin": "Mèimei huì zuò liǎng gè cài ne.",
+          "english": "My younger sister can cook two dishes."
+        },
+        {
+          "hanzi": "李文晚上还有事呢。",
+          "pinyin": "Lǐ Wén wǎnshang hái yǒu shì ne.",
+          "english": "Li Wen still has something to do in the evening."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up",
+      "prompt": "给下面的时间选择对应的图片。Match the times with their corresponding pictures. (Options: A 8:15, B 15:20, C 10:10, D 13:45, E 12:30, F 18:00)",
+      "items": [
+        {
+          "num": "1",
+          "question": "Top-left clock (hour hand slightly past 10, minute hand on 2)",
+          "answer": "C 10:10",
+          "filled_sentence": "C (10:10 / 十点十分)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Top-middle clock (hour hand between 12 and 1, minute hand on 6)",
+          "answer": "E 12:30",
+          "filled_sentence": "E (12:30 / 十二点半)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Top-right clock (hour hand between 1 and 2, minute hand on 9)",
+          "answer": "D 13:45",
+          "filled_sentence": "D (13:45 / 十三点四十五)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Bottom-left clock (hour hand slightly past 3, minute hand on 4)",
+          "answer": "B 15:20",
+          "filled_sentence": "B (15:20 / 十五点二十)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Bottom-middle clock (hour hand on 6, minute hand on 12)",
+          "answer": "F 18:00",
+          "filled_sentence": "F (18:00 / 十八点)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Bottom-right clock (hour hand on 8, minute hand on 3)",
+          "answer": "A 8:15",
+          "filled_sentence": "A (8:15 / 八点十五)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听两遍对话，选择正确答案",
+      "prompt": "Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文下午想去（ ）。 A 超市 B 看电影 C 西安饭店",
+          "answer": "B 看电影",
+          "filled_sentence": "李文下午想去看电影。",
+          "note": "Based on Text 2 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "白家月明天下午还（ ）。 A 上课 B 有事 C 去超市",
+          "answer": "A 上课",
+          "filled_sentence": "白家月明天下午还上课。",
+          "note": "Based on Text 2 dialogue"
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 完成对话",
+      "prompt": "Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 我们（ ）点见？ B: 我们下午（ ）见吧。",
+          "answer": "几 / 两点 (or 三点)",
+          "filled_sentence": "A: 我们几点见？ B: 我们下午两点见吧。",
+          "note": "Sample answer using lesson vocabulary"
+        },
+        {
+          "num": "2",
+          "question": "A: 你上午去上课，是吗？ B: 对，我（ ）有课。",
+          "answer": "上午十点十分 (or 上午)",
+          "filled_sentence": "A: 你上午去上课，是吗？ B: 对，我上午十点十分有课。",
+          "note": "Sample answer placing time expression before verb"
+        },
+        {
+          "num": "3",
+          "question": "A: 我们（ ）去超市吧。 B: 对不起，我（ ）有课。",
+          "answer": "下午 (or 明天) / 下午两点 (or 明天上午)",
+          "filled_sentence": "A: 我们下午去超市吧。 B: 对不起，我下午两点有课。",
+          "note": "Sample answer placing time expression before verb"
+        }
+      ]
+    },
+    {
+      "section": "课文3 听两遍对话，选择正确答案",
+      "prompt": "Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明（ ）呢。 A 上班 B 买菜 C 在家里",
+          "answer": "C 在家里",
+          "filled_sentence": "刘明在家里呢。",
+          "note": "Based on Text 3 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "王一雪（ ）下班。 A 五点 B 六点 C 六点半",
+          "answer": "C 六点半",
+          "filled_sentence": "王一雪六点半下班。",
+          "note": "Based on Text 3 dialogue"
+        }
+      ]
+    },
+    {
+      "section": "课文3 根据课文内容回答问题",
+      "prompt": "Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明晚上还去做什么？What will Liu Ming do in the evening?",
+          "answer": "他晚上八点去医院上班（十分钟后去店里买些菜）。",
+          "filled_sentence": "刘明晚上八点去医院上班。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘明十分钟后去做什么？What will Liu Ming do in ten minutes?",
+          "answer": "他十分钟后去店里买些菜。",
+          "filled_sentence": "刘明十分钟后去店里买些菜。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空",
+      "prompt": "Choose the proper words/phrases to fill in the blanks. (A 医院 B 十二点半 C 课 D 现在 E 见)",
+      "items": [
+        {
+          "num": "1",
+          "question": "她星期天没有________。",
+          "answer": "C 课",
+          "filled_sentence": "她星期天没有课。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我们中午________下课，下午两点________吧。",
+          "answer": "B 十二点半 / E 见",
+          "filled_sentence": "我们中午十二点半下课，下午两点见吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "白家月：对不起，我________有事呢，你去吧。 李文：好的，你忙吧。",
+          "answer": "D 现在",
+          "filled_sentence": "白家月：对不起，我现在有事呢，你去吧。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "王一雪：你今天晚上几点去________上班？ 刘明：晚上八点。",
+          "answer": "A 医院",
+          "filled_sentence": "王一雪：你今天晚上几点去医院上班？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 用本课新学的词语和语言点描述图片",
+      "prompt": "Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "现在是________点________分。(Clock showing 6:20)",
+          "answer": "六 / 二十",
+          "filled_sentence": "现在是六点二十分。",
+          "note": "Hour hand past 6, minute hand on 4 (20 minutes)"
+        },
+        {
+          "num": "2",
+          "question": "我们上午________吧。(Clock showing 10:10)",
+          "answer": "十点十分见",
+          "filled_sentence": "我们上午十点十分见吧。",
+          "note": "Clock shows 10:10"
+        },
+        {
+          "num": "3",
+          "question": "我今天晚上________还________呢。(Clock showing 8:00)",
+          "answer": "八点 / 上班 (or 上课)",
+          "filled_sentence": "我今天晚上八点还上班呢。",
+          "note": "Clock shows 8:00"
+        },
+        {
+          "num": "4",
+          "question": "妹妹________有课。(Clock showing 2:00)",
+          "answer": "下午两点",
+          "filled_sentence": "妹妹下午两点有课。",
+          "note": "Clock shows 2:00"
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “里”作方位词时，在“家、超市”等名词性词语后，一般读轻声“li”；在“里边”等词语中，需读第三声“lǐ”。When “里” is used as a positional word, it is generally pronounced in the neutral tone after nouns/nominal phrases like “家” and “超市”, but should be pronounced in the third tone in words such as “里边”.",
+    "小语助力 Xiaoyu's Tip: 你会写数字了，是不是还想写汉字呢？那就去敲敲“小语的彩蛋”吧！You can write numbers—how about trying to write Chinese characters? Head over to “Xiaoyu's Bonus Content” to give it a try!"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@hsk/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "generate": "drizzle-kit generate",
+    "migrate:local": "wrangler d1 migrations apply hsk-academy-db --local"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.41.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250401.0",
+    "drizzle-kit": "^0.30.6",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,724 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 13,
+  "title_zh": "我们爱上中文课",
+  "title_en": "We love attending Chinese class",
+  "objectives": [
+    {
+      "zh": "能听懂并使用比较句说明事物之间的具体差别。",
+      "en": "Be able to understand and use comparative sentences to explain specific differences between things."
+    },
+    {
+      "zh": "能听懂并使用比较句说明事物之间的差别很小。",
+      "en": "Be able to understand and use comparative sentences to explain the slight differences between things."
+    },
+    {
+      "zh": "掌握双宾语句的用法，能表达给予的意思。",
+      "en": "Master the use of double-object sentences to express meanings such as giving."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "新年",
+      "pinyin": "xīnnián",
+      "pos": "n.",
+      "english": "New Year",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "pos": "v.",
+      "english": "teach",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "pos": "n.",
+      "english": "flower",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "pos": "v.",
+      "english": "hope; wish",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "上面",
+      "pinyin": "shàngmiàn",
+      "pos": "n.",
+      "english": "surface of an object",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "pos": "n.",
+      "english": "washroom; restroom",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "里面",
+      "pinyin": "lǐmiàn",
+      "pos": "n.",
+      "english": "inside",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "pos": "m.",
+      "english": "stroke",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "pos": "v.",
+      "english": "probably; can",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "上网",
+      "pinyin": "shàngwǎng",
+      "pos": "v.",
+      "english": "go online",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "那样",
+      "pinyin": "nàyàng",
+      "pos": "pron.",
+      "english": "so that",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "pos": "v.",
+      "english": "tell",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "班",
+      "pinyin": "bān",
+      "pos": "n.",
+      "english": "class",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在教室，白家月和陈天中在聊天儿。In the classroom, Bai Jiayue and Chen Tianzhong were chatting.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "时间过得真快啊！新年就要到了。",
+          "pinyin": "Shíjiān guò de zhēn kuài a! Xīnnián jiù yào dào le.",
+          "english": "Time flies! The New Year is almost here."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "这一年王老师教我们中文，每天工作都很累。",
+          "pinyin": "Zhè yì nián Wáng lǎoshī jiāo wǒmen Zhōngwén, měitiān gōngzuò dōu hěn lèi.",
+          "english": "This year, Ms. Wang has been teaching us Chinese, and she works so hard every day."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "是啊，她教得很好。因为她，我们都非常爱上中文课。",
+          "pinyin": "Shì a, tā jiāo de hěn hǎo. Yīnwèi tā, wǒmen dōu fēicháng ài shàng Zhōngwén kè.",
+          "english": "Yes, she teaches very well. Because of her, we all love attending Chinese class."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "我们给她准备个新年礼物吧。你觉得送给她什么好呢？",
+          "pinyin": "Wǒmen gěi tā zhǔnbèi gè xīnnián lǐwù ba. Nǐ juéde sòng gěi tā shénme hǎo ne?",
+          "english": "Let's prepare a New Year's gift for her. What do you think we can present to her?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "王老师喜欢花，就送给她花吧。",
+          "pinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba.",
+          "english": "Ms. Wang likes flowers. I think we can give her flowers."
+        },
+        {
+          "speaker": "陈天中",
+          "hanzi": "那我们去花店看看，现在买花的人多，希望花店还有漂亮的花。",
+          "pinyin": "Nà wǒmen qù huādiàn kànkan, xiànzài mǎi huā de rén duō, xīwàng huādiàn hái yǒu piàoliang de huā.",
+          "english": "Then let's go to the flower shop; there are many people buying flowers now. I hope there are still some beautiful flowers in the shop."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在教室，王一飞在上课。In the classroom, Wang Yifei was teaching.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "王老师，今天的词比昨天多了十个。",
+          "pinyin": "Wáng lǎoshī, jīntiān de cí bǐ zuótiān duōle shí gè.",
+          "english": "Ms. Wang, today's vocabulary has ten more words than yesterday's."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "是啊！你们都学会了吗？",
+          "pinyin": "Shì a! Nǐmen dōu xuéhuìle ma?",
+          "english": "Yes! Have you all learned them?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "学会了，没有问题。",
+          "pinyin": "Xuéhuì le, méiyǒu wèntí.",
+          "english": "We've learned them. No problem."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "好。现在我来说，你们在本子上面写。",
+          "pinyin": "Hǎo. Xiànzài wǒ lái shuō, nǐmen zài běnzi shàngmiàn xiě.",
+          "english": "Good. Now I'll say them, and you write them down in your notebooks."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "同学们，“洗手间”的“间”字写错了，它的里面是“日”，不是“口”。",
+          "pinyin": "Tóngxuémen, \"xǐshǒujiān\" de \"jiān\" zì xiěcuò le, tā de lǐmiàn shì \"rì\", bú shì \"kǒu\".",
+          "english": "Class, the character \"间\" in \"洗手间\" is wrong. The part inside is \"日\", not \"口\"."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "“日”比“口”多一笔，写“口”就是“问题”的“问”了。",
+          "pinyin": "\"Rì\" bǐ \"kǒu\" duō yì bǐ, xiě \"kǒu\" jiù shì \"wèntí\" de \"wèn\" le.",
+          "english": "\"日\" has one more stroke than \"口\". Writing \"口\" turns it into the \"问\" in \"问题\"."
+        },
+        {
+          "speaker": "王一飞",
+          "hanzi": "没错，你说得很对。",
+          "pinyin": "Méicuò, nǐ shuō de hěn duì.",
+          "english": "Yes, you are right."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在教室，安妮和白家月在聊天儿。In the classroom, Annie and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "hanzi": "家月，你觉得这个本子怎么样？",
+          "pinyin": "Jiāyuè, nǐ juéde zhège běnzi zěnmeyàng?",
+          "english": "Jiayue, what do you think of this notebook?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "很漂亮，多少钱一个？",
+          "pinyin": "Hěn piàoliang, duōshao qián yí gè?",
+          "english": "It's very pretty. How much is it?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "比我们一起买的那个本子贵一点儿。",
+          "pinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr.",
+          "english": "It's a bit more expensive than the notebook we bought together."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "这么漂亮的本子，不可能贵一点儿吧？",
+          "pinyin": "Zhème piàoliang de běnzi, bù kěnéng guì yìdiǎnr ba?",
+          "english": "For such a beautiful notebook, it couldn't be just a little more expensive, right?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "我是上网买的，真没那么贵。我买了两个，送你一个。",
+          "pinyin": "Wǒ shì shàngwǎng mǎi de, zhēn méi nàme guì. Wǒ mǎile liǎng gè, sòng nǐ yí gè.",
+          "english": "I bought it online, and it's really not that expensive. I bought two and will give you one."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "谢谢！那我送给你什么呢？",
+          "pinyin": "Xièxie! Nà wǒ sòng gěi nǐ shénme ne?",
+          "english": "Thank you! Then what should I give you in return?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "咖啡杯吧，我最喜欢喝咖啡了。",
+          "pinyin": "Kāfēibēi ba, wǒ zuì xǐhuan hē kāfēi le.",
+          "english": "A coffee cup would be great. I like drinking coffee the most."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "好，那样我们就都有新年礼物了！",
+          "pinyin": "Hǎo, nàyàng wǒmen jiù dōu yǒu xīnnián lǐwù le!",
+          "english": "Alright! Then we'll both have New Year's gifts!"
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，白家月在写日记。In the room, Bai Jiayue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "白家月（日记）",
+          "hanzi": "新年就要到了，安妮送给我一个新本子。她告诉我是在网上买的，比我的本子贵一点儿。我们班同学也送了王老师漂亮的花，希望她高高兴兴地过个新年。",
+          "pinyin": "Xīnnián jiù yào dào le, Ānnī sòng gěi wǒ yí gè xīn běnzi. Tā gàosu wǒ shì zài wǎngshàng mǎi de, bǐ wǒ de běnzi guì yìdiǎnr. Wǒmen bān tóngxué yě sòngle Wáng lǎoshī piàoliang de huā, xīwàng tā gāogāoxìngxìng de guò gè xīnnián.",
+          "english": "The New Year is almost here. Annie gave me a new notebook. She told me she bought it online, and it's a bit more expensive than mine. Our classmates also gave Ms. Wang beautiful flowers, hoping she will have a happy New Year."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "双宾语句（2）",
+      "title_en": "Double-Object Sentences (2)",
+      "explanation": "A double-object sentence is a sentence in which a verb takes two objects. Generally, the first object refers to a person, while the second object refers to a thing. In this lesson, we learn double-object sentences formed with the verbs \"拿\" (ná), \"送\" (sòng), and \"卖\" (mài) combined with \"给\" (gěi).",
+      "examples": [
+        {
+          "hanzi": "王老师喜欢花，就送给她花吧。",
+          "pinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba.",
+          "english": "Ms. Wang likes flowers, so let's give her flowers."
+        },
+        {
+          "hanzi": "她拿给我一杯水。",
+          "pinyin": "Tā ná gěi wǒ yì bēi shuǐ.",
+          "english": "She handed me a glass of water."
+        },
+        {
+          "hanzi": "他卖给我一本中文书。",
+          "pinyin": "Tā mài gěi wǒ yì běn Zhōngwén shū.",
+          "english": "He sold me a Chinese book."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句（7）",
+      "title_en": "Comparative Sentences (7)",
+      "explanation": "In comparative sentences using \"比\", numeral-measure word phrases are placed after the adjective to indicate the specific difference. Basic structure: A + 比 + B + Adjective + Numeral-Measure Word Phrase.",
+      "examples": [
+        {
+          "hanzi": "今天的词比昨天多了十个。",
+          "pinyin": "Jīntiān de cí bǐ zuótiān duōle shí gè.",
+          "english": "Today's vocabulary has ten more words than yesterday's."
+        },
+        {
+          "hanzi": "姐姐比我大三岁。",
+          "pinyin": "Jiějie bǐ wǒ dà sān suì.",
+          "english": "My older sister is three years older than me."
+        },
+        {
+          "hanzi": "坐飞机比坐火车快五个多小时。",
+          "pinyin": "Zuò fēijī bǐ zuò huǒchē kuài wǔ gè duō xiǎoshí.",
+          "english": "Taking a plane is more than five hours faster than taking a train."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句（8）",
+      "title_en": "Comparative Sentences (8)",
+      "explanation": "In comparative sentences using \"比\", \"一点儿\" or \"一些\" are placed after the adjective to indicate a small difference. Basic structure: A + 比 + B + Adjective + 一点儿/一些.",
+      "examples": [
+        {
+          "hanzi": "比我们一起买的那个本子贵一点儿。",
+          "pinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr.",
+          "english": "It's a bit more expensive than the notebook we bought together."
+        },
+        {
+          "hanzi": "姐姐比我高一点儿。",
+          "pinyin": "Jiějie bǐ wǒ gāo yìdiǎnr.",
+          "english": "My older sister is a bit taller than me."
+        },
+        {
+          "hanzi": "那间教室比这间大一些。",
+          "pinyin": "Nà jiān jiàoshì bǐ zhè jiān dà yìxiē.",
+          "english": "That classroom is a bit bigger than this one."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. (Options: A 教 jiāo, B 花 huā, C 新年 xīnnián, D 希望 xīwàng, E 告诉 gàosu, F 洗手间 xǐshǒujiān)",
+      "items": [
+        {
+          "num": "1",
+          "question": "Top-left picture (two girls whispering in class)",
+          "answer": "E 告诉 (gàosu)",
+          "filled_sentence": "E 告诉",
+          "note": "One girl is telling the other something."
+        },
+        {
+          "num": "2",
+          "question": "Top-middle picture (woman with hands clasped making a wish)",
+          "answer": "D 希望 (xīwàng)",
+          "filled_sentence": "D 希望",
+          "note": "Expressing hope/wish."
+        },
+        {
+          "num": "3",
+          "question": "Top-right picture (hands holding orange roses)",
+          "answer": "B 花 (huā)",
+          "filled_sentence": "B 花",
+          "note": "Flowers."
+        },
+        {
+          "num": "4",
+          "question": "Bottom-left picture (restroom door with male figure sign)",
+          "answer": "F 洗手间 (xǐshǒujiān)",
+          "filled_sentence": "F 洗手间",
+          "note": "Washroom / restroom."
+        },
+        {
+          "num": "5",
+          "question": "Bottom-middle picture (family holding '福' and '新年快乐' couplets)",
+          "answer": "C 新年 (xīnnián)",
+          "filled_sentence": "C 新年",
+          "note": "Chinese New Year celebration."
+        },
+        {
+          "num": "6",
+          "question": "Bottom-right picture (mother/teacher helping a boy study)",
+          "answer": "A 教 (jiāo)",
+          "filled_sentence": "A 教",
+          "note": "Teaching."
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "说一说下面每组词语的差别。Talk about the differences between each group of words below.",
+      "items": [
+        {
+          "num": "1",
+          "question": "上楼 / 楼上",
+          "answer": "上楼 (shàng lóu, v.+obj.) means 'to go upstairs' (an action); 楼上 (lóushàng, n.) means 'upstairs' (a location).",
+          "filled_sentence": "上楼：动词短语，表示动作（go upstairs）；楼上：方位名词，表示地点（upstairs）。",
+          "note": "Action vs. location."
+        },
+        {
+          "num": "2",
+          "question": "下楼 / 楼下",
+          "answer": "下楼 (xià lóu, v.+obj.) means 'to go downstairs' (an action); 楼下 (lóuxià, n.) means 'downstairs' (a location).",
+          "filled_sentence": "下楼：动词短语，表示动作（go downstairs）；楼下：方位名词，表示地点（downstairs）。",
+          "note": "Action vs. location."
+        },
+        {
+          "num": "3",
+          "question": "上网 / 网上",
+          "answer": "上网 (shàngwǎng, v.) means 'to go online / surf the internet' (an action); 网上 (wǎngshàng, n.) means 'online / on the internet' (a location/place).",
+          "filled_sentence": "上网：动词，表示动作（go online）；网上：名词，表示地点（online / on the internet）。",
+          "note": "Action vs. location."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "同学们想送给王老师什么？ (A 花 / B 衣服 / C 中文书)",
+          "answer": "A 花",
+          "filled_sentence": "同学们想送给王老师花。",
+          "note": "Based on Text 1: 王老师喜欢花，就送给她花吧。"
+        },
+        {
+          "num": "2",
+          "question": "同学们今天要去哪儿看看？ (A 教室 / B 花店 / C 商店)",
+          "answer": "B 花店",
+          "filled_sentence": "同学们今天要去花店看看。",
+          "note": "Based on Text 1: 那我们去花店看看。"
+        },
+        {
+          "num": "Q1",
+          "question": "同学们为什么爱上中文课？",
+          "answer": "因为王老师教得很好。",
+          "filled_sentence": "因为王老师教得很好，所以他们都非常爱上中文课。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "陈天中希望花店现在还有什么？",
+          "answer": "希望花店还有漂亮的花。",
+          "filled_sentence": "陈天中希望花店现在还有漂亮的花。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 1 Practice (Double-Object Sentences)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 我想送给__________，她会喜欢吗？ B: 没问题，她的爱好就是读书。",
+          "answer": "她一本书 (or 她一本中文书)",
+          "filled_sentence": "A: 我想送给她一本书，她会喜欢吗？ B: 没问题，她的爱好就是读书。",
+          "note": "Uses 送给 + person + book."
+        },
+        {
+          "num": "2",
+          "question": "A: 昨天过生日，爸爸送__________。 B: 我看看。这个手机很好啊！",
+          "answer": "给我一个手机 (or 给我一个新手机)",
+          "filled_sentence": "A: 昨天过生日，爸爸送给我一个手机。 B: 我看看。这个手机很好啊！",
+          "note": "Uses 送给 + person + phone."
+        },
+        {
+          "num": "3",
+          "question": "A: 小雪，你爸爸回来了吗？ B: 回来了，他还拿__________。",
+          "answer": "给我一杯水 (or 给我一些水果 / 给我一个礼物)",
+          "filled_sentence": "A: 小雪，你爸爸回来了吗？ B: 回来了，他还拿给我一个礼物。",
+          "note": "Uses 拿给 + person + object (open-ended)."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天的词比昨天多多少？ (A 四个 / B 七个 / C 十个)",
+          "answer": "C 十个",
+          "filled_sentence": "今天的词比昨天多了十个。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "同学们写错了哪个字？ (A 口 / B 日 / C 间)",
+          "answer": "C 间",
+          "filled_sentence": "同学们写错了“间”字。",
+          "note": "Based on Text 2: “洗手间”的“间”字写错了。"
+        },
+        {
+          "num": "Q1",
+          "question": "王老师让同学们在哪儿写字？",
+          "answer": "在本子上面写。",
+          "filled_sentence": "王老师让同学们在本子上面写字。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "“间”比“问”多几笔？",
+          "answer": "多一笔。",
+          "filled_sentence": "“间”比“问”多一笔（因为“日”比“口”多一笔）。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 2 Practice (Comparative Sentences 7)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 今天你是几点起床的？ B: 七点半，比昨天早__________。",
+          "answer": "半个小时 (or 半小时 / 三十分钟)",
+          "filled_sentence": "B: 七点半，比昨天早半个小时。",
+          "note": "Specific time difference after adjective 早."
+        },
+        {
+          "num": "2",
+          "question": "A: 这一课的汉字真多啊！ B: 是啊，比第十课多__________。",
+          "answer": "五个 (or 十个 / 几个)",
+          "filled_sentence": "B: 是啊，比第十课多五个。",
+          "note": "Specific quantity difference after adjective 多."
+        },
+        {
+          "num": "3",
+          "question": "A: 你比弟弟大几岁？ B: __________。",
+          "answer": "我比弟弟大两岁。(or 我比他大三岁。)",
+          "filled_sentence": "B: 我比弟弟大两岁。",
+          "note": "Specific age difference (open-ended)."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. & 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "这个本子是在哪儿买的？ (A 商店 / B 超市 / C 网上)",
+          "answer": "C 网上",
+          "filled_sentence": "这个本子是在网上买的。",
+          "note": "Based on Text 3: 我是上网买的。"
+        },
+        {
+          "num": "2",
+          "question": "安妮让白家月送给她什么礼物？ (A 本子 / B 咖啡 / C 咖啡杯)",
+          "answer": "C 咖啡杯",
+          "filled_sentence": "安妮让白家月送给她咖啡杯。",
+          "note": "Based on Text 3: 咖啡杯吧，我最喜欢喝咖啡了。"
+        },
+        {
+          "num": "Q1",
+          "question": "白家月觉得这个本子怎么样？",
+          "answer": "她觉得很漂亮。",
+          "filled_sentence": "白家月觉得这个本子很漂亮。",
+          "note": "Reading comprehension."
+        },
+        {
+          "num": "Q2",
+          "question": "白家月和安妮都有新年礼物了吗？",
+          "answer": "都有了。",
+          "filled_sentence": "是的，安妮送给白家月一个本子，白家月送给安妮一个咖啡杯，她们都有新年礼物了。",
+          "note": "Reading comprehension."
+        }
+      ]
+    },
+    {
+      "section": "Xiaoyu's Classroom 3 Practice (Comparative Sentences 8)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你觉得这条白色的裤子长不长？ B: __________那条黑色的__________，还是买那条吧。",
+          "answer": "这条白色的比 / 长一点儿 (or 长一些)",
+          "filled_sentence": "B: 这条白色的比那条黑色的长一点儿，还是买那条吧。",
+          "note": "Uses A比B + Adj + 一点儿/一些."
+        },
+        {
+          "num": "2",
+          "question": "A: 今天的苹果__________昨天的__________。 B: 便宜的也很好吃。",
+          "answer": "比 / 贵一点儿 (or 便宜一点儿/一些)",
+          "filled_sentence": "A: 今天的苹果比昨天的便宜一点儿。",
+          "note": "Based on B's reply '便宜的也很好吃', 便宜一点儿 or 贵一点儿 (referring to yesterday's being cheaper) fits."
+        },
+        {
+          "num": "3",
+          "question": "A: 姐姐的书和本子比我多，所以她的书包__________。 B: 也比你的书包贵一点儿。",
+          "answer": "比我的书包重一点儿 (or 比我的大一点儿/一些)",
+          "filled_sentence": "A: 姐姐的书和本子比我多，所以她的书包比我的大一点儿。",
+          "note": "Uses 比 + 我的 + Adj + 一点儿/一些."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 True/False & Reading Comprehension",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false. & 朗读课文，读后选择正确答案。",
+      "items": [
+        {
+          "num": "TF1",
+          "question": "安妮送了白家月一个新年礼物。",
+          "answer": "对 (True / √)",
+          "filled_sentence": "安妮送了白家月一个新年礼物。（对）",
+          "note": "Text 4: 安妮送给我一个新本子。"
+        },
+        {
+          "num": "TF2",
+          "question": "白家月送了王老师漂亮的花。",
+          "answer": "对 (True / √)",
+          "filled_sentence": "白家月和同学们一起送了王老师漂亮的花。（对）",
+          "note": "Text 4: 我们班同学也送了王老师漂亮的花。"
+        },
+        {
+          "num": "MC1",
+          "question": "这个新本子贵不贵？ (A 没有白家月的本子贵 / B 比白家月的本子贵多了 / C 比白家月的本子贵一点儿)",
+          "answer": "C 比白家月的本子贵一点儿",
+          "filled_sentence": "这个新本子比白家月的本子贵一点儿。",
+          "note": "Text 4: 比我的本子贵一点儿。"
+        },
+        {
+          "num": "MC2",
+          "question": "同学们为什么送王老师花？ (A 她很漂亮 / B 她要回国了 / C 新年就要到了)",
+          "answer": "C 新年就要到了",
+          "filled_sentence": "因为新年就要到了，同学们送王老师花，希望她高高兴兴地过个新年。",
+          "note": "Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1 (Fill in the Blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Options: A 上网, B 可能, C 班, D 告诉, E 里面)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你们__________有多少学生？",
+          "answer": "C 班",
+          "filled_sentence": "你们班有多少学生？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我经常__________听歌、看电影。",
+          "answer": "A 上网",
+          "filled_sentence": "我经常上网听歌、看电影。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "教室的门开着，但是__________没有人。",
+          "answer": "E 里面",
+          "filled_sentence": "教室的门开着，但是里面没有人。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 小李呢？我找她有点儿事。 B: __________去洗手间了。她回来后，我让她去找你。",
+          "answer": "B 可能",
+          "filled_sentence": "B: 可能去洗手间了。她回来后，我让她去找你。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 姐姐，家月__________我你已经接到她们了。谢谢你！ B: 不客气，你的朋友就是我的朋友。",
+          "answer": "D 告诉",
+          "filled_sentence": "A: 姐姐，家月告诉我你已经接到她们了。谢谢你！",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2 (Picture Description)",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "老师__________我们新的汉字。",
+          "answer": "教",
+          "filled_sentence": "老师教我们新的汉字。",
+          "note": "Picture shows a teacher writing 大 on the blackboard."
+        },
+        {
+          "num": "2",
+          "question": "哥哥比我大__________，我喜欢跟他玩。",
+          "answer": "两岁 (or 三岁 / 几岁)",
+          "filled_sentence": "哥哥比我大两岁，我喜欢跟他玩。",
+          "note": "Picture shows an older brother and younger brother playing with toy planes."
+        },
+        {
+          "num": "3",
+          "question": "妻子游得__________丈夫快__________。",
+          "answer": "比 / 一点儿 (or 一些)",
+          "filled_sentence": "妻子游得比丈夫快一点儿。",
+          "note": "Picture shows wife swimming slightly ahead of husband."
+        },
+        {
+          "num": "4",
+          "question": "我们一起高高兴兴地过__________。",
+          "answer": "新年",
+          "filled_sentence": "我们一起高高兴兴地过新年。",
+          "note": "Picture shows a family decorating for Chinese New Year."
+        }
+      ]
+    },
+    {
+      "section": "Classroom Activity (Pair Work)",
+      "prompt": "双人活动 Pair Work: 新年就要到了，两人一组，互相赠送礼物，并邀请对方来家里聚会，等等。尽可能使用本课所学生词和语法。",
+      "items": [
+        {
+          "num": "1",
+          "question": "Sample dialogue: A: 就要过新年了，我送给你一个小礼物。 B: 这么好啊，你还给我准备了礼物。",
+          "answer": "Open-ended pair work using 新年, 送给, 希望, 比……一点儿, etc.",
+          "filled_sentence": "A: 就要过新年了，我送给你一个小礼物。 B: 这么好啊，你还给我准备了礼物。",
+          "note": "Xiaoyu's Example."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: 我们学过“咖啡”和“杯子”，猜一猜“咖啡杯”是什么意思。We have learned words \"咖啡\" and \"杯子\", guess what \"咖啡杯\" means. (\"咖啡杯\" kāfēibēi means \"coffee cup\".)"
+  ]
+}

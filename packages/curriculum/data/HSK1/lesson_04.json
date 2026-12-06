@@ -1,0 +1,608 @@
+{
+  "course": "HSK 1",
+  "lesson_num": 4,
+  "title_zh": "我有两个孩子",
+  "title_en": "I have two children",
+  "objectives": [
+    {
+      "zh": "能听懂并使用“有”字句（1）表达领有人或物品。",
+      "en": "Be able to understand and use the “有” sentence (1) to express possession of people or objects."
+    },
+    {
+      "zh": "掌握“A……，B呢？”的用法。",
+      "en": "Master the use of “A……，B呢？”."
+    },
+    {
+      "zh": "掌握本课数词、量词的用法。",
+      "en": "Master the use of the numerals and measure words introduced in this lesson."
+    },
+    {
+      "zh": "了解中国人如何问答年龄，能使用合适的词语进行年龄问答。",
+      "en": "Understand how Chinese people ask and answer about age, and be able to use appropriate words for age-related questions and answers."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "pos": "v.",
+      "english": "have",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "pos": "pron.",
+      "english": "how many/much",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "pos": "m.",
+      "english": "a general measure word",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "pos": "n.",
+      "english": "elder brother",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "pos": "part.",
+      "english": "used at the end of a question",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "pos": "v.",
+      "english": "not have",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": "n.",
+      "english": "family",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "pos": "pron.",
+      "english": "how many",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "pos": "m.",
+      "english": "for family members, knives, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "pos": "n.",
+      "english": "father",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "pos": "n.",
+      "english": "mother",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "pos": "n.",
+      "english": "younger sister",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "pos": "conj.",
+      "english": "and",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "pos": "n.",
+      "english": "son",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "pos": "n.",
+      "english": "children",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér",
+      "pos": "n.",
+      "english": "daughter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "pos": "m.",
+      "english": "year (of age)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "pos": "pron.",
+      "english": "he; him",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "pos": "n.",
+      "english": "this year",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "pos": "pron.",
+      "english": "how; to what extent",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "pos": "adj.",
+      "english": "(of age) old",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，刘明和王一雪在聊天儿。At home, Liu Ming and Wang Yixue were chatting.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "一飞忙吗？",
+          "pinyin": "Yīfēi máng ma?",
+          "english": "Is Yifei busy?"
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "她很忙。",
+          "pinyin": "Tā hěn máng.",
+          "english": "She is very busy."
+        },
+        {
+          "speaker": "刘明 (Liú Míng)",
+          "hanzi": "她有多少个学生？",
+          "pinyin": "Tā yǒu duōshao gè xuésheng?",
+          "english": "How many students does she have?"
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "她有二十个学生。",
+          "pinyin": "Tā yǒu èrshí gè xuésheng.",
+          "english": "She has twenty students."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在公司里，王一雪和杨同乐休息时聊天儿。At the company, Wang Yixue and Yang Tongle were chatting during a break.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "我有两个哥哥，你呢？",
+          "pinyin": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+          "english": "I have two elder brothers. How about you?"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "我没有哥哥。",
+          "pinyin": "Wǒ méiyǒu gēge.",
+          "english": "I don’t have any elder brothers."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "english": "How many people are there in your family?"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "我家有四口人，爸爸、妈妈、妹妹和我。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén, bàba, māma, mèimei hé wǒ.",
+          "english": "There are four people in my family: my dad, my mom, my younger sister, and me."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在街上，王一雪带着儿子偶遇杨同乐。On the street, Wang Yixue ran into Yang Tongle while she was out with her son.",
+      "lines": [
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "这是您儿子吗？",
+          "pinyin": "Zhè shì nín érzi ma?",
+          "english": "Is this your son?"
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "是的。我有两个孩子，一个儿子，一个女儿。",
+          "pinyin": "Shì de. Wǒ yǒu liǎng gè háizi, yí gè érzi, yí gè nǚ'ér.",
+          "english": "Yes. I have two children, a son and a daughter."
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "您儿子几岁？",
+          "pinyin": "Nín érzi jǐ suì?",
+          "english": "How old is your son?"
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "他今年五岁。",
+          "pinyin": "Tā jīnnián wǔ suì.",
+          "english": "He is five years old."
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "您女儿多大？",
+          "pinyin": "Nín nǚ'ér duō dà?",
+          "english": "How old is your daughter?"
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "她今年十二。",
+          "pinyin": "Tā jīnnián shí'èr.",
+          "english": "She is twelve."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "“有”字句（1）",
+      "title_en": "“有” Sentence (1)",
+      "explanation": "本课“有”表示领有，否定形式为“没/没有”。The word “有” in this lesson indicates possession. Its negative form is “没/没有”.",
+      "examples": [
+        {
+          "hanzi": "她有二十个学生。",
+          "pinyin": "Tā yǒu èrshí gè xuésheng.",
+          "english": "She has twenty students."
+        },
+        {
+          "hanzi": "她有一个姐姐。",
+          "pinyin": "Tā yǒu yí gè jiějie.",
+          "english": "She has an elder sister."
+        },
+        {
+          "hanzi": "我没/没有姐姐。",
+          "pinyin": "Wǒ méi/méiyǒu jiějie.",
+          "english": "I don't have an elder sister."
+        }
+      ]
+    },
+    {
+      "title_zh": "数字的表达",
+      "title_en": "Expression of Numbers",
+      "explanation": "汉语中，数字有阿拉伯数字和汉字两种写法，例如“1”和“一”。In Chinese, numbers can be written in two forms: Arabic numerals (e.g., “1”) and Chinese characters (e.g., “一”). Covers 0–99 (零 líng, 一 yī to 九十九 jiǔshíjiǔ), 100–9999 (百 bǎi, 千 qiān), and “2”: 数字“2”写作、读作“二（èr）”或“两（liǎng）”。一般情况下，在序数词里用“二（èr）”，如“第二”；在量词前用“两（liǎng）”。Generally, “二 (èr)” is used in ordinal numbers, such as “第二”, while “两 (liǎng)” is used before measure words.",
+      "examples": [
+        {
+          "hanzi": "一百",
+          "pinyin": "yìbǎi",
+          "english": "100"
+        },
+        {
+          "hanzi": "二百零八",
+          "pinyin": "èrbǎi líng bā",
+          "english": "208"
+        },
+        {
+          "hanzi": "一千五百二十八",
+          "pinyin": "yìqiān wǔbǎi èrshíbā",
+          "english": "1528"
+        },
+        {
+          "hanzi": "十二 / 二十二 / 一百二十二",
+          "pinyin": "shí'èr / èrshí'èr / yìbǎi èrshí'èr",
+          "english": "12 / 22 / 122"
+        },
+        {
+          "hanzi": "两个人",
+          "pinyin": "liǎng gè rén",
+          "english": "two people"
+        },
+        {
+          "hanzi": "两口人",
+          "pinyin": "liǎng kǒu rén",
+          "english": "two family members"
+        },
+        {
+          "hanzi": "两本书",
+          "pinyin": "liǎng běn shū",
+          "english": "two books"
+        }
+      ]
+    },
+    {
+      "title_zh": "语气助词“呢”（1）",
+      "title_en": "Modal Particle “呢” (1)",
+      "explanation": "本课“呢”在句末，表示疑问，询问上文提到的情况。基本结构：A……，B呢？ The word “呢” in this lesson is used at the end of a sentence to indicate a question, inquiring about the situation mentioned previously. Basic structure: A……，B呢？",
+      "examples": [
+        {
+          "hanzi": "我有两个哥哥，你呢？",
+          "pinyin": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+          "english": "I have two elder brothers. How about you?"
+        },
+        {
+          "hanzi": "我叫白家月，你呢？",
+          "pinyin": "Wǒ jiào Bái Jiāyuè, nǐ ne?",
+          "english": "My name is Bai Jiayue. How about you?"
+        },
+        {
+          "hanzi": "我是中国人，你呢？",
+          "pinyin": "Wǒ shì Zhōngguórén, nǐ ne?",
+          "english": "I am Chinese. How about you?"
+        }
+      ]
+    },
+    {
+      "title_zh": "名量词和名量结构",
+      "title_en": "Nominal Measure Words and [Num+M+(N)] Structure",
+      "explanation": "表达数量时，汉语数词后一般要带量词。本课学习表示人或物数量的名量词，如“口、个”等，以及名量结构，如“四口人、两个哥哥”等。When expressing quantity, a Chinese numeral is generally followed by a measure word. In this lesson, we focus on nominal measure words that indicate the quantity of people or objects, such as “口” and “个”, and the [Num+M+(N)] structure, such as “四口人” and “两个哥哥”.",
+      "examples": [
+        {
+          "hanzi": "四口",
+          "pinyin": "sì kǒu",
+          "english": "four (family members)"
+        },
+        {
+          "hanzi": "四口人",
+          "pinyin": "sì kǒu rén",
+          "english": "four family members"
+        },
+        {
+          "hanzi": "两个",
+          "pinyin": "liǎng gè",
+          "english": "two"
+        },
+        {
+          "hanzi": "两个学生",
+          "pinyin": "liǎng gè xuésheng",
+          "english": "two students"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures. Options: A 五 (wǔ), B 哥哥 (gēge), C 学生 (xuésheng), D 六十岁 (liùshí suì), E 妈妈 (māma), F 老师 (lǎoshī)",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Smiling older man by the ocean]",
+          "answer": "D 六十岁 (liùshí suì)",
+          "filled_sentence": "六十岁",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Numeral 5]",
+          "answer": "A 五 (wǔ)",
+          "filled_sentence": "五",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Students raising hands in classroom]",
+          "answer": "C 学生 (xuésheng)",
+          "filled_sentence": "学生",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture 4: Female teacher with pointer]",
+          "answer": "F 老师 (lǎoshī)",
+          "filled_sentence": "老师",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "[Picture 5: Mother holding a baby]",
+          "answer": "E 妈妈 (māma)",
+          "filled_sentence": "妈妈",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "[Picture 6: Elder brother hugging younger brother]",
+          "answer": "B 哥哥 (gēge)",
+          "filled_sentence": "哥哥",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力选择",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐有一个（ ）。 A 妹妹  B 姐姐  C 哥哥",
+          "answer": "A 妹妹",
+          "filled_sentence": "杨同乐有一个妹妹。",
+          "note": "Based on Text 2 dialogue."
+        },
+        {
+          "num": "2",
+          "question": "杨同乐家有（ ）。 A 两口人  B 四口人  C 五口人",
+          "answer": "B 四口人",
+          "filled_sentence": "杨同乐家有四口人。",
+          "note": "Based on Text 2 dialogue."
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 - 完成对话",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你家有（ ）？\nB: 我家有三口人，你家呢？\nA: 我家有（ ）。",
+          "answer": "几口人；四口人",
+          "filled_sentence": "A: 你家有几口人？\nB: 我家有三口人，你家呢？\nA: 我家有四口人。",
+          "note": "Any valid [Num + 口人] such as 两口人, 三口人, 四口人 works for the second blank."
+        },
+        {
+          "num": "2",
+          "question": "A: 你有姐姐吗？\nB: 我有（ ）姐姐，你呢？\nA: 我有两个姐姐。",
+          "answer": "一个",
+          "filled_sentence": "A: 你有姐姐吗？\nB: 我有一个姐姐，你呢？\nA: 我有两个姐姐。",
+          "note": "Any valid [Num + 个] such as 一个, 两个 works."
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力选择",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪有（ ）孩子。 A 一个  B 两个  C 三个",
+          "answer": "B 两个",
+          "filled_sentence": "王一雪有两个孩子。",
+          "note": "Based on Text 3 dialogue."
+        },
+        {
+          "num": "2",
+          "question": "王一雪女儿今年（ ）岁。 A 五  B 十二  C 二十",
+          "answer": "B 十二",
+          "filled_sentence": "王一雪女儿今年十二岁。",
+          "note": "Based on Text 3 dialogue."
+        }
+      ]
+    },
+    {
+      "section": "课文3 根据课文内容回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪有几个儿子？几个女儿？ How many sons and daughters does Wang Yixue have?",
+          "answer": "王一雪有一个儿子，一个女儿。",
+          "filled_sentence": "王一雪有一个儿子，一个女儿。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪儿子今年几岁？ How old is Wang Yixue's son?",
+          "answer": "王一雪儿子今年五岁。",
+          "filled_sentence": "王一雪儿子今年五岁。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 - 选词填空",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 呢  B 二十  C 没  D 口  E 大",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞老师有________个学生。",
+          "answer": "B 二十",
+          "filled_sentence": "王一飞老师有二十个学生。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "杨同乐家有四________人。",
+          "answer": "D 口",
+          "filled_sentence": "杨同乐家有四口人。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "王一雪：我有两个孩子，你________？\n杨同乐：我________孩子。",
+          "answer": "A 呢；C 没",
+          "filled_sentence": "王一雪：我有两个孩子，你呢？\n杨同乐：我没孩子。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "杨同乐：您女儿今年多________？\n王一雪：我女儿今年十二。",
+          "answer": "E 大",
+          "filled_sentence": "杨同乐：您女儿今年多大？\n王一雪：我女儿今年十二。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 - 看图描述",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture: Family of six sitting on steps] 他家有________。",
+          "answer": "六口人",
+          "filled_sentence": "他家有六口人。",
+          "note": "Six people in the family photo."
+        },
+        {
+          "num": "2",
+          "question": "[Picture: Older father and mother on sofa] 这是李文的________和________。",
+          "answer": "爸爸；妈妈",
+          "filled_sentence": "这是李文的爸爸和妈妈。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture: Young boy in white shirt] 我儿子今年________岁。",
+          "answer": "五",
+          "filled_sentence": "我儿子今年五岁。",
+          "note": "Any age under 10 (e.g., 五, 六, 七) fits."
+        },
+        {
+          "num": "4",
+          "question": "[Picture: Two young brothers hugging] 我有一个________。",
+          "answer": "哥哥",
+          "filled_sentence": "我有一个哥哥。",
+          "note": "Matches Warm-Up picture B (哥哥)."
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 - 双人活动",
+      "prompt": "两人一组，互相询问个人和家庭情况（年龄、家庭人口等），可虚拟。Work in pairs and ask each other about personal and family information (age, number of family members, etc.). Feel free to invent details.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你是哪国人？\nB: 我是中国人。\nA: 你家有几口人？",
+          "answer": "B: 我家有四口人，爸爸、妈妈、哥哥和我。",
+          "filled_sentence": "A: 你是哪国人？\nB: 我是中国人。\nA: 你家有几口人？\nB: 我家有四口人，爸爸、妈妈、哥哥和我。",
+          "note": "Sample pair-work response."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 (Xiaoyu's Tip): 十岁以下时的问法：您儿子几岁？ (This is how to ask about the age of children under ten years old.)",
+    "小语助力 (Xiaoyu's Tip): 十岁以上一般不问“几岁”，要问“多大”。(For people over ten years old, we generally ask “多大” instead of “几岁”.)",
+    "小语的彩蛋 (Xiaoyu's Bonus Content): 年龄的问法 (How to Ask about Age)."
+  ]
+}

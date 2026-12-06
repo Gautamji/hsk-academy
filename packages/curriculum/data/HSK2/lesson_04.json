@@ -1,0 +1,750 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 4,
+  "title_zh": "你穿红色的很好看",
+  "title_en": "You look pretty good in red",
+  "objectives": [
+    {
+      "zh": "能听懂并询问过去的经历。",
+      "en": "Be able to understand and ask about past experiences."
+    },
+    {
+      "zh": "能听懂并使用描述的方式指称事物。",
+      "en": "Be able to understand and refer to things through description."
+    },
+    {
+      "zh": "掌握因果复句“因为……，所以……”的用法，能表达事情的原因和结果。",
+      "en": "Master the use of the causal complex sentence “因为……，所以……” to express causes and results of events."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "过",
+      "pinyin": "guo",
+      "pos": "part.",
+      "english": "used after a verb to indicate a past action or state",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "商场",
+      "pinyin": "shāngchǎng",
+      "pos": "n.",
+      "english": "department store",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "进去",
+      "pinyin": "jìnqù",
+      "pos": "v.",
+      "english": "go/get in",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "pos": "m.",
+      "english": "measure word for long, narrow, or thin things",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "裤子",
+      "pinyin": "kùzi",
+      "pos": "n.",
+      "english": "trousers; pants",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "白色",
+      "pinyin": "báisè",
+      "pos": "n.",
+      "english": "white",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "pos": "conj.",
+      "english": "because",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "pos": "v.",
+      "english": "try",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "红色",
+      "pinyin": "hóngsè",
+      "pos": "n.",
+      "english": "red",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "pos": "conj.",
+      "english": "so; therefore",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "书包",
+      "pinyin": "shūbāo",
+      "pos": "n.",
+      "english": "schoolbag",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "pos": "v.",
+      "english": "pass (by); go over",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "绿色",
+      "pinyin": "lǜsè",
+      "pos": "n.",
+      "english": "green",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "黑色",
+      "pinyin": "hēisè",
+      "pos": "n.",
+      "english": "black",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "pos": "adv.",
+      "english": "more; still/even more",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "颜色",
+      "pinyin": "yánsè",
+      "pos": "n.",
+      "english": "color",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在商场门口，王一雪和刘小雪在聊天儿。At the entrance of the shopping mall, Wang Yixue and Liu Xiaoxue were chatting.",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "hanzi": "妈妈，我们来过这家商场吗？",
+          "pinyin": "Māma, wǒmen láiguo zhè jiā shāngchǎng ma?",
+          "english": "Mom, have we been to this shopping mall before?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "没来过，这是新开的。",
+          "pinyin": "Méi láiguo, zhè shì xīn kāi de.",
+          "english": "No, it just opened recently."
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "我们进去看看吧。",
+          "pinyin": "Wǒmen jìnqù kànkan ba.",
+          "english": "Let's go inside and have a look."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "好啊！你想买点儿什么？",
+          "pinyin": "Hǎo a! Nǐ xiǎng mǎi diǎnr shénme?",
+          "english": "Sure! What do you want to buy?"
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "我想买条裤子。",
+          "pinyin": "Wǒ xiǎng mǎi tiáo kùzi.",
+          "english": "I want to buy a pair of pants."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "没问题。",
+          "pinyin": "Méi wèntí.",
+          "english": "No problem."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在商场，王一雪和刘小雪在看衣服。In the shopping mall, Wang Yixue and Liu Xiaoxue were shopping for clothes.",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "hanzi": "妈妈，我想买这条白色的裤子。",
+          "pinyin": "Māma, wǒ xiǎng mǎi zhè tiáo báisè de kùzi.",
+          "english": "Mom, I want to buy this pair of white pants."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "你有很多白色的衣服，为什么还买白色的？",
+          "pinyin": "Nǐ yǒu hěn duō báisè de yīfu, wèi shénme hái mǎi báisè de?",
+          "english": "You already have lots of white clothes. Why do you want to buy something white again?"
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "因为我喜欢白色啊！",
+          "pinyin": "Yīnwèi wǒ xǐhuan báisè a!",
+          "english": "Because I like white!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "我觉得这条白色的不太好看，你试试那条红色的吧。",
+          "pinyin": "Wǒ juéde zhè tiáo báisè de bú tài hǎokàn, nǐ shìshi nà tiáo hóngsè de ba.",
+          "english": "I don't think this white one looks very good. Why don't you try that red one instead?"
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "我没穿过红色的，红色的好看吗？",
+          "pinyin": "Wǒ méi chuānguo hóngsè de, hóngsè de hǎokàn ma?",
+          "english": "I've never worn red before. Do you think red looks good on me?"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "就是因为没穿过，所以要试试啊！",
+          "pinyin": "Jiù shì yīnwèi méi chuānguo, suǒyǐ yào shìshi a!",
+          "english": "That's exactly why you should give it a try!"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在商场，王一雪和刘小雪在看书包。In the shopping mall, Wang Yixue and Liu Xiaoxue were shopping for schoolbags.",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "hanzi": "妈妈，我想买个新书包。",
+          "pinyin": "Māma, wǒ xiǎng mǎi gè xīn shūbāo.",
+          "english": "Mom, I want to buy a new schoolbag."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "好，那边卖书包，我们过去看看吧。",
+          "pinyin": "Hǎo, nàbiān mài shūbāo, wǒmen guòqù kànkan ba.",
+          "english": "Okay. They're selling schoolbags over there. Let's go and take a look."
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "这么多漂亮的书包！",
+          "pinyin": "Zhème duō piàoliang de shūbāo!",
+          "english": "There are so many beautiful ones!"
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "红色的、绿色的、黑色的，你想买哪个？",
+          "pinyin": "Hóngsè de, lǜsè de, hēisè de, nǐ xiǎng mǎi nǎge?",
+          "english": "Red ones, green ones, black ones—which one do you like?"
+        },
+        {
+          "speaker": "刘小雪",
+          "hanzi": "绿色的吧。",
+          "pinyin": "Lǜsè de ba.",
+          "english": "The green one."
+        },
+        {
+          "speaker": "王一雪",
+          "hanzi": "不错，我也觉得绿色的更好看。",
+          "pinyin": "Búcuò, wǒ yě juéde lǜsè de gèng hǎokàn.",
+          "english": "Not bad. I think the green one looks better too."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在房间，刘小雪在写日记。In the room, Liu Xiaoxue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "hanzi": "我和妈妈去了一家商场。因为是新开的，所以这几天东西很便宜。商场里的衣服颜色很多。我没穿过红色的裤子，妈妈让我试了试，我觉得我穿红色的也很好看。",
+          "pinyin": "Wǒ hé māma qùle yī jiā shāngchǎng. Yīnwèi shì xīn kāi de, suǒyǐ zhè jǐ tiān dōngxi hěn piányi. Shāngchǎng lǐ de yīfu yánsè hěn duō. Wǒ méi chuānguo hóngsè de kùzi, māma ràng wǒ shìle shì, wǒ juéde wǒ chuān hóngsè de yě hěn hǎokàn.",
+          "english": "I went to a shopping mall with my mom. Since the mall had just opened, the prices were quite affordable these days. The clothes there came in many different colors. I had never worn red pants before, and my mom encouraged me to give them a try. I thought I looked pretty good in red too."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "动态助词“过”",
+      "title_en": "Aspect Particle “过”",
+      "explanation": "动态助词“过”用在动词后面，表示动作曾在过去发生，但未持续到现在。基本结构：主语+动词+过+宾语。否定形式是在动词前面加“没（有）”。疑问形式有三种：(1) 在句尾加“吗”；(2) 在句尾加“没有”；(3) 动词+没+动词+过。The aspect particle “过” is used after a verb to indicate that an action occurred in the past but has not continued to the present. Basic structure: Subject+Verb+过+Object. The negative form is constructed by adding “没（有）” before the verb. There are three types of interrogative forms: (1) add “吗” at the end of the sentence; (2) add “没有” at the end of the sentence; and (3) Verb+没+Verb+过.",
+      "examples": [
+        {
+          "hanzi": "她去过中国。",
+          "pinyin": "Tā qùguo Zhōngguó.",
+          "english": "She has been to China."
+        },
+        {
+          "hanzi": "我吃过饺子，很好吃。",
+          "pinyin": "Wǒ chīguo jiǎozi, hěn hǎochī.",
+          "english": "I have eaten dumplings before; they are very delicious."
+        },
+        {
+          "hanzi": "她没去过中国。",
+          "pinyin": "Tā méi qùguo Zhōngguó.",
+          "english": "She has not been to China."
+        },
+        {
+          "hanzi": "我们来过这家商场吗？",
+          "pinyin": "Wǒmen láiguo zhè jiā shāngchǎng ma?",
+          "english": "Have we been to this shopping mall before?"
+        },
+        {
+          "hanzi": "陈天中吃过饺子没有？",
+          "pinyin": "Chén Tiānzhōng chīguo jiǎozi méiyǒu?",
+          "english": "Has Chen Tianzhong eaten dumplings before?"
+        },
+        {
+          "hanzi": "你看没看过那个电影？",
+          "pinyin": "Nǐ kàn méi kànguo nàge diànyǐng?",
+          "english": "Have you seen that movie?"
+        }
+      ]
+    },
+    {
+      "title_zh": "因果复句“因为……，所以……”",
+      "title_en": "Causal Complex Sentence “因为……，所以……”",
+      "explanation": "“因为……所以……”构成因果关系复句。“因为”和“所以”可以成对使用，也可以只用其中的一个。The structure “因为……，所以……” forms a complex sentence expressing cause and effect. “因为” and “所以” can be used either together as a pair or individually.",
+      "examples": [
+        {
+          "hanzi": "就是因为没穿过，所以要试试啊！",
+          "pinyin": "Jiù shì yīnwèi méi chuānguo, suǒyǐ yào shìshi a!",
+          "english": "That's exactly why (because you've never worn it) you should give it a try!"
+        },
+        {
+          "hanzi": "因为我生病了，今天没去上班。",
+          "pinyin": "Yīnwèi wǒ shēngbìng le, jīntiān méi qù shàngbān.",
+          "english": "Because I was sick, I didn't go to work today."
+        },
+        {
+          "hanzi": "我没去过他家，所以让他来车站接我。",
+          "pinyin": "Wǒ méi qùguo tā jiā, suǒyǐ ràng tā lái chēzhàn jiē wǒ.",
+          "english": "I haven't been to his home before, so I asked him to pick me up at the station."
+        }
+      ]
+    },
+    {
+      "title_zh": "“的”字短语",
+      "title_en": "“的” Phrase",
+      "explanation": "结构助词“的”用在名词、代词、动词、形容词等后面，组成“的”字短语，相当于名词性短语。The structural particle “的” is used after nouns, pronouns, verbs, adjectives, etc., to form a “的” phrase, which functions as a noun phrase.",
+      "examples": [
+        {
+          "hanzi": "红色的、绿色的、黑色的，你想买哪个？（=红色的书包、绿色的书包、黑色的书包）",
+          "pinyin": "Hóngsè de, lǜsè de, hēisè de, nǐ xiǎng mǎi nǎge?",
+          "english": "Red ones, green ones, black ones—which one do you want to buy?"
+        },
+        {
+          "hanzi": "这个面包是爸爸买的，妈妈买的在那儿。（=买的面包）",
+          "pinyin": "Zhège miànbāo shì bàba mǎi de, māma mǎi de zài nàr.",
+          "english": "This bread was bought by Dad; the one Mom bought is over there."
+        },
+        {
+          "hanzi": "这件衣服太贵了，还是买那件便宜的吧。（=便宜的衣服）",
+          "pinyin": "Zhè jiàn yīfu tài guì le, háishi mǎi nà jiàn piányi de ba.",
+          "english": "This piece of clothing is too expensive; let's buy that cheap one instead."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (jeans on a store rack)",
+          "answer": "A 裤子 (kùzi)",
+          "filled_sentence": "A 裤子 (kùzi)",
+          "note": "trousers; pants"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (people walking away across a crosswalk)",
+          "answer": "C 过去 (guòqù)",
+          "filled_sentence": "C 过去 (guòqù)",
+          "note": "go over / pass by"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (paint cans of various colors)",
+          "answer": "D 颜色 (yánsè)",
+          "filled_sentence": "D 颜色 (yánsè)",
+          "note": "color"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (blue backpack)",
+          "answer": "B 书包 (shūbāo)",
+          "filled_sentence": "B 书包 (shūbāo)",
+          "note": "schoolbag"
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "读一读下列词语，圈出自己曾经有过的经历。Read the following words and circle the experiences you have had before.",
+      "items": [
+        {
+          "num": "1",
+          "question": "吃：包子 / 饺子 / 面条儿",
+          "answer": "[Personal experience; e.g., 我吃过饺子。]",
+          "filled_sentence": "吃过包子 / 吃过饺子 / 吃过面条儿",
+          "note": "Open-ended speaking practice"
+        },
+        {
+          "num": "2",
+          "question": "喝：绿茶 (lǜchá, green tea) / 红茶 (hóngchá, black tea) / 花茶 (huāchá, scented tea)",
+          "answer": "[Personal experience; e.g., 我喝过绿茶。]",
+          "filled_sentence": "喝过绿茶 / 喝过红茶 / 喝过花茶",
+          "note": "Open-ended speaking practice"
+        },
+        {
+          "num": "3",
+          "question": "去：中国 / 法国 / 泰国",
+          "answer": "[Personal experience; e.g., 我去过中国。]",
+          "filled_sentence": "去过中国 / 去过法国 / 去过泰国",
+          "note": "Open-ended speaking practice"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘小雪要去哪儿看看？ A 商场  B 超市  C 学校",
+          "answer": "A",
+          "filled_sentence": "王一雪和刘小雪要去商场看看。",
+          "note": "From Text 1"
+        },
+        {
+          "num": "2",
+          "question": "刘小雪为什么要进去看看？ A 想买条裤子  B 妈妈让她进去  C 想给妈妈买衣服",
+          "answer": "A",
+          "filled_sentence": "刘小雪想买条裤子，所以要进去看看。",
+          "note": "From Text 1"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "这家商场是新开的吗？",
+          "answer": "是，这家商场是新开的。",
+          "filled_sentence": "是的，这家商场是新开的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪和刘小雪来过这家商场吗？",
+          "answer": "没来过。",
+          "filled_sentence": "她们没来过这家商场。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice",
+      "prompt": "完成对话。Complete the dialogues. (动态助词“过”)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 今天晚上我想看个电影。 B: 这个电影不错，______，你也看看吧。",
+          "answer": "我看过",
+          "filled_sentence": "B: 这个电影不错，我看过，你也看看吧。",
+          "note": "Sample answer using 过"
+        },
+        {
+          "num": "2",
+          "question": "A: 这家超市的苹果好吃吗？ B: ______，我也不知道。",
+          "answer": "我没吃过",
+          "filled_sentence": "B: 我没吃过，我也不知道。",
+          "note": "Also acceptable: 我没买过"
+        },
+        {
+          "num": "3",
+          "question": "A: ______北京没有？ B: ______。",
+          "answer": "A: 你去过 / B: 我去过（或：我没去过）",
+          "filled_sentence": "A: 你去过北京没有？ B: 我去过。（或：我没去过。）",
+          "note": "Interrogative with 没有 and affirmative/negative reply"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小雪想买什么？ A 白色的衣服  B 红色的衣服  C 白色的裤子",
+          "answer": "C",
+          "filled_sentence": "刘小雪想买白色的裤子。",
+          "note": "From Text 2"
+        },
+        {
+          "num": "2",
+          "question": "王一雪让刘小雪试试什么？ A 白色的衣服  B 红色的衣服  C 红色的裤子",
+          "answer": "C",
+          "filled_sentence": "王一雪让刘小雪试试红色的裤子。",
+          "note": "From Text 2"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪觉得白色的裤子好看吗？",
+          "answer": "她觉得白色的裤子不太好看。",
+          "filled_sentence": "王一雪觉得这条白色的裤子不太好看。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘小雪穿过红色的裤子吗？",
+          "answer": "没穿过。",
+          "filled_sentence": "刘小雪没穿过红色的裤子。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues. (因果复句“因为……，所以……”)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你今天回来这么早啊！ B: ______。",
+          "answer": "因为今天不忙，所以我回来得早。",
+          "filled_sentence": "B: 因为今天事情不多，所以我回来得早。",
+          "note": "Sample causal sentence using 因为……，所以……"
+        },
+        {
+          "num": "2",
+          "question": "A: 你为什么想去西安旅游？ B: ______。",
+          "answer": "因为我没去过西安，所以想去看看。",
+          "filled_sentence": "B: 因为我没去过西安，所以想去看看。",
+          "note": "Sample causal sentence"
+        },
+        {
+          "num": "3",
+          "question": "A: 天气这么好，你为什么不去外边玩玩？ B: ______。",
+          "answer": "因为我有点儿累，所以不想出去玩。",
+          "filled_sentence": "B: 因为我生病了，所以不能去外边玩。",
+          "note": "Sample causal sentence"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小雪想买什么？ A 新书  B 书包  C 衣服",
+          "answer": "B",
+          "filled_sentence": "刘小雪想买书包。",
+          "note": "From Text 3"
+        },
+        {
+          "num": "2",
+          "question": "王一雪和刘小雪觉得哪个好看？ A 红色的  B 绿色的  C 黑色的",
+          "answer": "B",
+          "filled_sentence": "王一雪和刘小雪觉得绿色的好看。",
+          "note": "From Text 3"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "商场里的书包怎么样？",
+          "answer": "商场里的书包很多，也很漂亮。",
+          "filled_sentence": "商场里有那么多漂亮的书包，有红色的、绿色的、黑色的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘小雪想买哪个书包？",
+          "answer": "绿色的书包。",
+          "filled_sentence": "刘小雪想买绿色的书包。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues. (“的”字短语)",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你看见我的书了吗？ B: 桌子上那本是______吗？",
+          "answer": "你的",
+          "filled_sentence": "B: 桌子上那本是你的吗？",
+          "note": "你的 = 你的书"
+        },
+        {
+          "num": "2",
+          "question": "A: 小明，来吃个苹果吧。你吃哪个？ B: 我要这个______。",
+          "answer": "大的",
+          "filled_sentence": "B: 我要这个大的。",
+          "note": "Also acceptable: 红的"
+        },
+        {
+          "num": "3",
+          "question": "A: 今天的饭菜是爸爸做的，好吃吗？ B: 好吃，但我更喜欢吃妈妈______。",
+          "answer": "做的",
+          "filled_sentence": "B: 好吃，但我更喜欢吃妈妈做的。",
+          "note": "做的 = 做的饭菜"
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "商场里的东西不便宜。",
+          "answer": "× (False)",
+          "filled_sentence": "因为是新开的，所以这几天东西很便宜。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘小雪穿红色的裤子很好看。",
+          "answer": "√ (True)",
+          "filled_sentence": "我觉得我穿红色的也很好看。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘小雪和妈妈去了哪里？ A 商场  B 超市  C 饭店",
+          "answer": "A",
+          "filled_sentence": "刘小雪和妈妈去了一家商场。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "商场里衣服的颜色怎么样？ A 很少  B 很多  C 不漂亮",
+          "answer": "B",
+          "filled_sentence": "商场里的衣服颜色很多。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 进去  B 书包  C 颜色  D 条  E 商场)",
+      "items": [
+        {
+          "num": "1",
+          "question": "我看见老师在教室里，你______找她吧。",
+          "answer": "A 进去",
+          "filled_sentence": "我看见老师在教室里，你进去找她吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "你已经有一______黑色的裤子了，别买了。",
+          "answer": "D 条",
+          "filled_sentence": "你已经有一条黑色的裤子了，别买了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我来过这家______，它是今年一月新开的。",
+          "answer": "E 商场",
+          "filled_sentence": "我来过这家商场，它是今年一月新开的。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 妈妈，你看见我的______了吗？ B: 没看见，你再找找吧。",
+          "answer": "B 书包",
+          "filled_sentence": "A: 妈妈，你看见我的书包了吗？ B: 没看见，你再找找吧。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 你想买件什么______的衣服？ B: 我喜欢绿色，买绿色的吧。",
+          "answer": "C 颜色",
+          "filled_sentence": "A: 你想买件什么颜色的衣服？ B: 我喜欢绿色，买绿色的吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "她们______北京。",
+          "answer": "去过",
+          "filled_sentence": "她们去过北京。",
+          "note": "Picture shows two women taking a selfie at the Temple of Heaven in Beijing."
+        },
+        {
+          "num": "2",
+          "question": "这两个书包，我喜欢______，你呢？",
+          "answer": "红色的（或：黑色的）",
+          "filled_sentence": "这两个书包，我喜欢红色的，你呢？",
+          "note": "Picture shows a black schoolbag and a red schoolbag."
+        },
+        {
+          "num": "3",
+          "question": "______，所以她没去上班。",
+          "answer": "因为她生病了",
+          "filled_sentence": "因为她生病了，所以她没去上班。",
+          "note": "Picture shows a woman lying in bed with a cooling patch on her forehead."
+        },
+        {
+          "num": "4",
+          "question": "你看，学校就在那儿，______吧。",
+          "answer": "我们过去",
+          "filled_sentence": "你看，学校就在那儿，我们过去吧。",
+          "note": "Picture shows two women pointing across the street."
+        }
+      ]
+    },
+    {
+      "section": "Classroom Activity",
+      "prompt": "角色扮演 Role-Play: 两人一组，一人扮演售货员，一人扮演顾客。顾客想买裤子，询问裤子的颜色、大小和价钱，等等。尽可能使用本课所学生词和语法。",
+      "items": [
+        {
+          "num": "1",
+          "question": "Xiaoyu's Example: A: 请问，你们有白色的裤子吗？ B: 有，您看看。……",
+          "answer": "[Role-play dialogue practice]",
+          "filled_sentence": "A: 请问，你们有白色的裤子吗？ B: 有，您看看。这条白色的很好看，您试试吧。",
+          "note": "Pair work"
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": []
+}

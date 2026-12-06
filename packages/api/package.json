@@ -1,0 +1,22 @@
+{
+  "name": "@hsk/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hsk/curriculum": "workspace:*",
+    "@hsk/db": "workspace:*",
+    "@trpc/server": "^11.0.0",
+    "drizzle-orm": "^0.41.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}

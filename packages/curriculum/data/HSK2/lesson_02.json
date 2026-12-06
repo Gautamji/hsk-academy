@@ -1,0 +1,739 @@
+{
+  "course": "HSK 2",
+  "lesson_num": 2,
+  "title_zh": "还是打车去北大吧",
+  "title_en": "Let's take a taxi to Peking University instead",
+  "objectives": [
+    {
+      "zh": "能听懂并介绍学校的基本情况。",
+      "en": "Be able to understand and talk about basic information about a school."
+    },
+    {
+      "zh": "能听懂并使用“多”表达大概的数量。",
+      "en": "Be able to understand and use “多” to express approximate quantities."
+    },
+    {
+      "zh": "掌握固定格式“还是……吧”的用法，能表达选择。",
+      "en": "Master the use of the fixed pattern “还是……吧” to express choices."
+    },
+    {
+      "zh": "了解中国著名学府——北京大学。",
+      "en": "Learn about Peking University, a prestigious university in China."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "公交车",
+      "pinyin": "gōngjiāochē",
+      "pos": "n.",
+      "english": "bus",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "但",
+      "pinyin": "dàn",
+      "pos": "conj.",
+      "english": "but; yet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "车站",
+      "pinyin": "chēzhàn",
+      "pos": "n.",
+      "english": "stop; station",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "pos": "adj.",
+      "english": "far away",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "打车",
+      "pinyin": "dǎchē",
+      "pos": "v.",
+      "english": "take/hail a taxi",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "pos": "adv.",
+      "english": "had better",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "pos": "part.",
+      "english": "used at the end of a sentence to express appreciation, agreement, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "pos": "num.",
+      "english": "ten thousand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "名",
+      "pinyin": "míng",
+      "pos": "m./n.",
+      "english": "used for people; place in a competition; name",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "网上",
+      "pinyin": "wǎngshang",
+      "pos": "n.",
+      "english": "online",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "外国",
+      "pinyin": "wàiguó",
+      "pos": "n.",
+      "english": "foreign country",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "间",
+      "pinyin": "jiān",
+      "pos": "m.",
+      "english": "used of smallest units of housing",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "pos": "n.",
+      "english": "classroom",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "票",
+      "pinyin": "piào",
+      "pos": "n.",
+      "english": "ticket",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "pos": "adv.",
+      "english": "don't; had better not",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "过来",
+      "pinyin": "guòlái",
+      "pos": "v.",
+      "english": "come here",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "北京大学",
+      "pinyin": "Běijīng Dàxué",
+      "pos": "n.",
+      "english": "Peking University",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在宾馆前台，白家月和安妮向服务员咨询。At the hotel reception, Bai Jiayue and Annie were asking the receptionist for information.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "请问，这儿有到北京大学的公交车吗？",
+          "pinyin": "Qǐngwèn, zhèr yǒu dào Běijīng Dàxué de gōngjiāochē ma?",
+          "english": "Excuse me, is there a bus from here to Peking University?"
+        },
+        {
+          "speaker": "服务员",
+          "hanzi": "有，但车站有点儿远。",
+          "pinyin": "Yǒu, dàn chēzhàn yǒudiǎnr yuǎn.",
+          "english": "Yes, but the bus stop is a bit far."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "这儿好打车吗？",
+          "pinyin": "Zhèr hǎo dǎchē ma?",
+          "english": "Is it easy to get a taxi around here?"
+        },
+        {
+          "speaker": "服务员",
+          "hanzi": "好打车。",
+          "pinyin": "Hǎo dǎchē.",
+          "english": "Yes, it is."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "谢谢。安妮，我们还是打车去吧。",
+          "pinyin": "Xièxie. Ānnī, wǒmen háishi dǎchē qù ba.",
+          "english": "Thank you. Annie, let's take a taxi instead."
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "好，没问题。",
+          "pinyin": "Hǎo, méi wèntí.",
+          "english": "Okay, no problem."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在北京大学，白家月和安妮在参观校园。At Peking University, Bai Jiayue and Annie were touring the campus.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "学校里人真多啊！",
+          "pinyin": "Xuéxiào li rén zhēn duō a!",
+          "english": "It's so crowded on campus!"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "是啊，北京大学有四万多名学生呢！",
+          "pinyin": "Shì a, Běijīng Dàxué yǒu sìwàn duō míng xuésheng ne!",
+          "english": "Yeah! Peking University has over 40,000 students."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "你是怎么知道的？",
+          "pinyin": "Nǐ shì zěnme zhīdào de?",
+          "english": "How do you know?"
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "是网上说的，网上还说北京大学有三千多名外国学生。",
+          "pinyin": "Shì wǎngshang shuō de, wǎngshang hái shuō Běijīng Dàxué yǒu sānqiān duō míng wàiguó xuésheng.",
+          "english": "I read it online. It also says there are more than 3000 international students at Peking University."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "我也想来这儿学习。",
+          "pinyin": "Wǒ yě xiǎng lái zhèr xuéxí.",
+          "english": "I'd love to study here too."
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "那边就有一间教室，我们去看一下吧。",
+          "pinyin": "Nàbiān jiù yǒu yì jiān jiàoshì, wǒmen qù kàn yíxià ba.",
+          "english": "There's a classroom right over there. Let's go and have a look."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在北京大学，白家月和安妮在参观校园。At Peking University, Bai Jiayue and Annie were touring the campus.",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "hanzi": "家月，你看，学校里有家电影院！",
+          "pinyin": "Jiāyuè, nǐ kàn, xuéxiào li yǒu jiā diànyǐngyuàn!",
+          "english": "Jiayue, look! There is a cinema on campus!"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "是啊，电影院还不小。",
+          "pinyin": "Shì a, diànyǐngyuàn hái bù xiǎo.",
+          "english": "Yeah, and it's pretty big."
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "他们卖的电影票也很便宜。",
+          "pinyin": "Tāmen mài de diànyǐngpiào yě hěn piányi.",
+          "english": "The movie tickets they sell are also very affordable."
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "天啊！有的还不到二十块钱。",
+          "pinyin": "Tiān a! Yǒude hái bú dào èrshí kuài qián.",
+          "english": "Goodness! Some are less than 20 yuan."
+        },
+        {
+          "speaker": "安妮",
+          "hanzi": "那你想不想去看个电影？",
+          "pinyin": "Nà nǐ xiǎng bu xiǎng qù kàn ge diànyǐng?",
+          "english": "So, do you want to watch a movie?"
+        },
+        {
+          "speaker": "白家月",
+          "hanzi": "还是别看电影了，北京大学就很好看！",
+          "pinyin": "Háishi bié kàn diànyǐng le, Běijīng Dàxué jiù hěn hǎokàn!",
+          "english": "Let's not watch a movie now. Peking University itself is already fascinating!"
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在北京大学门口，白家月给陈天中发信息。At the gate of Peking University, Bai Jiayue was sending a message to Chen Tianzhong.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "hanzi": "北京大学很大，有四万多名学生。学校很漂亮，里边还有家电影院，电影票也不贵，我们有时间还想再过来看个电影。",
+          "pinyin": "Běijīng Dàxué hěn dà, yǒu sìwàn duō míng xuésheng. Xuéxiào hěn piàoliang, lǐbian hái yǒu jiā diànyǐngyuàn, diànyǐngpiào yě bú guì, wǒmen yǒu shíjiān hái xiǎng zài guòlái kàn ge diànyǐng.",
+          "english": "Peking University is large, with a student population of over 40,000. The campus is beautiful, and there is a cinema on campus. Movie tickets are quite affordable, and when we have time, we'd like to come back to watch a movie."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“还是……吧”",
+      "title_en": "Fixed Pattern “还是……吧”",
+      "explanation": "固定格式“还是……吧”表示倾向性选择，有“这么办比较好”的意思。The fixed pattern “还是……吧” is used to express a preferential choice, with the connotation that “this way is better”.",
+      "examples": [
+        {
+          "hanzi": "我们还是打车去吧。",
+          "pinyin": "Wǒmen háishi dǎchē qù ba.",
+          "english": "Let's take a taxi instead."
+        },
+        {
+          "hanzi": "那件衣服很好看，还是买那件吧。",
+          "pinyin": "Nà jiàn yīfu hěn hǎokàn, háishi mǎi nà jiàn ba.",
+          "english": "That piece of clothing looks very nice; let's buy that one."
+        },
+        {
+          "hanzi": "你第一次去北京，还是找个人接你吧。",
+          "pinyin": "Nǐ dì-yī cì qù Běijīng, háishi zhǎo ge rén jiē nǐ ba.",
+          "english": "It's your first time going to Beijing; you'd better have someone pick you up."
+        }
+      ]
+    },
+    {
+      "title_zh": "用“多”表达概数",
+      "title_en": "Expressing Approximate Numbers with “多”",
+      "explanation": "“多”用在数词或数量词后，表示有零头。当数字是10的整数倍时，“多”一般用在数词后面；当数字不是10的整数倍时，“多”一般用在量词后面。Adding “多” after a number or a numeral phrase indicates that the quantity is slightly greater than the stated number. When the number is a multiple of ten, “多” is usually placed directly after the numeral. When the number is not a multiple of ten, “多” is usually placed after the measure word.",
+      "examples": [
+        {
+          "hanzi": "北京大学有四万多名学生呢！",
+          "pinyin": "Běijīng Dàxué yǒu sìwàn duō míng xuésheng ne!",
+          "english": "Peking University has over 40,000 students!"
+        },
+        {
+          "hanzi": "教室里有二十多个学生。",
+          "pinyin": "Jiàoshì li yǒu èrshí duō ge xuésheng.",
+          "english": "There are over 20 students in the classroom."
+        },
+        {
+          "hanzi": "这两个苹果五块多钱。",
+          "pinyin": "Zhè liǎng ge píngguǒ wǔ kuài duō qián.",
+          "english": "These two apples cost a bit more than five yuan."
+        }
+      ]
+    },
+    {
+      "title_zh": "动词或动词性短语、主谓短语作定语",
+      "title_en": "Verbs, Verbal Phrases, and Subject-Predicate Phrases as Attributives",
+      "explanation": "动词或动词性短语、主谓短语用在名词前面，表示名词的特征或状态。Verbs, verbal phrases, or subject-predicate phrases can be placed before a noun to indicate the characteristics or state of that noun.",
+      "examples": [
+        {
+          "hanzi": "他们卖的电影票也很便宜。",
+          "pinyin": "Tāmen mài de diànyǐngpiào yě hěn piányi.",
+          "english": "The movie tickets they sell are also very cheap."
+        },
+        {
+          "hanzi": "现在学中文的学生很多。",
+          "pinyin": "Xiànzài xué Zhōngwén de xuésheng hěn duō.",
+          "english": "There are many students learning Chinese nowadays."
+        },
+        {
+          "hanzi": "这是朋友给我的杯子。",
+          "pinyin": "Zhè shì péngyou gěi wǒ de bēizi.",
+          "english": "This is the cup my friend gave me."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. (A 票, B 教室, C 打车, D 公交车)",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1: Yellow city bus",
+          "answer": "D 公交车",
+          "filled_sentence": "公交车 (gōngjiāochē)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2: Woman hailing a yellow taxi",
+          "answer": "C 打车",
+          "filled_sentence": "打车 (dǎchē)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3: Empty classroom with desks and chairs",
+          "answer": "B 教室",
+          "filled_sentence": "教室 (jiàoshì)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4: Hand holding a ticket",
+          "answer": "A 票",
+          "filled_sentence": "票 (piào)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "说说下列情况中，你更喜欢哪种方式。Think about the following situations and say which way you prefer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "去旅游的时候：坐火车去 / 坐飞机去",
+          "answer": "去旅游的时候，我更喜欢坐飞机去。",
+          "filled_sentence": "去旅游的时候，我更喜欢坐飞机去。",
+          "note": "Open-ended preference."
+        },
+        {
+          "num": "2",
+          "question": "很晚下班的时候：回家做饭 / 去饭店吃饭",
+          "answer": "很晚下班的时候，我更喜欢去饭店吃饭。",
+          "filled_sentence": "很晚下班的时候，我更喜欢去饭店吃饭。",
+          "note": "Open-ended preference."
+        },
+        {
+          "num": "3",
+          "question": "星期六的晚上：在家休息 / 去看电影",
+          "answer": "星期六的晚上，我更喜欢去看电影。",
+          "filled_sentence": "星期六的晚上，我更喜欢去看电影。",
+          "note": "Open-ended preference."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月和安妮想去哪儿？ A 饭店  B 车站  C 北京大学",
+          "answer": "C 北京大学",
+          "filled_sentence": "白家月和安妮想去北京大学。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月和安妮怎么去那儿？ A 开车  B 坐出租车  C 坐公交车",
+          "answer": "B 坐出租车",
+          "filled_sentence": "白家月和安妮坐出租车（打车）去那儿。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "这儿有没有到北京大学的公交车？",
+          "answer": "有，但车站有点儿远。",
+          "filled_sentence": "这儿有到北京大学的公交车，但车站有点儿远。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "她们为什么打车去北京大学？",
+          "answer": "因为车站有点儿远，而且这儿好打车。",
+          "filled_sentence": "因为车站有点儿远，而且这儿好打车。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 1 Practice (还是……吧)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 今天你怎么去公司？ B: 打车太贵了，______。",
+          "answer": "我还是坐公交车去吧",
+          "filled_sentence": "B: 打车太贵了，我还是坐公交车去吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 不好意思，我今天太忙了，你______。 B: 好的，我们去找天中帮忙。",
+          "answer": "还是找别人帮忙吧",
+          "filled_sentence": "A: 不好意思，我今天太忙了，你还是找别人帮忙吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 明天有雨，我们______。 B: 好的，那就今天去。",
+          "answer": "还是今天去吧",
+          "filled_sentence": "A: 明天有雨，我们还是今天去吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "北京大学有多少学生？ A 三千多  B 四万多  C 十万多",
+          "answer": "B 四万多",
+          "filled_sentence": "北京大学有四万多名学生。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月想在北京大学做什么？ A 玩  B 学习  C 找教室",
+          "answer": "B 学习",
+          "filled_sentence": "白家月想在北京大学学习。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "北京大学里人多不多？",
+          "answer": "很多，北京大学有四万多名学生。",
+          "filled_sentence": "北京大学里人很多。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "北京大学有多少外国学生？安妮是怎么知道的？",
+          "answer": "有三千多名外国学生。安妮是在网上看到的。",
+          "filled_sentence": "北京大学有三千多名外国学生，安妮是在网上看到的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 2 Practice (用“多”表达概数)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你这件衣服多少钱？ B: ______。",
+          "answer": "两百多块钱。",
+          "filled_sentence": "B: 两百多块钱。",
+          "note": "Open-ended sample answer using 多."
+        },
+        {
+          "num": "2",
+          "question": "A: 家里还有苹果吗？ B: 还有______。",
+          "answer": "十多个",
+          "filled_sentence": "B: 还有十多个。",
+          "note": "Open-ended sample answer using 多."
+        },
+        {
+          "num": "3",
+          "question": "A: 你家的小狗几岁了？ B: ______。",
+          "answer": "三岁多了。",
+          "filled_sentence": "B: 三岁多了。",
+          "note": "Open-ended sample answer using 多."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮说北京大学里有什么？ A 银行  B 电影院  C 公交车站",
+          "answer": "B 电影院",
+          "filled_sentence": "安妮说北京大学里有家电影院。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "有的电影票还不到多少钱？ A 十块钱  B 二十块钱  C 三十块钱",
+          "answer": "B 二十块钱",
+          "filled_sentence": "有的电影票还不到二十块钱。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Post-Reading",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月和安妮觉得电影票贵不贵？",
+          "answer": "不贵，很便宜，有的还不到二十块钱。",
+          "filled_sentence": "她们觉得电影票不贵，很便宜。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月为什么不想去看电影？",
+          "answer": "因为她觉得北京大学就很好看。",
+          "filled_sentence": "因为她觉得北京大学就很好看。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Grammar 3 Practice (作定语)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 这是谁______的苹果？ B: 我买的，很好吃。",
+          "answer": "买",
+          "filled_sentence": "A: 这是谁买的苹果？ B: 我买的，很好吃。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 我觉得______很好看。 B: 你穿也好看，想不想买一件？",
+          "answer": "你穿的那件衣服",
+          "filled_sentence": "A: 我觉得你穿的那件衣服很好看。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: ______？ B: 很好吃，我很喜欢你做的菜。",
+          "answer": "我做的菜怎么样（或：我做的菜好吃吗）",
+          "filled_sentence": "A: 我做的菜好吃吗？ B: 很好吃，我很喜欢你做的菜。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，判断正误。Listen to the text twice and decide if the statements are true or false.",
+      "items": [
+        {
+          "num": "1",
+          "question": "北京大学有四万多名外国学生。",
+          "answer": "False (×)",
+          "filled_sentence": "北京大学有四万多名学生（其中有三千多名外国学生）。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月和安妮现在要在北京大学看电影。",
+          "answer": "False (×)",
+          "filled_sentence": "她们有时间还想再过来看个电影。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Post-Reading",
+      "prompt": "朗读课文，读后选择正确答案。Read the text and then choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "北京大学怎么样？ A 人不多  B 很漂亮  C 东西很贵",
+          "answer": "B 很漂亮",
+          "filled_sentence": "北京大学很大，很漂亮。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月和安妮有时间还想再来北京大学做什么？ A 看学生  B 学中文  C 看电影",
+          "answer": "C 看电影",
+          "filled_sentence": "她们有时间还想再过来看个电影。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 但, B 间, C 车站, D 打车, E 过来)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你家太远了，我们是______过来的。",
+          "answer": "D 打车",
+          "filled_sentence": "你家太远了，我们是打车过来的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "那是一______大教室，我们明天要去那儿上课。",
+          "answer": "B 间",
+          "filled_sentence": "那是一间大教室，我们明天要去那儿上课。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "李文让我去接他的朋友，______我太忙了，没时间。",
+          "answer": "A 但",
+          "filled_sentence": "李文让我去接他的朋友，但我太忙了，没时间。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 请问，去北京大学的______在哪儿？ B: 就在前边，不远。",
+          "answer": "C 车站",
+          "filled_sentence": "请问，去北京大学的车站在哪儿？",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "A: 家月，我想请你______帮个忙，你有时间吗？ B: 不好意思，我在外边旅游呢。",
+          "answer": "E 过来",
+          "filled_sentence": "家月，我想请你过来帮个忙，你有时间吗？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Comprehensive Exercises 2",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天不忙，你______在家吃早饭吧。（Picture: soy milk, eggs, and youtiao）",
+          "answer": "还是",
+          "filled_sentence": "今天不忙，你还是在家吃早饭吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "这件衣服______。（Picture: clothes on rack with price sign 219）",
+          "answer": "两百多块钱",
+          "filled_sentence": "这件衣服两百多块钱。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他在学习，我们______去找他玩了。（Picture: boy studying at desk）",
+          "answer": "别（或：还是别）",
+          "filled_sentence": "他在学习，我们还是别去找他玩了。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "新来的这个老师______岁。（Picture: young female teacher in classroom）",
+          "answer": "二十多",
+          "filled_sentence": "新来的这个老师二十多岁。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "Xiaoyu's Tip (p. 11): 这里“好”的意思是“容易”。Here, “好” means “easy”.",
+    "Cultural Note (p. 15): *这里实际上是北京大学百周年纪念讲堂，有时也播放电影。(This is actually Peking University Hall, where movies are sometimes shown.)",
+    "Xiaoyu's Tip (p. 15): “天啊”表示惊讶。这里“到”是“达到”的意思。“天啊” is an exclamation showing surprise or amazement. Here, “到” means “reach”.",
+    "Classroom Activity (p. 18): Role-Play asking for directions to Xinxin Cinema (whether there is a bus nearby, if the stop is far, how long it takes, etc.).",
+    "Xiaoyu's Bonus Content 2-1 (p. 18): 中国著名学府——北京大学 (Peking University—A Prestigious University in China)."
+  ]
+}
