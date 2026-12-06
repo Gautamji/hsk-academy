@@ -42,19 +42,19 @@ function RootLayout() {
             </Link>
             <nav className="flex items-center gap-4 text-sm font-medium">
               <Link to="/" className="text-slate-700 hover:text-red-600">
-                Skill Tree
+                Learn
               </Link>
               <Link to="/flashcards" className="text-slate-700 hover:text-red-600">
                 Flashcards
               </Link>
               <Link to="/teacher" className="text-slate-700 hover:text-red-600">
-                Teacher Dashboard
+                For Teachers
               </Link>
               <Link to="/pricing" className="text-slate-700 hover:text-red-600">
                 Plans
               </Link>
               <span className="hidden rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800 sm:inline-block">
-                HSK 3.0 · PWA
+                HSK 1 &amp; 2
               </span>
             </nav>
           </div>

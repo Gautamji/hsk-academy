@@ -29,10 +29,10 @@ function PricingPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-slate-900">Subscriptions &amp; Teacher-Granted Access</h1>
+        <h1 className="text-2xl font-bold text-slate-900">Choose Your Learning Plan</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Powered by <strong>Razorpay Subscriptions</strong>. Students invited by a teacher with a seat grant get full
-          access automatically at no charge.
+          Start learning for free, or upgrade for full access. Students invited by a teacher receive full access
+          automatically at no extra cost.
         </p>
       </div>
 

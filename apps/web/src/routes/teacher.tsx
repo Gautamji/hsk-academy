@@ -32,9 +32,9 @@ function TeacherDashboardPage() {
     <div className="space-y-8">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">Teacher Dashboard (Khan Academy Style)</h1>
+          <h1 className="text-2xl font-bold text-slate-900">Teacher Classroom &amp; Progress</h1>
           <p className="text-sm text-slate-600">
-            Multi-teacher classrooms, homework assignments, student mastery matrix, and direct student access grants.
+            Track student mastery across every lesson, invite fellow teachers, and grant free class access in one click.
           </p>
         </div>
         <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-2 text-sm">
@@ -113,9 +113,9 @@ function TeacherDashboardPage() {
 
       {/* Mastery Matrix */}
       <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
-        <h2 className="text-lg font-bold text-slate-900">Student Mastery Matrix (HSK 1 Preview)</h2>
+        <h2 className="text-lg font-bold text-slate-900">Student Mastery Overview</h2>
         <p className="mt-1 text-xs text-slate-500">
-          Backed by Cloudflare D1 (`lesson_progress` &amp; `assignments` tables via tRPC).
+          See at a glance which lessons each student has mastered, is practicing, or needs help with.
         </p>
 
         <div className="mt-4 overflow-x-auto">
