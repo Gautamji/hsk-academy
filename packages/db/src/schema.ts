@@ -156,19 +156,63 @@ export const flashcardReviews = sqliteTable(
 );
 
 // ---------------------------------------------------------------------------
-// Cloudflare R2 Video Lessons Metadata
+// Cloudflare R2 & YouTube MOOC Video Lessons + Guided Instructions
 // ---------------------------------------------------------------------------
 
 export const videoLessons = sqliteTable("video_lessons", {
   id: text("id").primaryKey(),
+  teacherId: text("teacher_id").references(() => user.id, { onDelete: "set null" }),
   course: text("course", { enum: ["HSK1", "HSK2"] }).notNull(),
   lessonNum: integer("lesson_num").notNull(),
   title: text("title").notNull(),
+  instructions: text("instructions"), // Coursera-style guided instructions
   r2ObjectKey: text("r2_object_key"), // e.g. "videos/hsk1/lesson-01.mp4"
-  externalUrl: text("external_url"), // optional YouTube/Vimeo fallback
+  externalUrl: text("external_url"), // YouTube / Vimeo link
   durationSec: integer("duration_sec").notNull().default(0),
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
+
+// ---------------------------------------------------------------------------
+// Live Webinars, Group Tuitions & Premium 1-on-1 Coaching
+// ---------------------------------------------------------------------------
+
+export const liveSessions = sqliteTable("live_sessions", {
+  id: text("id").primaryKey(),
+  teacherId: text("teacher_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  title: text("title").notNull(),
+  sessionType: text("session_type", { enum: ["webinar", "group_tuition", "one_on_one"] }).notNull(),
+  description: text("description"),
+  scheduledAt: integer("scheduled_at", { mode: "timestamp" }).notNull(),
+  durationMin: integer("duration_min").notNull().default(60),
+  priceInPaise: integer("price_in_paise").notNull().default(0),
+  maxSeats: integer("max_seats").notNull().default(30),
+  meetingUrl: text("meeting_url"),
+  status: text("status", { enum: ["open", "full", "completed", "cancelled"] })
+    .notNull()
+    .default("open"),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
+export const sessionBookings = sqliteTable(
+  "session_bookings",
+  {
+    id: text("id").primaryKey(),
+    sessionId: text("session_id")
+      .notNull()
+      .references(() => liveSessions.id, { onDelete: "cascade" }),
+    studentId: text("student_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    razorpayPaymentId: text("razorpay_payment_id"),
+    status: text("status", { enum: ["confirmed", "pending_payment", "cancelled"] })
+      .notNull()
+      .default("confirmed"),
+    createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+  },
+  (table) => [uniqueIndex("session_student_unique").on(table.sessionId, table.studentId)]
+);
 
 // ---------------------------------------------------------------------------
 // Multi-Teacher Onboarding, Razorpay Subscriptions & Teacher Access Grants

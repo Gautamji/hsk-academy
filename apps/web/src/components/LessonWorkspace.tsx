@@ -4,7 +4,31 @@ import { useEffect, useRef, useState } from "react";
 import HanziWriter from "hanzi-writer";
 import type { LessonData } from "@hsk/curriculum";
 
-type Tab = "vocab" | "dialogue" | "grammar" | "writing" | "quiz";
+type Tab = "video" | "vocab" | "dialogue" | "grammar" | "writing" | "quiz";
+
+interface MoocVideo {
+  id: string;
+  title: string;
+  instructions: string | null;
+  externalUrl: string | null;
+  r2ObjectKey: string | null;
+}
+
+function toYouTubeEmbed(url: string): string | null {
+  try {
+    const u = new URL(url);
+    if (u.hostname.includes("youtu.be")) {
+      return `https://www.youtube.com/embed/${u.pathname.slice(1)}`;
+    }
+    if (u.hostname.includes("youtube.com")) {
+      const v = u.searchParams.get("v");
+      if (v) return `https://www.youtube.com/embed/${v}`;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
 
 function speakZh(text: string, rate = 0.9) {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
@@ -24,8 +48,20 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
   });
   const [quizAnswers, setQuizAnswers] = useState<Record<string, string>>({});
   const [quizChecked, setQuizChecked] = useState<Record<string, boolean>>({});
+  const [videos, setVideos] = useState<MoocVideo[]>([]);
   const writerRef = useRef<HTMLDivElement | null>(null);
   const writerInstanceRef = useRef<HanziWriter | null>(null);
+
+  useEffect(() => {
+    const courseKey = lesson.course.replace(/\s+/g, "").toUpperCase();
+    const inputJson = encodeURIComponent(JSON.stringify({ course: courseKey, lessonNum: lesson.lesson_num }));
+    fetch(`/api/trpc/mooc.getLessonVideos?input=${inputJson}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((json: { result?: { data?: MoocVideo[] } } | null) => {
+        if (json?.result?.data) setVideos(json.result.data);
+      })
+      .catch(() => {});
+  }, [lesson.course, lesson.lesson_num]);
 
   useEffect(() => {
     if (tab !== "writing" || !writerRef.current) return;
@@ -57,6 +93,7 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
 
   const tabs: Array<{ id: Tab; label: string }> = [
     { id: "vocab", label: `Vocabulary (${lesson.vocabulary.length})` },
+    { id: "video", label: `Video & Guide${videos.length > 0 ? ` (${videos.length})` : ""}` },
     { id: "dialogue", label: `Dialogues (${lesson.texts.length})` },
     { id: "grammar", label: `Grammar (${lesson.grammar.length})` },
     { id: "writing", label: "Stroke Practice" },
@@ -97,6 +134,64 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
           </button>
         ))}
       </div>
+
+      {tab === "video" && (
+        <div className="space-y-6">
+          {/* Guided Lesson Objectives */}
+          {lesson.objectives.length > 0 && (
+            <div className="rounded-xl border border-red-100 bg-red-50/60 p-5">
+              <h2 className="text-sm font-bold uppercase tracking-wide text-red-700">Lesson Guide &amp; Objectives</h2>
+              <ul className="mt-2 space-y-1.5 text-sm text-slate-800">
+                {lesson.objectives.map((o, idx) => (
+                  <li key={idx}>
+                    <span className="font-medium">{o.zh}</span>
+                    {o.en && <span className="block text-xs text-slate-600">{o.en}</span>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {videos.length === 0 ? (
+            <div className="rounded-xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-500">
+              No video lecture has been attached to this lesson yet. Teachers can link a YouTube video or upload an MP4
+              from the Teacher Dashboard.
+            </div>
+          ) : (
+            videos.map((v) => {
+              const ytEmbed = v.externalUrl ? toYouTubeEmbed(v.externalUrl) : null;
+              return (
+                <div key={v.id} className="space-y-4 rounded-xl border border-slate-200 bg-white p-5">
+                  <h3 className="text-lg font-bold text-slate-900">{v.title}</h3>
+                  {ytEmbed ? (
+                    <div className="aspect-video overflow-hidden rounded-xl bg-black">
+                      <iframe
+                        src={ytEmbed}
+                        title={v.title}
+                        className="h-full w-full"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                      />
+                    </div>
+                  ) : v.r2ObjectKey ? (
+                    <video
+                      controls
+                      className="w-full rounded-xl bg-black"
+                      src={`/api/media/${v.r2ObjectKey}`}
+                    />
+                  ) : null}
+                  {v.instructions && (
+                    <div className="rounded-xl bg-slate-50 p-4 text-sm whitespace-pre-line text-slate-700">
+                      <div className="mb-1 text-xs font-bold uppercase text-slate-500">Teacher&apos;s Guided Notes</div>
+                      {v.instructions}
+                    </div>
+                  )}
+                </div>
+              );
+            })
+          )}
+        </div>
+      )}
 
       {tab === "vocab" && (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

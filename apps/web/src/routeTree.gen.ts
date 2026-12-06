@@ -15,9 +15,11 @@ import { Route as FlashcardsRouteImport } from './routes/flashcards'
 import { Route as JoinRouteImport } from './routes/join'
 import { Route as LearnRouteImport } from './routes/learn'
 import { Route as PricingRouteImport } from './routes/pricing'
+import { Route as SessionsRouteImport } from './routes/sessions'
 import { Route as SigninRouteImport } from './routes/signin'
 import { Route as TeacherRouteImport } from './routes/teacher'
 import { Route as ApiAuthSplatRouteImport } from './routes/api.auth.$'
+import { Route as ApiMediaSplatRouteImport } from './routes/api.media.$'
 import { Route as ApiTrpcSplatRouteImport } from './routes/api.trpc.$'
 import { Route as ApiWebhooksRazorpayRouteImport } from './routes/api.webhooks.razorpay'
 import { Route as LessonCourseNumRouteImport } from './routes/lesson.$course.$num'
@@ -52,6 +54,11 @@ const PricingRoute = PricingRouteImport.update({
   path: '/pricing',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SessionsRoute = SessionsRouteImport.update({
+  id: '/sessions',
+  path: '/sessions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SigninRoute = SigninRouteImport.update({
   id: '/signin',
   path: '/signin',
@@ -65,6 +72,11 @@ const TeacherRoute = TeacherRouteImport.update({
 const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   id: '/api/auth/$',
   path: '/api/auth/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiMediaSplatRoute = ApiMediaSplatRouteImport.update({
+  id: '/api/media/$',
+  path: '/api/media/$',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiTrpcSplatRoute = ApiTrpcSplatRouteImport.update({
@@ -90,9 +102,11 @@ export interface FileRoutesByFullPath {
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
   '/pricing': typeof PricingRoute
+  '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
   '/teacher': typeof TeacherRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/media/$': typeof ApiMediaSplatRoute
   '/api/trpc/$': typeof ApiTrpcSplatRoute
   '/api/webhooks/razorpay': typeof ApiWebhooksRazorpayRoute
   '/lesson/$course/$num': typeof LessonCourseNumRoute
@@ -104,9 +118,11 @@ export interface FileRoutesByTo {
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
   '/pricing': typeof PricingRoute
+  '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
   '/teacher': typeof TeacherRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/media/$': typeof ApiMediaSplatRoute
   '/api/trpc/$': typeof ApiTrpcSplatRoute
   '/api/webhooks/razorpay': typeof ApiWebhooksRazorpayRoute
   '/lesson/$course/$num': typeof LessonCourseNumRoute
@@ -119,9 +135,11 @@ export interface FileRoutesById {
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
   '/pricing': typeof PricingRoute
+  '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
   '/teacher': typeof TeacherRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/media/$': typeof ApiMediaSplatRoute
   '/api/trpc/$': typeof ApiTrpcSplatRoute
   '/api/webhooks/razorpay': typeof ApiWebhooksRazorpayRoute
   '/lesson/$course/$num': typeof LessonCourseNumRoute
@@ -135,9 +153,11 @@ export interface FileRouteTypes {
     | '/join'
     | '/learn'
     | '/pricing'
+    | '/sessions'
     | '/signin'
     | '/teacher'
     | '/api/auth/$'
+    | '/api/media/$'
     | '/api/trpc/$'
     | '/api/webhooks/razorpay'
     | '/lesson/$course/$num'
@@ -149,9 +169,11 @@ export interface FileRouteTypes {
     | '/join'
     | '/learn'
     | '/pricing'
+    | '/sessions'
     | '/signin'
     | '/teacher'
     | '/api/auth/$'
+    | '/api/media/$'
     | '/api/trpc/$'
     | '/api/webhooks/razorpay'
     | '/lesson/$course/$num'
@@ -163,9 +185,11 @@ export interface FileRouteTypes {
     | '/join'
     | '/learn'
     | '/pricing'
+    | '/sessions'
     | '/signin'
     | '/teacher'
     | '/api/auth/$'
+    | '/api/media/$'
     | '/api/trpc/$'
     | '/api/webhooks/razorpay'
     | '/lesson/$course/$num'
@@ -178,9 +202,11 @@ export interface RootRouteChildren {
   JoinRoute: typeof JoinRoute
   LearnRoute: typeof LearnRoute
   PricingRoute: typeof PricingRoute
+  SessionsRoute: typeof SessionsRoute
   SigninRoute: typeof SigninRoute
   TeacherRoute: typeof TeacherRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
+  ApiMediaSplatRoute: typeof ApiMediaSplatRoute
   ApiTrpcSplatRoute: typeof ApiTrpcSplatRoute
   ApiWebhooksRazorpayRoute: typeof ApiWebhooksRazorpayRoute
   LessonCourseNumRoute: typeof LessonCourseNumRoute
@@ -230,6 +256,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PricingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sessions': {
+      id: '/sessions'
+      path: '/sessions'
+      fullPath: '/sessions'
+      preLoaderRoute: typeof SessionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/signin': {
       id: '/signin'
       path: '/signin'
@@ -249,6 +282,13 @@ declare module '@tanstack/react-router' {
       path: '/api/auth/$'
       fullPath: '/api/auth/$'
       preLoaderRoute: typeof ApiAuthSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/media/$': {
+      id: '/api/media/$'
+      path: '/api/media/$'
+      fullPath: '/api/media/$'
+      preLoaderRoute: typeof ApiMediaSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/trpc/$': {
@@ -282,9 +322,11 @@ const rootRouteChildren: RootRouteChildren = {
   JoinRoute: JoinRoute,
   LearnRoute: LearnRoute,
   PricingRoute: PricingRoute,
+  SessionsRoute: SessionsRoute,
   SigninRoute: SigninRoute,
   TeacherRoute: TeacherRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
+  ApiMediaSplatRoute: ApiMediaSplatRoute,
   ApiTrpcSplatRoute: ApiTrpcSplatRoute,
   ApiWebhooksRazorpayRoute: ApiWebhooksRazorpayRoute,
   LessonCourseNumRoute: LessonCourseNumRoute,

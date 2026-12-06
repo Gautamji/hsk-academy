@@ -7,11 +7,14 @@ import {
   classes,
   flashcardReviews,
   lessonProgress,
+  liveSessions,
   payments,
+  sessionBookings,
   studentAccessGrants,
   subscriptions,
   teacherInvites,
   user,
+  videoLessons,
 } from "@hsk/db";
 import { createRazorpaySubscription, verifyRazorpaySignature, type RazorpayConfig } from "./razorpay";
 export { verifyRazorpaySignature, type RazorpayConfig };
@@ -515,6 +518,118 @@ export const appRouter = router({
           .update(user)
           .set({ role: input.role, updatedAt: new Date() })
           .where(eq(user.id, input.userId));
+        return { ok: true };
+      }),
+  }),
+
+  mooc: router({
+    saveLessonVideo: teacherProcedure
+      .input(
+        z.object({
+          course: z.enum(["HSK1", "HSK2"]),
+          lessonNum: z.number().int().min(1).max(15),
+          title: z.string().min(2),
+          instructions: z.string().optional(),
+          externalUrl: z.string().url().optional(),
+          r2ObjectKey: z.string().optional(),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        const id = crypto.randomUUID();
+        await ctx.db.insert(videoLessons).values({
+          id,
+          teacherId: ctx.user.id,
+          course: input.course,
+          lessonNum: input.lessonNum,
+          title: input.title,
+          instructions: input.instructions ?? null,
+          externalUrl: input.externalUrl ?? null,
+          r2ObjectKey: input.r2ObjectKey ?? null,
+          createdAt: new Date(),
+        });
+        return { id };
+      }),
+
+    getLessonVideos: publicProcedure
+      .input(z.object({ course: z.enum(["HSK1", "HSK2"]), lessonNum: z.number().int().min(1).max(15) }))
+      .query(async ({ ctx, input }) => {
+        if (!ctx.db) return [];
+        return ctx.db
+          .select()
+          .from(videoLessons)
+          .where(and(eq(videoLessons.course, input.course), eq(videoLessons.lessonNum, input.lessonNum)))
+          .orderBy(desc(videoLessons.createdAt));
+      }),
+  }),
+
+  sessions: router({
+    createSession: teacherProcedure
+      .input(
+        z.object({
+          title: z.string().min(2),
+          sessionType: z.enum(["webinar", "group_tuition", "one_on_one"]),
+          description: z.string().optional(),
+          scheduledAtIso: z.string(),
+          durationMin: z.number().int().min(15).max(240).default(60),
+          priceInRupees: z.number().min(0).default(0),
+          maxSeats: z.number().int().min(1).max(500).default(30),
+          meetingUrl: z.string().optional(),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        const id = crypto.randomUUID();
+        await ctx.db.insert(liveSessions).values({
+          id,
+          teacherId: ctx.user.id,
+          title: input.title,
+          sessionType: input.sessionType,
+          description: input.description ?? null,
+          scheduledAt: new Date(input.scheduledAtIso),
+          durationMin: input.durationMin,
+          priceInPaise: Math.round(input.priceInRupees * 100),
+          maxSeats: input.sessionType === "one_on_one" ? 1 : input.maxSeats,
+          meetingUrl: input.meetingUrl ?? null,
+          status: "open",
+          createdAt: new Date(),
+        });
+        return { id };
+      }),
+
+    listPublic: publicProcedure.query(async ({ ctx }) => {
+      if (!ctx.db) return [];
+      return ctx.db
+        .select({
+          id: liveSessions.id,
+          title: liveSessions.title,
+          sessionType: liveSessions.sessionType,
+          description: liveSessions.description,
+          scheduledAt: liveSessions.scheduledAt,
+          durationMin: liveSessions.durationMin,
+          priceInPaise: liveSessions.priceInPaise,
+          maxSeats: liveSessions.maxSeats,
+          status: liveSessions.status,
+          teacherName: user.name,
+        })
+        .from(liveSessions)
+        .innerJoin(user, eq(liveSessions.teacherId, user.id))
+        .where(eq(liveSessions.status, "open"))
+        .orderBy(desc(liveSessions.scheduledAt));
+    }),
+
+    bookSession: protectedProcedure
+      .input(z.object({ sessionId: z.string(), razorpayPaymentId: z.string().optional() }))
+      .mutation(async ({ ctx, input }) => {
+        await ctx.db
+          .insert(sessionBookings)
+          .values({
+            id: crypto.randomUUID(),
+            sessionId: input.sessionId,
+            studentId: ctx.user.id,
+            razorpayPaymentId: input.razorpayPaymentId ?? null,
+            status: "confirmed",
+            createdAt: new Date(),
+          })
+          .onConflictDoNothing();
         return { ok: true };
       }),
   }),

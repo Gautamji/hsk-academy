@@ -53,6 +53,9 @@ function RootLayout() {
               <Link to="/flashcards" className="text-slate-700 hover:text-red-600">
                 Flashcards
               </Link>
+              <Link to="/sessions" className="text-slate-700 hover:text-red-600">
+                Live Classes
+              </Link>
               <Link to="/pricing" className="text-slate-700 hover:text-red-600">
                 Plans
               </Link>

@@ -20,6 +20,23 @@ function TeacherDashboardPage() {
   const [qrDataUrl, setQrDataUrl] = useState<string>("");
   const [copied, setCopied] = useState(false);
 
+  // MOOC Video Lesson state
+  const [vidCourse, setVidCourse] = useState<"HSK1" | "HSK2">("HSK1");
+  const [vidLesson, setVidLesson] = useState(1);
+  const [vidTitle, setVidTitle] = useState("");
+  const [vidYoutube, setVidYoutube] = useState("");
+  const [vidInstructions, setVidInstructions] = useState("");
+  const [vidFile, setVidFile] = useState<File | null>(null);
+  const [vidStatus, setVidStatus] = useState<string | null>(null);
+
+  // Live Session (Webinar / Group Tuition / 1-on-1) state
+  const [sessTitle, setSessTitle] = useState("");
+  const [sessType, setSessType] = useState<"webinar" | "group_tuition" | "one_on_one">("webinar");
+  const [sessPrice, setSessPrice] = useState("0");
+  const [sessDate, setSessDate] = useState("");
+  const [sessDesc, setSessDesc] = useState("");
+  const [sessStatus, setSessStatus] = useState<string | null>(null);
+
   const classJoinCode = "H1-9K2M";
   const joinUrl =
     typeof window !== "undefined" ? `${window.location.origin}/join?code=${classJoinCode}` : `/join?code=${classJoinCode}`;
@@ -208,6 +225,170 @@ function TeacherDashboardPage() {
               ))}
             </ul>
           )}
+        </section>
+      </div>
+
+      {/* MOOC Video Lesson + Live Webinars/1-on-1 */}
+      <div className="grid gap-6 md:grid-cols-2">
+        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <h2 className="text-base font-bold text-slate-900">Publish Guided Video Lesson</h2>
+          <p className="mt-1 text-xs text-slate-500">
+            Attach a YouTube link or upload an MP4 video with step-by-step instructions for any lesson.
+          </p>
+          <div className="mt-3 space-y-2.5">
+            <div className="flex gap-2">
+              <select
+                value={vidCourse}
+                onChange={(e) => setVidCourse(e.target.value as "HSK1" | "HSK2")}
+                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm"
+              >
+                <option value="HSK1">HSK 1</option>
+                <option value="HSK2">HSK 2</option>
+              </select>
+              <select
+                value={vidLesson}
+                onChange={(e) => setVidLesson(Number(e.target.value))}
+                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm"
+              >
+                {Array.from({ length: 15 }, (_, i) => i + 1).map((n) => (
+                  <option key={n} value={n}>
+                    Lesson {String(n).padStart(2, "0")}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <input
+              type="text"
+              value={vidTitle}
+              onChange={(e) => setVidTitle(e.target.value)}
+              placeholder="Video title (e.g. Tone Mastery & Greetings)"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <input
+              type="url"
+              value={vidYoutube}
+              onChange={(e) => setVidYoutube(e.target.value)}
+              placeholder="YouTube URL (optional if uploading MP4)"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <input
+              type="file"
+              accept="video/mp4,video/webm"
+              onChange={(e) => setVidFile(e.target.files?.[0] ?? null)}
+              className="w-full text-xs text-slate-600"
+            />
+            <textarea
+              rows={3}
+              value={vidInstructions}
+              onChange={(e) => setVidInstructions(e.target.value)}
+              placeholder="Guided instructions for students..."
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <button
+              type="button"
+              onClick={async () => {
+                if (!vidTitle.trim()) return;
+                setVidStatus("Publishing...");
+                let r2Key: string | undefined;
+                if (vidFile) {
+                  const key = `videos/${vidCourse.toLowerCase()}/l${vidLesson}-${Date.now()}.mp4`;
+                  const up = await fetch(`/api/media/${key}`, {
+                    method: "PUT",
+                    headers: { "Content-Type": vidFile.type || "video/mp4" },
+                    body: vidFile,
+                  });
+                  if (up.ok) r2Key = key;
+                }
+                const res = await fetch("/api/trpc/mooc.saveLessonVideo", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    course: vidCourse,
+                    lessonNum: vidLesson,
+                    title: vidTitle.trim(),
+                    instructions: vidInstructions.trim() || undefined,
+                    externalUrl: vidYoutube.trim() || undefined,
+                    r2ObjectKey: r2Key,
+                  }),
+                });
+                setVidStatus(res.ok ? "Published to lesson!" : "Failed to publish.");
+              }}
+              className="w-full rounded-lg bg-slate-900 py-2 text-xs font-bold text-white hover:bg-slate-800"
+            >
+              Publish Video Lesson
+            </button>
+            {vidStatus && <p className="text-xs text-emerald-700">{vidStatus}</p>}
+          </div>
+        </section>
+
+        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <h2 className="text-base font-bold text-slate-900">Host Webinar, Group Tuition, or 1-on-1</h2>
+          <p className="mt-1 text-xs text-slate-500">
+            Offer free intro webinars, paid group classes, or premium 1-on-1 coaching sessions.
+          </p>
+          <div className="mt-3 space-y-2.5">
+            <select
+              value={sessType}
+              onChange={(e) => setSessType(e.target.value as "webinar" | "group_tuition" | "one_on_one")}
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            >
+              <option value="webinar">Live Webinar (Free or Low-Cost)</option>
+              <option value="group_tuition">Group Tuition</option>
+              <option value="one_on_one">Premium 1-on-1 Coaching</option>
+            </select>
+            <input
+              type="text"
+              value={sessTitle}
+              onChange={(e) => setSessTitle(e.target.value)}
+              placeholder="Session title (e.g. HSK 1 Speaking Bootcamp)"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <div className="flex gap-2">
+              <input
+                type="datetime-local"
+                value={sessDate}
+                onChange={(e) => setSessDate(e.target.value)}
+                className="flex-1 rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+              />
+              <input
+                type="number"
+                min={0}
+                value={sessPrice}
+                onChange={(e) => setSessPrice(e.target.value)}
+                placeholder="Price (₹)"
+                className="w-28 rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+              />
+            </div>
+            <textarea
+              rows={2}
+              value={sessDesc}
+              onChange={(e) => setSessDesc(e.target.value)}
+              placeholder="What will students learn in this live session?"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <button
+              type="button"
+              onClick={async () => {
+                if (!sessTitle.trim() || !sessDate) return;
+                const res = await fetch("/api/trpc/sessions.createSession", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    title: sessTitle.trim(),
+                    sessionType: sessType,
+                    description: sessDesc.trim() || undefined,
+                    scheduledAtIso: new Date(sessDate).toISOString(),
+                    priceInRupees: Number(sessPrice) || 0,
+                  }),
+                });
+                setSessStatus(res.ok ? "Session published to Live Classes!" : "Failed to create session.");
+              }}
+              className="w-full rounded-lg bg-red-600 py-2 text-xs font-bold text-white hover:bg-red-700"
+            >
+              Publish Live Session
+            </button>
+            {sessStatus && <p className="text-xs text-emerald-700">{sessStatus}</p>}
+          </div>
         </section>
       </div>
 
