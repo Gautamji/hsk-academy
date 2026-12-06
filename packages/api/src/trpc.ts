@@ -26,15 +26,22 @@ export const protectedProcedure = t.procedure.use(({ ctx, next }) => {
 });
 
 export const teacherProcedure = protectedProcedure.use(({ ctx, next }) => {
-  if (ctx.user.role !== "teacher" && ctx.user.role !== "admin") {
+  if (ctx.user.role !== "teacher" && ctx.user.role !== "admin" && ctx.user.role !== "super_admin") {
     throw new TRPCError({ code: "FORBIDDEN", message: "Teacher role required." });
   }
   return next({ ctx });
 });
 
 export const adminProcedure = protectedProcedure.use(({ ctx, next }) => {
-  if (ctx.user.role !== "admin") {
+  if (ctx.user.role !== "admin" && ctx.user.role !== "super_admin") {
     throw new TRPCError({ code: "FORBIDDEN", message: "Admin role required." });
+  }
+  return next({ ctx });
+});
+
+export const superAdminProcedure = protectedProcedure.use(({ ctx, next }) => {
+  if (ctx.user.role !== "super_admin") {
+    throw new TRPCError({ code: "FORBIDDEN", message: "Super Admin role required." });
   }
   return next({ ctx });
 });

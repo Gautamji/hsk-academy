@@ -1,125 +1,164 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { HSK1_LESSONS, HSK2_LESSONS } from "@hsk/curriculum";
 
 export const Route = createFileRoute("/")({
-  component: HomePage,
+  component: LandingPage,
 });
 
-function HomePage() {
-  const courses = [
+function speakSample() {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance("你好！欢迎学习中文。");
+  u.lang = "zh-CN";
+  u.rate = 0.9;
+  window.speechSynthesis.speak(u);
+}
+
+function LandingPage() {
+  const pillars = [
     {
-      id: "HSK1",
-      label: "HSK 1 — Foundations",
-      subtitle: "15 Lessons · 330 Essential Words · Greetings, Numbers, Daily Life",
-      lessons: HSK1_LESSONS,
+      icon: "🔊",
+      title: "Speak & Listen Naturally",
+      desc: "Every word and dialogue line comes with instant Mandarin audio, tone-marked Pinyin, and English translations.",
     },
     {
-      id: "HSK2",
-      label: "HSK 2 — Everyday Conversations",
-      subtitle: "15 Lessons · 214 New Words · Travel, Food, Hobbies, Comparisons",
-      lessons: HSK2_LESSONS,
+      icon: "✍️",
+      title: "Follow-the-Stroke Writing",
+      desc: "Trace Chinese characters stroke by stroke with your finger or mouse, with real-time order feedback.",
     },
-  ] as const;
+    {
+      icon: "🧠",
+      title: "Smart Flashcards Built In",
+      desc: "Review all 544 HSK 1 & 2 words right in your browser with spaced repetition—no extra apps needed.",
+    },
+    {
+      icon: "🎓",
+      title: "Classrooms & Teacher Tools",
+      desc: "Teachers can track student mastery across every lesson, assign homework, and grant free student access.",
+    },
+  ];
 
   return (
-    <div className="space-y-10">
-      {/* Guided Hero */}
-      <section className="rounded-2xl bg-gradient-to-r from-red-600 to-rose-600 p-6 text-white shadow-sm sm:p-8">
-        <div className="max-w-2xl">
-          <span className="inline-block rounded-full bg-white/20 px-3 py-1 text-xs font-semibold tracking-wide uppercase">
-            Interactive Mandarin Course
+    <div className="space-y-16 pb-8">
+      {/* Hero Section */}
+      <section className="grid items-center gap-8 rounded-3xl bg-gradient-to-br from-red-600 via-rose-600 to-orange-500 p-8 text-white shadow-lg md:grid-cols-12 md:p-12">
+        <div className="space-y-5 md:col-span-7">
+          <span className="inline-block rounded-full bg-white/20 px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
+            HSK 1 &amp; 2 · 30 Interactive Lessons
           </span>
-          <h1 className="mt-3 text-2xl font-bold sm:text-4xl">
-            Learn Chinese, One Bite-Sized Lesson at a Time
+          <h1 className="text-3xl font-extrabold leading-tight sm:text-5xl">
+            Speak, Read &amp; Write Mandarin with Confidence
           </h1>
-          <p className="mt-3 text-sm text-red-50 sm:text-base">
-            Listen to native pronunciation, trace characters with your finger, practice real-life dialogues,
-            and lock in every word with smart flashcards.
+          <p className="max-w-xl text-base text-red-50 sm:text-lg">
+            Bite-sized Chinese lessons, finger-tracing character practice, real-life dialogues, and smart
+            flashcards—guided step by step from your very first greeting.
           </p>
-          <div className="mt-5 flex flex-wrap gap-3">
+          <div className="flex flex-wrap gap-3 pt-2">
             <Link
               to="/lesson/$course/$num"
               params={{ course: "HSK1", num: "1" }}
-              className="rounded-xl bg-white px-5 py-2.5 text-sm font-bold text-red-700 shadow-xs transition hover:bg-red-50"
+              className="rounded-xl bg-white px-6 py-3 text-sm font-bold text-red-700 shadow-sm transition hover:bg-red-50"
             >
-              Start Lesson 1 →
+              Try Lesson 1 Free →
             </Link>
             <Link
-              to="/flashcards"
-              className="rounded-xl border border-white/40 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20"
+              to="/learn"
+              className="rounded-xl border border-white/40 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20"
             >
-              Practice Flashcards
+              Browse All 30 Lessons
             </Link>
           </div>
         </div>
-      </section>
 
-      {/* Guided 3-Step Flow */}
-      <section className="grid gap-4 sm:grid-cols-3">
-        <div className="rounded-xl border border-slate-200 bg-white p-4">
-          <div className="text-xs font-bold uppercase tracking-wide text-red-600">Step 1 · Learn</div>
-          <div className="mt-1 font-bold text-slate-900">Words &amp; Dialogues</div>
-          <p className="mt-1 text-xs text-slate-600">
-            Tap any word or conversation line to hear Mandarin audio and toggle Pinyin anytime.
-          </p>
-        </div>
-        <div className="rounded-xl border border-slate-200 bg-white p-4">
-          <div className="text-xs font-bold uppercase tracking-wide text-red-600">Step 2 · Write &amp; Quiz</div>
-          <div className="mt-1 font-bold text-slate-900">Trace Strokes &amp; Practice</div>
-          <p className="mt-1 text-xs text-slate-600">
-            Follow stroke-order animations with your finger and test yourself with fill-in-the-blank quizzes.
-          </p>
-        </div>
-        <div className="rounded-xl border border-slate-200 bg-white p-4">
-          <div className="text-xs font-bold uppercase tracking-wide text-red-600">Step 3 · Remember</div>
-          <div className="mt-1 font-bold text-slate-900">Smart Flashcards</div>
-          <p className="mt-1 text-xs text-slate-600">
-            Review due words in minutes a day so you never forget what you&apos;ve learned.
-          </p>
-        </div>
-      </section>
-
-      {/* Learning Path */}
-      {courses.map((course) => (
-        <section key={course.id} className="space-y-4">
-          <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 pb-2">
-            <div>
-              <h2 className="text-xl font-bold text-slate-900">{course.label}</h2>
-              <p className="text-sm text-slate-500">{course.subtitle}</p>
+        {/* Interactive Preview Card */}
+        <div className="md:col-span-5">
+          <div className="rounded-2xl bg-white p-6 text-slate-900 shadow-xl">
+            <div className="flex items-center justify-between text-xs font-semibold text-slate-400">
+              <span>HSK 1 · LESSON 01</span>
+              <button
+                type="button"
+                onClick={speakSample}
+                className="rounded-full bg-red-50 px-3 py-1 text-red-700 hover:bg-red-100"
+              >
+                🔊 Hear Mandarin
+              </button>
+            </div>
+            <div className="my-6 text-center">
+              <div className="text-5xl font-extrabold text-red-700">你好！</div>
+              <div className="mt-2 text-lg font-semibold text-blue-600">nǐ hǎo!</div>
+              <div className="mt-1 text-sm text-slate-600">Hello!</div>
+            </div>
+            <div className="rounded-xl bg-slate-50 p-3 text-xs text-slate-600">
+              <span className="font-bold text-slate-800">Tip:</span> Use <span className="font-bold text-red-700">您好 (nín hǎo)</span> when greeting teachers or elders politely.
             </div>
           </div>
+        </div>
+      </section>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {course.lessons.map((lesson) => {
-              const exCount = lesson.exercises.reduce((sum, ex) => sum + ex.items.length, 0);
-              return (
-                <Link
-                  key={`${course.id}-${lesson.lesson_num}`}
-                  to="/lesson/$course/$num"
-                  params={{ course: course.id, num: String(lesson.lesson_num) }}
-                  className="group rounded-xl border border-slate-200 bg-white p-4 shadow-xs transition hover:-translate-y-0.5 hover:border-red-300 hover:shadow-md"
-                >
-                  <div className="flex items-center justify-between">
-                    <span className="rounded-md bg-red-50 px-2.5 py-1 text-xs font-bold text-red-700">
-                      Lesson {String(lesson.lesson_num).padStart(2, "0")}
-                    </span>
-                    <span className="text-xs font-medium text-slate-400 group-hover:text-red-600">
-                      Open Lesson →
-                    </span>
-                  </div>
-                  <h3 className="mt-3 text-lg font-bold text-slate-900">{lesson.title_zh}</h3>
-                  <p className="text-sm text-slate-600">{lesson.title_en}</p>
-                  <div className="mt-4 flex flex-wrap gap-2 text-xs text-slate-500">
-                    <span className="rounded bg-slate-100 px-2 py-0.5">{lesson.vocabulary.length} words</span>
-                    <span className="rounded bg-slate-100 px-2 py-0.5">{lesson.grammar.length} grammar</span>
-                    <span className="rounded bg-slate-100 px-2 py-0.5">{exCount} exercises</span>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-        </section>
-      ))}
+      {/* 4 Feature Pillars */}
+      <section className="space-y-6">
+        <div className="text-center">
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">Everything You Need to Master HSK 1 &amp; 2</h2>
+          <p className="mt-2 text-sm text-slate-600">
+            Designed so beginners always know what to do next—whether studying solo or with a teacher.
+          </p>
+        </div>
+
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {pillars.map((p) => (
+            <div key={p.title} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+              <div className="text-3xl">{p.icon}</div>
+              <h3 className="mt-3 text-base font-bold text-slate-900">{p.title}</h3>
+              <p className="mt-1.5 text-sm text-slate-600">{p.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Curriculum Overview */}
+      <section className="grid gap-6 md:grid-cols-2">
+        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+          <span className="rounded-md bg-red-50 px-2.5 py-1 text-xs font-bold text-red-700">LEVEL 1</span>
+          <h3 className="mt-3 text-xl font-bold text-slate-900">HSK 1 — Foundations</h3>
+          <p className="mt-2 text-sm text-slate-600">
+            15 structured lessons covering 330 essential words, basic sentence order, numbers, time, family, and
+            everyday polite expressions.
+          </p>
+          <Link to="/learn" className="mt-4 inline-block text-sm font-bold text-red-600 hover:underline">
+            Explore HSK 1 →
+          </Link>
+        </div>
+
+        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+          <span className="rounded-md bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-800">LEVEL 2</span>
+          <h3 className="mt-3 text-xl font-bold text-slate-900">HSK 2 — Everyday Conversations</h3>
+          <p className="mt-2 text-sm text-slate-600">
+            15 lessons adding 214 words and 45 grammar patterns for travel, dining, shopping, comparisons, and
+            telling stories in Mandarin.
+          </p>
+          <Link to="/learn" className="mt-4 inline-block text-sm font-bold text-red-600 hover:underline">
+            Explore HSK 2 →
+          </Link>
+        </div>
+      </section>
+
+      {/* CTA Footer */}
+      <section className="rounded-2xl bg-slate-900 p-8 text-center text-white">
+        <h2 className="text-2xl font-bold">Ready to Start Your Chinese Journey?</h2>
+        <p className="mx-auto mt-2 max-w-xl text-sm text-slate-300">
+          Create a free account to save your progress across devices, or jump straight into Lesson 1 right now.
+        </p>
+        <div className="mt-6 flex flex-wrap justify-center gap-3">
+          <Link to="/signin" className="rounded-xl bg-red-600 px-6 py-3 text-sm font-bold text-white hover:bg-red-700">
+            Create Free Account
+          </Link>
+          <Link
+            to="/pricing"
+            className="rounded-xl border border-slate-700 px-6 py-3 text-sm font-semibold text-slate-200 hover:bg-slate-800"
+          >
+            View Plans &amp; School Access
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

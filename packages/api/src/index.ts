@@ -1,11 +1,13 @@
 import { z } from "zod";
-import { and, desc, eq, or } from "drizzle-orm";
+import { and, count, desc, eq, or } from "drizzle-orm";
 import { ALL_LESSONS, HSK1_LESSONS, HSK2_LESSONS, getLesson } from "@hsk/curriculum";
 import {
   assignments,
   classMembers,
   classes,
+  flashcardReviews,
   lessonProgress,
+  payments,
   studentAccessGrants,
   subscriptions,
   teacherInvites,
@@ -13,7 +15,7 @@ import {
 } from "@hsk/db";
 import { createRazorpaySubscription, verifyRazorpaySignature, type RazorpayConfig } from "./razorpay";
 export { verifyRazorpaySignature, type RazorpayConfig };
-import { adminProcedure, protectedProcedure, publicProcedure, router, teacherProcedure } from "./trpc";
+import { adminProcedure, protectedProcedure, publicProcedure, router, superAdminProcedure, teacherProcedure } from "./trpc";
 
 export const appRouter = router({
   curriculum: router({
@@ -210,7 +212,7 @@ export const appRouter = router({
     }),
 
     checkMyAccess: protectedProcedure.query(async ({ ctx }) => {
-      if (ctx.user.role === "teacher" || ctx.user.role === "admin") {
+      if (ctx.user.role === "teacher" || ctx.user.role === "admin" || ctx.user.role === "super_admin") {
         return { hasFullAccess: true, source: "teacher_role" as const, scope: "ALL" as const };
       }
 
@@ -321,6 +323,72 @@ export const appRouter = router({
         .limit(1);
       return sub ?? null;
     }),
+  }),
+
+  admin: router({
+    usageStats: adminProcedure.query(async ({ ctx }) => {
+      const [totalUsers] = await ctx.db.select({ value: count() }).from(user);
+      const [students] = await ctx.db.select({ value: count() }).from(user).where(eq(user.role, "student"));
+      const [teachers] = await ctx.db.select({ value: count() }).from(user).where(eq(user.role, "teacher"));
+      const [totalClasses] = await ctx.db.select({ value: count() }).from(classes);
+      const [activeSubs] = await ctx.db
+        .select({ value: count() })
+        .from(subscriptions)
+        .where(eq(subscriptions.status, "active"));
+      const [activeGrants] = await ctx.db
+        .select({ value: count() })
+        .from(studentAccessGrants)
+        .where(eq(studentAccessGrants.status, "active"));
+      const [lessonsCompleted] = await ctx.db.select({ value: count() }).from(lessonProgress);
+      const [flashcardCount] = await ctx.db.select({ value: count() }).from(flashcardReviews);
+      const [paymentsCount] = await ctx.db
+        .select({ value: count() })
+        .from(payments)
+        .where(eq(payments.status, "captured"));
+
+      return {
+        totalUsers: totalUsers?.value ?? 0,
+        students: students?.value ?? 0,
+        teachers: teachers?.value ?? 0,
+        totalClasses: totalClasses?.value ?? 0,
+        activeSubscriptions: activeSubs?.value ?? 0,
+        activeGrants: activeGrants?.value ?? 0,
+        lessonsCompleted: lessonsCompleted?.value ?? 0,
+        flashcardReviews: flashcardCount?.value ?? 0,
+        capturedPayments: paymentsCount?.value ?? 0,
+      };
+    }),
+
+    listUsers: superAdminProcedure.query(async ({ ctx }) => {
+      return ctx.db
+        .select({
+          id: user.id,
+          name: user.name,
+          email: user.email,
+          role: user.role,
+          xp: user.xp,
+          streakDays: user.streakDays,
+          createdAt: user.createdAt,
+        })
+        .from(user)
+        .orderBy(desc(user.createdAt))
+        .limit(100);
+    }),
+
+    setUserRole: superAdminProcedure
+      .input(
+        z.object({
+          userId: z.string(),
+          role: z.enum(["student", "teacher", "admin", "super_admin"]),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        await ctx.db
+          .update(user)
+          .set({ role: input.role, updatedAt: new Date() })
+          .where(eq(user.id, input.userId));
+        return { ok: true };
+      }),
   }),
 
   progress: router({

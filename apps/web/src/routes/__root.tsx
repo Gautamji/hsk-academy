@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { HeadContent, Link, Outlet, Scripts, createRootRoute } from "@tanstack/react-router";
+import { signOut, useSession } from "@hsk/auth/client";
 import appCss from "../styles/app.css?url";
 
 export const Route = createRootRoute({
@@ -8,7 +9,7 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#dc2626" },
-      { title: "HSK Academy — Interactive Chinese (HSK 1 & 2)" },
+      { title: "HSK Academy — Learn Mandarin Chinese (HSK 1 & 2)" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -20,6 +21,11 @@ export const Route = createRootRoute({
 });
 
 function RootLayout() {
+  const { data: session } = useSession();
+  const role = String((session?.user as Record<string, unknown> | undefined)?.role ?? "student");
+  const isTeacherOrAbove = role === "teacher" || role === "admin" || role === "super_admin";
+  const isAdminOrAbove = role === "admin" || role === "super_admin";
+
   useEffect(() => {
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("/sw.js").catch(() => {});
@@ -41,21 +47,46 @@ function RootLayout() {
               <span>HSK Academy</span>
             </Link>
             <nav className="flex items-center gap-4 text-sm font-medium">
-              <Link to="/" className="text-slate-700 hover:text-red-600">
-                Learn
+              <Link to="/learn" className="text-slate-700 hover:text-red-600">
+                Lessons
               </Link>
               <Link to="/flashcards" className="text-slate-700 hover:text-red-600">
                 Flashcards
               </Link>
-              <Link to="/teacher" className="text-slate-700 hover:text-red-600">
-                For Teachers
-              </Link>
               <Link to="/pricing" className="text-slate-700 hover:text-red-600">
                 Plans
               </Link>
-              <span className="hidden rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800 sm:inline-block">
-                HSK 1 &amp; 2
-              </span>
+              {isTeacherOrAbove && (
+                <Link to="/teacher" className="text-slate-700 hover:text-red-600">
+                  Teacher
+                </Link>
+              )}
+              {isAdminOrAbove && (
+                <Link to="/admin" className="text-slate-700 hover:text-red-600">
+                  Admin
+                </Link>
+              )}
+              {session?.user ? (
+                <div className="flex items-center gap-2">
+                  <span className="hidden rounded-full bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700 sm:inline-block">
+                    {session.user.name}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => signOut()}
+                    className="rounded-lg border border-slate-300 px-3 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-100"
+                  >
+                    Sign Out
+                  </button>
+                </div>
+              ) : (
+                <Link
+                  to="/signin"
+                  className="rounded-lg bg-red-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-red-700"
+                >
+                  Sign In
+                </Link>
+              )}
             </nav>
           </div>
         </header>
