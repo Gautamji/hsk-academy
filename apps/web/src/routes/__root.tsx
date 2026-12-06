@@ -44,6 +44,9 @@ function RootLayout() {
               <Link to="/" className="text-slate-700 hover:text-red-600">
                 Skill Tree
               </Link>
+              <Link to="/flashcards" className="text-slate-700 hover:text-red-600">
+                Flashcards
+              </Link>
               <Link to="/teacher" className="text-slate-700 hover:text-red-600">
                 Teacher Dashboard
               </Link>
