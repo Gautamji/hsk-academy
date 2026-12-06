@@ -8,7 +8,10 @@
     "typecheck": "turbo run typecheck",
     "lint": "turbo run lint",
     "db:generate": "pnpm --filter @hsk/db generate",
-    "db:migrate:local": "pnpm --filter @hsk/db migrate:local"
+    "db:migrate:local": "pnpm --filter @hsk/web exec wrangler d1 migrations apply hsk-academy-db --local",
+    "db:migrate:remote": "pnpm --filter @hsk/web exec wrangler d1 migrations apply hsk-academy-db --remote",
+    "cf:build": "pnpm --filter @hsk/web build",
+    "cf:deploy": "pnpm db:migrate:remote && pnpm --filter @hsk/web exec wrangler deploy"
   },
   "devDependencies": {
     "turbo": "^2.5.0",
