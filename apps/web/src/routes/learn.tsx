@@ -1,11 +1,30 @@
+import { useEffect, useState } from "react";
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { HSK1_LESSONS, HSK2_LESSONS } from "@hsk/curriculum";
+import { useSession } from "@hsk/auth/client";
 
 export const Route = createFileRoute("/learn")({
   component: LearnPathPage,
 });
 
 function LearnPathPage() {
+  const { data: session } = useSession();
+  const [teacherEmail, setTeacherEmail] = useState("");
+  const [teacherMsg, setTeacherMsg] = useState<string | null>(null);
+  const [myTeachers, setMyTeachers] = useState<Array<{ className: string; teacherName: string; teacherEmail: string }>>(
+    []
+  );
+
+  useEffect(() => {
+    if (!session?.user) return;
+    fetch("/api/trpc/classroom.myTeachers")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((json: { result?: { data?: Array<{ className: string; teacherName: string; teacherEmail: string }> } } | null) => {
+        if (json?.result?.data) setMyTeachers(json.result.data);
+      })
+      .catch(() => {});
+  }, [session?.user]);
+
   const courses = [
     {
       id: "HSK1",
@@ -37,6 +56,72 @@ function LearnPathPage() {
           Review Flashcards
         </Link>
       </div>
+
+      {/* Add a Teacher (Khan Academy Coaches style) */}
+      {session?.user && (
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 className="text-base font-bold text-slate-900">My Teachers</h2>
+              <p className="text-xs text-slate-500">
+                Add a teacher by their email (or scan their classroom QR code) to receive assignments.
+              </p>
+            </div>
+            <div className="flex gap-2">
+              <input
+                type="email"
+                value={teacherEmail}
+                onChange={(e) => setTeacherEmail(e.target.value)}
+                placeholder="teacher@email.com"
+                className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+              />
+              <button
+                type="button"
+                onClick={async () => {
+                  setTeacherMsg(null);
+                  const res = await fetch("/api/trpc/classroom.addTeacherByEmail", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ teacherEmail: teacherEmail.trim() }),
+                  });
+                  if (res.ok) {
+                    const json = (await res.json()) as {
+                      result?: { data?: { teacherName: string; className: string } };
+                    };
+                    if (json?.result?.data) {
+                      setMyTeachers((prev) => [
+                        {
+                          teacherName: json.result!.data!.teacherName,
+                          className: json.result!.data!.className,
+                          teacherEmail: teacherEmail.trim(),
+                        },
+                        ...prev,
+                      ]);
+                      setTeacherEmail("");
+                      setTeacherMsg("Teacher added!");
+                    }
+                  } else {
+                    setTeacherMsg("No teacher found with that email.");
+                  }
+                }}
+                className="rounded-lg bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white hover:bg-slate-800"
+              >
+                Add Teacher
+              </button>
+            </div>
+          </div>
+          {teacherMsg && <p className="mt-2 text-xs text-slate-600">{teacherMsg}</p>}
+          {myTeachers.length > 0 && (
+            <div className="mt-3 flex flex-wrap gap-2">
+              {myTeachers.map((t, i) => (
+                <span key={i} className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">
+                  {t.teacherName} · {t.className}
+                </span>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
 
       {courses.map((course) => (
         <section key={course.id} className="space-y-4">

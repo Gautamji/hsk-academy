@@ -124,6 +124,134 @@ export const appRouter = router({
         return targetClass;
       }),
 
+    addStudentByEmail: teacherProcedure
+      .input(
+        z.object({
+          classId: z.string().optional(),
+          studentEmail: z.string().email(),
+          grantAccess: z.boolean().default(true),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        const emailLower = input.studentEmail.trim().toLowerCase();
+        let targetClassId = input.classId;
+        if (!targetClassId) {
+          const [existingClass] = await ctx.db
+            .select()
+            .from(classes)
+            .where(eq(classes.teacherId, ctx.user.id))
+            .limit(1);
+          if (existingClass) {
+            targetClassId = existingClass.id;
+          } else {
+            targetClassId = crypto.randomUUID();
+            await ctx.db.insert(classes).values({
+              id: targetClassId,
+              teacherId: ctx.user.id,
+              name: `${ctx.user.name}'s Class`,
+              joinCode: `H1-${Math.random().toString(36).substring(2, 6).toUpperCase()}`,
+              courseLevel: "BOTH",
+              createdAt: new Date(),
+            });
+          }
+        }
+
+        const [studentRow] = await ctx.db.select().from(user).where(eq(user.email, emailLower)).limit(1);
+        if (studentRow) {
+          await ctx.db
+            .insert(classMembers)
+            .values({
+              id: crypto.randomUUID(),
+              classId: targetClassId,
+              studentId: studentRow.id,
+              joinedAt: new Date(),
+            })
+            .onConflictDoNothing();
+        }
+
+        if (input.grantAccess) {
+          await ctx.db
+            .insert(studentAccessGrants)
+            .values({
+              id: crypto.randomUUID(),
+              teacherId: ctx.user.id,
+              studentEmail: emailLower,
+              studentId: studentRow?.id ?? null,
+              classId: targetClassId,
+              courseScope: "ALL",
+              status: "active",
+              createdAt: new Date(),
+            })
+            .onConflictDoUpdate({
+              target: [studentAccessGrants.teacherId, studentAccessGrants.studentEmail],
+              set: { status: "active", classId: targetClassId, studentId: studentRow?.id ?? null },
+            });
+        }
+
+        return { ok: true, linkedImmediately: Boolean(studentRow), studentEmail: emailLower };
+      }),
+
+    addTeacherByEmail: protectedProcedure
+      .input(z.object({ teacherEmail: z.string().email() }))
+      .mutation(async ({ ctx, input }) => {
+        const emailLower = input.teacherEmail.trim().toLowerCase();
+        const [teacherRow] = await ctx.db.select().from(user).where(eq(user.email, emailLower)).limit(1);
+        if (
+          !teacherRow ||
+          (teacherRow.role !== "teacher" && teacherRow.role !== "admin" && teacherRow.role !== "super_admin")
+        ) {
+          throw new Error("No teacher account found with that email.");
+        }
+
+        let [teacherClass] = await ctx.db
+          .select()
+          .from(classes)
+          .where(eq(classes.teacherId, teacherRow.id))
+          .limit(1);
+
+        if (!teacherClass) {
+          const newId = crypto.randomUUID();
+          await ctx.db.insert(classes).values({
+            id: newId,
+            teacherId: teacherRow.id,
+            name: `${teacherRow.name}'s Class`,
+            joinCode: `H1-${Math.random().toString(36).substring(2, 6).toUpperCase()}`,
+            courseLevel: "BOTH",
+            createdAt: new Date(),
+          });
+          [teacherClass] = await ctx.db.select().from(classes).where(eq(classes.id, newId)).limit(1);
+        }
+
+        if (teacherClass) {
+          await ctx.db
+            .insert(classMembers)
+            .values({
+              id: crypto.randomUUID(),
+              classId: teacherClass.id,
+              studentId: ctx.user.id,
+              joinedAt: new Date(),
+            })
+            .onConflictDoNothing();
+        }
+
+        return { ok: true, teacherName: teacherRow.name, className: teacherClass?.name ?? "" };
+      }),
+
+    myTeachers: protectedProcedure.query(async ({ ctx }) => {
+      const memberships = await ctx.db
+        .select({
+          classId: classes.id,
+          className: classes.name,
+          teacherName: user.name,
+          teacherEmail: user.email,
+        })
+        .from(classMembers)
+        .innerJoin(classes, eq(classMembers.classId, classes.id))
+        .innerJoin(user, eq(classes.teacherId, user.id))
+        .where(eq(classMembers.studentId, ctx.user.id));
+      return memberships;
+    }),
+
     assignHomework: teacherProcedure
       .input(
         z.object({

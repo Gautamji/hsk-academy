@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as FlashcardsRouteImport } from './routes/flashcards'
+import { Route as JoinRouteImport } from './routes/join'
 import { Route as LearnRouteImport } from './routes/learn'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as SigninRouteImport } from './routes/signin'
@@ -34,6 +35,11 @@ const AdminRoute = AdminRouteImport.update({
 const FlashcardsRoute = FlashcardsRouteImport.update({
   id: '/flashcards',
   path: '/flashcards',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JoinRoute = JoinRouteImport.update({
+  id: '/join',
+  path: '/join',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LearnRoute = LearnRouteImport.update({
@@ -81,6 +87,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
   '/flashcards': typeof FlashcardsRoute
+  '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
   '/pricing': typeof PricingRoute
   '/signin': typeof SigninRoute
@@ -94,6 +101,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
   '/flashcards': typeof FlashcardsRoute
+  '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
   '/pricing': typeof PricingRoute
   '/signin': typeof SigninRoute
@@ -108,6 +116,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
   '/flashcards': typeof FlashcardsRoute
+  '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
   '/pricing': typeof PricingRoute
   '/signin': typeof SigninRoute
@@ -123,6 +132,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/flashcards'
+    | '/join'
     | '/learn'
     | '/pricing'
     | '/signin'
@@ -136,6 +146,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/flashcards'
+    | '/join'
     | '/learn'
     | '/pricing'
     | '/signin'
@@ -149,6 +160,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/flashcards'
+    | '/join'
     | '/learn'
     | '/pricing'
     | '/signin'
@@ -163,6 +175,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdminRoute: typeof AdminRoute
   FlashcardsRoute: typeof FlashcardsRoute
+  JoinRoute: typeof JoinRoute
   LearnRoute: typeof LearnRoute
   PricingRoute: typeof PricingRoute
   SigninRoute: typeof SigninRoute
@@ -194,6 +207,13 @@ declare module '@tanstack/react-router' {
       path: '/flashcards'
       fullPath: '/flashcards'
       preLoaderRoute: typeof FlashcardsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/join': {
+      id: '/join'
+      path: '/join'
+      fullPath: '/join'
+      preLoaderRoute: typeof JoinRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/learn': {
@@ -259,6 +279,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRoute: AdminRoute,
   FlashcardsRoute: FlashcardsRoute,
+  JoinRoute: JoinRoute,
   LearnRoute: LearnRoute,
   PricingRoute: PricingRoute,
   SigninRoute: SigninRoute,
