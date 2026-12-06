@@ -2,6 +2,7 @@ import { drizzle } from "drizzle-orm/d1";
 import * as schema from "./schema";
 
 export * from "./schema";
+export { eq, and, or, desc } from "drizzle-orm";
 export { schema };
 
 export function createDb(d1: Parameters<typeof drizzle>[0]) {

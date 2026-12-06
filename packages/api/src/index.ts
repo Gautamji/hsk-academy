@@ -11,7 +11,8 @@ import {
   teacherInvites,
   user,
 } from "@hsk/db";
-import { createRazorpaySubscription, verifyRazorpaySignature } from "./razorpay";
+import { createRazorpaySubscription, verifyRazorpaySignature, type RazorpayConfig } from "./razorpay";
+export { verifyRazorpaySignature, type RazorpayConfig };
 import { adminProcedure, protectedProcedure, publicProcedure, router, teacherProcedure } from "./trpc";
 
 export const appRouter = router({

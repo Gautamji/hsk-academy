@@ -1,17 +1,21 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { createAuth } from "@hsk/auth";
+import { getWorkerEnv } from "../lib/worker-env";
 
-async function handleAuth() {
-  return Response.json({
-    status: "ok",
-    message: "Better Auth (with Bearer plugin for Tauri) ready. Bind Cloudflare D1 env.DB to enable live auth.",
+async function handleAuth(request: Request) {
+  const wEnv = getWorkerEnv();
+  const auth = createAuth(wEnv.DB, {
+    BETTER_AUTH_SECRET: wEnv.BETTER_AUTH_SECRET,
+    BETTER_AUTH_URL: wEnv.BETTER_AUTH_URL ?? new URL(request.url).origin,
   });
+  return auth.handler(request);
 }
 
 export const Route = createFileRoute("/api/auth/$")({
   server: {
     handlers: {
-      GET: () => handleAuth(),
-      POST: () => handleAuth(),
+      GET: ({ request }) => handleAuth(request),
+      POST: ({ request }) => handleAuth(request),
     },
   },
 });
