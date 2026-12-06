@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { HeadContent, Link, Outlet, Scripts, createRootRoute } from "@tanstack/react-router";
 import { signOut, useSession } from "@hsk/auth/client";
+import { COPY, LangProvider, useLang } from "../lib/i18n";
 import appCss from "../styles/app.css?url";
 
 export const Route = createRootRoute({
@@ -20,8 +21,10 @@ export const Route = createRootRoute({
   component: RootLayout,
 });
 
-function RootLayout() {
+function RootShell() {
   const { data: session } = useSession();
+  const { lang, setLang } = useLang();
+  const t = COPY[lang];
   const role = String((session?.user as Record<string, unknown> | undefined)?.role ?? "student");
   const isTeacherOrAbove = role === "teacher" || role === "admin" || role === "super_admin";
   const isAdminOrAbove = role === "admin" || role === "super_admin";
@@ -33,7 +36,7 @@ function RootLayout() {
   }, []);
 
   return (
-    <html lang="en">
+    <html lang={lang === "bn" ? "bn" : "en"}>
       <head>
         <HeadContent />
       </head>
@@ -46,29 +49,40 @@ function RootLayout() {
               </span>
               <span>HSK Academy</span>
             </Link>
-            <nav className="flex items-center gap-4 text-sm font-medium">
+            <nav className="flex flex-wrap items-center gap-3 text-sm font-medium sm:gap-4">
               <Link to="/learn" className="text-slate-700 hover:text-red-600">
-                Lessons
+                {t.navLessons}
               </Link>
               <Link to="/flashcards" className="text-slate-700 hover:text-red-600">
-                Flashcards
+                {t.navFlashcards}
               </Link>
               <Link to="/sessions" className="text-slate-700 hover:text-red-600">
-                Live Classes
+                {t.navLive}
               </Link>
               <Link to="/pricing" className="text-slate-700 hover:text-red-600">
-                Plans
+                {t.navPlans}
               </Link>
               {isTeacherOrAbove && (
                 <Link to="/teacher" className="text-slate-700 hover:text-red-600">
-                  Teacher
+                  {t.navTeacher}
                 </Link>
               )}
               {isAdminOrAbove && (
                 <Link to="/admin" className="text-slate-700 hover:text-red-600">
-                  Admin
+                  {t.navAdmin}
                 </Link>
               )}
+
+              {/* EN / বাংলা Toggle */}
+              <button
+                type="button"
+                onClick={() => setLang(lang === "en" ? "bn" : "en")}
+                className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-bold text-slate-700 hover:bg-slate-100"
+                title="Switch interface language (English / বাংলা)"
+              >
+                {lang === "en" ? "বাংলা" : "EN"}
+              </button>
+
               {session?.user ? (
                 <div className="flex items-center gap-2">
                   <span className="hidden rounded-full bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700 sm:inline-block">
@@ -79,7 +93,7 @@ function RootLayout() {
                     onClick={() => signOut()}
                     className="rounded-lg border border-slate-300 px-3 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-100"
                   >
-                    Sign Out
+                    {t.signOut}
                   </button>
                 </div>
               ) : (
@@ -87,7 +101,7 @@ function RootLayout() {
                   to="/signin"
                   className="rounded-lg bg-red-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-red-700"
                 >
-                  Sign In
+                  {t.signIn}
                 </Link>
               )}
             </nav>
@@ -99,5 +113,13 @@ function RootLayout() {
         <Scripts />
       </body>
     </html>
+  );
+}
+
+function RootLayout() {
+  return (
+    <LangProvider>
+      <RootShell />
+    </LangProvider>
   );
 }

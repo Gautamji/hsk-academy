@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { HSK1_LESSONS, HSK2_LESSONS, type LessonData, type VocabItem } from "@hsk/curriculum";
+import { COPY, useLang } from "../lib/i18n";
 
 export const Route = createFileRoute("/flashcards")({
   component: FlashcardsPage,
@@ -45,6 +46,8 @@ function speakZh(text: string) {
 }
 
 function FlashcardsPage() {
+  const { lang } = useLang();
+  const t = COPY[lang];
   const [courseFilter, setCourseFilter] = useState<"ALL" | "HSK1" | "HSK2">("HSK1");
   const [lessonFilter, setLessonFilter] = useState<number>(0); // 0 = all lessons
   const [mode, setMode] = useState<"recognition" | "recall">("recognition");
@@ -136,10 +139,8 @@ function FlashcardsPage() {
     <div className="mx-auto max-w-2xl space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">Built-In Spaced Repetition Flashcards</h1>
-          <p className="text-sm text-slate-600">
-            All 544 HSK 1 &amp; 2 words right in your browser—no Anki installation required.
-          </p>
+          <h1 className="text-2xl font-bold text-slate-900">{t.flashTitle}</h1>
+          <p className="text-sm text-slate-600">{t.flashSubtitle}</p>
         </div>
         <div className="rounded-xl bg-white px-4 py-2 text-xs font-semibold text-slate-700 shadow-xs border border-slate-200">
           Due: <span className="text-red-600">{dueCards.length}</span> · Mastered/Done:{" "}
@@ -221,7 +222,7 @@ function FlashcardsPage() {
               onClick={() => speakZh(currentCard.vocab.hanzi)}
               className="rounded-full bg-red-50 px-3 py-1 font-semibold text-red-700 hover:bg-red-100"
             >
-              🔊 Listen
+              {t.listen}
             </button>
           </div>
 
@@ -280,7 +281,7 @@ function FlashcardsPage() {
               }}
               className="w-full rounded-xl bg-slate-900 py-3 text-sm font-semibold text-white hover:bg-slate-800"
             >
-              Show Answer
+              {t.showAnswer}
             </button>
           ) : (
             <div className="grid grid-cols-4 gap-2">
@@ -289,28 +290,28 @@ function FlashcardsPage() {
                 onClick={() => rateCard("again")}
                 className="rounded-xl bg-rose-100 py-2.5 text-xs font-bold text-rose-800 hover:bg-rose-200"
               >
-                Again<div className="font-normal opacity-75">&lt;1m</div>
+                {t.again}<div className="font-normal opacity-75">&lt;1m</div>
               </button>
               <button
                 type="button"
                 onClick={() => rateCard("hard")}
                 className="rounded-xl bg-amber-100 py-2.5 text-xs font-bold text-amber-800 hover:bg-amber-200"
               >
-                Hard<div className="font-normal opacity-75">1d</div>
+                {t.hard}<div className="font-normal opacity-75">1d</div>
               </button>
               <button
                 type="button"
                 onClick={() => rateCard("good")}
                 className="rounded-xl bg-emerald-100 py-2.5 text-xs font-bold text-emerald-800 hover:bg-emerald-200"
               >
-                Good<div className="font-normal opacity-75">3d+</div>
+                {t.good}<div className="font-normal opacity-75">3d+</div>
               </button>
               <button
                 type="button"
                 onClick={() => rateCard("easy")}
                 className="rounded-xl bg-sky-100 py-2.5 text-xs font-bold text-sky-800 hover:bg-sky-200"
               >
-                Easy<div className="font-normal opacity-75">7d+</div>
+                {t.easy}<div className="font-normal opacity-75">7d+</div>
               </button>
             </div>
           )}

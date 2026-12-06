@@ -1,4 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
+import { COPY, useLang } from "../lib/i18n";
 
 export const Route = createFileRoute("/")({
   component: LandingPage,
@@ -14,28 +15,55 @@ function speakSample() {
 }
 
 function LandingPage() {
-  const pillars = [
-    {
-      icon: "🔊",
-      title: "Speak & Listen Naturally",
-      desc: "Every word and dialogue line comes with instant Mandarin audio, tone-marked Pinyin, and English translations.",
-    },
-    {
-      icon: "✍️",
-      title: "Follow-the-Stroke Writing",
-      desc: "Trace Chinese characters stroke by stroke with your finger or mouse, with real-time order feedback.",
-    },
-    {
-      icon: "🧠",
-      title: "Smart Flashcards Built In",
-      desc: "Review all 544 HSK 1 & 2 words right in your browser with spaced repetition—no extra apps needed.",
-    },
-    {
-      icon: "🎓",
-      title: "Classrooms & Teacher Tools",
-      desc: "Teachers can track student mastery across every lesson, assign homework, and grant free student access.",
-    },
-  ];
+  const { lang } = useLang();
+  const t = COPY[lang];
+
+  const pillars =
+    lang === "bn"
+      ? [
+          {
+            icon: "🔊",
+            title: "স্বাভাবিকভাবে শুনুন ও বলুন",
+            desc: "প্রতিটি শব্দ ও সংলাপের সাথে সঠিক ম্যান্ডারিন অডিও, পিনয়িন এবং অর্থ দেওয়া আছে।",
+          },
+          {
+            icon: "✍️",
+            title: "আঙুল দিয়ে অক্ষর লেখা",
+            desc: "সঠিক স্ট্রোক-অর্ডার দেখে আপনার ফোন বা মাউস দিয়ে চাইনিজ অক্ষর লেখা অনুশীলন করুন।",
+          },
+          {
+            icon: "🧠",
+            title: "স্মার্ট ফ্ল্যাশকার্ড",
+            desc: "আলাদা কোনো অ্যাপ ছাড়াই ব্রাউজারে ৫৪৪টি HSK শব্দ নিয়মিত রিভিশন দিন।",
+          },
+          {
+            icon: "🎓",
+            title: "লাইভ ক্লাস ও শিক্ষকের গাইড",
+            desc: "ওয়েবিনার, গ্রুপ টিউশন এবং ১-অন-১ সেশনের মাধ্যমে সরাসরি শিক্ষকের সাথে শিখুন।",
+          },
+        ]
+      : [
+          {
+            icon: "🔊",
+            title: "Speak & Listen Naturally",
+            desc: "Every word and dialogue line comes with instant Mandarin audio, tone-marked Pinyin, and English translations.",
+          },
+          {
+            icon: "✍️",
+            title: "Follow-the-Stroke Writing",
+            desc: "Trace Chinese characters stroke by stroke with your finger or mouse, with real-time order feedback.",
+          },
+          {
+            icon: "🧠",
+            title: "Smart Flashcards Built In",
+            desc: "Review all 544 HSK 1 & 2 words right in your browser with spaced repetition—no extra apps needed.",
+          },
+          {
+            icon: "🎓",
+            title: "Classrooms & Teacher Tools",
+            desc: "Teachers can track student mastery across every lesson, assign homework, and grant free student access.",
+          },
+        ];
 
   return (
     <div className="space-y-16 pb-8">
@@ -43,28 +71,23 @@ function LandingPage() {
       <section className="grid items-center gap-8 rounded-3xl bg-gradient-to-br from-red-600 via-rose-600 to-orange-500 p-8 text-white shadow-lg md:grid-cols-12 md:p-12">
         <div className="space-y-5 md:col-span-7">
           <span className="inline-block rounded-full bg-white/20 px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-            HSK 1 &amp; 2 · 30 Interactive Lessons
+            {t.heroBadge}
           </span>
-          <h1 className="text-3xl font-extrabold leading-tight sm:text-5xl">
-            Speak, Read &amp; Write Mandarin with Confidence
-          </h1>
-          <p className="max-w-xl text-base text-red-50 sm:text-lg">
-            Bite-sized Chinese lessons, finger-tracing character practice, real-life dialogues, and smart
-            flashcards—guided step by step from your very first greeting.
-          </p>
+          <h1 className="text-3xl font-extrabold leading-tight sm:text-5xl">{t.heroTitle}</h1>
+          <p className="max-w-xl text-base text-red-50 sm:text-lg">{t.heroSubtitle}</p>
           <div className="flex flex-wrap gap-3 pt-2">
             <Link
               to="/lesson/$course/$num"
               params={{ course: "HSK1", num: "1" }}
               className="rounded-xl bg-white px-6 py-3 text-sm font-bold text-red-700 shadow-sm transition hover:bg-red-50"
             >
-              Try Lesson 1 Free →
+              {t.tryLesson1}
             </Link>
             <Link
               to="/learn"
               className="rounded-xl border border-white/40 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20"
             >
-              Browse All 30 Lessons
+              {t.browseLessons}
             </Link>
           </div>
         </div>
@@ -79,17 +102,15 @@ function LandingPage() {
                 onClick={speakSample}
                 className="rounded-full bg-red-50 px-3 py-1 text-red-700 hover:bg-red-100"
               >
-                🔊 Hear Mandarin
+                {t.hearMandarin}
               </button>
             </div>
             <div className="my-6 text-center">
               <div className="text-5xl font-extrabold text-red-700">你好！</div>
               <div className="mt-2 text-lg font-semibold text-blue-600">nǐ hǎo!</div>
-              <div className="mt-1 text-sm text-slate-600">Hello!</div>
+              <div className="mt-1 text-sm text-slate-600">{t.helloSample}</div>
             </div>
-            <div className="rounded-xl bg-slate-50 p-3 text-xs text-slate-600">
-              <span className="font-bold text-slate-800">Tip:</span> Use <span className="font-bold text-red-700">您好 (nín hǎo)</span> when greeting teachers or elders politely.
-            </div>
+            <div className="rounded-xl bg-slate-50 p-3 text-xs text-slate-600">{t.tipSample}</div>
           </div>
         </div>
       </section>
@@ -97,10 +118,8 @@ function LandingPage() {
       {/* 4 Feature Pillars */}
       <section className="space-y-6">
         <div className="text-center">
-          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">Everything You Need to Master HSK 1 &amp; 2</h2>
-          <p className="mt-2 text-sm text-slate-600">
-            Designed so beginners always know what to do next—whether studying solo or with a teacher.
-          </p>
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">{t.pillarsTitle}</h2>
+          <p className="mt-2 text-sm text-slate-600">{t.pillarsSubtitle}</p>
         </div>
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
