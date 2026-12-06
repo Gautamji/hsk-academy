@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
+import HanziWriter from "hanzi-writer";
 import { HSK1_LESSONS, HSK2_LESSONS, type LessonData, type VocabItem } from "@hsk/curriculum";
 import { COPY, useLang } from "../lib/i18n";
 
@@ -45,12 +46,63 @@ function speakZh(text: string) {
   window.speechSynthesis.speak(u);
 }
 
+function StrokeOrderWord({ word, replayKey }: { word: string; replayKey: number }) {
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const chars = useMemo(() => Array.from(word).filter((ch) => /[\u4e00-\u9fff]/.test(ch)), [word]);
+
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el || chars.length === 0) return;
+    el.innerHTML = "";
+    let cancelled = false;
+
+    const writers: HanziWriter[] = chars.map((ch) => {
+      const box = document.createElement("div");
+      box.className = "rounded-xl border border-red-100 bg-red-50/40 p-1";
+      el.appendChild(box);
+      return HanziWriter.create(box, ch, {
+        width: chars.length > 3 ? 76 : 96,
+        height: chars.length > 3 ? 76 : 96,
+        padding: 6,
+        showOutline: true,
+        strokeAnimationSpeed: 1.3,
+        delayBetweenStrokes: 180,
+        strokeColor: "#b91c1c",
+        outlineColor: "#fecaca",
+        radicalColor: "#2563eb",
+      });
+    });
+
+    async function playSequence() {
+      for (const w of writers) {
+        if (cancelled) break;
+        await new Promise<void>((resolve) => {
+          w.animateCharacter({ onComplete: () => resolve() });
+        });
+      }
+    }
+    void playSequence();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [chars, replayKey]);
+
+  if (chars.length === 0) {
+    return <div className="text-5xl font-bold text-red-700">{word}</div>;
+  }
+
+  return <div ref={containerRef} className="flex flex-wrap items-center justify-center gap-3" />;
+}
+
 function FlashcardsPage() {
   const { lang } = useLang();
   const t = COPY[lang];
   const [courseFilter, setCourseFilter] = useState<"ALL" | "HSK1" | "HSK2">("HSK1");
   const [lessonFilter, setLessonFilter] = useState<number>(0); // 0 = all lessons
   const [mode, setMode] = useState<"recognition" | "recall">("recognition");
+  const [strokeOrderOn, setStrokeOrderOn] = useState(true);
+  const [replayKey, setReplayKey] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [reviews, setReviews] = useState<Record<string, ReviewState>>({});
   const [now, setNow] = useState(() => Date.now());
@@ -185,9 +237,21 @@ function FlashcardsPage() {
             setMode((m) => (m === "recognition" ? "recall" : "recognition"));
             setFlipped(false);
           }}
-          className="ml-auto rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+          className="rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
         >
           Mode: {mode === "recognition" ? "Hanzi → Meaning" : "Meaning → Hanzi"}
+        </button>
+
+        <button
+          type="button"
+          onClick={() => setStrokeOrderOn((v) => !v)}
+          className={`ml-auto rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${
+            strokeOrderOn
+              ? "border-red-300 bg-red-50 text-red-700"
+              : "border-slate-300 bg-white text-slate-600 hover:bg-slate-50"
+          }`}
+        >
+          ✍️ Stroke Order: {strokeOrderOn ? "ON" : "OFF"}
         </button>
       </div>
 
@@ -229,7 +293,20 @@ function FlashcardsPage() {
           <div className="my-8 min-h-[140px] flex flex-col items-center justify-center">
             {mode === "recognition" ? (
               <>
-                <div className="text-5xl font-bold text-red-700">{currentCard.vocab.hanzi}</div>
+                {strokeOrderOn ? (
+                  <div className="flex flex-col items-center gap-2">
+                    <StrokeOrderWord word={currentCard.vocab.hanzi} replayKey={replayKey} />
+                    <button
+                      type="button"
+                      onClick={() => setReplayKey((k) => k + 1)}
+                      className="text-xs font-semibold text-slate-500 hover:text-red-600"
+                    >
+                      ↻ Replay Strokes
+                    </button>
+                  </div>
+                ) : (
+                  <div className="text-5xl font-bold text-red-700">{currentCard.vocab.hanzi}</div>
+                )}
                 {currentCard.vocab.pos && (
                   <span className="mt-3 rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">
                     {currentCard.vocab.pos}
@@ -256,8 +333,12 @@ function FlashcardsPage() {
                   </>
                 ) : (
                   <>
-                    <div className="text-4xl font-bold text-red-700">{currentCard.vocab.hanzi}</div>
-                    <div className="mt-1 text-xl font-semibold text-blue-600">{currentCard.vocab.pinyin}</div>
+                    {strokeOrderOn ? (
+                      <StrokeOrderWord word={currentCard.vocab.hanzi} replayKey={replayKey} />
+                    ) : (
+                      <div className="text-4xl font-bold text-red-700">{currentCard.vocab.hanzi}</div>
+                    )}
+                    <div className="mt-2 text-xl font-semibold text-blue-600">{currentCard.vocab.pinyin}</div>
                   </>
                 )}
 
