@@ -1,8 +1,12 @@
 import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
+import { bearer } from "better-auth/plugins";
 import { createDb, schema } from "@hsk/db";
 
-export function createAuth(d1: D1Database, env?: { BETTER_AUTH_SECRET?: string; BETTER_AUTH_URL?: string }) {
+export function createAuth(
+  d1: Parameters<typeof createDb>[0],
+  env?: { BETTER_AUTH_SECRET?: string; BETTER_AUTH_URL?: string }
+) {
   const db = createDb(d1);
 
   return betterAuth({
@@ -15,6 +19,7 @@ export function createAuth(d1: D1Database, env?: { BETTER_AUTH_SECRET?: string; 
         verification: schema.verification,
       },
     }),
+    plugins: [bearer()],
     secret: env?.BETTER_AUTH_SECRET ?? "",
     baseURL: env?.BETTER_AUTH_URL ?? "http://localhost:3000",
     emailAndPassword: {

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "HSK Academy",
+  "version": "0.1.0",
+  "identifier": "com.hskacademy.app",
+  "build": {
+    "beforeDevCommand": "pnpm --filter @hsk/web dev",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "pnpm --filter @hsk/web build",
+    "frontendDist": "../web/dist/client"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "HSK Academy",
+        "width": 1120,
+        "height": 760,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}

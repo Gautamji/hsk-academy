@@ -1,7 +1,11 @@
-import Link from "next/link";
+import { Link, createFileRoute } from "@tanstack/react-router";
 import { HSK1_LESSONS, HSK2_LESSONS } from "@hsk/curriculum";
 
-export default function HomePage() {
+export const Route = createFileRoute("/")({
+  component: HomePage,
+});
+
+function HomePage() {
   const courses = [
     { id: "HSK1", label: "New HSK Course 1", subtitle: "15 Lessons · 330 Words · 41 Grammar Points", lessons: HSK1_LESSONS },
     { id: "HSK2", label: "New HSK Course 2", subtitle: "15 Lessons · 214 Words · 45 Grammar Points", lessons: HSK2_LESSONS },
@@ -12,8 +16,8 @@ export default function HomePage() {
       <section className="rounded-2xl bg-gradient-to-r from-red-600 to-rose-600 p-6 text-white shadow-sm">
         <h1 className="text-2xl font-bold sm:text-3xl">Master HSK 1 &amp; 2 Step by Step</h1>
         <p className="mt-2 max-w-2xl text-sm text-red-50 sm:text-base">
-          Interactive vocabulary cards with Mandarin audio, dialogue theater, finger-tracing character stroke practice,
-          fill-in-the-blank quizzes, and teacher-assigned homework.
+          TanStack Start + PWA + Tauri: Interactive vocabulary cards with Mandarin audio, dialogue theater,
+          finger-tracing character stroke practice, fill-in-the-blank quizzes, and teacher-assigned homework.
         </p>
       </section>
 
@@ -32,7 +36,8 @@ export default function HomePage() {
               return (
                 <Link
                   key={`${course.id}-${lesson.lesson_num}`}
-                  href={`/lesson/${course.id}/${lesson.lesson_num}`}
+                  to="/lesson/$course/$num"
+                  params={{ course: course.id, num: String(lesson.lesson_num) }}
                   className="group rounded-xl border border-slate-200 bg-white p-4 shadow-xs transition hover:-translate-y-0.5 hover:border-red-300 hover:shadow-md"
                 >
                   <div className="flex items-center justify-between">

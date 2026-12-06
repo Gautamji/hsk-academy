@@ -1,9 +1,11 @@
 node_modules/
 .next/
+.output/
 .turbo/
 .wrangler/
 .dev.vars
 dist/
+target/
 *.log
 .DS_Store
 .env

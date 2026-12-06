@@ -169,3 +169,70 @@ export const videoLessons = sqliteTable("video_lessons", {
   durationSec: integer("duration_sec").notNull().default(0),
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
+
+// ---------------------------------------------------------------------------
+// Multi-Teacher Onboarding, Razorpay Subscriptions & Teacher Access Grants
+// ---------------------------------------------------------------------------
+
+export const teacherInvites = sqliteTable("teacher_invites", {
+  id: text("id").primaryKey(),
+  code: text("code").notNull().unique(),
+  createdByUserId: text("created_by_user_id").references(() => user.id, { onDelete: "set null" }),
+  claimedByUserId: text("claimed_by_user_id").references(() => user.id, { onDelete: "set null" }),
+  maxStudentSeats: integer("max_student_seats").notNull().default(50),
+  status: text("status", { enum: ["open", "claimed", "revoked"] }).notNull().default("open"),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+  claimedAt: integer("claimed_at", { mode: "timestamp" }),
+});
+
+export const subscriptions = sqliteTable("subscriptions", {
+  id: text("id").primaryKey(),
+  userId: text("user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  razorpaySubscriptionId: text("razorpay_subscription_id").notNull().unique(),
+  razorpayCustomerId: text("razorpay_customer_id"),
+  planId: text("plan_id").notNull(),
+  planTier: text("plan_tier", { enum: ["student_monthly", "student_yearly", "teacher_pro"] }).notNull(),
+  status: text("status", {
+    enum: ["created", "authenticated", "active", "pending", "halted", "cancelled", "completed"],
+  })
+    .notNull()
+    .default("created"),
+  currentPeriodEnd: integer("current_period_end", { mode: "timestamp" }),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).notNull(),
+});
+
+export const studentAccessGrants = sqliteTable(
+  "student_access_grants",
+  {
+    id: text("id").primaryKey(),
+    teacherId: text("teacher_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    studentEmail: text("student_email").notNull(),
+    studentId: text("student_id").references(() => user.id, { onDelete: "set null" }),
+    classId: text("class_id").references(() => classes.id, { onDelete: "set null" }),
+    courseScope: text("course_scope", { enum: ["HSK1", "HSK2", "ALL"] }).notNull().default("ALL"),
+    status: text("status", { enum: ["active", "revoked"] }).notNull().default("active"),
+    note: text("note"),
+    expiresAt: integer("expires_at", { mode: "timestamp" }),
+    createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+  },
+  (table) => [uniqueIndex("teacher_student_email_unique").on(table.teacherId, table.studentEmail)]
+);
+
+export const payments = sqliteTable("payments", {
+  id: text("id").primaryKey(),
+  userId: text("user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  razorpayPaymentId: text("razorpay_payment_id").notNull().unique(),
+  razorpayOrderId: text("razorpay_order_id"),
+  razorpaySubscriptionId: text("razorpay_subscription_id"),
+  amountInPaise: integer("amount_in_paise").notNull(),
+  currency: text("currency").notNull().default("INR"),
+  status: text("status", { enum: ["authorized", "captured", "failed", "refunded"] }).notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});

@@ -1,8 +1,18 @@
 import { z } from "zod";
-import { and, eq } from "drizzle-orm";
+import { and, desc, eq, or } from "drizzle-orm";
 import { ALL_LESSONS, HSK1_LESSONS, HSK2_LESSONS, getLesson } from "@hsk/curriculum";
-import { assignments, classMembers, classes, lessonProgress } from "@hsk/db";
-import { protectedProcedure, publicProcedure, router, teacherProcedure } from "./trpc";
+import {
+  assignments,
+  classMembers,
+  classes,
+  lessonProgress,
+  studentAccessGrants,
+  subscriptions,
+  teacherInvites,
+  user,
+} from "@hsk/db";
+import { createRazorpaySubscription, verifyRazorpaySignature } from "./razorpay";
+import { adminProcedure, protectedProcedure, publicProcedure, router, teacherProcedure } from "./trpc";
 
 export const appRouter = router({
   curriculum: router({
@@ -25,6 +35,49 @@ export const appRouter = router({
       .input(z.object({ course: z.enum(["HSK1", "HSK2"]), lessonNum: z.number().int().min(1).max(15) }))
       .query(({ input }) => {
         return getLesson(input.course, input.lessonNum) ?? null;
+      }),
+  }),
+
+  teacherOnboarding: router({
+    createInvite: adminProcedure
+      .input(z.object({ maxStudentSeats: z.number().int().min(1).max(1000).default(50) }))
+      .mutation(async ({ ctx, input }) => {
+        const code = `TCH-${Math.random().toString(36).substring(2, 8).toUpperCase()}`;
+        const id = crypto.randomUUID();
+        await ctx.db.insert(teacherInvites).values({
+          id,
+          code,
+          createdByUserId: ctx.user.id,
+          maxStudentSeats: input.maxStudentSeats,
+          status: "open",
+          createdAt: new Date(),
+        });
+        return { id, code, maxStudentSeats: input.maxStudentSeats };
+      }),
+
+    claimInvite: protectedProcedure
+      .input(z.object({ code: z.string().min(4) }))
+      .mutation(async ({ ctx, input }) => {
+        const cleanCode = input.code.trim().toUpperCase();
+        const [invite] = await ctx.db
+          .select()
+          .from(teacherInvites)
+          .where(and(eq(teacherInvites.code, cleanCode), eq(teacherInvites.status, "open")))
+          .limit(1);
+
+        if (!invite) {
+          throw new Error("Invalid or already claimed teacher invite code.");
+        }
+
+        const now = new Date();
+        await ctx.db
+          .update(teacherInvites)
+          .set({ status: "claimed", claimedByUserId: ctx.user.id, claimedAt: now })
+          .where(eq(teacherInvites.id, invite.id));
+
+        await ctx.db.update(user).set({ role: "teacher", updatedAt: now }).where(eq(user.id, ctx.user.id));
+
+        return { ok: true, role: "teacher", maxStudentSeats: invite.maxStudentSeats };
       }),
   }),
 
@@ -94,6 +147,179 @@ export const appRouter = router({
         });
         return { id };
       }),
+  }),
+
+  access: router({
+    grantStudentAccess: teacherProcedure
+      .input(
+        z.object({
+          studentEmail: z.string().email(),
+          classId: z.string().optional(),
+          courseScope: z.enum(["HSK1", "HSK2", "ALL"]).default("ALL"),
+          note: z.string().optional(),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        const emailLower = input.studentEmail.trim().toLowerCase();
+        const [studentRow] = await ctx.db.select().from(user).where(eq(user.email, emailLower)).limit(1);
+
+        await ctx.db
+          .insert(studentAccessGrants)
+          .values({
+            id: crypto.randomUUID(),
+            teacherId: ctx.user.id,
+            studentEmail: emailLower,
+            studentId: studentRow?.id ?? null,
+            classId: input.classId ?? null,
+            courseScope: input.courseScope,
+            status: "active",
+            note: input.note ?? null,
+            createdAt: new Date(),
+          })
+          .onConflictDoUpdate({
+            target: [studentAccessGrants.teacherId, studentAccessGrants.studentEmail],
+            set: {
+              status: "active",
+              courseScope: input.courseScope,
+              studentId: studentRow?.id ?? null,
+              classId: input.classId ?? null,
+              note: input.note ?? null,
+            },
+          });
+
+        return { ok: true, studentEmail: emailLower };
+      }),
+
+    revokeStudentAccess: teacherProcedure
+      .input(z.object({ grantId: z.string() }))
+      .mutation(async ({ ctx, input }) => {
+        await ctx.db
+          .update(studentAccessGrants)
+          .set({ status: "revoked" })
+          .where(and(eq(studentAccessGrants.id, input.grantId), eq(studentAccessGrants.teacherId, ctx.user.id)));
+        return { ok: true };
+      }),
+
+    listMyGrants: teacherProcedure.query(async ({ ctx }) => {
+      return ctx.db
+        .select()
+        .from(studentAccessGrants)
+        .where(eq(studentAccessGrants.teacherId, ctx.user.id))
+        .orderBy(desc(studentAccessGrants.createdAt));
+    }),
+
+    checkMyAccess: protectedProcedure.query(async ({ ctx }) => {
+      if (ctx.user.role === "teacher" || ctx.user.role === "admin") {
+        return { hasFullAccess: true, source: "teacher_role" as const, scope: "ALL" as const };
+      }
+
+      const [activeSub] = await ctx.db
+        .select()
+        .from(subscriptions)
+        .where(and(eq(subscriptions.userId, ctx.user.id), eq(subscriptions.status, "active")))
+        .limit(1);
+
+      if (activeSub) {
+        return { hasFullAccess: true, source: "razorpay_subscription" as const, scope: "ALL" as const };
+      }
+
+      const [grant] = await ctx.db
+        .select()
+        .from(studentAccessGrants)
+        .where(
+          and(
+            eq(studentAccessGrants.status, "active"),
+            or(
+              eq(studentAccessGrants.studentId, ctx.user.id),
+              eq(studentAccessGrants.studentEmail, ctx.user.email.toLowerCase())
+            )
+          )
+        )
+        .limit(1);
+
+      if (grant) {
+        return { hasFullAccess: true, source: "teacher_grant" as const, scope: grant.courseScope };
+      }
+
+      return { hasFullAccess: false, source: "free_preview" as const, scope: "PREVIEW" as const };
+    }),
+  }),
+
+  billing: router({
+    createSubscription: protectedProcedure
+      .input(
+        z.object({
+          planId: z.string(),
+          planTier: z.enum(["student_monthly", "student_yearly", "teacher_pro"]),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        if (!ctx.razorpay) {
+          throw new Error("Razorpay is not configured on the server.");
+        }
+        const sub = await createRazorpaySubscription(ctx.razorpay, {
+          planId: input.planId,
+          notes: { userId: ctx.user.id, planTier: input.planTier },
+        });
+        const now = new Date();
+        await ctx.db.insert(subscriptions).values({
+          id: crypto.randomUUID(),
+          userId: ctx.user.id,
+          razorpaySubscriptionId: sub.id,
+          planId: input.planId,
+          planTier: input.planTier,
+          status: "created",
+          createdAt: now,
+          updatedAt: now,
+        });
+        return {
+          subscriptionId: sub.id,
+          keyId: ctx.razorpay.keyId,
+          shortUrl: sub.short_url,
+        };
+      }),
+
+    verifyCheckoutSignature: protectedProcedure
+      .input(
+        z.object({
+          razorpayPaymentId: z.string(),
+          razorpaySubscriptionId: z.string(),
+          razorpaySignature: z.string(),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        if (!ctx.razorpay) {
+          throw new Error("Razorpay is not configured on the server.");
+        }
+        const valid = await verifyRazorpaySignature(
+          `${input.razorpayPaymentId}|${input.razorpaySubscriptionId}`,
+          input.razorpaySignature,
+          ctx.razorpay.keySecret
+        );
+        if (!valid) {
+          throw new Error("Invalid Razorpay signature.");
+        }
+        await ctx.db
+          .update(subscriptions)
+          .set({ status: "active", updatedAt: new Date() })
+          .where(
+            and(
+              eq(subscriptions.razorpaySubscriptionId, input.razorpaySubscriptionId),
+              eq(subscriptions.userId, ctx.user.id)
+            )
+          );
+        return { ok: true, status: "active" };
+      }),
+
+    mySubscription: protectedProcedure.query(async ({ ctx }) => {
+      const [sub] = await ctx.db
+        .select()
+        .from(subscriptions)
+        .where(eq(subscriptions.userId, ctx.user.id))
+        .orderBy(desc(subscriptions.createdAt))
+        .limit(1);
+      return sub ?? null;
+    }),
   }),
 
   progress: router({

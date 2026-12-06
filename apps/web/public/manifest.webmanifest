@@ -1,0 +1,17 @@
+{
+  "name": "HSK Academy — Interactive Chinese",
+  "short_name": "HSK Academy",
+  "description": "Duolingo-style HSK 1 & 2 Chinese learning with stroke tracing, teacher dashboards, and offline study.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

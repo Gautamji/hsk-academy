@@ -1,5 +1,6 @@
 import { initTRPC, TRPCError } from "@trpc/server";
 import type { Database } from "@hsk/db";
+import type { RazorpayConfig } from "./razorpay";
 
 export interface TRPCContext {
   db: Database | null;
@@ -9,6 +10,7 @@ export interface TRPCContext {
     email: string;
     role: string;
   } | null;
+  razorpay?: RazorpayConfig | null;
 }
 
 const t = initTRPC.context<TRPCContext>().create();
@@ -26,6 +28,13 @@ export const protectedProcedure = t.procedure.use(({ ctx, next }) => {
 export const teacherProcedure = protectedProcedure.use(({ ctx, next }) => {
   if (ctx.user.role !== "teacher" && ctx.user.role !== "admin") {
     throw new TRPCError({ code: "FORBIDDEN", message: "Teacher role required." });
+  }
+  return next({ ctx });
+});
+
+export const adminProcedure = protectedProcedure.use(({ ctx, next }) => {
+  if (ctx.user.role !== "admin") {
+    throw new TRPCError({ code: "FORBIDDEN", message: "Admin role required." });
   }
   return next({ ctx });
 });
