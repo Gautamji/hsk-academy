@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { useSession } from "@hsk/auth/client";
+import { openRazorpayCheckout } from "../lib/razorpay-checkout";
 
 export const Route = createFileRoute("/sessions")({
   component: LiveSessionsPage,
@@ -23,6 +24,7 @@ function LiveSessionsPage() {
   const [items, setItems] = useState<LiveSessionItem[]>([]);
   const [filter, setFilter] = useState<"all" | "webinar" | "group_tuition" | "one_on_one">("all");
   const [bookedIds, setBookedIds] = useState<Record<string, boolean>>({});
+  const [statusMsg, setStatusMsg] = useState<string | null>(null);
 
   useEffect(() => {
     fetch("/api/trpc/sessions.listPublic")
@@ -38,6 +40,68 @@ function LiveSessionsPage() {
     group_tuition: { name: "Group Tuition", badge: "bg-amber-50 text-amber-800" },
     one_on_one: { name: "1-on-1 Coaching", badge: "bg-purple-50 text-purple-800" },
   };
+
+  async function handleBook(s: LiveSessionItem) {
+    if (!session?.user) return;
+    setStatusMsg(null);
+    const res = await fetch("/api/trpc/sessions.createBookingOrder", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ sessionId: s.id }),
+    });
+    const json = (await res.json()) as {
+      result?: {
+        data?: {
+          free: boolean;
+          orderId?: string;
+          amountInPaise?: number;
+          keyId?: string;
+          title?: string;
+        };
+      };
+      error?: { message?: string };
+    };
+
+    if (!res.ok || !json?.result?.data) {
+      setStatusMsg(json?.error?.message ?? "Could not start booking.");
+      return;
+    }
+
+    const data = json.result.data;
+    if (data.free) {
+      setBookedIds((p) => ({ ...p, [s.id]: true }));
+      return;
+    }
+
+    await openRazorpayCheckout({
+      key: data.keyId!,
+      name: "HSK Academy",
+      description: data.title ?? s.title,
+      orderId: data.orderId,
+      amountInPaise: data.amountInPaise,
+      prefillName: session.user.name,
+      prefillEmail: session.user.email,
+      onSuccess: async (payload) => {
+        const verifyRes = await fetch("/api/trpc/sessions.verifyBookingPayment", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            sessionId: s.id,
+            razorpayOrderId: payload.razorpay_order_id ?? data.orderId!,
+            razorpayPaymentId: payload.razorpay_payment_id,
+            razorpaySignature: payload.razorpay_signature,
+            amountInPaise: data.amountInPaise ?? s.priceInPaise,
+          }),
+        });
+        if (verifyRes.ok) {
+          setBookedIds((p) => ({ ...p, [s.id]: true }));
+        } else {
+          setStatusMsg("Payment verification failed.");
+        }
+      },
+      onError: (msg) => setStatusMsg(msg),
+    });
+  }
 
   const visible = items.filter((i) => filter === "all" || i.sessionType === filter);
 
@@ -65,6 +129,10 @@ function LiveSessionsPage() {
           ))}
         </div>
       </div>
+
+      {statusMsg && (
+        <div className="rounded-xl border border-rose-200 bg-rose-50 p-3 text-sm text-rose-800">{statusMsg}</div>
+      )}
 
       {visible.length === 0 ? (
         <div className="rounded-2xl border border-slate-200 bg-white p-8 text-center">
@@ -114,17 +182,10 @@ function LiveSessionsPage() {
                   ) : (
                     <button
                       type="button"
-                      onClick={async () => {
-                        const res = await fetch("/api/trpc/sessions.bookSession", {
-                          method: "POST",
-                          headers: { "Content-Type": "application/json" },
-                          body: JSON.stringify({ sessionId: s.id }),
-                        });
-                        if (res.ok) setBookedIds((p) => ({ ...p, [s.id]: true }));
-                      }}
+                      onClick={() => handleBook(s)}
                       className="w-full rounded-xl bg-red-600 py-2.5 text-xs font-bold text-white hover:bg-red-700"
                     >
-                      {s.priceInPaise === 0 ? "Reserve Free Seat" : `Book Seat (${priceLabel})`}
+                      {s.priceInPaise === 0 ? "Reserve Free Seat" : `Book & Pay (${priceLabel})`}
                     </button>
                   )}
                 </div>

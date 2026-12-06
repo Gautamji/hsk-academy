@@ -2,6 +2,11 @@ export interface RazorpayConfig {
   keyId: string;
   keySecret: string;
   webhookSecret?: string;
+  plans?: {
+    student_monthly?: string;
+    student_yearly?: string;
+    teacher_pro?: string;
+  };
 }
 
 function toBase64(str: string): string {
@@ -60,5 +65,36 @@ export async function createRazorpaySubscription(
     plan_id: string;
     status: string;
     short_url?: string;
+  };
+}
+
+export async function createRazorpayOrder(
+  cfg: RazorpayConfig,
+  params: { amountInPaise: number; currency?: string; receipt: string; notes?: Record<string, string> }
+) {
+  const res = await fetch("https://api.razorpay.com/v1/orders", {
+    method: "POST",
+    headers: {
+      Authorization: `Basic ${toBase64(`${cfg.keyId}:${cfg.keySecret}`)}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      amount: params.amountInPaise,
+      currency: params.currency ?? "INR",
+      receipt: params.receipt,
+      notes: params.notes ?? {},
+    }),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(`Razorpay order creation failed (${res.status}): ${errText}`);
+  }
+
+  return (await res.json()) as {
+    id: string;
+    amount: number;
+    currency: string;
+    status: string;
   };
 }

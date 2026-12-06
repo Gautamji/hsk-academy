@@ -9,6 +9,9 @@ export interface WorkerEnv {
   RAZORPAY_KEY_ID?: string;
   RAZORPAY_KEY_SECRET?: string;
   RAZORPAY_WEBHOOK_SECRET?: string;
+  RAZORPAY_PLAN_STUDENT_MONTHLY?: string;
+  RAZORPAY_PLAN_STUDENT_YEARLY?: string;
+  RAZORPAY_PLAN_TEACHER_PRO?: string;
 }
 
 export function getWorkerEnv(): WorkerEnv {
@@ -23,5 +26,10 @@ export function getRazorpayConfig(wEnv: WorkerEnv): RazorpayConfig | null {
     keyId: wEnv.RAZORPAY_KEY_ID,
     keySecret: wEnv.RAZORPAY_KEY_SECRET,
     webhookSecret: wEnv.RAZORPAY_WEBHOOK_SECRET,
+    plans: {
+      student_monthly: wEnv.RAZORPAY_PLAN_STUDENT_MONTHLY,
+      student_yearly: wEnv.RAZORPAY_PLAN_STUDENT_YEARLY,
+      teacher_pro: wEnv.RAZORPAY_PLAN_TEACHER_PRO,
+    },
   };
 }

@@ -16,7 +16,12 @@ import {
   user,
   videoLessons,
 } from "@hsk/db";
-import { createRazorpaySubscription, verifyRazorpaySignature, type RazorpayConfig } from "./razorpay";
+import {
+  createRazorpayOrder,
+  createRazorpaySubscription,
+  verifyRazorpaySignature,
+  type RazorpayConfig,
+} from "./razorpay";
 export { verifyRazorpaySignature, type RazorpayConfig };
 import { adminProcedure, protectedProcedure, publicProcedure, router, superAdminProcedure, teacherProcedure } from "./trpc";
 
@@ -383,7 +388,7 @@ export const appRouter = router({
     createSubscription: protectedProcedure
       .input(
         z.object({
-          planId: z.string(),
+          planId: z.string().optional(),
           planTier: z.enum(["student_monthly", "student_yearly", "teacher_pro"]),
         })
       )
@@ -391,8 +396,12 @@ export const appRouter = router({
         if (!ctx.razorpay) {
           throw new Error("Razorpay is not configured on the server.");
         }
+        const resolvedPlanId = input.planId ?? ctx.razorpay.plans?.[input.planTier];
+        if (!resolvedPlanId) {
+          throw new Error(`Razorpay Plan ID not configured for ${input.planTier}.`);
+        }
         const sub = await createRazorpaySubscription(ctx.razorpay, {
-          planId: input.planId,
+          planId: resolvedPlanId,
           notes: { userId: ctx.user.id, planTier: input.planTier },
         });
         const now = new Date();
@@ -400,7 +409,7 @@ export const appRouter = router({
           id: crypto.randomUUID(),
           userId: ctx.user.id,
           razorpaySubscriptionId: sub.id,
-          planId: input.planId,
+          planId: resolvedPlanId,
           planTier: input.planTier,
           status: "created",
           createdAt: now,
@@ -659,6 +668,102 @@ export const appRouter = router({
             createdAt: new Date(),
           })
           .onConflictDoNothing();
+        return { ok: true };
+      }),
+
+    createBookingOrder: protectedProcedure
+      .input(z.object({ sessionId: z.string() }))
+      .mutation(async ({ ctx, input }) => {
+        const [sess] = await ctx.db
+          .select()
+          .from(liveSessions)
+          .where(eq(liveSessions.id, input.sessionId))
+          .limit(1);
+        if (!sess) throw new Error("Live session not found.");
+
+        if (sess.priceInPaise <= 0) {
+          await ctx.db
+            .insert(sessionBookings)
+            .values({
+              id: crypto.randomUUID(),
+              sessionId: sess.id,
+              studentId: ctx.user.id,
+              status: "confirmed",
+              createdAt: new Date(),
+            })
+            .onConflictDoNothing();
+          return { free: true as const };
+        }
+
+        if (!ctx.razorpay) {
+          throw new Error("Razorpay is not configured on the server.");
+        }
+
+        const order = await createRazorpayOrder(ctx.razorpay, {
+          amountInPaise: sess.priceInPaise,
+          receipt: `sess_${sess.id.slice(0, 8)}_${Date.now()}`,
+          notes: { sessionId: sess.id, userId: ctx.user.id },
+        });
+
+        return {
+          free: false as const,
+          orderId: order.id,
+          amountInPaise: order.amount,
+          currency: order.currency,
+          keyId: ctx.razorpay.keyId,
+          title: sess.title,
+        };
+      }),
+
+    verifyBookingPayment: protectedProcedure
+      .input(
+        z.object({
+          sessionId: z.string(),
+          razorpayOrderId: z.string(),
+          razorpayPaymentId: z.string(),
+          razorpaySignature: z.string(),
+          amountInPaise: z.number().int().positive(),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        if (!ctx.razorpay) {
+          throw new Error("Razorpay is not configured on the server.");
+        }
+        const valid = await verifyRazorpaySignature(
+          `${input.razorpayOrderId}|${input.razorpayPaymentId}`,
+          input.razorpaySignature,
+          ctx.razorpay.keySecret
+        );
+        if (!valid) {
+          throw new Error("Invalid Razorpay payment signature.");
+        }
+
+        await ctx.db
+          .insert(payments)
+          .values({
+            id: crypto.randomUUID(),
+            userId: ctx.user.id,
+            razorpayPaymentId: input.razorpayPaymentId,
+            razorpayOrderId: input.razorpayOrderId,
+            amountInPaise: input.amountInPaise,
+            currency: "INR",
+            status: "captured",
+            createdAt: new Date(),
+          })
+          .onConflictDoNothing();
+
+        await ctx.db
+          .insert(sessionBookings)
+          .values({
+            id: crypto.randomUUID(),
+            sessionId: input.sessionId,
+            studentId: ctx.user.id,
+            razorpayPaymentId: input.razorpayPaymentId,
+            status: "confirmed",
+            createdAt: new Date(),
+          })
+          .onConflictDoNothing();
+
         return { ok: true };
       }),
   }),
