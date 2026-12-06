@@ -16,13 +16,13 @@ function PricingPage() {
       tier: "student_yearly",
       name: "Student Yearly",
       price: "₹3,999 / yr",
-      features: ["Save 33% vs monthly", "Full offline PWA & Tauri access", "All quiz & video lessons"],
+      features: ["Save 33% vs monthly", "Offline study on web & desktop", "All quiz & video lessons"],
     },
     {
       tier: "teacher_pro",
       name: "Teacher Pro",
       price: "₹1,499 / mo",
-      features: ["Khan Academy mastery dashboard", "Grant free access to 50 students", "Assign homework & due dates"],
+      features: ["Student mastery & progress dashboard", "Grant free access to 50 students", "Assign homework & due dates"],
     },
   ];
 
