@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { and, count, desc, eq, or } from "drizzle-orm";
+import { and, count, desc, eq, isNotNull, or, sql } from "drizzle-orm";
 import { ALL_LESSONS, HSK1_LESSONS, HSK2_LESSONS, getLesson } from "@hsk/curriculum";
 import {
   assignments,
@@ -487,6 +487,35 @@ export const appRouter = router({
         lessonsCompleted: lessonsCompleted?.value ?? 0,
         flashcardReviews: flashcardCount?.value ?? 0,
         capturedPayments: paymentsCount?.value ?? 0,
+      };
+    }),
+
+    revenueStats: superAdminProcedure.query(async ({ ctx }) => {
+      const [grossRow] = await ctx.db
+        .select({ total: sql<number>`coalesce(sum(${payments.amountInPaise}), 0)` })
+        .from(payments)
+        .where(eq(payments.status, "captured"));
+
+      const [paidSubs] = await ctx.db
+        .select({ value: count() })
+        .from(subscriptions)
+        .where(eq(subscriptions.status, "active"));
+
+      const [paidBookings] = await ctx.db
+        .select({ value: count() })
+        .from(sessionBookings)
+        .where(and(eq(sessionBookings.status, "confirmed"), isNotNull(sessionBookings.razorpayPaymentId)));
+
+      const [freeGrants] = await ctx.db
+        .select({ value: count() })
+        .from(studentAccessGrants)
+        .where(eq(studentAccessGrants.status, "active"));
+
+      return {
+        grossRevenueInr: Math.round((grossRow?.total ?? 0) / 100),
+        paidSubscribers: paidSubs?.value ?? 0,
+        paidSessionBookings: paidBookings?.value ?? 0,
+        teacherGrantedSeats: freeGrants?.value ?? 0,
       };
     }),
 

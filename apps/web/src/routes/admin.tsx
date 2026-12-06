@@ -27,11 +27,21 @@ interface AdminUserRow {
   streakDays: number;
 }
 
+interface RevenueStats {
+  grossRevenueInr: number;
+  paidSubscribers: number;
+  paidSessionBookings: number;
+  teacherGrantedSeats: number;
+}
+
 function AdminDashboardPage() {
   const { data: session, isPending } = useSession();
   const userRole = String((session?.user as Record<string, unknown> | undefined)?.role ?? "student");
 
   const [stats, setStats] = useState<UsageStats | null>(null);
+  const [revenue, setRevenue] = useState<RevenueStats | null>(null);
+  const [feeModel, setFeeModel] = useState<"percent" | "per_student">("percent");
+  const [feeRate, setFeeRate] = useState<number>(10); // 10% default or ₹50/student
   const [users, setUsers] = useState<AdminUserRow[]>([]);
   const [generatedCode, setGeneratedCode] = useState<string | null>(null);
 
@@ -50,6 +60,13 @@ function AdminDashboardPage() {
         .then((r) => (r.ok ? r.json() : null))
         .then((json: { result?: { data?: AdminUserRow[] } } | null) => {
           if (json?.result?.data) setUsers(json.result.data);
+        })
+        .catch(() => {});
+
+      fetch("/api/trpc/admin.revenueStats")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((json: { result?: { data?: RevenueStats } } | null) => {
+          if (json?.result?.data) setRevenue(json.result.data);
         })
         .catch(() => {});
     }
@@ -148,6 +165,69 @@ function AdminDashboardPage() {
           )}
         </div>
       </section>
+
+      {/* Super Admin Revenue & Platform Fee Calculator */}
+      {userRole === "super_admin" && (
+        <section className="rounded-xl border border-emerald-200 bg-emerald-50/40 p-5 shadow-xs">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 className="text-base font-bold text-slate-900">Owner Revenue &amp; Platform Fee Tracker</h2>
+              <p className="text-xs text-slate-600">
+                Track paid users, gross Razorpay revenue, and your monthly platform share.
+              </p>
+            </div>
+            <div className="flex items-center gap-2 text-xs">
+              <select
+                value={feeModel}
+                onChange={(e) => {
+                  const next = e.target.value as "percent" | "per_student";
+                  setFeeModel(next);
+                  setFeeRate(next === "percent" ? 10 : 50);
+                }}
+                className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 font-semibold"
+              >
+                <option value="percent">% Revenue Share</option>
+                <option value="per_student">Per Paid Student (₹/mo)</option>
+              </select>
+              <input
+                type="number"
+                min={0}
+                value={feeRate}
+                onChange={(e) => setFeeRate(Number(e.target.value) || 0)}
+                className="w-20 rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 font-semibold"
+              />
+              <span className="font-semibold text-slate-600">{feeModel === "percent" ? "%" : "₹/student"}</span>
+            </div>
+          </div>
+
+          <div className="mt-4 grid gap-4 sm:grid-cols-4">
+            <div className="rounded-xl bg-white p-4 border border-slate-200">
+              <div className="text-xs text-slate-500">Paid Subscribers</div>
+              <div className="mt-1 text-2xl font-extrabold text-slate-900">{revenue?.paidSubscribers ?? 0}</div>
+            </div>
+            <div className="rounded-xl bg-white p-4 border border-slate-200">
+              <div className="text-xs text-slate-500">Paid Session Bookings</div>
+              <div className="mt-1 text-2xl font-extrabold text-slate-900">{revenue?.paidSessionBookings ?? 0}</div>
+            </div>
+            <div className="rounded-xl bg-white p-4 border border-slate-200">
+              <div className="text-xs text-slate-500">Gross Revenue</div>
+              <div className="mt-1 text-2xl font-extrabold text-slate-900">
+                ₹{(revenue?.grossRevenueInr ?? 0).toLocaleString("en-IN")}
+              </div>
+            </div>
+            <div className="rounded-xl bg-emerald-600 p-4 text-white">
+              <div className="text-xs text-emerald-100">Your Platform Share</div>
+              <div className="mt-1 text-2xl font-extrabold">
+                ₹
+                {(feeModel === "percent"
+                  ? Math.round(((revenue?.grossRevenueInr ?? 0) * feeRate) / 100)
+                  : (revenue?.paidSubscribers ?? 0) * feeRate
+                ).toLocaleString("en-IN")}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Super Admin Role Management */}
       {userRole === "super_admin" && (
