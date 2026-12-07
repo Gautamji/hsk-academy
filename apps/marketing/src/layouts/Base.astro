@@ -90,12 +90,11 @@ const wordmarkLength = [...siteTitle].length;
 		<Font cssVariable="--font-body" preload />
 		<Font cssVariable="--font-display" preload={[{ style: "normal" }]} />
 		<script is:inline>
-			// Apply an explicit theme choice immediately to prevent flash.
-			// With no cookie, color-scheme: light dark follows the OS.
+			// Default to crisp light mode to match HSK Academy app unless user picks dark/system.
 			(function () {
 				var c = document.cookie;
 				var i = c.indexOf("theme=");
-				var theme = i >= 0 ? c.slice(i + 6).split(";")[0] : null;
+				var theme = i >= 0 ? c.slice(i + 6).split(";")[0] : "light";
 				if (theme === "dark" || theme === "light") {
 					document.documentElement.classList.add(theme);
 				}
@@ -118,7 +117,10 @@ const wordmarkLength = [...siteTitle].length;
 								class="nav__logo-img"
 							/>
 						) : (
-							siteTitle
+							<>
+								<span class="nav__logo-mark" aria-hidden="true">汉</span>
+								<span>{siteTitle}</span>
+							</>
 						)
 					}
 				</a>

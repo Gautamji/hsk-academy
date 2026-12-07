@@ -1,35 +1,106 @@
 /*
-  theme.css -- your theme overrides. This is the file to edit to
-  retheme the site.
-
-  Every design token lives in src/styles/tokens.css (colors, glows,
-  type scale, spacing, layout, radii, shadows) with its default value.
-  Override any of them here: declarations in this file are unlayered,
-  so they always beat the @layer base defaults in tokens.css.
-
-  Colors are defined with light-dark(). Overriding with a plain color
-  changes light and dark mode at once; use light-dark(<light>, <dark>)
-  to set different values per mode.
-
-  Ink is the brand: --color-brand follows --color-text. To give the
-  buttons a color, set --color-brand and --color-on-brand together.
-  --color-accent colors the featured testimonial's quote mark. Set
-  --glow-daylight or --glow-dusk to none for flat panels.
-
-  Webfonts are loaded in astro.config.mjs (--font-body for text,
-  --font-display for headlines). Swap the loaded fonts there; use
-  overrides here for system fonts or a separate face for card titles.
-
-  Example:
-
-  :root {
-    --color-brand: light-dark(#14532d, #bbf7d0);
-    --color-on-brand: light-dark(#f0fdf4, #052e16);
-    --color-accent: light-dark(#15803d, #4ade80);
-    --glow-daylight: none;
-    --radius-sheet: 16px;
-  }
+  HSK Academy theme overrides — aligned with apps/web (crimson/rose/orange + crisp slate).
+  Unlayered declarations here override @layer base defaults in tokens.css.
 */
 
 :root {
+	/* Crisp slate canvas + white cards (dark mode uses deep slate) */
+	--color-bg: light-dark(#f8fafc, #0b1120);
+	--color-surface: light-dark(#ffffff, #131c31);
+	--color-sunken: light-dark(#fef2f2, #1b1625);
+	--color-text: light-dark(#0f172a, #f8fafc);
+	--color-text-secondary: light-dark(#475569, #94a3b8);
+	--color-muted: light-dark(#64748b, #64748b);
+	--color-border: light-dark(rgb(15 23 42 / 0.09), rgb(248 250 252 / 0.1));
+	--color-border-strong: light-dark(rgb(15 23 42 / 0.16), rgb(248 250 252 / 0.18));
+
+	/* Signature HSK Academy crimson & rose */
+	--color-brand: light-dark(#dc2626, #ef4444);
+	--color-brand-strong: light-dark(#b91c1c, #dc2626);
+	--color-brand-soft: light-dark(#b91c1c, #fca5a5);
+	--color-on-brand: #ffffff;
+	--color-brand-ring: rgb(220 38 38 / 0.18);
+	--color-accent: light-dark(#e11d48, #fb7185);
+	--color-accent-soft: rgb(225 29 72 / 0.14);
+
+	/* Crimson-ink night panels for stats, CTA, and highlighted plan */
+	--color-night: light-dark(#991b1b, #7f1d1d);
+	--color-on-night: #ffffff;
+	--color-on-night-muted: rgb(255 255 255 / 0.82);
+
+	/* Frosted glass header */
+	--glass-bg: light-dark(rgb(255 255 255 / 0.88), rgb(15 23 42 / 0.82));
+	--chip-bg: light-dark(rgb(255 255 255 / 0.9), rgb(19 28 49 / 0.85));
+	--chip-text: light-dark(#0f172a, #f8fafc);
+
+	/* Warm crimson-amber glows */
+	--glow-daylight:
+		radial-gradient(
+			60% 70% at 100% 0%,
+			light-dark(rgb(254 202 202 / 0.55), rgb(220 38 38 / 0.14)),
+			transparent 70%
+		),
+		radial-gradient(
+			45% 55% at 0% 100%,
+			light-dark(rgb(254 215 170 / 0.4), rgb(249 115 22 / 0.08)),
+			transparent 70%
+		);
+	--glow-dusk:
+		radial-gradient(60% 90% at 90% 0%, rgb(249 115 22 / 0.32), transparent 65%),
+		radial-gradient(50% 75% at 0% 100%, rgb(190 18 60 / 0.28), transparent 70%);
+
+	/* Clean modern sans typography matching apps/web (Inter + Noto Sans SC fallback) */
+	--font-body: Inter, "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+	--font-display: var(--font-body);
+	--font-heading: var(--font-body);
+	--font-weight-display: 800;
+	--font-weight-heading: 700;
+	--font-size-display: clamp(42px, 5.4vw, 72px);
+	--font-size-h2: clamp(32px, 3.8vw, 48px);
+	--leading-tight: 1.06;
+	--leading-snug: 1.14;
+	--tracking-tight: -0.03em;
+	--tracking-snug: -0.02em;
+
+	--radius-xl: 20px;
+	--radius-sheet: 24px;
+}
+
+/* Signature crimson-to-orange gradient on night sheets & highlighted pricing card */
+.sheet--night,
+.stats.sheet,
+.cta-sheet.sheet,
+.plan--highlighted {
+	background-image: linear-gradient(135deg, #dc2626 0%, #e11d48 52%, #f97316 100%);
+}
+
+/* Header & footer 汉 logo badge matching apps/web */
+.nav__logo,
+.footer__logo {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	font-weight: 700;
+}
+
+.nav__logo-mark {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: 8px;
+	background: #dc2626;
+	color: #ffffff;
+	font-weight: 800;
+	font-size: 16px;
+	line-height: 1;
+	flex-shrink: 0;
+}
+
+/* Subtle crimson accent on announcement pill */
+.hero__announce {
+	border: 1px solid light-dark(rgb(220 38 38 / 0.18), rgb(248 113 113 / 0.28));
+	color: light-dark(#b91c1c, #fca5a5) !important;
+	font-weight: 600;
 }

@@ -659,8 +659,8 @@
 			"label": "Support",
 			"items": [
 				{ "type": "custom", "label": "Contact Us", "url": "/contact" },
-				{ "type": "custom", "label": "Student Sign In", "url": "https://hsk-academy-web.jain-gautam-s.workers.dev/login" },
-				{ "type": "custom", "label": "Book 1-on-1 Coaching", "url": "https://hsk-academy-web.jain-gautam-s.workers.dev/classes" }
+				{ "type": "custom", "label": "Student Sign In", "url": "https://hsk-academy-web.jain-gautam-s.workers.dev/signin" },
+				{ "type": "custom", "label": "Book 1-on-1 Coaching", "url": "https://hsk-academy-web.jain-gautam-s.workers.dev/sessions" }
 			]
 		}
 	],
@@ -678,7 +678,7 @@
 							"_version": 1,
 							"_key": "hero",
 							"eyebrow": "HSK 1 & HSK 2 MOOCs now live — try free preview lessons",
-							"eyebrow_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/courses",
+							"eyebrow_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/learn",
 							"headline": "Master Mandarin, one character at a time.",
 							"subheadline": "HSK Academy combines structured HSK 1 & 2 video courses, Duolingo-style interactive drills, spaced-repetition flashcards, and live teacher-led classes in one unified platform.",
 							"primary_cta_label": "Start Learning Free",
@@ -751,7 +751,7 @@
 							"body": "Most students forget vocabulary between weekly classes. HSK Academy gives you daily 5-minute drills—fill-in-the-blanks, sentence ordering, tone listening, and flashcard reviews—so every class builds on what you already mastered.",
 							"points": "Free preview lessons before you subscribe\nInstant feedback on tones, pinyin, and sentence order\nWorks on desktop and mobile as an installable PWA",
 							"cta_label": "Try a Free Preview Lesson",
-							"cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/courses"
+							"cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/lesson/HSK1/1"
 						},
 						{
 							"_type": "marketing_split",
@@ -897,7 +897,7 @@
 									"description": "Private 1-on-1 lessons tailored to your schedule and exam goals.",
 									"features": "Everything in Live Cohort + App\nPrivate 1-on-1 scheduled sessions\nCustom weekly study & homework plan\nPronunciation & tone coaching\nPriority HSK exam prep",
 									"cta_label": "Book 1-on-1 Coaching",
-									"cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/classes"
+									"cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/sessions"
 								}
 							]
 						},
@@ -972,7 +972,7 @@
 									"title": "Live Classes & 1-on-1",
 									"description": "View upcoming live cohort schedules, webinars, and book a private 1-on-1 coaching slot.",
 									"link_label": "View Class Schedule",
-									"link_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/classes"
+									"link_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/sessions"
 								},
 								{
 									"icon": "sales",
