@@ -11,7 +11,9 @@
     "db:migrate:local": "pnpm --filter @hsk/web exec wrangler d1 migrations apply hsk-academy-db --local",
     "db:migrate:remote": "pnpm --filter @hsk/web exec wrangler d1 migrations apply hsk-academy-db --remote",
     "cf:build": "pnpm --filter @hsk/web build",
-    "cf:deploy": "pnpm db:migrate:remote && pnpm --filter @hsk/web exec wrangler deploy"
+    "cf:deploy": "pnpm db:migrate:remote && pnpm --filter @hsk/web exec wrangler deploy",
+    "marketing:dev": "pnpm --filter @hsk/marketing dev",
+    "marketing:build": "pnpm --filter @hsk/marketing build"
   },
   "devDependencies": {
     "turbo": "^2.5.0",
