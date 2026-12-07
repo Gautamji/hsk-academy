@@ -23,77 +23,88 @@
       "pinyin": "shìqing",
       "pos": "n.",
       "english": "affair; matter",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ব্যাপার; বিষয়; কাজ"
     },
     {
       "hanzi": "晴",
       "pinyin": "qíng",
       "pos": "adj.",
       "english": "sunny",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রোদেলা; পরিষ্কার (আবহাওয়া)"
     },
     {
       "hanzi": "正",
       "pinyin": "zhèng",
       "pos": "adv.",
       "english": "indicating an action just happening or a state just continuing",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কোনো কাজ ঠিক এই মুহূর্তে ঘটছে বা চলছে বোঝাতে ব্যবহৃত হয়"
     },
     {
       "hanzi": "外面",
       "pinyin": "wàimiàn",
       "pos": "n.",
       "english": "outside",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাইরে"
     },
     {
       "hanzi": "阴",
       "pinyin": "yīn",
       "pos": "adj.",
       "english": "cloudy",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মেঘলা"
     },
     {
       "hanzi": "从小",
       "pinyin": "cóngxiǎo",
       "pos": "adv.",
       "english": "since childhood",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ছোটবেলা থেকে"
     },
     {
       "hanzi": "地铁",
       "pinyin": "dìtiě",
       "pos": "n.",
       "english": "subway",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মেট্রোরেল; পাতালরেল"
     },
     {
       "hanzi": "楼",
       "pinyin": "lóu",
       "pos": "n.",
       "english": "building",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভবন; তলা"
     },
     {
       "hanzi": "站",
       "pinyin": "zhàn",
       "pos": "n.",
       "english": "stop; station",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "স্টেশন; স্টপ"
     },
     {
       "hanzi": "小时候",
       "pinyin": "xiǎoshíhou",
       "pos": "n.",
       "english": "childhood",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ছোটবেলা; শৈশব"
     },
     {
       "hanzi": "好",
       "pinyin": "hǎo",
       "pos": "adv.",
       "english": "very; quite",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খুব; বেশ"
     }
   ],
   "texts": [

@@ -27,119 +27,136 @@
       "pinyin": "gōngjiāochē",
       "pos": "n.",
       "english": "bus",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাস"
     },
     {
       "hanzi": "但",
       "pinyin": "dàn",
       "pos": "conj.",
       "english": "but; yet",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কিন্তু; তবুও"
     },
     {
       "hanzi": "车站",
       "pinyin": "chēzhàn",
       "pos": "n.",
       "english": "stop; station",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাস স্টপ; স্টেশন"
     },
     {
       "hanzi": "远",
       "pinyin": "yuǎn",
       "pos": "adj.",
       "english": "far away",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দূরে; দূরবর্তী"
     },
     {
       "hanzi": "打车",
       "pinyin": "dǎchē",
       "pos": "v.",
       "english": "take/hail a taxi",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ট্যাক্সি নেওয়া; ট্যাক্সি ডাকা"
     },
     {
       "hanzi": "还是",
       "pinyin": "háishi",
       "pos": "adv.",
       "english": "had better",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বরং; করাই ভালো"
     },
     {
       "hanzi": "啊",
       "pinyin": "a",
       "pos": "part.",
       "english": "used at the end of a sentence to express appreciation, agreement, etc.",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাক্যের শেষে প্রশংসা, সম্মতি ইত্যাদি প্রকাশে ব্যবহৃত অব্যয়"
     },
     {
       "hanzi": "万",
       "pinyin": "wàn",
       "pos": "num.",
       "english": "ten thousand",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দশ হাজার; অযুত"
     },
     {
       "hanzi": "名",
       "pinyin": "míng",
       "pos": "m./n.",
       "english": "used for people; place in a competition; name",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "জন (মানুষের একক); স্থান; নাম"
     },
     {
       "hanzi": "网上",
       "pinyin": "wǎngshang",
       "pos": "n.",
       "english": "online",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "অনলাইনে; ইন্টারনেটে"
     },
     {
       "hanzi": "外国",
       "pinyin": "wàiguó",
       "pos": "n.",
       "english": "foreign country",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিদেশ"
     },
     {
       "hanzi": "间",
       "pinyin": "jiān",
       "pos": "m.",
       "english": "used of smallest units of housing",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কক্ষ বা ঘর গণনার একক"
     },
     {
       "hanzi": "教室",
       "pinyin": "jiàoshì",
       "pos": "n.",
       "english": "classroom",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শ্রেণিকক্ষ"
     },
     {
       "hanzi": "票",
       "pinyin": "piào",
       "pos": "n.",
       "english": "ticket",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "টিকিট"
     },
     {
       "hanzi": "别",
       "pinyin": "bié",
       "pos": "adv.",
       "english": "don't; had better not",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "না; করো না"
     },
     {
       "hanzi": "过来",
       "pinyin": "guòlái",
       "pos": "v.",
       "english": "come here",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এদিকে আসা"
     },
     {
       "hanzi": "北京大学",
       "pinyin": "Běijīng Dàxué",
       "pos": "n.",
       "english": "Peking University",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "পিকিং বিশ্ববিদ্যালয় (বেইজিং বিশ্ববিদ্যালয়)"
     }
   ],
   "texts": [

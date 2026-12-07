@@ -27,147 +27,168 @@
       "pinyin": "yǒu",
       "pos": "v.",
       "english": "have",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আছে / থাকা"
     },
     {
       "hanzi": "多少",
       "pinyin": "duōshao",
       "pos": "pron.",
       "english": "how many/much",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কত / কতগুলো"
     },
     {
       "hanzi": "个",
       "pinyin": "gè",
       "pos": "m.",
       "english": "a general measure word",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "টি / টা (সাধারণ গণনা শব্দ)"
     },
     {
       "hanzi": "哥哥",
       "pinyin": "gēge",
       "pos": "n.",
       "english": "elder brother",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বড় ভাই / দাদা"
     },
     {
       "hanzi": "呢",
       "pinyin": "ne",
       "pos": "part.",
       "english": "used at the end of a question",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কি / তো (প্রশ্নের শেষে ব্যবহৃত অব্যয়)"
     },
     {
       "hanzi": "没有",
       "pinyin": "méiyǒu",
       "pos": "v.",
       "english": "not have",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নেই / না থাকা"
     },
     {
       "hanzi": "家",
       "pinyin": "jiā",
       "pos": "n.",
       "english": "family",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পরিবার / বাড়ি"
     },
     {
       "hanzi": "几",
       "pinyin": "jǐ",
       "pos": "pron.",
       "english": "how many",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কয়টি / কতজন"
     },
     {
       "hanzi": "口",
       "pinyin": "kǒu",
       "pos": "m.",
       "english": "for family members, knives, etc.",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "জন (পরিবারের সদস্য গণনার একক)"
     },
     {
       "hanzi": "爸爸",
       "pinyin": "bàba",
       "pos": "n.",
       "english": "father",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাবা"
     },
     {
       "hanzi": "妈妈",
       "pinyin": "māma",
       "pos": "n.",
       "english": "mother",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মা"
     },
     {
       "hanzi": "妹妹",
       "pinyin": "mèimei",
       "pos": "n.",
       "english": "younger sister",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ছোট বোন"
     },
     {
       "hanzi": "和",
       "pinyin": "hé",
       "pos": "conj.",
       "english": "and",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এবং / আর"
     },
     {
       "hanzi": "儿子",
       "pinyin": "érzi",
       "pos": "n.",
       "english": "son",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ছেলে / পুত্র"
     },
     {
       "hanzi": "孩子",
       "pinyin": "háizi",
       "pos": "n.",
       "english": "children",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সন্তান / শিশু"
     },
     {
       "hanzi": "女儿",
       "pinyin": "nǚ'ér",
       "pos": "n.",
       "english": "daughter",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মেয়ে / কন্যা"
     },
     {
       "hanzi": "岁",
       "pinyin": "suì",
       "pos": "m.",
       "english": "year (of age)",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বছর (বয়সের একক)"
     },
     {
       "hanzi": "他",
       "pinyin": "tā",
       "pos": "pron.",
       "english": "he; him",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সে / তিনি (পুংলিঙ্গ)"
     },
     {
       "hanzi": "今年",
       "pinyin": "jīnnián",
       "pos": "n.",
       "english": "this year",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এই বছর"
     },
     {
       "hanzi": "多",
       "pinyin": "duō",
       "pos": "pron.",
       "english": "how; to what extent",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কত (বয়স বা পরিমাণ জিজ্ঞাসায়)"
     },
     {
       "hanzi": "大",
       "pinyin": "dà",
       "pos": "adj.",
       "english": "(of age) old",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বড় (বয়সে)"
     }
   ],
   "texts": [

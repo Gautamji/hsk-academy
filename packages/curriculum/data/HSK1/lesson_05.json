@@ -23,154 +23,176 @@
       "pinyin": "jīntiān",
       "pos": "n.",
       "english": "today",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আজ"
     },
     {
       "hanzi": "号",
       "pinyin": "hào",
       "pos": "m.",
       "english": "date",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "তারিখ"
     },
     {
       "hanzi": "月",
       "pinyin": "yuè",
       "pos": "n.",
       "english": "month",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মাস"
     },
     {
       "hanzi": "日",
       "pinyin": "rì",
       "pos": "m.",
       "english": "day",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দিন / তারিখ"
     },
     {
       "hanzi": "星期",
       "pinyin": "xīngqī",
       "pos": "n.",
       "english": "week",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সপ্তাহ"
     },
     {
       "hanzi": "星期日",
       "pinyin": "Xīngqīrì",
       "pos": "n.",
       "english": "Sunday",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রবিবার"
     },
     {
       "hanzi": "星期天",
       "pinyin": "Xīngqītiān",
       "pos": "n.",
       "english": "Sunday",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রবিবার"
     },
     {
       "hanzi": "休息",
       "pinyin": "xiūxi",
       "pos": "v.",
       "english": "have a rest",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিশ্রাম নেওয়া"
     },
     {
       "hanzi": "会",
       "pinyin": "huì",
       "pos": "mod.",
       "english": "can; be able to",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পারা (শেখা দক্ষতা)"
     },
     {
       "hanzi": "做饭",
       "pinyin": "zuò fàn",
       "pos": "",
       "english": "cook",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রান্না করা"
     },
     {
       "hanzi": "做",
       "pinyin": "zuò",
       "pos": "v.",
       "english": "make; produce",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "করা / তৈরি করা"
     },
     {
       "hanzi": "面条儿",
       "pinyin": "miàntiáor",
       "pos": "n.",
       "english": "noodles",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নুডলস"
     },
     {
       "hanzi": "饺子",
       "pinyin": "jiǎozi",
       "pos": "n.",
       "english": "jiaozi",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "চীনা ডাম্পলিং (জিয়াওজি)"
     },
     {
       "hanzi": "一些",
       "pinyin": "yìxiē",
       "pos": "num.-m.",
       "english": "some",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কিছু / কয়েকটি"
     },
     {
       "hanzi": "菜",
       "pinyin": "cài",
       "pos": "n.",
       "english": "dish; course",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "তরকারি / পদ / খাবার"
     },
     {
       "hanzi": "下班",
       "pinyin": "xiàbān",
       "pos": "v.",
       "english": "get off work",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কাজ শেষ করে ছুটি হওয়া"
     },
     {
       "hanzi": "新",
       "pinyin": "xīn",
       "pos": "adj.",
       "english": "new",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নতুন"
     },
     {
       "hanzi": "电脑",
       "pinyin": "diànnǎo",
       "pos": "n.",
       "english": "computer",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কম্পিউটার"
     },
     {
       "hanzi": "真",
       "pinyin": "zhēn",
       "pos": "adv.",
       "english": "really; truly",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সত্যিই / আসলেই"
     },
     {
       "hanzi": "好看",
       "pinyin": "hǎokàn",
       "pos": "adj.",
       "english": "good-looking; nice",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সুন্দর / দেখতে ভালো"
     },
     {
       "hanzi": "喜欢",
       "pinyin": "xǐhuan",
       "pos": "v.",
       "english": "like",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পছন্দ করা"
     },
     {
       "hanzi": "它",
       "pinyin": "tā",
       "pos": "pron.",
       "english": "it",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এটি / এটা"
     }
   ],
   "texts": [

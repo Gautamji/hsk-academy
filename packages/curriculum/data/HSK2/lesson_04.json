@@ -23,112 +23,128 @@
       "pinyin": "guo",
       "pos": "part.",
       "english": "used after a verb to indicate a past action or state",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "অতীতের অভিজ্ঞতা বা কাজ বোঝাতে ক্রিয়ার পরে ব্যবহৃত অব্যয়"
     },
     {
       "hanzi": "商场",
       "pinyin": "shāngchǎng",
       "pos": "n.",
       "english": "department store",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শপিং মল; বিপণিবিতান"
     },
     {
       "hanzi": "进去",
       "pinyin": "jìnqù",
       "pos": "v.",
       "english": "go/get in",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভেতরে যাওয়া"
     },
     {
       "hanzi": "条",
       "pinyin": "tiáo",
       "pos": "m.",
       "english": "measure word for long, narrow, or thin things",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "লম্বা, সরু বা চিকন জিনিস গণনার একক"
     },
     {
       "hanzi": "裤子",
       "pinyin": "kùzi",
       "pos": "n.",
       "english": "trousers; pants",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্যান্ট; পায়জামা"
     },
     {
       "hanzi": "白色",
       "pinyin": "báisè",
       "pos": "n.",
       "english": "white",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সাদা রং"
     },
     {
       "hanzi": "因为",
       "pinyin": "yīnwèi",
       "pos": "conj.",
       "english": "because",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কারণ"
     },
     {
       "hanzi": "试",
       "pinyin": "shì",
       "pos": "v.",
       "english": "try",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "চেষ্টা করা; পরে দেখা"
     },
     {
       "hanzi": "红色",
       "pinyin": "hóngsè",
       "pos": "n.",
       "english": "red",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "লাল রং"
     },
     {
       "hanzi": "所以",
       "pinyin": "suǒyǐ",
       "pos": "conj.",
       "english": "so; therefore",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "তাই; অতএব"
     },
     {
       "hanzi": "书包",
       "pinyin": "shūbāo",
       "pos": "n.",
       "english": "schoolbag",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "স্কুলব্যাগ"
     },
     {
       "hanzi": "过去",
       "pinyin": "guòqù",
       "pos": "v.",
       "english": "pass (by); go over",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ওদিকে যাওয়া; পার হওয়া"
     },
     {
       "hanzi": "绿色",
       "pinyin": "lǜsè",
       "pos": "n.",
       "english": "green",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সবুজ রং"
     },
     {
       "hanzi": "黑色",
       "pinyin": "hēisè",
       "pos": "n.",
       "english": "black",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কালো রং"
     },
     {
       "hanzi": "更",
       "pinyin": "gèng",
       "pos": "adv.",
       "english": "more; still/even more",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আরও; বেশি"
     },
     {
       "hanzi": "颜色",
       "pinyin": "yánsè",
       "pos": "n.",
       "english": "color",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রং"
     }
   ],
   "texts": [

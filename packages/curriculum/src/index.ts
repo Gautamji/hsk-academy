@@ -35,6 +35,7 @@ export interface VocabItem {
   pinyin: string;
   pos: string;
   english: string;
+  bengali?: string;
   proper_noun: boolean;
 }
 

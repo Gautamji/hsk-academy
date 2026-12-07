@@ -23,154 +23,176 @@
       "pinyin": "rén",
       "pos": "n.",
       "english": "human; person",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মানুষ / ব্যক্তি"
     },
     {
       "hanzi": "的",
       "pinyin": "de",
       "pos": "part.",
       "english": "used after an attributive",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "-এর (সম্বন্ধ পদ সূচক অব্যয়)"
     },
     {
       "hanzi": "中国",
       "pinyin": "Zhōngguó",
       "pos": "",
       "english": "China",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "চীন"
     },
     {
       "hanzi": "法国",
       "pinyin": "Fǎguó",
       "pos": "",
       "english": "France",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "ফ্রান্স"
     },
     {
       "hanzi": "中文",
       "pinyin": "Zhōngwén",
       "pos": "",
       "english": "Chinese language",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "চীনা ভাষা"
     },
     {
       "hanzi": "这",
       "pinyin": "zhè",
       "pos": "pron.",
       "english": "this",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এই / এটি"
     },
     {
       "hanzi": "谁",
       "pinyin": "shéi/shuí",
       "pos": "pron.",
       "english": "who",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কে"
     },
     {
       "hanzi": "女朋友",
       "pinyin": "nǚpéngyou",
       "pos": "n.",
       "english": "girlfriend",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্রেমিকা / বান্ধবী"
     },
     {
       "hanzi": "哪",
       "pinyin": "nǎ",
       "pos": "pron.",
       "english": "which",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কোন"
     },
     {
       "hanzi": "国",
       "pinyin": "guó",
       "pos": "n.",
       "english": "country",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দেশ"
     },
     {
       "hanzi": "她",
       "pinyin": "tā",
       "pos": "pron.",
       "english": "she; her",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সে / তিনি (স্ত্রীলিঙ্গ)"
     },
     {
       "hanzi": "泰国",
       "pinyin": "Tàiguó",
       "pos": "",
       "english": "Thailand",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "থাইল্যান্ড"
     },
     {
       "hanzi": "喂",
       "pinyin": "wèi",
       "pos": "int.",
       "english": "hello; hey",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হ্যালো (ফোনে বা ডাকতে)"
     },
     {
       "hanzi": "姐姐",
       "pinyin": "jiějie",
       "pos": "n.",
       "english": "elder sister",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বড় বোন / দিদি"
     },
     {
       "hanzi": "工作",
       "pinyin": "gōngzuò",
       "pos": "n.",
       "english": "job",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কাজ / চাকরি"
     },
     {
       "hanzi": "还",
       "pinyin": "hái",
       "pos": "adv.",
       "english": "still",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এখনো"
     },
     {
       "hanzi": "忙",
       "pinyin": "máng",
       "pos": "adj.",
       "english": "busy",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ব্যস্ত"
     },
     {
       "hanzi": "吗",
       "pinyin": "ma",
       "pos": "part.",
       "english": "used at the end of a question",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কি (প্রশ্নবোধক অব্যয়)"
     },
     {
       "hanzi": "对",
       "pinyin": "duì",
       "pos": "adj.",
       "english": "right",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সঠিক / ঠিক"
     },
     {
       "hanzi": "太",
       "pinyin": "tài",
       "pos": "adv.",
       "english": "too; excessively",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "অত্যন্ত / খুবই"
     },
     {
       "hanzi": "我们",
       "pinyin": "wǒmen",
       "pos": "pron.",
       "english": "we; us",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আমরা / আমাদের"
     },
     {
       "hanzi": "想",
       "pinyin": "xiǎng",
       "pos": "v.",
       "english": "miss",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মনে পড়া / মিস করা"
     }
   ],
   "texts": [

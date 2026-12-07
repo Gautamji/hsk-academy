@@ -23,168 +23,192 @@
       "pinyin": "fángjiān",
       "pos": "n.",
       "english": "room",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ঘর; কক্ষ"
     },
     {
       "hanzi": "外",
       "pinyin": "wài",
       "pos": "n.",
       "english": "outside",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাইরে"
     },
     {
       "hanzi": "只",
       "pinyin": "zhī",
       "pos": "m.",
       "english": "for certain animals",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "টা/টি (প্রাণীর গণনাবাচক শব্দ)"
     },
     {
       "hanzi": "小",
       "pinyin": "xiǎo",
       "pos": "adj.",
       "english": "small; little",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ছোট"
     },
     {
       "hanzi": "猫",
       "pinyin": "māo",
       "pos": "n.",
       "english": "cat",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিড়াল"
     },
     {
       "hanzi": "没",
       "pinyin": "méi",
       "pos": "adv.",
       "english": "no; not; not yet",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "না; এখনো না"
     },
     {
       "hanzi": "看见",
       "pinyin": "kànjiàn",
       "pos": "v.",
       "english": "see; catch sight of",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দেখতে পাওয়া"
     },
     {
       "hanzi": "桌子",
       "pinyin": "zhuōzi",
       "pos": "n.",
       "english": "table; desk",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "টেবিল; ডেস্ক"
     },
     {
       "hanzi": "下",
       "pinyin": "xià",
       "pos": "n.",
       "english": "low position or rank",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নিচে"
     },
     {
       "hanzi": "漂亮",
       "pinyin": "piàoliang",
       "pos": "adj.",
       "english": "pretty; beautiful",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সুন্দর"
     },
     {
       "hanzi": "在",
       "pinyin": "zài",
       "pos": "prep.",
       "english": "at/in",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এ/তে (স্থানে)"
     },
     {
       "hanzi": "学校",
       "pinyin": "xuéxiào",
       "pos": "n.",
       "english": "school",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিদ্যালয়; স্কুল"
     },
     {
       "hanzi": "书店",
       "pinyin": "shūdiàn",
       "pos": "n.",
       "english": "bookstore",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বইয়ের দোকান"
     },
     {
       "hanzi": "前",
       "pinyin": "qián",
       "pos": "n.",
       "english": "front",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সামনে"
     },
     {
       "hanzi": "能",
       "pinyin": "néng",
       "pos": "mod.",
       "english": "can; be able to",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পারা; সক্ষম হওয়া"
     },
     {
       "hanzi": "到",
       "pinyin": "dào",
       "pos": "v.",
       "english": "arrive; reach",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পৌঁছানো"
     },
     {
       "hanzi": "午饭",
       "pinyin": "wǔfàn",
       "pos": "n.",
       "english": "lunch",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দুপুরের খাবার"
     },
     {
       "hanzi": "饭",
       "pinyin": "fàn",
       "pos": "n.",
       "english": "meal",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খাবার; ভাত"
     },
     {
       "hanzi": "大",
       "pinyin": "dà",
       "pos": "adj.",
       "english": "big; large",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বড়"
     },
     {
       "hanzi": "病人",
       "pinyin": "bìngrén",
       "pos": "n.",
       "english": "patient",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রোগী"
     },
     {
       "hanzi": "多",
       "pinyin": "duō",
       "pos": "adj.",
       "english": "many; much",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "অনেক; বেশি"
     },
     {
       "hanzi": "医生",
       "pinyin": "yīshēng",
       "pos": "n.",
       "english": "doctor",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ডাক্তার; চিকিৎসক"
     },
     {
       "hanzi": "工作",
       "pinyin": "gōngzuò",
       "pos": "v.",
       "english": "work",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কাজ করা"
     },
     {
       "hanzi": "胡医生",
       "pinyin": "Hú yīshēng",
       "pos": "n.",
       "english": "Dr. Hu",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "ডা. হু"
     }
   ],
   "texts": [

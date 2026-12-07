@@ -27,161 +27,184 @@
       "pinyin": "qiánbian",
       "pos": "n.",
       "english": "front",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সামনে; সামনের দিক"
     },
     {
       "hanzi": "边",
       "pinyin": "bian/biān",
       "pos": "suf./n.",
       "english": "indicating locality/edge; side",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পাশ; দিক"
     },
     {
       "hanzi": "家",
       "pinyin": "jiā",
       "pos": "m.",
       "english": "for families or enterprises",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পরিবার বা প্রতিষ্ঠানের গণনাবাচক শব্দ"
     },
     {
       "hanzi": "那个",
       "pinyin": "nàge",
       "pos": "pron.",
       "english": "that",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ওইটা; সেটি"
     },
     {
       "hanzi": "外边",
       "pinyin": "wàibian",
       "pos": "n.",
       "english": "outside",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাইরে; বাইরের দিক"
     },
     {
       "hanzi": "椅子",
       "pinyin": "yǐzi",
       "pos": "n.",
       "english": "chair",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "চেয়ার"
     },
     {
       "hanzi": "上",
       "pinyin": "shang/shàng",
       "pos": "n.",
       "english": "used after a noun, indicating position/higher position",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "উপরে"
     },
     {
       "hanzi": "本",
       "pinyin": "běn",
       "pos": "m.",
       "english": "for books",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খণ্ড/টি (বইয়ের গণনাবাচক শব্দ)"
     },
     {
       "hanzi": "书",
       "pinyin": "shū",
       "pos": "n.",
       "english": "book",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বই"
     },
     {
       "hanzi": "那",
       "pinyin": "nà",
       "pos": "pron.",
       "english": "that",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ওই; তা"
     },
     {
       "hanzi": "第",
       "pinyin": "dì",
       "pos": "pref.",
       "english": "marker of ordinal numbers",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ক্রমবাচক সংখ্যার উপসর্গ (-তম)"
     },
     {
       "hanzi": "学习",
       "pinyin": "xuéxí",
       "pos": "v.",
       "english": "study; learn",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পড়াশোনা করা; শেখা"
     },
     {
       "hanzi": "做",
       "pinyin": "zuò",
       "pos": "v.",
       "english": "do; engage in",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "করা"
     },
     {
       "hanzi": "白天",
       "pinyin": "báitiān",
       "pos": "n.",
       "english": "day; daytime",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দিন; দিনের বেলা"
     },
     {
       "hanzi": "读书",
       "pinyin": "dúshū",
       "pos": "v.",
       "english": "read a book",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বই পড়া"
     },
     {
       "hanzi": "和",
       "pinyin": "hé",
       "pos": "prep.",
       "english": "with",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সাথে"
     },
     {
       "hanzi": "朋友",
       "pinyin": "péngyou",
       "pos": "n.",
       "english": "friend",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বন্ধু"
     },
     {
       "hanzi": "唱",
       "pinyin": "chàng",
       "pos": "v.",
       "english": "sing",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "গাওয়া"
     },
     {
       "hanzi": "歌",
       "pinyin": "gē",
       "pos": "n.",
       "english": "song",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "গান"
     },
     {
       "hanzi": "好听",
       "pinyin": "hǎotīng",
       "pos": "adj.",
       "english": "pleasant to hear",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শুনতে সুন্দর; শ্রুতিমধুর"
     },
     {
       "hanzi": "电视",
       "pinyin": "diànshì",
       "pos": "n.",
       "english": "television",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "টেলিভিশন"
     },
     {
       "hanzi": "狗",
       "pinyin": "gǒu",
       "pos": "n.",
       "english": "dog",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কুকুর"
     },
     {
       "hanzi": "玩",
       "pinyin": "wán",
       "pos": "v.",
       "english": "play; have fun",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খেলা করা; মজা করা"
     }
   ],
   "texts": [

@@ -23,105 +23,120 @@
       "pinyin": "cóng",
       "pos": "prep.",
       "english": "from",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "থেকে"
     },
     {
       "hanzi": "往",
       "pinyin": "wǎng",
       "pos": "prep./v.",
       "english": "towards; go",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দিকে; যাওয়া"
     },
     {
       "hanzi": "跑",
       "pinyin": "pǎo",
       "pos": "v.",
       "english": "run; go to",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দৌড়ানো; ছুটে যাওয়া"
     },
     {
       "hanzi": "打",
       "pinyin": "dǎ",
       "pos": "v.",
       "english": "play (games); hit",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খেলা; আঘাত করা"
     },
     {
       "hanzi": "篮球",
       "pinyin": "lánqiú",
       "pos": "n.",
       "english": "basketball",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাস্কেটবল"
     },
     {
       "hanzi": "运动",
       "pinyin": "yùndòng",
       "pos": "n./v.",
       "english": "sports; exercise",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খেলাধুলা; ব্যায়াম"
     },
     {
       "hanzi": "踢",
       "pinyin": "tī",
       "pos": "v.",
       "english": "kick",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "লাথি মারা; খেলা (ফুটবল)"
     },
     {
       "hanzi": "足球",
       "pinyin": "zúqiú",
       "pos": "n.",
       "english": "soccer; football",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ফুটবল"
     },
     {
       "hanzi": "球",
       "pinyin": "qiú",
       "pos": "n.",
       "english": "ball",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বল"
     },
     {
       "hanzi": "得",
       "pinyin": "de",
       "pos": "part.",
       "english": "used between a verb or an adjective and its complement to indicate the result or degree",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ক্রিয়া বা বিশেষণের পরে ফলাফল বা মাত্রা বোঝাতে ব্যবহৃত অব্যয়"
     },
     {
       "hanzi": "跑步",
       "pinyin": "pǎobù",
       "pos": "v.",
       "english": "run",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দৌড়ানো; জগিং করা"
     },
     {
       "hanzi": "游泳",
       "pinyin": "yóuyǒng",
       "pos": "v.",
       "english": "swim",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সাঁতার কাটা"
     },
     {
       "hanzi": "游",
       "pinyin": "yóu",
       "pos": "v.",
       "english": "swim",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সাঁতার কাটা"
     },
     {
       "hanzi": "爱好",
       "pinyin": "àihào",
       "pos": "n./v.",
       "english": "hobby; be fond of",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শখ; পছন্দ করা"
     },
     {
       "hanzi": "开始",
       "pinyin": "kāishǐ",
       "pos": "v./n.",
       "english": "start; beginning",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শুরু করা; শুরু"
     }
   ],
   "texts": [

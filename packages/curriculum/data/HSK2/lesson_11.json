@@ -23,91 +23,104 @@
       "pinyin": "tóu",
       "pos": "n.",
       "english": "head",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মাথা"
     },
     {
       "hanzi": "疼",
       "pinyin": "téng",
       "pos": "adj.",
       "english": "hurt",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ব্যথা করা; ব্যথা"
     },
     {
       "hanzi": "经常",
       "pinyin": "jīngcháng",
       "pos": "adv.",
       "english": "frequently; often",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্রায়ই; ঘন ঘন"
     },
     {
       "hanzi": "动",
       "pinyin": "dòng",
       "pos": "v.",
       "english": "move",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নড়াচড়া করা; সরানো"
     },
     {
       "hanzi": "着",
       "pinyin": "zhe",
       "pos": "part.",
       "english": "used after a verb or an adjective to indicate the continuation of an action or a state",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কোনো কাজ বা অবস্থার চলমানতা বোঝাতে ক্রিয়া বা বিশেষণের পরে ব্যবহৃত অব্যয়"
     },
     {
       "hanzi": "路上",
       "pinyin": "lùshang",
       "pos": "n.",
       "english": "road; trip",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রাস্তায়; পথে"
     },
     {
       "hanzi": "慢",
       "pinyin": "màn",
       "pos": "adj.",
       "english": "slow",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ধীর; আস্তে"
     },
     {
       "hanzi": "进",
       "pinyin": "jìn",
       "pos": "v.",
       "english": "come into",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভেতরে আসা; প্রবেশ করা"
     },
     {
       "hanzi": "药",
       "pinyin": "yào",
       "pos": "n.",
       "english": "medicine",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ওষুধ"
     },
     {
       "hanzi": "身体",
       "pinyin": "shēntǐ",
       "pos": "n.",
       "english": "body; health",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শরীর; স্বাস্থ্য"
     },
     {
       "hanzi": "时",
       "pinyin": "shí",
       "pos": "n.",
       "english": "a period of time",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সময়; কাল"
     },
     {
       "hanzi": "最",
       "pinyin": "zuì",
       "pos": "adv.",
       "english": "most",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সবচেয়ে"
     },
     {
       "hanzi": "药店",
       "pinyin": "yàodiàn",
       "pos": "n.",
       "english": "pharmacy",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ওষুধের দোকান; ফার্মেসি"
     }
   ],
   "texts": [

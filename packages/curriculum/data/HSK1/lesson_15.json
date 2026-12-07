@@ -22,26 +22,166 @@
     }
   ],
   "vocabulary": [
-    {"hanzi": "爱", "pinyin": "ài", "pos": "v.", "english": "like; be fond of", "proper_noun": false},
-    {"hanzi": "哪个", "pinyin": "nǎge", "pos": "pron.", "english": "which", "proper_noun": false},
-    {"hanzi": "去年", "pinyin": "qùnián", "pos": "n.", "english": "last year", "proper_noun": false},
-    {"hanzi": "男朋友", "pinyin": "nánpéngyou", "pos": "n.", "english": "boyfriend", "proper_noun": false},
-    {"hanzi": "几", "pinyin": "jǐ", "pos": "num.", "english": "a few; several", "proper_noun": false},
-    {"hanzi": "年", "pinyin": "nián", "pos": "n.", "english": "year", "proper_noun": false},
-    {"hanzi": "好玩儿", "pinyin": "hǎowánr", "pos": "adj.", "english": "fun; interesting", "proper_noun": false},
-    {"hanzi": "西安", "pinyin": "Xī'ān", "pos": "", "english": "Xi'an", "proper_noun": true},
-    {"hanzi": "北京", "pinyin": "Běijīng", "pos": "", "english": "Beijing", "proper_noun": true},
-    {"hanzi": "飞机", "pinyin": "fēijī", "pos": "n.", "english": "plane", "proper_noun": false},
-    {"hanzi": "要", "pinyin": "yào", "pos": "v.", "english": "need; take", "proper_noun": false},
-    {"hanzi": "小时", "pinyin": "xiǎoshí", "pos": "n.", "english": "hour", "proper_noun": false},
-    {"hanzi": "家人", "pinyin": "jiārén", "pos": "n.", "english": "family (member)", "proper_noun": false},
-    {"hanzi": "时间", "pinyin": "shíjiān", "pos": "n.", "english": "(duration of) time", "proper_noun": false},
-    {"hanzi": "机场", "pinyin": "jīchǎng", "pos": "n.", "english": "airport", "proper_noun": false},
-    {"hanzi": "接", "pinyin": "jiē", "pos": "v.", "english": "meet; welcome", "proper_noun": false},
-    {"hanzi": "住", "pinyin": "zhù", "pos": "v.", "english": "live; stay", "proper_noun": false},
-    {"hanzi": "早", "pinyin": "zǎo", "pos": "adj.", "english": "early", "proper_noun": false},
-    {"hanzi": "那", "pinyin": "nà", "pos": "conj.", "english": "then", "proper_noun": false},
-    {"hanzi": "大兴机场", "pinyin": "Dàxīng Jīchǎng", "pos": "", "english": "Daxing Airport", "proper_noun": true}
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "pos": "v.",
+      "english": "like; be fond of",
+      "proper_noun": false,
+      "bengali": "পছন্দ করা; ভালোবাসা"
+    },
+    {
+      "hanzi": "哪个",
+      "pinyin": "nǎge",
+      "pos": "pron.",
+      "english": "which",
+      "proper_noun": false,
+      "bengali": "কোনটি; কোন"
+    },
+    {
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "pos": "n.",
+      "english": "last year",
+      "proper_noun": false,
+      "bengali": "গত বছর"
+    },
+    {
+      "hanzi": "男朋友",
+      "pinyin": "nánpéngyou",
+      "pos": "n.",
+      "english": "boyfriend",
+      "proper_noun": false,
+      "bengali": "প্রেমিক; বয়ফ্রেন্ড"
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "pos": "num.",
+      "english": "a few; several",
+      "proper_noun": false,
+      "bengali": "কয়েক; কয়েকটি"
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "pos": "n.",
+      "english": "year",
+      "proper_noun": false,
+      "bengali": "বছর"
+    },
+    {
+      "hanzi": "好玩儿",
+      "pinyin": "hǎowánr",
+      "pos": "adj.",
+      "english": "fun; interesting",
+      "proper_noun": false,
+      "bengali": "মজার; আকর্ষণীয়"
+    },
+    {
+      "hanzi": "西安",
+      "pinyin": "Xī'ān",
+      "pos": "",
+      "english": "Xi'an",
+      "proper_noun": true,
+      "bengali": "সি'আন (চীনের একটি শহর)"
+    },
+    {
+      "hanzi": "北京",
+      "pinyin": "Běijīng",
+      "pos": "",
+      "english": "Beijing",
+      "proper_noun": true,
+      "bengali": "বেইজিং (চীনের রাজধানী)"
+    },
+    {
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "pos": "n.",
+      "english": "plane",
+      "proper_noun": false,
+      "bengali": "উড়োজাহাজ; বিমান"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": "v.",
+      "english": "need; take",
+      "proper_noun": false,
+      "bengali": "প্রয়োজন হওয়া; (সময়) লাগা"
+    },
+    {
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "pos": "n.",
+      "english": "hour",
+      "proper_noun": false,
+      "bengali": "ঘণ্টা"
+    },
+    {
+      "hanzi": "家人",
+      "pinyin": "jiārén",
+      "pos": "n.",
+      "english": "family (member)",
+      "proper_noun": false,
+      "bengali": "পরিবার; পরিবারের সদস্য"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "pos": "n.",
+      "english": "(duration of) time",
+      "proper_noun": false,
+      "bengali": "সময়; সময়কাল"
+    },
+    {
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "pos": "n.",
+      "english": "airport",
+      "proper_noun": false,
+      "bengali": "বিমানবন্দর"
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": "v.",
+      "english": "meet; welcome",
+      "proper_noun": false,
+      "bengali": "এগিয়ে আনা; স্বাগত জানানো; রিসিভ করা"
+    },
+    {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "pos": "v.",
+      "english": "live; stay",
+      "proper_noun": false,
+      "bengali": "বসবাস করা; থাকা"
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "pos": "adj.",
+      "english": "early",
+      "proper_noun": false,
+      "bengali": "তাড়াতাড়ি; সকাল সকাল"
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": "conj.",
+      "english": "then",
+      "proper_noun": false,
+      "bengali": "তাহলে; তবে"
+    },
+    {
+      "hanzi": "大兴机场",
+      "pinyin": "Dàxīng Jīchǎng",
+      "pos": "",
+      "english": "Daxing Airport",
+      "proper_noun": true,
+      "bengali": "দাশিং বিমানবন্দর"
+    }
   ],
   "texts": [
     {
@@ -176,80 +316,236 @@
       "section": "热身 Warm-Up",
       "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
       "items": [
-        {"num": "1", "question": "Picture 1 (children playing on playground slide)", "answer": "B 好玩儿 (hǎowánr)", "filled_sentence": "B 好玩儿", "note": "Picture-word matching"},
-        {"num": "2", "question": "Picture 2 (Temple of Heaven in Beijing)", "answer": "A 北京 (Běijīng)", "filled_sentence": "A 北京", "note": "Picture-word matching"},
-        {"num": "3", "question": "Picture 3 (breakfast food: steamed bun, milk, fruit, egg)", "answer": "D 早饭 (zǎofàn)", "filled_sentence": "D 早饭", "note": "Picture-word matching"},
-        {"num": "4", "question": "Picture 4 (sunrise over green field)", "answer": "E 早 (zǎo)", "filled_sentence": "E 早", "note": "Picture-word matching"},
-        {"num": "5", "question": "Picture 5 (airplane in the sky)", "answer": "C 飞机 (fēijī)", "filled_sentence": "C 飞机", "note": "Picture-word matching"},
-        {"num": "6", "question": "Picture 6 (couple sitting on the grass)", "answer": "F 男朋友 (nánpéngyou)", "filled_sentence": "F 男朋友", "note": "Picture-word matching"}
+        {
+          "num": "1",
+          "question": "Picture 1 (children playing on playground slide)",
+          "answer": "B 好玩儿 (hǎowánr)",
+          "filled_sentence": "B 好玩儿",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (Temple of Heaven in Beijing)",
+          "answer": "A 北京 (Běijīng)",
+          "filled_sentence": "A 北京",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (breakfast food: steamed bun, milk, fruit, egg)",
+          "answer": "D 早饭 (zǎofàn)",
+          "filled_sentence": "D 早饭",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (sunrise over green field)",
+          "answer": "E 早 (zǎo)",
+          "filled_sentence": "E 早",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (airplane in the sky)",
+          "answer": "C 飞机 (fēijī)",
+          "filled_sentence": "C 飞机",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (couple sitting on the grass)",
+          "answer": "F 男朋友 (nánpéngyou)",
+          "filled_sentence": "F 男朋友",
+          "note": "Picture-word matching"
+        }
       ]
     },
     {
       "section": "课文 1 听力选择 Text 1 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (15-1)",
       "items": [
-        {"num": "1", "question": "李文问大家（ ）吃哪个菜。 A 好 B 爱 C 不爱", "answer": "B 爱", "filled_sentence": "李文问大家爱吃哪个菜。", "note": "Based on Text 1 dialogue"},
-        {"num": "2", "question": "李文说：“大家（ ）。” A 吃点儿 B 少吃点儿 C 多吃点儿", "answer": "C 多吃点儿", "filled_sentence": "李文说：“大家多吃点儿。”", "note": "Based on Text 1 dialogue"}
+        {
+          "num": "1",
+          "question": "李文问大家（ ）吃哪个菜。 A 好 B 爱 C 不爱",
+          "answer": "B 爱",
+          "filled_sentence": "李文问大家爱吃哪个菜。",
+          "note": "Based on Text 1 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "李文说：“大家（ ）。” A 吃点儿 B 少吃点儿 C 多吃点儿",
+          "answer": "C 多吃点儿",
+          "filled_sentence": "李文说：“大家多吃点儿。”",
+          "note": "Based on Text 1 dialogue"
+        }
       ]
     },
     {
       "section": "课文 1 回答问题 Text 1 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "白家月爱吃哪个菜？ Which dish does Bai Jiayue like?", "answer": "她喜欢这个，也喜欢那个。", "filled_sentence": "白家月喜欢这个，也喜欢那个。", "note": ""},
-        {"num": "2", "question": "李文做饭好吃不好吃？ Is Li Wen's cooking delicious or not?", "answer": "好吃（陈天中说这些菜都好吃，还很好看）。", "filled_sentence": "李文做的菜都好吃，还很好看。", "note": ""}
+        {
+          "num": "1",
+          "question": "白家月爱吃哪个菜？ Which dish does Bai Jiayue like?",
+          "answer": "她喜欢这个，也喜欢那个。",
+          "filled_sentence": "白家月喜欢这个，也喜欢那个。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文做饭好吃不好吃？ Is Li Wen's cooking delicious or not?",
+          "answer": "好吃（陈天中说这些菜都好吃，还很好看）。",
+          "filled_sentence": "李文做的菜都好吃，还很好看。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "课文 2 听力选择 Text 2 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (15-3)",
       "items": [
-        {"num": "1", "question": "安妮和她男朋友去年去了（ ）。 A 西安 B 北京 C 学校", "answer": "A 西安", "filled_sentence": "安妮和她男朋友去年去了西安。", "note": "Based on Text 2 dialogue"},
-        {"num": "2", "question": "王老师和李文都是（ ）。 A 西安人 B 北京人 C 哪里人", "answer": "B 北京人", "filled_sentence": "王老师和李文都是北京人。", "note": "Based on Text 2 dialogue"}
+        {
+          "num": "1",
+          "question": "安妮和她男朋友去年去了（ ）。 A 西安 B 北京 C 学校",
+          "answer": "A 西安",
+          "filled_sentence": "安妮和她男朋友去年去了西安。",
+          "note": "Based on Text 2 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "王老师和李文都是（ ）。 A 西安人 B 北京人 C 哪里人",
+          "answer": "B 北京人",
+          "filled_sentence": "王老师和李文都是北京人。",
+          "note": "Based on Text 2 dialogue"
+        }
       ]
     },
     {
       "section": "课文 2 回答问题 Text 2 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "安妮今年想去哪儿？ Where does Annie want to travel this year?", "answer": "北京（今年她想去北京）。", "filled_sentence": "安妮今年想去北京。", "note": ""},
-        {"num": "2", "question": "前几年白家月去了哪儿？ Where did Bai Jiayue travel a few years ago?", "answer": "西安（前几年她去了西安）。", "filled_sentence": "前几年白家月去了西安。", "note": ""}
+        {
+          "num": "1",
+          "question": "安妮今年想去哪儿？ Where does Annie want to travel this year?",
+          "answer": "北京（今年她想去北京）。",
+          "filled_sentence": "安妮今年想去北京。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "前几年白家月去了哪儿？ Where did Bai Jiayue travel a few years ago?",
+          "answer": "西安（前几年她去了西安）。",
+          "filled_sentence": "前几年白家月去了西安。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "课文 3 听力选择 Text 3 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (15-5)",
       "items": [
-        {"num": "1", "question": "白家月和安妮坐（ ）去北京。 A 火车 B 飞机 C 出租车", "answer": "B 飞机", "filled_sentence": "白家月和安妮坐飞机去北京。", "note": "Based on Text 3 dialogue"},
-        {"num": "2", "question": "王老师的（ ）都在北京。 A 家人 B 朋友 C 学生", "answer": "A 家人", "filled_sentence": "王老师的家人都在北京。", "note": "Based on Text 3 dialogue"}
+        {
+          "num": "1",
+          "question": "白家月和安妮坐（ ）去北京。 A 火车 B 飞机 C 出租车",
+          "answer": "B 飞机",
+          "filled_sentence": "白家月和安妮坐飞机去北京。",
+          "note": "Based on Text 3 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "王老师的（ ）都在北京。 A 家人 B 朋友 C 学生",
+          "answer": "A 家人",
+          "filled_sentence": "王老师的家人都在北京。",
+          "note": "Based on Text 3 dialogue"
+        }
       ]
     },
     {
       "section": "课文 3 回答问题 Text 3 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "大兴机场在哪儿？ Where is Daxing Airport?", "answer": "在北京。", "filled_sentence": "大兴机场在北京。", "note": ""},
-        {"num": "2", "question": "王老师的姐姐可以去接白家月和安妮吗？ Can Ms. Wang's sister pick up Bai Jiayue and Annie?", "answer": "可以（星期天她姐姐有时间，可以去机场接她们）。", "filled_sentence": "可以，王老师的姐姐星期天有时间，可以去大兴机场接她们。", "note": ""}
+        {
+          "num": "1",
+          "question": "大兴机场在哪儿？ Where is Daxing Airport?",
+          "answer": "在北京。",
+          "filled_sentence": "大兴机场在北京。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王老师的姐姐可以去接白家月和安妮吗？ Can Ms. Wang's sister pick up Bai Jiayue and Annie?",
+          "answer": "可以（星期天她姐姐有时间，可以去机场接她们）。",
+          "filled_sentence": "可以，王老师的姐姐星期天有时间，可以去大兴机场接她们。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "综合练习 选词填空 Comprehensive Exercises - Fill in the Blanks",
       "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks. (Options: A 爱, B 时间, C 早不早, D 都, E 飞机)",
       "items": [
-        {"num": "1", "question": "这本书有15课，我们____学了。", "answer": "D 都", "filled_sentence": "这本书有15课，我们都学了。", "note": ""},
-        {"num": "2", "question": "我的家人都____喝茶。", "answer": "A 爱", "filled_sentence": "我的家人都爱喝茶。", "note": ""},
-        {"num": "3", "question": "陈天中：我们明天晚上六点到，你觉得____？ 李文：不早。", "answer": "C 早不早", "filled_sentence": "陈天中：我们明天晚上六点到，你觉得早不早？ 李文：不早。", "note": ""},
-        {"num": "4", "question": "王一飞：她们想坐____去北京，你们呢？ 陈天中：我们没有____，不能出去玩。", "answer": "E 飞机; B 时间", "filled_sentence": "王一飞：她们想坐飞机去北京，你们呢？ 陈天中：我们没有时间，不能出去玩。", "note": ""}
+        {
+          "num": "1",
+          "question": "这本书有15课，我们____学了。",
+          "answer": "D 都",
+          "filled_sentence": "这本书有15课，我们都学了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我的家人都____喝茶。",
+          "answer": "A 爱",
+          "filled_sentence": "我的家人都爱喝茶。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "陈天中：我们明天晚上六点到，你觉得____？ 李文：不早。",
+          "answer": "C 早不早",
+          "filled_sentence": "陈天中：我们明天晚上六点到，你觉得早不早？ 李文：不早。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "王一飞：她们想坐____去北京，你们呢？ 陈天中：我们没有____，不能出去玩。",
+          "answer": "E 飞机; B 时间",
+          "filled_sentence": "王一飞：她们想坐飞机去北京，你们呢？ 陈天中：我们没有时间，不能出去玩。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "综合练习 看图描述 Comprehensive Exercises - Describe the Pictures",
       "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
       "items": [
-        {"num": "1", "question": "Picture 1 (steamed buns/baozi): 我爱吃面包，____。", "answer": "也爱吃包子（或：也爱吃中国菜）", "filled_sentence": "我爱吃面包，也爱吃包子。", "note": "Sample answer"},
-        {"num": "2", "question": "Picture 2 (the Great Wall): 去年我去____。", "answer": "了北京", "filled_sentence": "去年我去了北京。", "note": "Sample answer"},
-        {"num": "3", "question": "Picture 3 (woman waving at airport): 王一飞的姐姐____。", "answer": "去机场接她们（或：在机场接她们）", "filled_sentence": "王一飞的姐姐去机场接她们。", "note": "Sample answer"},
-        {"num": "4", "question": "Picture 4 (portrait of Wang Yifei): 王老师是____人，她____。", "answer": "北京; 家人都在北京（或：也很漂亮）", "filled_sentence": "王老师是北京人，她家人都在北京。", "note": "Sample answer"}
+        {
+          "num": "1",
+          "question": "Picture 1 (steamed buns/baozi): 我爱吃面包，____。",
+          "answer": "也爱吃包子（或：也爱吃中国菜）",
+          "filled_sentence": "我爱吃面包，也爱吃包子。",
+          "note": "Sample answer"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (the Great Wall): 去年我去____。",
+          "answer": "了北京",
+          "filled_sentence": "去年我去了北京。",
+          "note": "Sample answer"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (woman waving at airport): 王一飞的姐姐____。",
+          "answer": "去机场接她们（或：在机场接她们）",
+          "filled_sentence": "王一飞的姐姐去机场接她们。",
+          "note": "Sample answer"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (portrait of Wang Yifei): 王老师是____人，她____。",
+          "answer": "北京; 家人都在北京（或：也很漂亮）",
+          "filled_sentence": "王老师是北京人，她家人都在北京。",
+          "note": "Sample answer"
+        }
       ]
     }
   ],

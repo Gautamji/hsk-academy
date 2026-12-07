@@ -27,98 +27,112 @@
       "pinyin": "shēngrì",
       "pos": "n.",
       "english": "birthday",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "জন্মদিন"
     },
     {
       "hanzi": "忘",
       "pinyin": "wàng",
       "pos": "v.",
       "english": "forget",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভুলে যাওয়া"
     },
     {
       "hanzi": "画",
       "pinyin": "huà",
       "pos": "v./n.",
       "english": "draw; painting",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আঁকা; ছবি"
     },
     {
       "hanzi": "画笔",
       "pinyin": "huàbǐ",
       "pos": "n.",
       "english": "color pen; paintbrush",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রঙিন কলম; তুলি"
     },
     {
       "hanzi": "蛋糕",
       "pinyin": "dàngāo",
       "pos": "n.",
       "english": "cake",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কেক"
     },
     {
       "hanzi": "快乐",
       "pinyin": "kuàilè",
       "pos": "adj.",
       "english": "happy",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সুখী; আনন্দিত"
     },
     {
       "hanzi": "打开",
       "pinyin": "dǎkāi",
       "pos": "v.",
       "english": "open",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খোলা"
     },
     {
       "hanzi": "长",
       "pinyin": "cháng",
       "pos": "adj.",
       "english": "long",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "লম্বা; দীর্ঘ"
     },
     {
       "hanzi": "鱼",
       "pinyin": "yú",
       "pos": "n.",
       "english": "fish",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মাছ"
     },
     {
       "hanzi": "肉",
       "pinyin": "ròu",
       "pos": "n.",
       "english": "meat",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মাংস"
     },
     {
       "hanzi": "过",
       "pinyin": "guò",
       "pos": "v.",
       "english": "spend time",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কাটানো; উদযাপন করা"
     },
     {
       "hanzi": "地",
       "pinyin": "de",
       "pos": "part.",
       "english": "used with an adverb or adverbial phrase",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ক্রিয়া-বিশেষণ গঠনে ব্যবহৃত অব্যয় (-ভাবে)"
     },
     {
       "hanzi": "床",
       "pinyin": "chuáng",
       "pos": "n.",
       "english": "bed",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিছানা"
     },
     {
       "hanzi": "舒服",
       "pinyin": "shūfu",
       "pos": "adj.",
       "english": "comfortable",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আরামদায়ক"
     }
   ],
   "texts": [

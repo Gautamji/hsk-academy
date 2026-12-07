@@ -27,189 +27,216 @@
       "pinyin": "xiànzài",
       "pos": "n.",
       "english": "now",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এখন"
     },
     {
       "hanzi": "点",
       "pinyin": "diǎn",
       "pos": "m.",
       "english": "o'clock",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "টা (সময়)"
     },
     {
       "hanzi": "早上",
       "pinyin": "zǎoshang",
       "pos": "n.",
       "english": "(early) morning",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সকাল (ভোর)"
     },
     {
       "hanzi": "上午",
       "pinyin": "shàngwǔ",
       "pos": "n.",
       "english": "morning",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সকাল; পূর্বাহ্ণ"
     },
     {
       "hanzi": "分",
       "pinyin": "fēn",
       "pos": "m.",
       "english": "minute",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মিনিট"
     },
     {
       "hanzi": "课",
       "pinyin": "kè",
       "pos": "n.",
       "english": "class; lesson",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ক্লাস; পাঠ"
     },
     {
       "hanzi": "下午",
       "pinyin": "xiàwǔ",
       "pos": "n.",
       "english": "afternoon",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিকেল"
     },
     {
       "hanzi": "见",
       "pinyin": "jiàn",
       "pos": "v.",
       "english": "meet",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দেখা করা"
     },
     {
       "hanzi": "吧",
       "pinyin": "ba",
       "pos": "part.",
       "english": "used at the end of a sentence to express suggestions, consultations, advice, or requests",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্রস্তাব, পরামর্শ বা অনুরোধ বোঝাতে বাক্যের শেষে ব্যবহৃত অব্যয়"
     },
     {
       "hanzi": "电影院",
       "pinyin": "diànyǐngyuàn",
       "pos": "n.",
       "english": "cinema",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সিনেমা হল"
     },
     {
       "hanzi": "看",
       "pinyin": "kàn",
       "pos": "v.",
       "english": "watch; see; read; look at",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দেখা; পড়া; তাকানো"
     },
     {
       "hanzi": "电影",
       "pinyin": "diànyǐng",
       "pos": "n.",
       "english": "movie; film",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সিনেমা; চলচ্চিত্র"
     },
     {
       "hanzi": "事",
       "pinyin": "shì",
       "pos": "n.",
       "english": "thing; affair",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কাজ; বিষয়"
     },
     {
       "hanzi": "上课",
       "pinyin": "shàngkè",
       "pos": "v.",
       "english": "attend a class",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ক্লাস করা"
     },
     {
       "hanzi": "呢",
       "pinyin": "ne",
       "pos": "part.",
       "english": "marker of a declarative sentence",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিবৃতিমূলক বাক্যের সূচক অব্যয়"
     },
     {
       "hanzi": "半",
       "pinyin": "bàn",
       "pos": "num.",
       "english": "half",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "অর্ধেক; সাড়ে"
     },
     {
       "hanzi": "下课",
       "pinyin": "xiàkè",
       "pos": "v.",
       "english": "dismiss a class",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ক্লাস শেষ হওয়া"
     },
     {
       "hanzi": "在",
       "pinyin": "zài",
       "pos": "v.",
       "english": "be at/in/on",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "থাকা (কোনো স্থানে)"
     },
     {
       "hanzi": "家",
       "pinyin": "jiā",
       "pos": "n.",
       "english": "home",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাড়ি; পরিবার"
     },
     {
       "hanzi": "里",
       "pinyin": "li/lǐ",
       "pos": "n.",
       "english": "inner; inside",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভেতরে"
     },
     {
       "hanzi": "晚上",
       "pinyin": "wǎnshang",
       "pos": "n.",
       "english": "evening",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সন্ধ্যা; রাত"
     },
     {
       "hanzi": "医院",
       "pinyin": "yīyuàn",
       "pos": "n.",
       "english": "hospital",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হাসপাতাল"
     },
     {
       "hanzi": "上班",
       "pinyin": "shàngbān",
       "pos": "v.",
       "english": "go to work",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কাজে যাওয়া"
     },
     {
       "hanzi": "店",
       "pinyin": "diàn",
       "pos": "n.",
       "english": "shop; store",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দোকান"
     },
     {
       "hanzi": "菜",
       "pinyin": "cài",
       "pos": "n.",
       "english": "vegetable; greens",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সবজি; তরকারি"
     },
     {
       "hanzi": "分钟",
       "pinyin": "fēnzhōng",
       "pos": "m.",
       "english": "minute",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মিনিট"
     },
     {
       "hanzi": "后",
       "pinyin": "hòu",
       "pos": "n.",
       "english": "after; later",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পরে"
     }
   ],
   "texts": [

@@ -27,161 +27,184 @@
       "pinyin": "shǒujī",
       "pos": "n.",
       "english": "cell phone",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মোবাইল ফোন"
     },
     {
       "hanzi": "电话",
       "pinyin": "diànhuà",
       "pos": "n.",
       "english": "telephone (set); (telephone/phone) call",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "টেলিফোন; ফোন কল"
     },
     {
       "hanzi": "号",
       "pinyin": "hào",
       "pos": "n.",
       "english": "number",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নম্বর; সংখ্যা"
     },
     {
       "hanzi": "明天",
       "pinyin": "míngtiān",
       "pos": "n.",
       "english": "tomorrow",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আগামীকাল"
     },
     {
       "hanzi": "去",
       "pinyin": "qù",
       "pos": "v.",
       "english": "go to",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "যাওয়া"
     },
     {
       "hanzi": "哪儿",
       "pinyin": "nǎr",
       "pos": "pron.",
       "english": "where",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কোথায়"
     },
     {
       "hanzi": "想",
       "pinyin": "xiǎng",
       "pos": "mod.",
       "english": "want; would like",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "চাওয়া; ইচ্ছা করা"
     },
     {
       "hanzi": "超市",
       "pinyin": "chāoshì",
       "pos": "n.",
       "english": "supermarket",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সুপারমার্কেট"
     },
     {
       "hanzi": "买",
       "pinyin": "mǎi",
       "pos": "v.",
       "english": "buy",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কেনা"
     },
     {
       "hanzi": "东西",
       "pinyin": "dōngxi",
       "pos": "n.",
       "english": "thing",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "জিনিস"
     },
     {
       "hanzi": "些",
       "pinyin": "xiē",
       "pos": "m.",
       "english": "some; a few",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কিছু; কয়েকটি"
     },
     {
       "hanzi": "牛奶",
       "pinyin": "niúnǎi",
       "pos": "n.",
       "english": "(cow’s) milk",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দুধ"
     },
     {
       "hanzi": "吃",
       "pinyin": "chī",
       "pos": "v.",
       "english": "eat; have",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খাওয়া"
     },
     {
       "hanzi": "晚饭",
       "pinyin": "wǎnfàn",
       "pos": "n.",
       "english": "dinner; supper",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রাতের খাবার"
     },
     {
       "hanzi": "那边",
       "pinyin": "nàbiān",
       "pos": "pron.",
       "english": "there",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ওদিকে; সেখানে"
     },
     {
       "hanzi": "包子",
       "pinyin": "bāozi",
       "pos": "n.",
       "english": "steamed stuffed bun",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাওৎসি (ভাপানো পুরভরা বান)"
     },
     {
       "hanzi": "非常",
       "pinyin": "fēicháng",
       "pos": "adv.",
       "english": "very; extremely",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খুব; অত্যন্ত"
     },
     {
       "hanzi": "好吃",
       "pinyin": "hǎochī",
       "pos": "adj.",
       "english": "tasty; delicious",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সুস্বাদু"
     },
     {
       "hanzi": "米饭",
       "pinyin": "mǐfàn",
       "pos": "n.",
       "english": "(cooked) rice",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভাত"
     },
     {
       "hanzi": "怎么",
       "pinyin": "zěnme",
       "pos": "pron.",
       "english": "(indicating nature, condition or manner, etc.) how",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কীভাবে; কেমন"
     },
     {
       "hanzi": "坐",
       "pinyin": "zuò",
       "pos": "v.",
       "english": "take; travel by or on",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "চড়া; ভ্রমণ করা"
     },
     {
       "hanzi": "出租车",
       "pinyin": "chūzūchē",
       "pos": "n.",
       "english": "taxi",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ট্যাক্সি"
     },
     {
       "hanzi": "西安饭店",
       "pinyin": "Xī'ān Fàndiàn",
       "pos": "",
       "english": "Xi’an Restaurant",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "সি'আন রেস্তোরাঁ"
     }
   ],
   "texts": [

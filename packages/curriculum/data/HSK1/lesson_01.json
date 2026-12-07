@@ -19,91 +19,104 @@
       "pinyin": "nǐ hǎo",
       "pos": "",
       "english": "hello",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হ্যালো / নমস্কার"
     },
     {
       "hanzi": "王老师",
       "pinyin": "Wáng lǎoshī",
       "pos": "",
       "english": "Ms. Wang",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "শিক্ষিকা ওয়াং / মিস ওয়াং"
     },
     {
       "hanzi": "大家",
       "pinyin": "dàjiā",
       "pos": "pron.",
       "english": "everybody",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সবাই"
     },
     {
       "hanzi": "好",
       "pinyin": "hǎo",
       "pos": "adj.",
       "english": "good; fine",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভালো"
     },
     {
       "hanzi": "学生",
       "pinyin": "xuésheng",
       "pos": "n.",
       "english": "student",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ছাত্র/ছাত্রী"
     },
     {
       "hanzi": "们",
       "pinyin": "men",
       "pos": "suf.",
       "english": "used after a personal pronoun or a noun to show plural number",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বহুবচন সূচক প্রত্যয় (সর্বনাম বা বিশেষ্যের পরে বসে)"
     },
     {
       "hanzi": "老师",
       "pinyin": "lǎoshī",
       "pos": "n.",
       "english": "teacher",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শিক্ষক / শিক্ষিকা"
     },
     {
       "hanzi": "您",
       "pinyin": "nín",
       "pos": "pron.",
       "english": "you",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আপনি"
     },
     {
       "hanzi": "你们",
       "pinyin": "nǐmen",
       "pos": "pron.",
       "english": "(plural) you",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "তোমরা / আপনারা"
     },
     {
       "hanzi": "谢谢",
       "pinyin": "xièxie",
       "pos": "v.",
       "english": "thank you",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ধন্যবাদ"
     },
     {
       "hanzi": "不客气",
       "pinyin": "bú kèqi",
       "pos": "",
       "english": "you're welcome",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "স্বাগতম / কিছু মনে করবেন না"
     },
     {
       "hanzi": "同学",
       "pinyin": "tóngxué",
       "pos": "n.",
       "english": "classmate",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সহপাঠী"
     },
     {
       "hanzi": "再见",
       "pinyin": "zàijiàn",
       "pos": "v.",
       "english": "goodbye",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিদায় / আবার দেখা হবে"
     }
   ],
   "texts": [

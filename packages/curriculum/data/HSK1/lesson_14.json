@@ -22,34 +22,230 @@
     }
   ],
   "vocabulary": [
-    {"hanzi": "上", "pinyin": "shàng", "pos": "v.", "english": "go up; get on; board", "proper_noun": false},
-    {"hanzi": "火车", "pinyin": "huǒchē", "pos": "n.", "english": "train", "proper_noun": false},
-    {"hanzi": "中午", "pinyin": "zhōngwǔ", "pos": "n.", "english": "noon", "proper_noun": false},
-    {"hanzi": "开", "pinyin": "kāi", "pos": "v.", "english": "(of vehicles) depart; leave", "proper_noun": false},
-    {"hanzi": "有些", "pinyin": "yǒuxiē", "pos": "pron.", "english": "(indicating a part) some", "proper_noun": false},
-    {"hanzi": "有的", "pinyin": "yǒude", "pos": "pron.", "english": "some", "proper_noun": false},
-    {"hanzi": "了", "pinyin": "le", "pos": "part.", "english": "used after a verb to indicate the completion of an action", "proper_noun": false},
-    {"hanzi": "写", "pinyin": "xiě", "pos": "v.", "english": "write", "proper_noun": false},
-    {"hanzi": "都", "pinyin": "dōu", "pos": "adv.", "english": "all; both", "proper_noun": false},
-    {"hanzi": "听见", "pinyin": "tīngjiàn", "pos": "v.", "english": "hear", "proper_noun": false},
-    {"hanzi": "不要", "pinyin": "búyào", "pos": "adv.", "english": "don't", "proper_noun": false},
-    {"hanzi": "说话", "pinyin": "shuōhuà", "pos": "v.", "english": "say; speak; talk", "proper_noun": false},
-    {"hanzi": "听", "pinyin": "tīng", "pos": "v.", "english": "listen to; hear", "proper_noun": false},
-    {"hanzi": "哪些", "pinyin": "nǎxiē", "pos": "pron.", "english": "which", "proper_noun": false},
-    {"hanzi": "字", "pinyin": "zì", "pos": "n.", "english": "character; word", "proper_noun": false},
-    {"hanzi": "汉语", "pinyin": "Hànyǔ", "pos": "", "english": "Chinese language", "proper_noun": true},
-    {"hanzi": "汉字", "pinyin": "Hànzì", "pos": "", "english": "Chinese character", "proper_noun": true},
-    {"hanzi": "明年", "pinyin": "míngnián", "pos": "n.", "english": "next year", "proper_noun": false},
-    {"hanzi": "上", "pinyin": "shàng", "pos": "v.", "english": "begin to do sth at a fixed time", "proper_noun": false},
-    {"hanzi": "中学", "pinyin": "zhōngxué", "pos": "n.", "english": "middle school", "proper_noun": false},
-    {"hanzi": "小学", "pinyin": "xiǎoxué", "pos": "n.", "english": "primary school", "proper_noun": false},
-    {"hanzi": "中学生", "pinyin": "zhōngxuéshēng", "pos": "n.", "english": "middle school student", "proper_noun": false},
-    {"hanzi": "小学生", "pinyin": "xiǎoxuéshēng", "pos": "n.", "english": "primary school student; pupil", "proper_noun": false},
-    {"hanzi": "上学", "pinyin": "shàngxué", "pos": "v.", "english": "start school; go to school", "proper_noun": false},
-    {"hanzi": "他们", "pinyin": "tāmen", "pos": "pron.", "english": "they; them", "proper_noun": false},
-    {"hanzi": "她们", "pinyin": "tāmen", "pos": "pron.", "english": "(referring to female people) they; them", "proper_noun": false},
-    {"hanzi": "它们", "pinyin": "tāmen", "pos": "pron.", "english": "(plural of 它) they; them; their", "proper_noun": false},
-    {"hanzi": "晚", "pinyin": "wǎn", "pos": "adj.", "english": "late", "proper_noun": false}
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "pos": "v.",
+      "english": "go up; get on; board",
+      "proper_noun": false,
+      "bengali": "ওঠা; (যানবাহনে) চড়া"
+    },
+    {
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "pos": "n.",
+      "english": "train",
+      "proper_noun": false,
+      "bengali": "ট্রেন; রেলগাড়ি"
+    },
+    {
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "pos": "n.",
+      "english": "noon",
+      "proper_noun": false,
+      "bengali": "দুপুর"
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "pos": "v.",
+      "english": "(of vehicles) depart; leave",
+      "proper_noun": false,
+      "bengali": "(যানবাহন) ছেড়ে যাওয়া; রওনা হওয়া"
+    },
+    {
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "pos": "pron.",
+      "english": "(indicating a part) some",
+      "proper_noun": false,
+      "bengali": "কিছু; কয়েকটা"
+    },
+    {
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "pos": "pron.",
+      "english": "some",
+      "proper_noun": false,
+      "bengali": "কিছু; কেউ কেউ"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "pos": "part.",
+      "english": "used after a verb to indicate the completion of an action",
+      "proper_noun": false,
+      "bengali": "কাজ সম্পন্ন হওয়া বোঝাতে ক্রিয়ার পরে ব্যবহৃত"
+    },
+    {
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "pos": "v.",
+      "english": "write",
+      "proper_noun": false,
+      "bengali": "লেখা"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "pos": "adv.",
+      "english": "all; both",
+      "proper_noun": false,
+      "bengali": "সব; উভয়ই"
+    },
+    {
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "pos": "v.",
+      "english": "hear",
+      "proper_noun": false,
+      "bengali": "শুনতে পাওয়া"
+    },
+    {
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "pos": "adv.",
+      "english": "don't",
+      "proper_noun": false,
+      "bengali": "না করা; করো না (নিষেধ অর্থে)"
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "pos": "v.",
+      "english": "say; speak; talk",
+      "proper_noun": false,
+      "bengali": "কথা বলা; বলা"
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "pos": "v.",
+      "english": "listen to; hear",
+      "proper_noun": false,
+      "bengali": "শোনা; মনোযোগ দিয়ে শোনা"
+    },
+    {
+      "hanzi": "哪些",
+      "pinyin": "nǎxiē",
+      "pos": "pron.",
+      "english": "which",
+      "proper_noun": false,
+      "bengali": "কোনগুলো; কোন কোন"
+    },
+    {
+      "hanzi": "字",
+      "pinyin": "zì",
+      "pos": "n.",
+      "english": "character; word",
+      "proper_noun": false,
+      "bengali": "অক্ষর; বর্ণ; শব্দ"
+    },
+    {
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "pos": "",
+      "english": "Chinese language",
+      "proper_noun": true,
+      "bengali": "চীনা ভাষা"
+    },
+    {
+      "hanzi": "汉字",
+      "pinyin": "Hànzì",
+      "pos": "",
+      "english": "Chinese character",
+      "proper_noun": true,
+      "bengali": "চীনা অক্ষর (হানজি)"
+    },
+    {
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "pos": "n.",
+      "english": "next year",
+      "proper_noun": false,
+      "bengali": "আগামী বছর"
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "pos": "v.",
+      "english": "begin to do sth at a fixed time",
+      "proper_noun": false,
+      "bengali": "নির্দিষ্ট সময়ে কোনো কাজ শুরু করা (যেমন ক্লাস বা স্কুলে যাওয়া)"
+    },
+    {
+      "hanzi": "中学",
+      "pinyin": "zhōngxué",
+      "pos": "n.",
+      "english": "middle school",
+      "proper_noun": false,
+      "bengali": "মাধ্যমিক বিদ্যালয়; হাই স্কুল"
+    },
+    {
+      "hanzi": "小学",
+      "pinyin": "xiǎoxué",
+      "pos": "n.",
+      "english": "primary school",
+      "proper_noun": false,
+      "bengali": "প্রাথমিক বিদ্যালয়"
+    },
+    {
+      "hanzi": "中学生",
+      "pinyin": "zhōngxuéshēng",
+      "pos": "n.",
+      "english": "middle school student",
+      "proper_noun": false,
+      "bengali": "মাধ্যমিক বিদ্যালয়ের শিক্ষার্থী"
+    },
+    {
+      "hanzi": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "pos": "n.",
+      "english": "primary school student; pupil",
+      "proper_noun": false,
+      "bengali": "প্রাথমিক বিদ্যালয়ের শিক্ষার্থী"
+    },
+    {
+      "hanzi": "上学",
+      "pinyin": "shàngxué",
+      "pos": "v.",
+      "english": "start school; go to school",
+      "proper_noun": false,
+      "bengali": "স্কুলে যাওয়া; পড়াশোনা শুরু করা"
+    },
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "pos": "pron.",
+      "english": "they; them",
+      "proper_noun": false,
+      "bengali": "তারা; তাদেরকে"
+    },
+    {
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "pos": "pron.",
+      "english": "(referring to female people) they; them",
+      "proper_noun": false,
+      "bengali": "তারা; তাদেরকে (নারীদের ক্ষেত্রে)"
+    },
+    {
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "pos": "pron.",
+      "english": "(plural of 它) they; them; their",
+      "proper_noun": false,
+      "bengali": "সেগুলো; ওগুলো (বস্তু বা প্রাণীর বহুবচন)"
+    },
+    {
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "pos": "adj.",
+      "english": "late",
+      "proper_noun": false,
+      "bengali": "দেরি; বিলম্বিত"
+    }
   ],
   "texts": [
     {
@@ -244,88 +440,256 @@
       "section": "热身 Warm-Up",
       "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
       "items": [
-        {"num": "1", "question": "Picture 1 (boy looking through magnifying glass)", "answer": "B 看见 (kànjiàn)", "filled_sentence": "B 看见", "note": "Picture-word matching"},
-        {"num": "2", "question": "Picture 2 (calligraphy character 春)", "answer": "C 汉字 (Hànzì)", "filled_sentence": "C 汉字", "note": "Picture-word matching"},
-        {"num": "3", "question": "Picture 3 (woman listening with earphones)", "answer": "D 听 (tīng)", "filled_sentence": "D 听", "note": "Picture-word matching"},
-        {"num": "4", "question": "Picture 4 (two men talking)", "answer": "F 说话 (shuōhuà)", "filled_sentence": "F 说话", "note": "Picture-word matching"},
-        {"num": "5", "question": "Picture 5 (young girl raising hand at school desk)", "answer": "E 小学生 (xiǎoxuéshēng)", "filled_sentence": "E 小学生", "note": "Picture-word matching"},
-        {"num": "6", "question": "Picture 6 (train on tracks)", "answer": "A 火车 (huǒchē)", "filled_sentence": "A 火车", "note": "Picture-word matching"}
+        {
+          "num": "1",
+          "question": "Picture 1 (boy looking through magnifying glass)",
+          "answer": "B 看见 (kànjiàn)",
+          "filled_sentence": "B 看见",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (calligraphy character 春)",
+          "answer": "C 汉字 (Hànzì)",
+          "filled_sentence": "C 汉字",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (woman listening with earphones)",
+          "answer": "D 听 (tīng)",
+          "filled_sentence": "D 听",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (two men talking)",
+          "answer": "F 说话 (shuōhuà)",
+          "filled_sentence": "F 说话",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (young girl raising hand at school desk)",
+          "answer": "E 小学生 (xiǎoxuéshēng)",
+          "filled_sentence": "E 小学生",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (train on tracks)",
+          "answer": "A 火车 (huǒchē)",
+          "filled_sentence": "A 火车",
+          "note": "Picture-word matching"
+        }
       ]
     },
     {
       "section": "课文 1 听力选择 Text 1 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (14-1)",
       "items": [
-        {"num": "1", "question": "陈天中（ ）王老师。 A 正在看 B 没看见 C 看见了", "answer": "B 没看见", "filled_sentence": "陈天中没看见王老师。", "note": "Based on Text 1 dialogue"},
-        {"num": "2", "question": "陈天中在火车上（ ）。 A 读书 B 找王老师 C 看了一个电影", "answer": "C 看了一个电影", "filled_sentence": "陈天中在火车上看了一个电影。", "note": "Based on Text 1 dialogue"}
+        {
+          "num": "1",
+          "question": "陈天中（ ）王老师。 A 正在看 B 没看见 C 看见了",
+          "answer": "B 没看见",
+          "filled_sentence": "陈天中没看见王老师。",
+          "note": "Based on Text 1 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "陈天中在火车上（ ）。 A 读书 B 找王老师 C 看了一个电影",
+          "answer": "C 看了一个电影",
+          "filled_sentence": "陈天中在火车上看了一个电影。",
+          "note": "Based on Text 1 dialogue"
+        }
       ]
     },
     {
       "section": "课文 1 回答问题 Text 1 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "车开后，大家在做什么？ What was everyone doing after the train departed?", "answer": "有些人在看书，有些人睡觉了，陈天中看了一个电影。", "filled_sentence": "中午车开后，有些人在看书，有些人睡觉了，陈天中看了一个电影。", "note": ""},
-        {"num": "2", "question": "陈天中为什么没看见王老师？ Why didn't Chen Tianzhong see Ms. Wang?", "answer": "课文未具体说明（可能因为车上人多或他在看电影）。", "filled_sentence": "陈天中上火车后没看见王老师，车开后他在看电影。", "note": "Inferred from Text 1"}
+        {
+          "num": "1",
+          "question": "车开后，大家在做什么？ What was everyone doing after the train departed?",
+          "answer": "有些人在看书，有些人睡觉了，陈天中看了一个电影。",
+          "filled_sentence": "中午车开后，有些人在看书，有些人睡觉了，陈天中看了一个电影。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "陈天中为什么没看见王老师？ Why didn't Chen Tianzhong see Ms. Wang?",
+          "answer": "课文未具体说明（可能因为车上人多或他在看电影）。",
+          "filled_sentence": "陈天中上火车后没看见王老师，车开后他在看电影。",
+          "note": "Inferred from Text 1"
+        }
       ]
     },
     {
       "section": "小语讲堂练习 完成对话 Grammar Practice - Complete the Dialogues",
       "prompt": "完成对话。Complete the dialogues. (Aspect Particle 了 (2))",
       "items": [
-        {"num": "1", "question": "A: 你去哪儿（ ）？ B: 我今天有课，去学校上（ ）课，还在那儿吃（ ）午饭。", "answer": "了; 了; 了", "filled_sentence": "A: 你去哪儿了？ B: 我今天有课，去学校上了课，还在那儿吃了午饭。", "note": ""},
-        {"num": "2", "question": "A: 我昨天看（ ）电影，（ ）去超市。你呢？ B: 我昨天去（ ）超市，（ ）看电影。", "answer": "了; 没; 了; 没", "filled_sentence": "A: 我昨天看了电影，没去超市。你呢？ B: 我昨天去了超市，没看电影。", "note": ""}
+        {
+          "num": "1",
+          "question": "A: 你去哪儿（ ）？ B: 我今天有课，去学校上（ ）课，还在那儿吃（ ）午饭。",
+          "answer": "了; 了; 了",
+          "filled_sentence": "A: 你去哪儿了？ B: 我今天有课，去学校上了课，还在那儿吃了午饭。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A: 我昨天看（ ）电影，（ ）去超市。你呢？ B: 我昨天去（ ）超市，（ ）看电影。",
+          "answer": "了; 没; 了; 没",
+          "filled_sentence": "A: 我昨天看了电影，没去超市。你呢？ B: 我昨天去了超市，没看电影。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "课文 2 听力选择 Text 2 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (14-3)",
       "items": [
-        {"num": "1", "question": "同学们（ ）汉语了。 A 想说 B 不会说 C 都会说", "answer": "C 都会说", "filled_sentence": "同学们都会说汉语了。", "note": "Based on Text 2 dialogue"},
-        {"num": "2", "question": "陈天中（ ）王老师在说什么。 A 听见了 B 没听见 C 不想听", "answer": "B 没听见", "filled_sentence": "陈天中没听见王老师在说什么。", "note": "Based on Text 2 dialogue"}
+        {
+          "num": "1",
+          "question": "同学们（ ）汉语了。 A 想说 B 不会说 C 都会说",
+          "answer": "C 都会说",
+          "filled_sentence": "同学们都会说汉语了。",
+          "note": "Based on Text 2 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "陈天中（ ）王老师在说什么。 A 听见了 B 没听见 C 不想听",
+          "answer": "B 没听见",
+          "filled_sentence": "陈天中没听见王老师在说什么。",
+          "note": "Based on Text 2 dialogue"
+        }
       ]
     },
     {
       "section": "课文 2 回答问题 Text 2 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "白家月会写汉字了吗？ Can Bai Jiayue write Chinese characters now?", "answer": "会了（他们都会写了）。", "filled_sentence": "白家月会写汉字了。", "note": ""},
-        {"num": "2", "question": "陈天中会写汉字了吗？ Can Chen Tianzhong write Chinese characters now?", "answer": "会了（他会写这些字了）。", "filled_sentence": "陈天中会写这些汉字了。", "note": ""}
+        {
+          "num": "1",
+          "question": "白家月会写汉字了吗？ Can Bai Jiayue write Chinese characters now?",
+          "answer": "会了（他们都会写了）。",
+          "filled_sentence": "白家月会写汉字了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "陈天中会写汉字了吗？ Can Chen Tianzhong write Chinese characters now?",
+          "answer": "会了（他会写这些字了）。",
+          "filled_sentence": "陈天中会写这些汉字了。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "课文 3 听力选择 Text 3 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (14-5)",
       "items": [
-        {"num": "1", "question": "明年刘明和王一雪的女儿（ ）。 A 上小学 B 上中学 C 上大学", "answer": "B 上中学", "filled_sentence": "明年刘明和王一雪的女儿上中学。", "note": "Based on Text 3 dialogue"},
-        {"num": "2", "question": "（ ）孩子们都忙了。 A 上学 B 上学前 C 上学后", "answer": "C 上学后", "filled_sentence": "上学后孩子们都忙了。", "note": "Based on Text 3 dialogue"}
+        {
+          "num": "1",
+          "question": "明年刘明和王一雪的女儿（ ）。 A 上小学 B 上中学 C 上大学",
+          "answer": "B 上中学",
+          "filled_sentence": "明年刘明和王一雪的女儿上中学。",
+          "note": "Based on Text 3 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "（ ）孩子们都忙了。 A 上学 B 上学前 C 上学后",
+          "answer": "C 上学后",
+          "filled_sentence": "上学后孩子们都忙了。",
+          "note": "Based on Text 3 dialogue"
+        }
       ]
     },
     {
       "section": "课文 3 回答问题 Text 3 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "明年女儿和儿子都上小学吗？ Will both the daughter and the son start primary school next year?", "answer": "不是，明年女儿上中学，儿子上小学。", "filled_sentence": "不是，明年女儿上中学，儿子上小学。", "note": ""},
-        {"num": "2", "question": "上学后，他们忙不忙？ Will they be busy after starting school?", "answer": "忙（上学后，他们都忙了）。", "filled_sentence": "上学后，他们都忙了。", "note": ""}
+        {
+          "num": "1",
+          "question": "明年女儿和儿子都上小学吗？ Will both the daughter and the son start primary school next year?",
+          "answer": "不是，明年女儿上中学，儿子上小学。",
+          "filled_sentence": "不是，明年女儿上中学，儿子上小学。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "上学后，他们忙不忙？ Will they be busy after starting school?",
+          "answer": "忙（上学后，他们都忙了）。",
+          "filled_sentence": "上学后，他们都忙了。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "综合练习 选词填空 Comprehensive Exercises - Fill in the Blanks",
       "prompt": "选词填空。Choose the proper words to fill in the blanks. (Options: A 上学, B 了, C 都, D 听见, E 有的)",
       "items": [
-        {"num": "1", "question": "我写____很多汉字。", "answer": "B 了", "filled_sentence": "我写了很多汉字。", "note": ""},
-        {"num": "2", "question": "他没____老师说什么。", "answer": "D 听见", "filled_sentence": "他没听见老师说什么。", "note": ""},
-        {"num": "3", "question": "白家月：你们昨天在车上做什么了？ 陈天中：我看了一本书，____人在睡觉。", "answer": "E 有的", "filled_sentence": "白家月：你们昨天在车上做什么了？ 陈天中：我看了一本书，有的人在睡觉。", "note": ""},
-        {"num": "4", "question": "刘明：明年____后，他们____忙了。 王一雪：是的。", "answer": "A 上学; C 都", "filled_sentence": "刘明：明年上学后，他们都忙了。 王一雪：是的。", "note": ""}
+        {
+          "num": "1",
+          "question": "我写____很多汉字。",
+          "answer": "B 了",
+          "filled_sentence": "我写了很多汉字。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他没____老师说什么。",
+          "answer": "D 听见",
+          "filled_sentence": "他没听见老师说什么。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "白家月：你们昨天在车上做什么了？ 陈天中：我看了一本书，____人在睡觉。",
+          "answer": "E 有的",
+          "filled_sentence": "白家月：你们昨天在车上做什么了？ 陈天中：我看了一本书，有的人在睡觉。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "刘明：明年____后，他们____忙了。 王一雪：是的。",
+          "answer": "A 上学; C 都",
+          "filled_sentence": "刘明：明年上学后，他们都忙了。 王一雪：是的。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "综合练习 看图描述 Comprehensive Exercises - Describe the Pictures",
       "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
       "items": [
-        {"num": "1", "question": "Picture 1 (girl and boy with backpacks): 姐姐和弟弟____。", "answer": "去上学了（或：都上学了）", "filled_sentence": "姐姐和弟弟去上学了。", "note": "Sample answer"},
-        {"num": "2", "question": "Picture 2 (students clapping in class): 我们昨天____，没去看电影。", "answer": "上课了（或：上了课）", "filled_sentence": "我们昨天上了课，没去看电影。", "note": "Sample answer"},
-        {"num": "3", "question": "Picture 3 (fried egg on bread): 鸡蛋、面包我____。", "answer": "都吃了（或：都要）", "filled_sentence": "鸡蛋、面包我都吃了。", "note": "Sample answer"},
-        {"num": "4", "question": "Picture 4 (teacher speaking to students in class): 老师说：“____！”", "answer": "请大家不要说话", "filled_sentence": "老师说：“请大家不要说话！”", "note": "Sample answer"}
+        {
+          "num": "1",
+          "question": "Picture 1 (girl and boy with backpacks): 姐姐和弟弟____。",
+          "answer": "去上学了（或：都上学了）",
+          "filled_sentence": "姐姐和弟弟去上学了。",
+          "note": "Sample answer"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (students clapping in class): 我们昨天____，没去看电影。",
+          "answer": "上课了（或：上了课）",
+          "filled_sentence": "我们昨天上了课，没去看电影。",
+          "note": "Sample answer"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (fried egg on bread): 鸡蛋、面包我____。",
+          "answer": "都吃了（或：都要）",
+          "filled_sentence": "鸡蛋、面包我都吃了。",
+          "note": "Sample answer"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (teacher speaking to students in class): 老师说：“____！”",
+          "answer": "请大家不要说话",
+          "filled_sentence": "老师说：“请大家不要说话！”",
+          "note": "Sample answer"
+        }
       ]
     }
   ],

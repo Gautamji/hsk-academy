@@ -23,91 +23,104 @@
       "pinyin": "huài",
       "pos": "adj.",
       "english": "bad; ruined",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খারাপ; নষ্ট"
     },
     {
       "hanzi": "旁边",
       "pinyin": "pángbiān",
       "pos": "n.",
       "english": "side; adjacent place",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পাশে; পাশের জায়গা"
     },
     {
       "hanzi": "男孩儿",
       "pinyin": "nánháir",
       "pos": "n.",
       "english": "boy",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ছেলে; বালক"
     },
     {
       "hanzi": "这样",
       "pinyin": "zhèyàng",
       "pos": "pron.",
       "english": "such; like this; so",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এমন; এই রকম"
     },
     {
       "hanzi": "个子",
       "pinyin": "gèzi",
       "pos": "n.",
       "english": "height",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "উচ্চতা; গড়ন"
     },
     {
       "hanzi": "那么",
       "pinyin": "nàme",
       "pos": "pron.",
       "english": "like that",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "তেমন; ওই রকম"
     },
     {
       "hanzi": "高",
       "pinyin": "gāo",
       "pos": "adj.",
       "english": "tall; high",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "লম্বা; উঁচু"
     },
     {
       "hanzi": "门口",
       "pinyin": "ménkǒu",
       "pos": "n.",
       "english": "doorway; entrance",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দরজার সামনে; প্রবেশদ্বার"
     },
     {
       "hanzi": "咖啡",
       "pinyin": "kāfēi",
       "pos": "n.",
       "english": "coffee",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কফি"
     },
     {
       "hanzi": "离",
       "pinyin": "lí",
       "pos": "v.",
       "english": "be apart/away from",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "থেকে দূরে থাকা"
     },
     {
       "hanzi": "近",
       "pinyin": "jìn",
       "pos": "adj.",
       "english": "close; nearby",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কাছে; নিকটবর্তী"
     },
     {
       "hanzi": "走路",
       "pinyin": "zǒulù",
       "pos": "v.",
       "english": "walk",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হাঁটা"
     },
     {
       "hanzi": "周",
       "pinyin": "zhōu",
       "pos": "n.",
       "english": "week",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সপ্তাহ"
     }
   ],
   "texts": [

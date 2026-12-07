@@ -315,7 +315,14 @@ function FlashcardsPage() {
               </>
             ) : (
               <>
-                <div className="text-2xl font-bold text-slate-900">{currentCard.vocab.english}</div>
+                <div className="text-2xl font-bold text-slate-900">
+                  {lang === "bn" && currentCard.vocab.bengali
+                    ? currentCard.vocab.bengali
+                    : currentCard.vocab.english}
+                </div>
+                {lang === "bn" && currentCard.vocab.bengali && (
+                  <div className="mt-1 text-sm text-slate-500">{currentCard.vocab.english}</div>
+                )}
                 {currentCard.vocab.pos && (
                   <span className="mt-3 rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">
                     {currentCard.vocab.pos}
@@ -329,7 +336,19 @@ function FlashcardsPage() {
                 {mode === "recognition" ? (
                   <>
                     <div className="text-2xl font-semibold text-blue-600">{currentCard.vocab.pinyin}</div>
-                    <div className="mt-1 text-lg text-slate-800">{currentCard.vocab.english}</div>
+                    {lang === "bn" && currentCard.vocab.bengali ? (
+                      <>
+                        <div className="mt-1 text-xl font-bold text-slate-900">{currentCard.vocab.bengali}</div>
+                        <div className="mt-0.5 text-sm text-slate-500">{currentCard.vocab.english}</div>
+                      </>
+                    ) : (
+                      <>
+                        <div className="mt-1 text-lg text-slate-800">{currentCard.vocab.english}</div>
+                        {currentCard.vocab.bengali && (
+                          <div className="mt-0.5 text-sm text-slate-500">{currentCard.vocab.bengali}</div>
+                        )}
+                      </>
+                    )}
                   </>
                 ) : (
                   <>

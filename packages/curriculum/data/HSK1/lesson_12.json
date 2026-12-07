@@ -26,62 +26,300 @@
     }
   ],
   "vocabulary": [
-    {"hanzi": "天气", "pinyin": "tiānqì", "pos": "n.", "english": "weather", "proper_noun": false},
-    {"hanzi": "这里", "pinyin": "zhèlǐ", "pos": "pron.", "english": "here", "proper_noun": false},
-    {"hanzi": "天", "pinyin": "tiān", "pos": "n.", "english": "weather", "proper_noun": false},
-    {"hanzi": "下雨", "pinyin": "xià yǔ", "pos": "", "english": "rain", "proper_noun": false},
-    {"hanzi": "了", "pinyin": "le", "pos": "part.", "english": "used at the end of a sentence to indicate a change of situation or state", "proper_noun": false},
-    {"hanzi": "雨", "pinyin": "yǔ", "pos": "n.", "english": "rain", "proper_noun": false},
-    {"hanzi": "有点儿", "pinyin": "yǒudiǎnr", "pos": "adv.", "english": "rather; a bit", "proper_noun": false},
-    {"hanzi": "觉得", "pinyin": "juéde", "pos": "v.", "english": "feel", "proper_noun": false},
-    {"hanzi": "冷", "pinyin": "lěng", "pos": "adj.", "english": "cold", "proper_noun": false},
-    {"hanzi": "下", "pinyin": "xià", "pos": "v.", "english": "(of rain, snow, etc.) come down; fall", "proper_noun": false},
-    {"hanzi": "雪", "pinyin": "xuě", "pos": "n.", "english": "snow", "proper_noun": false},
-    {"hanzi": "来", "pinyin": "lái", "pos": "v.", "english": "come", "proper_noun": false},
-    {"hanzi": "公司", "pinyin": "gōngsī", "pos": "n.", "english": "company", "proper_noun": false},
-    {"hanzi": "生病", "pinyin": "shēngbìng", "pos": "v.", "english": "fall ill", "proper_noun": false},
-    {"hanzi": "看病", "pinyin": "kànbìng", "pos": "v.", "english": "(of a patient) see a doctor", "proper_noun": false},
-    {"hanzi": "病", "pinyin": "bìng", "pos": "v.", "english": "fall ill; be sick", "proper_noun": false},
-    {"hanzi": "一点儿", "pinyin": "yìdiǎnr", "pos": "num.-m.", "english": "some", "proper_noun": false},
-    {"hanzi": "药", "pinyin": "yào", "pos": "n.", "english": "medicine", "proper_noun": false},
-    {"hanzi": "天", "pinyin": "tiān", "pos": "m.", "english": "day", "proper_noun": false},
-    {"hanzi": "回", "pinyin": "huí", "pos": "v.", "english": "return; go back", "proper_noun": false},
-    {"hanzi": "再", "pinyin": "zài", "pos": "adv.", "english": "then; only then", "proper_noun": false},
-    {"hanzi": "喝", "pinyin": "hē", "pos": "v.", "english": "drink", "proper_noun": false},
-    {"hanzi": "热", "pinyin": "rè", "pos": "adj.", "english": "hot; warm", "proper_noun": false},
-    {"hanzi": "水", "pinyin": "shuǐ", "pos": "n.", "english": "water", "proper_noun": false}
+    {
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "pos": "n.",
+      "english": "weather",
+      "proper_noun": false,
+      "bengali": "আবহাওয়া"
+    },
+    {
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "pos": "pron.",
+      "english": "here",
+      "proper_noun": false,
+      "bengali": "এখানে"
+    },
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "pos": "n.",
+      "english": "weather",
+      "proper_noun": false,
+      "bengali": "আবহাওয়া"
+    },
+    {
+      "hanzi": "下雨",
+      "pinyin": "xià yǔ",
+      "pos": "",
+      "english": "rain",
+      "proper_noun": false,
+      "bengali": "বৃষ্টি হওয়া; বৃষ্টি পড়া"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "pos": "part.",
+      "english": "used at the end of a sentence to indicate a change of situation or state",
+      "proper_noun": false,
+      "bengali": "পরিস্থিতি বা অবস্থার পরিবর্তন বোঝাতে বাক্যের শেষে ব্যবহৃত"
+    },
+    {
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "pos": "n.",
+      "english": "rain",
+      "proper_noun": false,
+      "bengali": "বৃষ্টি"
+    },
+    {
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "pos": "adv.",
+      "english": "rather; a bit",
+      "proper_noun": false,
+      "bengali": "একটু; কিছুটা"
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "pos": "v.",
+      "english": "feel",
+      "proper_noun": false,
+      "bengali": "অনুভব করা; মনে হওয়া"
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "pos": "adj.",
+      "english": "cold",
+      "proper_noun": false,
+      "bengali": "ঠান্ডা"
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "pos": "v.",
+      "english": "(of rain, snow, etc.) come down; fall",
+      "proper_noun": false,
+      "bengali": "(বৃষ্টি, তুষার ইত্যাদি) পড়া; নামা"
+    },
+    {
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "pos": "n.",
+      "english": "snow",
+      "proper_noun": false,
+      "bengali": "তুষার; বরফ"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "pos": "v.",
+      "english": "come",
+      "proper_noun": false,
+      "bengali": "আসা"
+    },
+    {
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "pos": "n.",
+      "english": "company",
+      "proper_noun": false,
+      "bengali": "কোম্পানি; প্রতিষ্ঠান"
+    },
+    {
+      "hanzi": "生病",
+      "pinyin": "shēngbìng",
+      "pos": "v.",
+      "english": "fall ill",
+      "proper_noun": false,
+      "bengali": "অসুস্থ হওয়া"
+    },
+    {
+      "hanzi": "看病",
+      "pinyin": "kànbìng",
+      "pos": "v.",
+      "english": "(of a patient) see a doctor",
+      "proper_noun": false,
+      "bengali": "ডাক্তার দেখানো"
+    },
+    {
+      "hanzi": "病",
+      "pinyin": "bìng",
+      "pos": "v.",
+      "english": "fall ill; be sick",
+      "proper_noun": false,
+      "bengali": "অসুস্থ হওয়া; অসুস্থ থাকা"
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "pos": "num.-m.",
+      "english": "some",
+      "proper_noun": false,
+      "bengali": "কিছু; একটু"
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "pos": "n.",
+      "english": "medicine",
+      "proper_noun": false,
+      "bengali": "ওষুধ"
+    },
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "pos": "m.",
+      "english": "day",
+      "proper_noun": false,
+      "bengali": "দিন"
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "pos": "v.",
+      "english": "return; go back",
+      "proper_noun": false,
+      "bengali": "ফিরে আসা; ফিরে যাওয়া"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "pos": "adv.",
+      "english": "then; only then",
+      "proper_noun": false,
+      "bengali": "তারপর; কেবল তখনই"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "pos": "v.",
+      "english": "drink",
+      "proper_noun": false,
+      "bengali": "পান করা"
+    },
+    {
+      "hanzi": "热",
+      "pinyin": "rè",
+      "pos": "adj.",
+      "english": "hot; warm",
+      "proper_noun": false,
+      "bengali": "গরম; উষ্ণ"
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "pos": "n.",
+      "english": "water",
+      "proper_noun": false,
+      "bengali": "পানি; জল"
+    }
   ],
   "texts": [
     {
       "section": "Text 1",
       "setting": "王一雪给王一飞打电话，询问王一飞那边的情况。Wang Yixue was calling Wang Yifei to ask about the situation on her end.",
       "lines": [
-        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "今天天气怎么样？", "pinyin": "Jīntiān tiānqì zěnmeyàng?", "english": "How's the weather today?"},
-        {"speaker": "王一飞 (Wáng Yīfēi)", "hanzi": "这里的天不太好，下雨了。", "pinyin": "Zhèlǐ de tiān bú tài hǎo, xià yǔ le.", "english": "It's not great here. It's raining."},
-        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "雨大吗？", "pinyin": "Yǔ dà ma?", "english": "Is it raining heavily?"},
-        {"speaker": "王一飞 (Wáng Yīfēi)", "hanzi": "有点儿大，我觉得很冷。", "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng.", "english": "A bit, and I feel really cold."}
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "english": "How's the weather today?"
+        },
+        {
+          "speaker": "王一飞 (Wáng Yīfēi)",
+          "hanzi": "这里的天不太好，下雨了。",
+          "pinyin": "Zhèlǐ de tiān bú tài hǎo, xià yǔ le.",
+          "english": "It's not great here. It's raining."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "雨大吗？",
+          "pinyin": "Yǔ dà ma?",
+          "english": "Is it raining heavily?"
+        },
+        {
+          "speaker": "王一飞 (Wáng Yīfēi)",
+          "hanzi": "有点儿大，我觉得很冷。",
+          "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng.",
+          "english": "A bit, and I feel really cold."
+        }
       ]
     },
     {
       "section": "Text 2",
       "setting": "在公司电梯里，王一雪和杨同乐在聊天儿。In the company elevator, Wang Yixue and Yang Tongle were chatting.",
       "lines": [
-        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "昨天下雪了。", "pinyin": "Zuótiān xià xuě le.", "english": "It snowed yesterday."},
-        {"speaker": "杨同乐 (Yáng Tónglè)", "hanzi": "是的，太冷了。", "pinyin": "Shì de, tài lěng le.", "english": "Yes, it was so cold."},
-        {"speaker": "王一雪 (Wáng Yīxuě)", "hanzi": "你昨天没来公司，生病了？", "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?", "english": "You didn't come to the company yesterday. Were you feeling unwell?"},
-        {"speaker": "杨同乐 (Yáng Tónglè)", "hanzi": "对，我昨天去医院看病了。", "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le.", "english": "Yes, I went to the hospital to see a doctor."}
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "昨天下雪了。",
+          "pinyin": "Zuótiān xià xuě le.",
+          "english": "It snowed yesterday."
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "是的，太冷了。",
+          "pinyin": "Shì de, tài lěng le.",
+          "english": "Yes, it was so cold."
+        },
+        {
+          "speaker": "王一雪 (Wáng Yīxuě)",
+          "hanzi": "你昨天没来公司，生病了？",
+          "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+          "english": "You didn't come to the company yesterday. Were you feeling unwell?"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "对，我昨天去医院看病了。",
+          "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le.",
+          "english": "Yes, I went to the hospital to see a doctor."
+        }
       ]
     },
     {
       "section": "Text 3",
       "setting": "昨天在医院，医生给杨同乐看病。Yesterday at the hospital, the doctor examined Yang Tongle.",
       "lines": [
-        {"speaker": "杨同乐 (Yáng Tónglè)", "hanzi": "医生，我病了。", "pinyin": "Yīshēng, wǒ bìng le.", "english": "Doctor, I'm not feeling well."},
-        {"speaker": "胡医生 (Hú yīshēng)", "hanzi": "我看看。你觉得怎么样？", "pinyin": "Wǒ kànkan. Nǐ juéde zěnmeyàng?", "english": "Let me take a look. How are you feeling?"},
-        {"speaker": "杨同乐 (Yáng Tónglè)", "hanzi": "我很冷。", "pinyin": "Wǒ hěn lěng.", "english": "I feel very cold."},
-        {"speaker": "胡医生 (Hú yīshēng)", "hanzi": "好的，吃一点儿药，今天休息半天吧。", "pinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàn tiān ba.", "english": "Alright. Take some medicine and rest for half a day today."},
-        {"speaker": "杨同乐 (Yáng Tónglè)", "hanzi": "好的。", "pinyin": "Hǎo de.", "english": "OK."},
-        {"speaker": "胡医生 (Hú yīshēng)", "hanzi": "回家后再喝些热水。", "pinyin": "Huí jiā hòu zài hē xiē rè shuǐ.", "english": "Make sure to drink some warm water after you get home."}
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "医生，我病了。",
+          "pinyin": "Yīshēng, wǒ bìng le.",
+          "english": "Doctor, I'm not feeling well."
+        },
+        {
+          "speaker": "胡医生 (Hú yīshēng)",
+          "hanzi": "我看看。你觉得怎么样？",
+          "pinyin": "Wǒ kànkan. Nǐ juéde zěnmeyàng?",
+          "english": "Let me take a look. How are you feeling?"
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "我很冷。",
+          "pinyin": "Wǒ hěn lěng.",
+          "english": "I feel very cold."
+        },
+        {
+          "speaker": "胡医生 (Hú yīshēng)",
+          "hanzi": "好的，吃一点儿药，今天休息半天吧。",
+          "pinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàn tiān ba.",
+          "english": "Alright. Take some medicine and rest for half a day today."
+        },
+        {
+          "speaker": "杨同乐 (Yáng Tónglè)",
+          "hanzi": "好的。",
+          "pinyin": "Hǎo de.",
+          "english": "OK."
+        },
+        {
+          "speaker": "胡医生 (Hú yīshēng)",
+          "hanzi": "回家后再喝些热水。",
+          "pinyin": "Huí jiā hòu zài hē xiē rè shuǐ.",
+          "english": "Make sure to drink some warm water after you get home."
+        }
       ]
     }
   ],
@@ -91,12 +329,36 @@
       "title_en": "Non-Subject-Predicate Sentences",
       "explanation": "Non-subject-predicate sentences are composed of words or phrases without distinct subjects or predicates, and are commonly used in colloquial speech.",
       "examples": [
-        {"hanzi": "下雨了。", "pinyin": "Xià yǔ le.", "english": "It's raining."},
-        {"hanzi": "下雪了。", "pinyin": "Xià xuě le.", "english": "It's snowing."},
-        {"hanzi": "上课了。", "pinyin": "Shàngkè le.", "english": "Class has begun."},
-        {"hanzi": "真漂亮！", "pinyin": "Zhēn piàoliang!", "english": "How pretty!"},
-        {"hanzi": "对不起！", "pinyin": "Duìbuqǐ!", "english": "Sorry!"},
-        {"hanzi": "没关系！", "pinyin": "Méi guānxi!", "english": "It doesn't matter!"}
+        {
+          "hanzi": "下雨了。",
+          "pinyin": "Xià yǔ le.",
+          "english": "It's raining."
+        },
+        {
+          "hanzi": "下雪了。",
+          "pinyin": "Xià xuě le.",
+          "english": "It's snowing."
+        },
+        {
+          "hanzi": "上课了。",
+          "pinyin": "Shàngkè le.",
+          "english": "Class has begun."
+        },
+        {
+          "hanzi": "真漂亮！",
+          "pinyin": "Zhēn piàoliang!",
+          "english": "How pretty!"
+        },
+        {
+          "hanzi": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "english": "Sorry!"
+        },
+        {
+          "hanzi": "没关系！",
+          "pinyin": "Méi guānxi!",
+          "english": "It doesn't matter!"
+        }
       ]
     },
     {
@@ -104,9 +366,21 @@
       "title_en": "Modal Particle “了（1）”",
       "explanation": "The modal particle “了 (1)” is placed at the end of a sentence or at a pause within a sentence to indicate a change or a new situation. For negative responses, the adverb “没” is used, and “了” is omitted at the end of the sentence.",
       "examples": [
-        {"hanzi": "下雨了。", "pinyin": "Xià yǔ le.", "english": "It's raining."},
-        {"hanzi": "十二点了，吃午饭吧。", "pinyin": "Shí'èr diǎn le, chī wǔfàn ba.", "english": "It's twelve o'clock, let's have lunch."},
-        {"hanzi": "A：弟弟起床了吗？ B：没起床呢。", "pinyin": "A: Dìdi qǐchuáng le ma? B: Méi qǐchuáng ne.", "english": "A: Has your younger brother gotten up? B: Not yet."}
+        {
+          "hanzi": "下雨了。",
+          "pinyin": "Xià yǔ le.",
+          "english": "It's raining."
+        },
+        {
+          "hanzi": "十二点了，吃午饭吧。",
+          "pinyin": "Shí'èr diǎn le, chī wǔfàn ba.",
+          "english": "It's twelve o'clock, let's have lunch."
+        },
+        {
+          "hanzi": "A：弟弟起床了吗？ B：没起床呢。",
+          "pinyin": "A: Dìdi qǐchuáng le ma? B: Méi qǐchuáng ne.",
+          "english": "A: Has your younger brother gotten up? B: Not yet."
+        }
       ]
     },
     {
@@ -114,9 +388,21 @@
       "title_en": "“太……了” Pattern",
       "explanation": "The “太……了” pattern expresses a very high or intense degree of exclamation.",
       "examples": [
-        {"hanzi": "太冷了！", "pinyin": "Tài lěng le!", "english": "It's so cold!"},
-        {"hanzi": "这个杯子太小了。", "pinyin": "Zhège bēizi tài xiǎo le.", "english": "This cup is too small."},
-        {"hanzi": "我们今天太高兴了！", "pinyin": "Wǒmen jīntiān tài gāoxìng le!", "english": "We are so happy today!"}
+        {
+          "hanzi": "太冷了！",
+          "pinyin": "Tài lěng le!",
+          "english": "It's so cold!"
+        },
+        {
+          "hanzi": "这个杯子太小了。",
+          "pinyin": "Zhège bēizi tài xiǎo le.",
+          "english": "This cup is too small."
+        },
+        {
+          "hanzi": "我们今天太高兴了！",
+          "pinyin": "Wǒmen jīntiān tài gāoxìng le!",
+          "english": "We are so happy today!"
+        }
       ]
     }
   ],
@@ -125,72 +411,216 @@
       "section": "Warm-Up",
       "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures. (Options: A 下雨 xià yǔ, B 冷 lěng, C 生病 shēngbìng, D 看病 kànbìng, E 雪 xuě, F 水 shuǐ)",
       "items": [
-        {"num": "1", "question": "Top-left picture (glass of water)", "answer": "F", "filled_sentence": "F 水 (shuǐ)", "note": "Picture shows water in a glass."},
-        {"num": "2", "question": "Top-middle picture (patient seeing a doctor)", "answer": "D", "filled_sentence": "D 看病 (kànbìng)", "note": "Picture shows a doctor examining a patient."},
-        {"num": "3", "question": "Top-right picture (woman shivering in coat)", "answer": "B", "filled_sentence": "B 冷 (lěng)", "note": "Picture shows someone feeling cold."},
-        {"num": "4", "question": "Bottom-left picture (snowy scene)", "answer": "E", "filled_sentence": "E 雪 (xuě)", "note": "Picture shows snow."},
-        {"num": "5", "question": "Bottom-middle picture (sick person in bed)", "answer": "C", "filled_sentence": "C 生病 (shēngbìng)", "note": "Picture shows someone who fell ill."},
-        {"num": "6", "question": "Bottom-right picture (umbrella in rain)", "answer": "A", "filled_sentence": "A 下雨 (xià yǔ)", "note": "Picture shows rain."}
+        {
+          "num": "1",
+          "question": "Top-left picture (glass of water)",
+          "answer": "F",
+          "filled_sentence": "F 水 (shuǐ)",
+          "note": "Picture shows water in a glass."
+        },
+        {
+          "num": "2",
+          "question": "Top-middle picture (patient seeing a doctor)",
+          "answer": "D",
+          "filled_sentence": "D 看病 (kànbìng)",
+          "note": "Picture shows a doctor examining a patient."
+        },
+        {
+          "num": "3",
+          "question": "Top-right picture (woman shivering in coat)",
+          "answer": "B",
+          "filled_sentence": "B 冷 (lěng)",
+          "note": "Picture shows someone feeling cold."
+        },
+        {
+          "num": "4",
+          "question": "Bottom-left picture (snowy scene)",
+          "answer": "E",
+          "filled_sentence": "E 雪 (xuě)",
+          "note": "Picture shows snow."
+        },
+        {
+          "num": "5",
+          "question": "Bottom-middle picture (sick person in bed)",
+          "answer": "C",
+          "filled_sentence": "C 生病 (shēngbìng)",
+          "note": "Picture shows someone who fell ill."
+        },
+        {
+          "num": "6",
+          "question": "Bottom-right picture (umbrella in rain)",
+          "answer": "A",
+          "filled_sentence": "A 下雨 (xià yǔ)",
+          "note": "Picture shows rain."
+        }
       ]
     },
     {
       "section": "Text 1 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
       "items": [
-        {"num": "1", "question": "王一飞那儿的天气（ ）。 A 很好  B 很不好  C 不太好", "answer": "C", "filled_sentence": "王一飞那儿的天气不太好。", "note": "Matches Text 1 dialogue: '这里的天不太好，下雨了。'"},
-        {"num": "2", "question": "王一飞觉得（ ）。 A 不冷  B 很冷  C 有点儿冷", "answer": "B", "filled_sentence": "王一飞觉得很冷。", "note": "Matches Text 1 dialogue: '我觉得很冷。'"}
+        {
+          "num": "1",
+          "question": "王一飞那儿的天气（ ）。 A 很好  B 很不好  C 不太好",
+          "answer": "C",
+          "filled_sentence": "王一飞那儿的天气不太好。",
+          "note": "Matches Text 1 dialogue: '这里的天不太好，下雨了。'"
+        },
+        {
+          "num": "2",
+          "question": "王一飞觉得（ ）。 A 不冷  B 很冷  C 有点儿冷",
+          "answer": "B",
+          "filled_sentence": "王一飞觉得很冷。",
+          "note": "Matches Text 1 dialogue: '我觉得很冷。'"
+        }
       ]
     },
     {
       "section": "Text 2 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
       "items": [
-        {"num": "1", "question": "杨同乐昨天（ ）了。 A 生病  B 上班  C 去公司", "answer": "A", "filled_sentence": "杨同乐昨天生病了。", "note": "Matches Text 2 dialogue."},
-        {"num": "2", "question": "杨同乐今天（ ）了。 A 在家里  B 去医院  C 来公司", "answer": "C", "filled_sentence": "杨同乐今天来公司了。", "note": "Matches Text 2 setting: in the company elevator."}
+        {
+          "num": "1",
+          "question": "杨同乐昨天（ ）了。 A 生病  B 上班  C 去公司",
+          "answer": "A",
+          "filled_sentence": "杨同乐昨天生病了。",
+          "note": "Matches Text 2 dialogue."
+        },
+        {
+          "num": "2",
+          "question": "杨同乐今天（ ）了。 A 在家里  B 去医院  C 来公司",
+          "answer": "C",
+          "filled_sentence": "杨同乐今天来公司了。",
+          "note": "Matches Text 2 setting: in the company elevator."
+        }
       ]
     },
     {
       "section": "Text 2 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "昨天天气怎么样？ How was the weather yesterday?", "answer": "昨天下雪了，太冷了。", "filled_sentence": "昨天下雪了，太冷了。", "note": "Matches Text 2."},
-        {"num": "2", "question": "杨同乐昨天做什么了？ What did Yang Tongle do yesterday?", "answer": "他昨天生病了，去医院看病了。", "filled_sentence": "杨同乐昨天去医院看病了。", "note": "Matches Text 2."}
+        {
+          "num": "1",
+          "question": "昨天天气怎么样？ How was the weather yesterday?",
+          "answer": "昨天下雪了，太冷了。",
+          "filled_sentence": "昨天下雪了，太冷了。",
+          "note": "Matches Text 2."
+        },
+        {
+          "num": "2",
+          "question": "杨同乐昨天做什么了？ What did Yang Tongle do yesterday?",
+          "answer": "他昨天生病了，去医院看病了。",
+          "filled_sentence": "杨同乐昨天去医院看病了。",
+          "note": "Matches Text 2."
+        }
       ]
     },
     {
       "section": "Text 3 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
       "items": [
-        {"num": "1", "question": "杨同乐觉得（ ）。 A 很热  B 很冷  C 有点儿冷", "answer": "B", "filled_sentence": "杨同乐觉得很冷。", "note": "Matches Text 3 dialogue: '我很冷。'"},
-        {"num": "2", "question": "医生对杨同乐说：“今天（ ）吧。” A 上班  B 下班  C 休息半天", "answer": "C", "filled_sentence": "医生对杨同乐说：“今天休息半天吧。”", "note": "Matches Text 3 dialogue: '今天休息半天吧。'"}
+        {
+          "num": "1",
+          "question": "杨同乐觉得（ ）。 A 很热  B 很冷  C 有点儿冷",
+          "answer": "B",
+          "filled_sentence": "杨同乐觉得很冷。",
+          "note": "Matches Text 3 dialogue: '我很冷。'"
+        },
+        {
+          "num": "2",
+          "question": "医生对杨同乐说：“今天（ ）吧。” A 上班  B 下班  C 休息半天",
+          "answer": "C",
+          "filled_sentence": "医生对杨同乐说：“今天休息半天吧。”",
+          "note": "Matches Text 3 dialogue: '今天休息半天吧。'"
+        }
       ]
     },
     {
       "section": "Text 3 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "杨同乐生病了吗？ Is Yang Tongle sick?", "answer": "是的，他生病了。", "filled_sentence": "是的，杨同乐生病了。", "note": "Matches Text 3."},
-        {"num": "2", "question": "看病后，杨同乐回家要做什么？ What should Yang Tongle do at home after seeing the doctor?", "answer": "回家后再喝些热水。", "filled_sentence": "看病后，杨同乐回家后再喝些热水。", "note": "Matches Text 3."}
+        {
+          "num": "1",
+          "question": "杨同乐生病了吗？ Is Yang Tongle sick?",
+          "answer": "是的，他生病了。",
+          "filled_sentence": "是的，杨同乐生病了。",
+          "note": "Matches Text 3."
+        },
+        {
+          "num": "2",
+          "question": "看病后，杨同乐回家要做什么？ What should Yang Tongle do at home after seeing the doctor?",
+          "answer": "回家后再喝些热水。",
+          "filled_sentence": "看病后，杨同乐回家后再喝些热水。",
+          "note": "Matches Text 3."
+        }
       ]
     },
     {
       "section": "Comprehensive Exercises - Fill in the Blanks",
       "prompt": "选词填空。Choose the proper words to fill in the blanks. (Options: A 怎么样, B 雪, C 了, D 看, E 太)",
       "items": [
-        {"num": "1", "question": "外边正在下______，______冷了！", "answer": "B 雪; E 太", "filled_sentence": "外边正在下雪，太冷了！", "note": ""},
-        {"num": "2", "question": "他去公司工作______。", "answer": "C 了", "filled_sentence": "他去公司工作了。", "note": ""},
-        {"num": "3", "question": "医生：你觉得______？ 杨同乐：我很冷。", "answer": "A 怎么样", "filled_sentence": "医生：你觉得怎么样？ 杨同乐：我很冷。", "note": ""},
-        {"num": "4", "question": "王一雪：你昨天去医院______病了吗？ 杨同乐：没有，我今天去。", "answer": "D 看", "filled_sentence": "王一雪：你昨天去医院看病了吗？ 杨同乐：没有，我今天去。", "note": ""}
+        {
+          "num": "1",
+          "question": "外边正在下______，______冷了！",
+          "answer": "B 雪; E 太",
+          "filled_sentence": "外边正在下雪，太冷了！",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他去公司工作______。",
+          "answer": "C 了",
+          "filled_sentence": "他去公司工作了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "医生：你觉得______？ 杨同乐：我很冷。",
+          "answer": "A 怎么样",
+          "filled_sentence": "医生：你觉得怎么样？ 杨同乐：我很冷。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "王一雪：你昨天去医院______病了吗？ 杨同乐：没有，我今天去。",
+          "answer": "D 看",
+          "filled_sentence": "王一雪：你昨天去医院看病了吗？ 杨同乐：没有，我今天去。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "Comprehensive Exercises - Describe the Pictures",
       "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
       "items": [
-        {"num": "1", "question": "Picture of rain: 昨天______。", "answer": "下雨了", "filled_sentence": "昨天下雨了。", "note": "Uses non-subject-predicate sentence and modal particle '了'."},
-        {"num": "2", "question": "Picture of bright sun: 今天______。", "answer": "天气很好 / 不冷了", "filled_sentence": "今天天气很好。", "note": "Describes weather condition."},
-        {"num": "3", "question": "Picture of Yang Tongle sick in bed: 杨同乐______了，他昨天去______，今天来______。", "answer": "生病, 医院看病了 (or 医院), 公司了 (or 上班)", "filled_sentence": "杨同乐生病了，他昨天去医院看病了，今天来公司了。", "note": "Summarizes Text 2."},
-        {"num": "4", "question": "Picture of doctor talking to Yang Tongle: 医生对杨同乐说：“今天______，回家______。”", "answer": "休息半天吧, 后再喝些热水", "filled_sentence": "医生对杨同乐说：“今天休息半天吧，回家后再喝些热水。”", "note": "Summarizes Text 3."}
+        {
+          "num": "1",
+          "question": "Picture of rain: 昨天______。",
+          "answer": "下雨了",
+          "filled_sentence": "昨天下雨了。",
+          "note": "Uses non-subject-predicate sentence and modal particle '了'."
+        },
+        {
+          "num": "2",
+          "question": "Picture of bright sun: 今天______。",
+          "answer": "天气很好 / 不冷了",
+          "filled_sentence": "今天天气很好。",
+          "note": "Describes weather condition."
+        },
+        {
+          "num": "3",
+          "question": "Picture of Yang Tongle sick in bed: 杨同乐______了，他昨天去______，今天来______。",
+          "answer": "生病, 医院看病了 (or 医院), 公司了 (or 上班)",
+          "filled_sentence": "杨同乐生病了，他昨天去医院看病了，今天来公司了。",
+          "note": "Summarizes Text 2."
+        },
+        {
+          "num": "4",
+          "question": "Picture of doctor talking to Yang Tongle: 医生对杨同乐说：“今天______，回家______。”",
+          "answer": "休息半天吧, 后再喝些热水",
+          "filled_sentence": "医生对杨同乐说：“今天休息半天吧，回家后再喝些热水。”",
+          "note": "Summarizes Text 3."
+        }
       ]
     }
   ],

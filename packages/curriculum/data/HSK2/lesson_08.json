@@ -27,112 +27,128 @@
       "pinyin": "shǒubiǎo",
       "pos": "n.",
       "english": "(wrist) watch",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হাতঘড়ি"
     },
     {
       "hanzi": "左边",
       "pinyin": "zuǒbian",
       "pos": "n.",
       "english": "left; left side",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাঁ দিক; বাম পাশ"
     },
     {
       "hanzi": "左",
       "pinyin": "zuǒ",
       "pos": "n.",
       "english": "left",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাঁ; বাম"
     },
     {
       "hanzi": "比",
       "pinyin": "bǐ",
       "pos": "prep./v.",
       "english": "than; compare",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "চেয়ে; তুলনা করা"
     },
     {
       "hanzi": "右边",
       "pinyin": "yòubian",
       "pos": "n.",
       "english": "right; right side",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ডান দিক; ডান পাশ"
     },
     {
       "hanzi": "右",
       "pinyin": "yòu",
       "pos": "n.",
       "english": "right",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ডান"
     },
     {
       "hanzi": "记得",
       "pinyin": "jìde",
       "pos": "v.",
       "english": "remember",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মনে রাখা; মনে থাকা"
     },
     {
       "hanzi": "爱情片",
       "pinyin": "àiqíngpiàn",
       "pos": "n.",
       "english": "romantic movie",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রোমান্টিক সিনেমা; প্রেমের চলচ্চিত্র"
     },
     {
       "hanzi": "有意思",
       "pinyin": "yǒu yìsi",
       "pos": "",
       "english": "interesting",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মজার; আকর্ষণীয়"
     },
     {
       "hanzi": "点",
       "pinyin": "diǎn",
       "pos": "v.",
       "english": "select",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বেছে নেওয়া; অর্ডার করা"
     },
     {
       "hanzi": "虽然",
       "pinyin": "suīrán",
       "pos": "conj.",
       "english": "though; although",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "যদিও"
     },
     {
       "hanzi": "但是",
       "pinyin": "dànshì",
       "pos": "conj.",
       "english": "but; yet",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কিন্তু; তবুও"
     },
     {
       "hanzi": "花",
       "pinyin": "huā",
       "pos": "v.",
       "english": "spend",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খরচ করা; ব্যয় করা"
     },
     {
       "hanzi": "妻子",
       "pinyin": "qīzi",
       "pos": "n.",
       "english": "wife",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "স্ত্রী"
     },
     {
       "hanzi": "丈夫",
       "pinyin": "zhàngfu",
       "pos": "n.",
       "english": "husband",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "স্বামী"
     },
     {
       "hanzi": "饭馆",
       "pinyin": "fànguǎn",
       "pos": "n.",
       "english": "restaurant",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রেস্তোরাঁ; খাবারের দোকান"
     }
   ],
   "texts": [

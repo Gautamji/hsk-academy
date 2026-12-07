@@ -23,126 +23,144 @@
       "pinyin": "kuài",
       "pos": "adv./adj.",
       "english": "hurry up; fast",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "তাড়াতাড়ি; দ্রুত"
     },
     {
       "hanzi": "下来",
       "pinyin": "xiàlái",
       "pos": "v.",
       "english": "come down",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নিচে আসা"
     },
     {
       "hanzi": "上来",
       "pinyin": "shànglái",
       "pos": "v.",
       "english": "come up",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "উপরে আসা"
     },
     {
       "hanzi": "上去",
       "pinyin": "shàngqù",
       "pos": "v.",
       "english": "go up",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "উপরে যাওয়া"
     },
     {
       "hanzi": "下面",
       "pinyin": "xiàmiàn",
       "pos": "n.",
       "english": "downstairs",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নিচতলা; নিচে"
     },
     {
       "hanzi": "面",
       "pinyin": "miàn",
       "pos": "suf.",
       "english": "used to form a noun of locality",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দিক বা স্থানবাচক বিশেষ্য গঠনে ব্যবহৃত প্রত্যয়"
     },
     {
       "hanzi": "等",
       "pinyin": "děng",
       "pos": "v.",
       "english": "wait for",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "অপেক্ষা করা"
     },
     {
       "hanzi": "一会儿",
       "pinyin": "yíhuìr",
       "pos": "num.-m.",
       "english": "soon",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "একটু পর; শিগগিরই"
     },
     {
       "hanzi": "下去",
       "pinyin": "xiàqù",
       "pos": "v.",
       "english": "go down",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নিচে যাওয়া"
     },
     {
       "hanzi": "进来",
       "pinyin": "jìnlái",
       "pos": "v.",
       "english": "come/get in",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভেতরে আসা"
     },
     {
       "hanzi": "爷爷",
       "pinyin": "yéye",
       "pos": "n.",
       "english": "grandfather",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দাদা"
     },
     {
       "hanzi": "奶奶",
       "pinyin": "nǎinai",
       "pos": "n.",
       "english": "grandmother",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দাদি"
     },
     {
       "hanzi": "礼物",
       "pinyin": "lǐwù",
       "pos": "n.",
       "english": "gift; present",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "উপহার"
     },
     {
       "hanzi": "准备",
       "pinyin": "zhǔnbèi",
       "pos": "v.",
       "english": "prepare",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্রস্তুত করা; তৈরি হওয়া"
     },
     {
       "hanzi": "奶茶",
       "pinyin": "nǎichá",
       "pos": "n.",
       "english": "bubble tea",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মিল্ক টি; বাবল টি"
     },
     {
       "hanzi": "跟",
       "pinyin": "gēn",
       "pos": "prep./conj.",
       "english": "with; and",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সাথে; এবং"
     },
     {
       "hanzi": "走",
       "pinyin": "zǒu",
       "pos": "v.",
       "english": "walk; go",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হাঁটা; যাওয়া"
     },
     {
       "hanzi": "酒店",
       "pinyin": "jiǔdiàn",
       "pos": "n.",
       "english": "hotel",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হোটেল"
     }
   ],
   "texts": [

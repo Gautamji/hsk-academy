@@ -23,84 +23,96 @@
       "pinyin": "xìngmíng",
       "pos": "n.",
       "english": "name",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পূর্ণ নাম"
     },
     {
       "hanzi": "出国",
       "pinyin": "chūguó",
       "pos": "v.",
       "english": "go abroad",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিদেশে যাওয়া"
     },
     {
       "hanzi": "门票",
       "pinyin": "ménpiào",
       "pos": "n.",
       "english": "entrance ticket",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্রবেশ টিকিট"
     },
     {
       "hanzi": "高中",
       "pinyin": "gāozhōng",
       "pos": "n.",
       "english": "high school",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "উচ্চ বিদ্যালয়; হাই স্কুল"
     },
     {
       "hanzi": "出门",
       "pinyin": "chūmén",
       "pos": "v.",
       "english": "leave home",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাড়ি থেকে বের হওয়া; বাইরে যাওয়া"
     },
     {
       "hanzi": "路",
       "pinyin": "lù",
       "pos": "n.",
       "english": "road; way",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "রাস্তা; পথ"
     },
     {
       "hanzi": "颐和园",
       "pinyin": "Yíhé Yuán",
       "pos": "",
       "english": "Summer Palace (in Beijing)",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "সামার প্যালেস (বেইজিংয়ের ইহেয়ুয়ান)"
     },
     {
       "hanzi": "机场",
       "pinyin": "jīchǎng",
       "pos": "n.",
       "english": "airport",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিমানবন্দর"
     },
     {
       "hanzi": "机票",
       "pinyin": "jīpiào",
       "pos": "n.",
       "english": "air ticket",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বিমানের টিকিট"
     },
     {
       "hanzi": "飞",
       "pinyin": "fēi",
       "pos": "v.",
       "english": "fly",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ওড়া"
     },
     {
       "hanzi": "好像",
       "pinyin": "hǎoxiàng",
       "pos": "v.",
       "english": "be like",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মনে হওয়া; মতো হওয়া"
     },
     {
       "hanzi": "鸟",
       "pinyin": "niǎo",
       "pos": "n.",
       "english": "bird",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পাখি"
     }
   ],
   "texts": [

@@ -23,84 +23,96 @@
       "pinyin": "zhàn",
       "pos": "v.",
       "english": "stand",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দাঁড়ানো"
     },
     {
       "hanzi": "包",
       "pinyin": "bāo",
       "pos": "n./v./m.",
       "english": "bag; wrap; bundle",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ব্যাগ; মোড়ানো; পুঁটলি"
     },
     {
       "hanzi": "过年",
       "pinyin": "guònián",
       "pos": "v.",
       "english": "celebrate the Spring Festival",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বসন্ত উৎসব (চীনা নববর্ষ) উদযাপন করা"
     },
     {
       "hanzi": "没意思",
       "pinyin": "méi yìsi",
       "pos": "",
       "english": "boring",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "একঘেয়ে; বিরক্তিকর"
     },
     {
       "hanzi": "位",
       "pinyin": "wèi",
       "pos": "m.",
       "english": "used in deferential reference to people",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সম্মানসূচকভাবে মানুষের গণনায় ব্যবহৃত একক (জন)"
     },
     {
       "hanzi": "前面",
       "pinyin": "qiánmiàn",
       "pos": "n.",
       "english": "front",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সামনে"
     },
     {
       "hanzi": "房子",
       "pinyin": "fángzi",
       "pos": "n.",
       "english": "house",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাড়ি; ঘর"
     },
     {
       "hanzi": "小孩儿",
       "pinyin": "xiǎoháir",
       "pos": "n.",
       "english": "child; kid",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শিশু; বাচ্চা"
     },
     {
       "hanzi": "女孩儿",
       "pinyin": "nǚháir",
       "pos": "n.",
       "english": "girl",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মেয়ে"
     },
     {
       "hanzi": "姓",
       "pinyin": "xìng",
       "pos": "v.",
       "english": "be surnamed",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পদবি হওয়া"
     },
     {
       "hanzi": "眼睛",
       "pinyin": "yǎnjing",
       "pos": "n.",
       "english": "eye",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "চোখ"
     },
     {
       "hanzi": "跳舞",
       "pinyin": "tiàowǔ",
       "pos": "v.",
       "english": "dance",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নাচা"
     }
   ],
   "texts": [

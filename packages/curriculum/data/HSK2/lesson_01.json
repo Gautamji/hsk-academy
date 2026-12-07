@@ -27,105 +27,120 @@
       "pinyin": "jiù",
       "pos": "adv.",
       "english": "exactly; precisely",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ঠিক; একেবারে"
     },
     {
       "hanzi": "给",
       "pinyin": "gěi",
       "pos": "prep.",
       "english": "(used to introduce the recipient of an action) to; for",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "(কাজের প্রাপক বোঝাতে) -কে; জন্য"
     },
     {
       "hanzi": "让",
       "pinyin": "ràng",
       "pos": "v.",
       "english": "let; allow",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দেওয়া; অনুমতি দেওয়া"
     },
     {
       "hanzi": "接",
       "pinyin": "jiē",
       "pos": "v.",
       "english": "meet; welcome; receive",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এগিয়ে নিয়ে আসা; অভ্যর্থনা জানানো; গ্রহণ করা"
     },
     {
       "hanzi": "次",
       "pinyin": "cì",
       "pos": "m.",
       "english": "(indicating how many times or which time something happens) time; occurrence",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বার; দফা (সংখ্যা গণনার একক)"
     },
     {
       "hanzi": "旅游",
       "pinyin": "lǚyóu",
       "pos": "v.",
       "english": "travel; make a tour",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভ্রমণ করা; বেড়াতে যাওয়া"
     },
     {
       "hanzi": "帮忙",
       "pinyin": "bāngmáng",
       "pos": "v.",
       "english": "help",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সাহায্য করা"
     },
     {
       "hanzi": "不好意思",
       "pinyin": "bù hǎoyisi",
       "pos": "",
       "english": "find it embarrassing (to do sth)",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "লজ্জিত বা সংকুচিত বোধ করা; বিব্রত হওয়া"
     },
     {
       "hanzi": "已经",
       "pinyin": "yǐjīng",
       "pos": "adv.",
       "english": "already",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ইতিমধ্যে; এরই মধ্যে"
     },
     {
       "hanzi": "那",
       "pinyin": "nà",
       "pos": "conj.",
       "english": "then",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "তাহলে; তবে"
     },
     {
       "hanzi": "介绍",
       "pinyin": "jièshào",
       "pos": "v.",
       "english": "introduce",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পরিচয় করিয়ে দেওয়া"
     },
     {
       "hanzi": "有时",
       "pinyin": "yǒushí",
       "pos": "adv.",
       "english": "sometimes",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মাঝে মাঝে; কখনো কখনো"
     },
     {
       "hanzi": "懂",
       "pinyin": "dǒng",
       "pos": "v.",
       "english": "understand; know",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বোঝা; জানা"
     },
     {
       "hanzi": "意思",
       "pinyin": "yìsi",
       "pos": "n.",
       "english": "meaning; idea",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "অর্থ; ধারণা"
     },
     {
       "hanzi": "北京烤鸭",
       "pinyin": "Běijīng Kǎoyā",
       "pos": "n.",
       "english": "Peking Duck",
-      "proper_noun": true
+      "proper_noun": true,
+      "bengali": "পিকিং ডাক (বেইজিং রোস্ট হাঁস)"
     }
   ],
   "texts": [

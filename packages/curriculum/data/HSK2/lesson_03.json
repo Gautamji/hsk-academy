@@ -27,105 +27,120 @@
       "pinyin": "huílái",
       "pos": "v.",
       "english": "come back",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ফিরে আসা"
     },
     {
       "hanzi": "这么",
       "pinyin": "zhème",
       "pos": "pron.",
       "english": "so",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এত; এমন"
     },
     {
       "hanzi": "完",
       "pinyin": "wán",
       "pos": "v.",
       "english": "end; complete",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শেষ হওয়া; সম্পন্ন করা"
     },
     {
       "hanzi": "一起",
       "pinyin": "yìqǐ",
       "pos": "adv.",
       "english": "together",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "একসাথে"
     },
     {
       "hanzi": "出去",
       "pinyin": "chūqù",
       "pos": "v.",
       "english": "go/get out",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বাইরে যাওয়া"
     },
     {
       "hanzi": "洗",
       "pinyin": "xǐ",
       "pos": "v.",
       "english": "wash",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ধোয়া"
     },
     {
       "hanzi": "自己",
       "pinyin": "zìjǐ",
       "pos": "pron.",
       "english": "oneself",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নিজে; নিজেকে"
     },
     {
       "hanzi": "拿",
       "pinyin": "ná",
       "pos": "v.",
       "english": "take; hold",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নেওয়া; ধরা"
     },
     {
       "hanzi": "手",
       "pinyin": "shǒu",
       "pos": "n.",
       "english": "hand",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হাত"
     },
     {
       "hanzi": "为什么",
       "pinyin": "wèi shénme",
       "pos": "",
       "english": "why",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কেন"
     },
     {
       "hanzi": "不错",
       "pinyin": "búcuò",
       "pos": "adj.",
       "english": "not bad; pretty good",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "মন্দ নয়; বেশ ভালো"
     },
     {
       "hanzi": "送",
       "pinyin": "sòng",
       "pos": "v.",
       "english": "accompany sb to his destination; give (as a gift)",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "এগিয়ে দেওয়া; উপহার দেওয়া"
     },
     {
       "hanzi": "回去",
       "pinyin": "huíqù",
       "pos": "v.",
       "english": "return; go back",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ফিরে যাওয়া"
     },
     {
       "hanzi": "每",
       "pinyin": "měi",
       "pos": "pron.",
       "english": "each; every",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্রতি; প্রত্যেক"
     },
     {
       "hanzi": "累",
       "pinyin": "lèi",
       "pos": "adj.",
       "english": "tired; weary",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ক্লান্ত; পরিশ্রান্ত"
     }
   ],
   "texts": [

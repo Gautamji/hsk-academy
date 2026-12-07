@@ -23,98 +23,112 @@
       "pinyin": "kāixué",
       "pos": "v.",
       "english": "(of a school) begin",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "স্কুল বা ক্লাস শুরু হওয়া"
     },
     {
       "hanzi": "门",
       "pinyin": "mén",
       "pos": "n.",
       "english": "door",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দরজা"
     },
     {
       "hanzi": "后面",
       "pinyin": "hòumiàn",
       "pos": "n.",
       "english": "back",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পেছনে; পেছনের দিক"
     },
     {
       "hanzi": "笔",
       "pinyin": "bǐ",
       "pos": "n.",
       "english": "pen; pencil",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কলম; পেনসিল"
     },
     {
       "hanzi": "帮",
       "pinyin": "bāng",
       "pos": "v.",
       "english": "help",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সাহায্য করা"
     },
     {
       "hanzi": "考试",
       "pinyin": "kǎoshì",
       "pos": "v./n.",
       "english": "take an examination; examination",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পরীক্ষা দেওয়া; পরীক্ষা"
     },
     {
       "hanzi": "词",
       "pinyin": "cí",
       "pos": "n.",
       "english": "word",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শব্দ"
     },
     {
       "hanzi": "本子",
       "pinyin": "běnzi",
       "pos": "n.",
       "english": "notebook",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খাতা; নোটবুক"
     },
     {
       "hanzi": "错",
       "pinyin": "cuò",
       "pos": "adj.",
       "english": "wrong; mistaken",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভুল"
     },
     {
       "hanzi": "题",
       "pinyin": "tí",
       "pos": "n.",
       "english": "question; problem",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্রশ্ন; সমস্যা"
     },
     {
       "hanzi": "还是",
       "pinyin": "háishi",
       "pos": "conj.",
       "english": "or",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নাকি; অথবা"
     },
     {
       "hanzi": "考",
       "pinyin": "kǎo",
       "pos": "v.",
       "english": "take an examination",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "পরীক্ষা দেওয়া"
     },
     {
       "hanzi": "快要",
       "pinyin": "kuàiyào",
       "pos": "adv.",
       "english": "on the verge of; about to",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "প্রায়; শীঘ্রই হতে চলেছে"
     },
     {
       "hanzi": "笑",
       "pinyin": "xiào",
       "pos": "v.",
       "english": "smile; laugh",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হাসা"
     }
   ],
   "texts": [

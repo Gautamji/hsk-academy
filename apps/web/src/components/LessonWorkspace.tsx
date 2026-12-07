@@ -210,7 +210,8 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
                   🔊 Listen
                 </button>
               </div>
-              <div className="mt-2 text-sm text-slate-800">{v.english}</div>
+              <div className="mt-2 text-sm font-medium text-slate-800">{v.english}</div>
+              {v.bengali && <div className="mt-0.5 text-sm text-slate-600">{v.bengali}</div>}
               {v.pos && <span className="mt-2 inline-block rounded bg-slate-100 px-2 py-0.5 text-xs text-slate-600">{v.pos}</span>}
             </div>
           ))}

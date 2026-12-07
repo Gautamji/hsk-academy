@@ -22,26 +22,166 @@
     }
   ],
   "vocabulary": [
-    {"hanzi": "可以", "pinyin": "kěyǐ", "pos": "mod.", "english": "can; may", "proper_noun": false},
-    {"hanzi": "再", "pinyin": "zài", "pos": "adv.", "english": "once more; again", "proper_noun": false},
-    {"hanzi": "问题", "pinyin": "wèntí", "pos": "n.", "english": "question; problem", "proper_noun": false},
-    {"hanzi": "卖", "pinyin": "mài", "pos": "v.", "english": "sell", "proper_noun": false},
-    {"hanzi": "打电话", "pinyin": "dǎ diànhuà", "pos": "", "english": "make a phone call; call", "proper_noun": false},
-    {"hanzi": "一下", "pinyin": "yíxià", "pos": "num.-m.", "english": "(used after a verb as its complement, indicating an act or an attempt) one time; once", "proper_noun": false},
-    {"hanzi": "服务员", "pinyin": "fúwùyuán", "pos": "n.", "english": "attendant; waiter; waitress", "proper_noun": false},
-    {"hanzi": "女士", "pinyin": "nǚshì", "pos": "n.", "english": "lady; madam", "proper_noun": false},
-    {"hanzi": "请", "pinyin": "qǐng", "pos": "v.", "english": "please", "proper_noun": false},
-    {"hanzi": "坐", "pinyin": "zuò", "pos": "v.", "english": "sit", "proper_noun": false},
-    {"hanzi": "给", "pinyin": "gěi", "pos": "v.", "english": "give", "proper_noun": false},
-    {"hanzi": "杯", "pinyin": "bēi", "pos": "n.", "english": "cup; glass", "proper_noun": false},
-    {"hanzi": "要", "pinyin": "yào", "pos": "v.", "english": "demand; ask for", "proper_noun": false},
-    {"hanzi": "早饭", "pinyin": "zǎofàn", "pos": "n.", "english": "breakfast", "proper_noun": false},
-    {"hanzi": "这个", "pinyin": "zhège", "pos": "pron.", "english": "this", "proper_noun": false},
-    {"hanzi": "面包", "pinyin": "miànbāo", "pos": "n.", "english": "bread", "proper_noun": false},
-    {"hanzi": "鸡蛋", "pinyin": "jīdàn", "pos": "n.", "english": "(hen's) egg", "proper_noun": false},
-    {"hanzi": "先生", "pinyin": "xiānsheng", "pos": "n.", "english": "gentleman; sir", "proper_noun": false},
-    {"hanzi": "一半", "pinyin": "yíbàn", "pos": "num.", "english": "one half; half", "proper_noun": false},
-    {"hanzi": "茶", "pinyin": "chá", "pos": "n.", "english": "tea", "proper_noun": false}
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "pos": "mod.",
+      "english": "can; may",
+      "proper_noun": false,
+      "bengali": "পারা; অনুমতি থাকা"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "pos": "adv.",
+      "english": "once more; again",
+      "proper_noun": false,
+      "bengali": "আবার; পুনরায়"
+    },
+    {
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "pos": "n.",
+      "english": "question; problem",
+      "proper_noun": false,
+      "bengali": "প্রশ্ন; সমস্যা"
+    },
+    {
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "pos": "v.",
+      "english": "sell",
+      "proper_noun": false,
+      "bengali": "বিক্রি করা"
+    },
+    {
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "pos": "",
+      "english": "make a phone call; call",
+      "proper_noun": false,
+      "bengali": "ফোন করা; কল করা"
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "pos": "num.-m.",
+      "english": "(used after a verb as its complement, indicating an act or an attempt) one time; once",
+      "proper_noun": false,
+      "bengali": "একবার; একটু (ক্রিয়ার পরে সংক্ষিপ্ত বা হালকা কাজ বোঝাতে ব্যবহৃত)"
+    },
+    {
+      "hanzi": "服务员",
+      "pinyin": "fúwùyuán",
+      "pos": "n.",
+      "english": "attendant; waiter; waitress",
+      "proper_noun": false,
+      "bengali": "পরিচারক; ওয়েটার; ওয়েট্রেস"
+    },
+    {
+      "hanzi": "女士",
+      "pinyin": "nǚshì",
+      "pos": "n.",
+      "english": "lady; madam",
+      "proper_noun": false,
+      "bengali": "মহিলা; ম্যাডাম"
+    },
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "pos": "v.",
+      "english": "please",
+      "proper_noun": false,
+      "bengali": "অনুগ্রহ করে; দয়া করে"
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "pos": "v.",
+      "english": "sit",
+      "proper_noun": false,
+      "bengali": "বসা"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "pos": "v.",
+      "english": "give",
+      "proper_noun": false,
+      "bengali": "দেওয়া"
+    },
+    {
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "pos": "n.",
+      "english": "cup; glass",
+      "proper_noun": false,
+      "bengali": "কাপ; গ্লাস"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": "v.",
+      "english": "demand; ask for",
+      "proper_noun": false,
+      "bengali": "চাওয়া; দাবি করা"
+    },
+    {
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn",
+      "pos": "n.",
+      "english": "breakfast",
+      "proper_noun": false,
+      "bengali": "সকালের নাশতা"
+    },
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "pos": "pron.",
+      "english": "this",
+      "proper_noun": false,
+      "bengali": "এটি; এইটা"
+    },
+    {
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "pos": "n.",
+      "english": "bread",
+      "proper_noun": false,
+      "bengali": "রুটি; পাউরুটি"
+    },
+    {
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "pos": "n.",
+      "english": "(hen's) egg",
+      "proper_noun": false,
+      "bengali": "(মুরগির) ডিম"
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "pos": "n.",
+      "english": "gentleman; sir",
+      "proper_noun": false,
+      "bengali": "ভদ্রলোক; মহাশয়; স্যার"
+    },
+    {
+      "hanzi": "一半",
+      "pinyin": "yíbàn",
+      "pos": "num.",
+      "english": "one half; half",
+      "proper_noun": false,
+      "bengali": "অর্ধেক; আধা"
+    },
+    {
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "pos": "n.",
+      "english": "tea",
+      "proper_noun": false,
+      "bengali": "চা"
+    }
   ],
   "texts": [
     {
@@ -220,80 +360,236 @@
       "section": "热身 Warm-Up",
       "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
       "items": [
-        {"num": "1", "question": "Picture 1 (hand giving a book to another hand)", "answer": "C 给 (gěi)", "filled_sentence": "C 给", "note": "Picture-word matching"},
-        {"num": "2", "question": "Picture 2 (loaf of bread)", "answer": "A 面包 (miànbāo)", "filled_sentence": "A 面包", "note": "Picture-word matching"},
-        {"num": "3", "question": "Picture 3 (waiter gesturing 'please')", "answer": "F 请 (qǐng)", "filled_sentence": "F 请", "note": "Picture-word matching"},
-        {"num": "4", "question": "Picture 4 (two women talking)", "answer": "B 说 (shuō)", "filled_sentence": "B 说", "note": "Picture-word matching"},
-        {"num": "5", "question": "Picture 5 (glass of green tea)", "answer": "D 茶 (chá)", "filled_sentence": "D 茶", "note": "Picture-word matching"},
-        {"num": "6", "question": "Picture 6 (half an apple)", "answer": "E 一半 (yíbàn)", "filled_sentence": "E 一半", "note": "Picture-word matching"}
+        {
+          "num": "1",
+          "question": "Picture 1 (hand giving a book to another hand)",
+          "answer": "C 给 (gěi)",
+          "filled_sentence": "C 给",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (loaf of bread)",
+          "answer": "A 面包 (miànbāo)",
+          "filled_sentence": "A 面包",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (waiter gesturing 'please')",
+          "answer": "F 请 (qǐng)",
+          "filled_sentence": "F 请",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (two women talking)",
+          "answer": "B 说 (shuō)",
+          "filled_sentence": "B 说",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (glass of green tea)",
+          "answer": "D 茶 (chá)",
+          "filled_sentence": "D 茶",
+          "note": "Picture-word matching"
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (half an apple)",
+          "answer": "E 一半 (yíbàn)",
+          "filled_sentence": "E 一半",
+          "note": "Picture-word matching"
+        }
       ]
     },
     {
       "section": "课文 1 听力选择 Text 1 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (13-1)",
       "items": [
-        {"num": "1", "question": "白家月想再问王老师（ ）。 A 一个问题 B 两个问题 C 这个问题", "answer": "A 一个问题", "filled_sentence": "白家月想再问王老师一个问题。", "note": "Based on Text 1 dialogue"},
-        {"num": "2", "question": "王老师（ ）那里卖不卖手机。 A 知道 B 不知道 C 也想知道", "answer": "B 不知道", "filled_sentence": "王老师不知道那里卖不卖手机。", "note": "Based on Text 1 dialogue"}
+        {
+          "num": "1",
+          "question": "白家月想再问王老师（ ）。 A 一个问题 B 两个问题 C 这个问题",
+          "answer": "A 一个问题",
+          "filled_sentence": "白家月想再问王老师一个问题。",
+          "note": "Based on Text 1 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "王老师（ ）那里卖不卖手机。 A 知道 B 不知道 C 也想知道",
+          "answer": "B 不知道",
+          "filled_sentence": "王老师不知道那里卖不卖手机。",
+          "note": "Based on Text 1 dialogue"
+        }
       ]
     },
     {
       "section": "课文 1 回答问题 Text 1 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "白家月还有什么问题？ What other questions does Bai Jiayue have?", "answer": "那个小店卖不卖手机？", "filled_sentence": "白家月问那个小店卖不卖手机。", "note": ""},
-        {"num": "2", "question": "王老师对白家月说了什么？ What does Ms. Wang say to Bai Jiayue?", "answer": "我不知道。你可以打电话问一下。", "filled_sentence": "王老师说：“我不知道。你可以打电话问一下。”", "note": ""}
+        {
+          "num": "1",
+          "question": "白家月还有什么问题？ What other questions does Bai Jiayue have?",
+          "answer": "那个小店卖不卖手机？",
+          "filled_sentence": "白家月问那个小店卖不卖手机。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王老师对白家月说了什么？ What does Ms. Wang say to Bai Jiayue?",
+          "answer": "我不知道。你可以打电话问一下。",
+          "filled_sentence": "王老师说：“我不知道。你可以打电话问一下。”",
+          "note": ""
+        }
       ]
     },
     {
       "section": "课文 2 听力选择 Text 2 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (13-3)",
       "items": [
-        {"num": "1", "question": "王一雪要喝（ ）。 A 水 B 茶 C 牛奶", "answer": "C 牛奶", "filled_sentence": "王一雪要喝牛奶。", "note": "Based on Text 2 dialogue"},
-        {"num": "2", "question": "王一雪还想吃（ ）。 A 包子 B 面条儿 C 面包和鸡蛋", "answer": "C 面包和鸡蛋", "filled_sentence": "王一雪还想吃面包和鸡蛋。", "note": "Based on Text 2 dialogue"}
+        {
+          "num": "1",
+          "question": "王一雪要喝（ ）。 A 水 B 茶 C 牛奶",
+          "answer": "C 牛奶",
+          "filled_sentence": "王一雪要喝牛奶。",
+          "note": "Based on Text 2 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "王一雪还想吃（ ）。 A 包子 B 面条儿 C 面包和鸡蛋",
+          "answer": "C 面包和鸡蛋",
+          "filled_sentence": "王一雪还想吃面包和鸡蛋。",
+          "note": "Based on Text 2 dialogue"
+        }
       ]
     },
     {
       "section": "课文 2 回答问题 Text 2 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "服务员问王一雪什么问题了？ What does the waitress ask Wang Yixue?", "answer": "您喝什么？您还要什么？", "filled_sentence": "服务员问王一雪喝什么，还要什么。", "note": ""},
-        {"num": "2", "question": "王一雪吃早饭了吗？ Has Wang Yixue had breakfast?", "answer": "没有（她还没吃早饭）。", "filled_sentence": "王一雪还没吃早饭。", "note": ""}
+        {
+          "num": "1",
+          "question": "服务员问王一雪什么问题了？ What does the waitress ask Wang Yixue?",
+          "answer": "您喝什么？您还要什么？",
+          "filled_sentence": "服务员问王一雪喝什么，还要什么。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪吃早饭了吗？ Has Wang Yixue had breakfast?",
+          "answer": "没有（她还没吃早饭）。",
+          "filled_sentence": "王一雪还没吃早饭。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "课文 3 听力选择 Text 3 Listening",
       "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer. (13-5)",
       "items": [
-        {"num": "1", "question": "刘明想吃（ ）。 A 米饭 B 饺子 C 米饭和饺子", "answer": "B 饺子", "filled_sentence": "刘明想吃饺子。", "note": "Based on Text 3 dialogue"},
-        {"num": "2", "question": "刘明想喝（ ）。 A 水 B 茶 C 牛奶", "answer": "B 茶", "filled_sentence": "刘明想喝茶。", "note": "Based on Text 3 dialogue"}
+        {
+          "num": "1",
+          "question": "刘明想吃（ ）。 A 米饭 B 饺子 C 米饭和饺子",
+          "answer": "B 饺子",
+          "filled_sentence": "刘明想吃饺子。",
+          "note": "Based on Text 3 dialogue"
+        },
+        {
+          "num": "2",
+          "question": "刘明想喝（ ）。 A 水 B 茶 C 牛奶",
+          "answer": "B 茶",
+          "filled_sentence": "刘明想喝茶。",
+          "note": "Based on Text 3 dialogue"
+        }
       ]
     },
     {
       "section": "课文 3 回答问题 Text 3 Comprehension",
       "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
       "items": [
-        {"num": "1", "question": "刘明想要多少饺子？ How many jiaozi does Liu Ming want?", "answer": "半斤（20个）。", "filled_sentence": "刘明想要半斤（20个）饺子。", "note": ""},
-        {"num": "2", "question": "刘明要米饭了吗？ Does Liu Ming order rice?", "answer": "没有（他没要米饭）。", "filled_sentence": "刘明没要米饭。", "note": ""}
+        {
+          "num": "1",
+          "question": "刘明想要多少饺子？ How many jiaozi does Liu Ming want?",
+          "answer": "半斤（20个）。",
+          "filled_sentence": "刘明想要半斤（20个）饺子。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘明要米饭了吗？ Does Liu Ming order rice?",
+          "answer": "没有（他没要米饭）。",
+          "filled_sentence": "刘明没要米饭。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "综合练习 选词填空 Comprehensive Exercises - Fill in the Blanks",
       "prompt": "选词填空。Choose the proper words to fill in the blanks. (Options: A 一下, B 可以, C 给, D 问题, E 要)",
       "items": [
-        {"num": "1", "question": "请____我一杯热水。", "answer": "C 给", "filled_sentence": "请给我一杯热水。", "note": ""},
-        {"num": "2", "question": "我们____一斤饺子。", "answer": "E 要", "filled_sentence": "我们要一斤饺子。", "note": ""},
-        {"num": "3", "question": "A: 我____坐这儿吗？ B: 没____，请坐。", "answer": "B 可以; D 问题", "filled_sentence": "A: 我可以坐这儿吗？ B: 没问题，请坐。", "note": ""},
-        {"num": "4", "question": "A: 这个商店卖不卖手机？ B: 你可以去问____。", "answer": "A 一下", "filled_sentence": "A: 这个商店卖不卖手机？ B: 你可以去问一下。", "note": ""}
+        {
+          "num": "1",
+          "question": "请____我一杯热水。",
+          "answer": "C 给",
+          "filled_sentence": "请给我一杯热水。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我们____一斤饺子。",
+          "answer": "E 要",
+          "filled_sentence": "我们要一斤饺子。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A: 我____坐这儿吗？ B: 没____，请坐。",
+          "answer": "B 可以; D 问题",
+          "filled_sentence": "A: 我可以坐这儿吗？ B: 没问题，请坐。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "A: 这个商店卖不卖手机？ B: 你可以去问____。",
+          "answer": "A 一下",
+          "filled_sentence": "A: 这个商店卖不卖手机？ B: 你可以去问一下。",
+          "note": ""
+        }
       ]
     },
     {
       "section": "综合练习 看图描述 Comprehensive Exercises - Describe the Pictures",
       "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
       "items": [
-        {"num": "1", "question": "Picture 1 (woman raising hand in meeting/class): 我____？", "answer": "可以问您一个问题吗", "filled_sentence": "我可以问您一个问题吗？", "note": "Sample answer"},
-        {"num": "2", "question": "Picture 2 (girl with tray standing at table): 你好！我____坐这儿吗？", "answer": "可以", "filled_sentence": "你好！我可以坐这儿吗？", "note": ""},
-        {"num": "3", "question": "Picture 3 (kettle pouring hot water into cup): 我____热水，请____我____。", "answer": "要喝; 给; 一杯", "filled_sentence": "我要喝热水，请给我一杯。", "note": "Sample answer"},
-        {"num": "4", "question": "Picture 4 (plate of dumplings): 服务员：请问，____？ 刘明：我要____。", "answer": "您要什么; 一斤饺子（或：半斤饺子）", "filled_sentence": "服务员：请问，您要什么？ 刘明：我要一斤饺子。", "note": "Sample answer"}
+        {
+          "num": "1",
+          "question": "Picture 1 (woman raising hand in meeting/class): 我____？",
+          "answer": "可以问您一个问题吗",
+          "filled_sentence": "我可以问您一个问题吗？",
+          "note": "Sample answer"
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (girl with tray standing at table): 你好！我____坐这儿吗？",
+          "answer": "可以",
+          "filled_sentence": "你好！我可以坐这儿吗？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (kettle pouring hot water into cup): 我____热水，请____我____。",
+          "answer": "要喝; 给; 一杯",
+          "filled_sentence": "我要喝热水，请给我一杯。",
+          "note": "Sample answer"
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (plate of dumplings): 服务员：请问，____？ 刘明：我要____。",
+          "answer": "您要什么; 一斤饺子（或：半斤饺子）",
+          "filled_sentence": "服务员：请问，您要什么？ 刘明：我要一斤饺子。",
+          "note": "Sample answer"
+        }
       ]
     }
   ],

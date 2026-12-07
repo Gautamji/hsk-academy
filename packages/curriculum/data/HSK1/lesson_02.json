@@ -27,105 +27,120 @@
       "pinyin": "qǐngwèn",
       "pos": "v.",
       "english": "excuse me",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দয়া করে বলুন / মাফ করবেন"
     },
     {
       "hanzi": "你",
       "pinyin": "nǐ",
       "pos": "pron.",
       "english": "(singular) you",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "তুমি / আপনি"
     },
     {
       "hanzi": "叫",
       "pinyin": "jiào",
       "pos": "v.",
       "english": "be called as",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ডাকা / নাম হওয়া"
     },
     {
       "hanzi": "什么",
       "pinyin": "shénme",
       "pos": "pron.",
       "english": "what",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কী"
     },
     {
       "hanzi": "名字",
       "pinyin": "míngzi",
       "pos": "n.",
       "english": "name",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নাম"
     },
     {
       "hanzi": "我",
       "pinyin": "wǒ",
       "pos": "pron.",
       "english": "I; me",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আমি / আমাকে"
     },
     {
       "hanzi": "不",
       "pinyin": "bù",
       "pos": "adv.",
       "english": "not; no",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "না"
     },
     {
       "hanzi": "是",
       "pinyin": "shì",
       "pos": "v.",
       "english": "be",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "হওয়া / হয়"
     },
     {
       "hanzi": "对不起",
       "pinyin": "duìbuqǐ",
       "pos": "v.",
       "english": "sorry",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "দুঃখিত / মাফ করবেন"
     },
     {
       "hanzi": "没关系",
       "pinyin": "méi guānxi",
       "pos": "",
       "english": "that's all right; never mind",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কোনো ব্যাপার না / কিছু মনে করবেন না"
     },
     {
       "hanzi": "没事",
       "pinyin": "méishì",
       "pos": "v.",
       "english": "it doesn't matter",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "কোনো সমস্যা নেই / কিছু না"
     },
     {
       "hanzi": "很",
       "pinyin": "hěn",
       "pos": "adv.",
       "english": "very",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খুব"
     },
     {
       "hanzi": "高兴",
       "pinyin": "gāoxìng",
       "pos": "adj.",
       "english": "glad; happy",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "খুশি / আনন্দিত"
     },
     {
       "hanzi": "认识",
       "pinyin": "rènshi",
       "pos": "v.",
       "english": "know; become acquainted with",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "চেনা / পরিচিত হওয়া"
     },
     {
       "hanzi": "也",
       "pinyin": "yě",
       "pos": "adv.",
       "english": "also; too",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ও / আরও"
     }
   ],
   "texts": [

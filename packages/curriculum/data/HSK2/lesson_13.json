@@ -23,91 +23,104 @@
       "pinyin": "xīnnián",
       "pos": "n.",
       "english": "New Year",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "নববর্ষ; নতুন বছর"
     },
     {
       "hanzi": "教",
       "pinyin": "jiāo",
       "pos": "v.",
       "english": "teach",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "শেখানো; পড়ানো"
     },
     {
       "hanzi": "花",
       "pinyin": "huā",
       "pos": "n.",
       "english": "flower",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ফুল"
     },
     {
       "hanzi": "希望",
       "pinyin": "xīwàng",
       "pos": "v.",
       "english": "hope; wish",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "আশা করা; কামনা করা"
     },
     {
       "hanzi": "上面",
       "pinyin": "shàngmiàn",
       "pos": "n.",
       "english": "surface of an object",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "উপর; উপরিভাগ"
     },
     {
       "hanzi": "洗手间",
       "pinyin": "xǐshǒujiān",
       "pos": "n.",
       "english": "washroom; restroom",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ওয়াশরুম; শৌচাগার"
     },
     {
       "hanzi": "里面",
       "pinyin": "lǐmiàn",
       "pos": "n.",
       "english": "inside",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ভেতরে"
     },
     {
       "hanzi": "笔",
       "pinyin": "bǐ",
       "pos": "m.",
       "english": "stroke",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "টান; আঁচড় (অক্ষরের রেখা)"
     },
     {
       "hanzi": "可能",
       "pinyin": "kěnéng",
       "pos": "v.",
       "english": "probably; can",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সম্ভবত; হতে পারে"
     },
     {
       "hanzi": "上网",
       "pinyin": "shàngwǎng",
       "pos": "v.",
       "english": "go online",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ইন্টারনেট ব্যবহার করা; অনলাইনে যাওয়া"
     },
     {
       "hanzi": "那样",
       "pinyin": "nàyàng",
       "pos": "pron.",
       "english": "so that",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "সেইরকম; ওভাবে"
     },
     {
       "hanzi": "告诉",
       "pinyin": "gàosu",
       "pos": "v.",
       "english": "tell",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "বলা; জানানো"
     },
     {
       "hanzi": "班",
       "pinyin": "bān",
       "pos": "n.",
       "english": "class",
-      "proper_noun": false
+      "proper_noun": false,
+      "bengali": "ক্লাস; শ্রেণি"
     }
   ],
   "texts": [
