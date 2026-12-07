@@ -12,8 +12,6 @@ function TeacherDashboardPage() {
   const { data: session, isPending } = useSession();
   const userRole = String((session?.user as Record<string, unknown> | undefined)?.role ?? "student");
 
-  const [inviteCode, setInviteCode] = useState("");
-  const [inviteMessage, setInviteMessage] = useState<string | null>(null);
   const [studentEmail, setStudentEmail] = useState("");
   const [grantFreeAccess, setGrantFreeAccess] = useState(true);
   const [addedStudents, setAddedStudents] = useState<Array<{ email: string; status: string }>>([]);
@@ -83,41 +81,17 @@ function TeacherDashboardPage() {
 
   if (userRole !== "teacher" && userRole !== "admin" && userRole !== "super_admin") {
     return (
-      <div className="mx-auto max-w-lg rounded-2xl border border-slate-200 bg-white p-8 shadow-xs">
-        <h1 className="text-xl font-bold text-slate-900">Teacher Access Onboarding</h1>
+      <div className="mx-auto max-w-lg rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-xs">
+        <h1 className="text-xl font-bold text-slate-900">Instructor Access Only</h1>
         <p className="mt-2 text-sm text-slate-600">
-          You are currently signed in as a <strong>Student</strong> ({session.user.email}). Enter an admin-issued
-          teacher invite code to activate your teacher classroom.
+          You are currently signed in as a student ({session.user.email}). This workspace is reserved for your teacher.
         </p>
-        <div className="mt-4 flex gap-2">
-          <input
-            type="text"
-            value={inviteCode}
-            onChange={(e) => setInviteCode(e.target.value)}
-            placeholder="Enter invite code (e.g. TCH-XXXXXX)"
-            className="flex-1 rounded-xl border border-slate-300 px-3.5 py-2 text-sm"
-          />
-          <button
-            type="button"
-            onClick={async () => {
-              setInviteMessage(null);
-              const res = await fetch("/api/trpc/teacherOnboarding.claimInvite", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ code: inviteCode }),
-              });
-              if (res.ok) {
-                window.location.reload();
-              } else {
-                setInviteMessage("Invalid or already claimed invite code.");
-              }
-            }}
-            className="rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
-          >
-            Activate
-          </button>
-        </div>
-        {inviteMessage && <p className="mt-2 text-xs text-rose-600">{inviteMessage}</p>}
+        <Link
+          to="/learn"
+          className="mt-5 inline-block rounded-xl bg-red-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-red-700"
+        >
+          Go to My Lessons →
+        </Link>
       </div>
     );
   }

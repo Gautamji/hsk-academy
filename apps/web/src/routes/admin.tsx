@@ -43,7 +43,6 @@ function AdminDashboardPage() {
   const [feeModel, setFeeModel] = useState<"percent" | "per_student">("percent");
   const [feeRate, setFeeRate] = useState<number>(10); // 10% default or ₹50/student
   const [users, setUsers] = useState<AdminUserRow[]>([]);
-  const [generatedCode, setGeneratedCode] = useState<string | null>(null);
 
   useEffect(() => {
     if (userRole !== "admin" && userRole !== "super_admin") return;
@@ -132,38 +131,6 @@ function AdminDashboardPage() {
             <div className="mt-1 text-2xl font-extrabold text-slate-900">{c.value}</div>
           </div>
         ))}
-      </section>
-
-      {/* Teacher Invite Generator */}
-      <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
-        <h2 className="text-base font-bold text-slate-900">Onboard a New Teacher</h2>
-        <p className="mt-1 text-xs text-slate-500">
-          Generate a single-use invite code so a new teacher can activate their classroom dashboard.
-        </p>
-        <div className="mt-3 flex items-center gap-3">
-          <button
-            type="button"
-            onClick={async () => {
-              const res = await fetch("/api/trpc/teacherOnboarding.createInvite", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ maxStudentSeats: 50 }),
-              });
-              if (res.ok) {
-                const json = (await res.json()) as { result?: { data?: { code: string } } };
-                if (json?.result?.data?.code) setGeneratedCode(json.result.data.code);
-              }
-            }}
-            className="rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white hover:bg-red-700"
-          >
-            Generate Teacher Invite Code
-          </button>
-          {generatedCode && (
-            <span className="rounded-lg bg-emerald-50 px-3 py-1.5 font-mono text-sm font-bold text-emerald-800">
-              {generatedCode}
-            </span>
-          )}
-        </div>
       </section>
 
       {/* Super Admin Revenue & Platform Fee Calculator */}

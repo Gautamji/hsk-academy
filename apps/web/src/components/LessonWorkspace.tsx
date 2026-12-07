@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import HanziWriter from "hanzi-writer";
 import type { LessonData } from "@hsk/curriculum";
+import { InteractiveExercises } from "./InteractiveExercises";
 
 type Tab = "video" | "vocab" | "dialogue" | "grammar" | "writing" | "quiz";
 
@@ -46,8 +47,6 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
     const firstWord = lesson.vocabulary[0]?.hanzi ?? "好";
     return Array.from(firstWord).find((ch) => /[\u4e00-\u9fff]/.test(ch)) ?? "好";
   });
-  const [quizAnswers, setQuizAnswers] = useState<Record<string, string>>({});
-  const [quizChecked, setQuizChecked] = useState<Record<string, boolean>>({});
   const [videos, setVideos] = useState<MoocVideo[]>([]);
   const writerRef = useRef<HTMLDivElement | null>(null);
   const writerInstanceRef = useRef<HanziWriter | null>(null);
@@ -323,68 +322,7 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
         </div>
       )}
 
-      {tab === "quiz" && (
-        <div className="space-y-6">
-          {lesson.exercises.map((ex, sIdx) => (
-            <div key={sIdx} className="rounded-xl border border-slate-200 bg-white p-5">
-              <h2 className="text-base font-bold text-slate-900">{ex.section}</h2>
-              {ex.prompt && <p className="mt-1 text-sm text-slate-600">{ex.prompt}</p>}
-              <div className="mt-4 space-y-3">
-                {ex.items.map((item, iIdx) => {
-                  const key = `${sIdx}-${iIdx}`;
-                  const userVal = quizAnswers[key] ?? "";
-                  const isChecked = quizChecked[key] ?? false;
-                  const isCorrect =
-                    userVal.trim().toLowerCase() === item.answer.trim().toLowerCase();
-                  return (
-                    <div key={key} className="rounded-lg border border-slate-200 p-3">
-                      <div className="text-sm font-medium text-slate-800">
-                        {item.num}. {item.question}
-                      </div>
-                      <div className="mt-2 flex flex-wrap items-center gap-2">
-                        <input
-                          type="text"
-                          value={userVal}
-                          onChange={(e) =>
-                            setQuizAnswers((prev) => ({ ...prev, [key]: e.target.value }))
-                          }
-                          placeholder="Type your answer..."
-                          className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm focus:border-red-500 focus:outline-none"
-                        />
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setQuizChecked((prev) => ({ ...prev, [key]: true }))
-                          }
-                          className="rounded-lg bg-red-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-red-700"
-                        >
-                          Check
-                        </button>
-                      </div>
-                      {isChecked && (
-                        <div
-                          className={`mt-2 rounded-md p-2 text-xs ${
-                            isCorrect
-                              ? "bg-emerald-50 text-emerald-800"
-                              : "bg-amber-50 text-amber-900"
-                          }`}
-                        >
-                          <strong>{isCorrect ? "Correct!" : "Answer Key:"}</strong> {item.answer}
-                          {item.filled_sentence && (
-                            <div className="mt-1 text-slate-700">
-                              Full sentence: {item.filled_sentence}
-                            </div>
-                          )}
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          ))}
-        </div>
-      )}
+      {tab === "quiz" && <InteractiveExercises lesson={lesson} />}
     </div>
   );
 }

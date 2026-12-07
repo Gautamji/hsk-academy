@@ -16,21 +16,15 @@ function PricingPage() {
   const plans = [
     {
       tier: "student_monthly" as const,
-      name: "Student Monthly",
+      name: "Monthly Learner",
       price: "₹499 / mo",
-      features: ["All 30 HSK 1 & 2 lessons", "Stroke tracing & audio", "Built-in smart flashcards"],
+      features: ["All 30 HSK 1 & 2 lessons", "Finger stroke tracing & Mandarin audio", "Smart flashcards (English & বাংলা)"],
     },
     {
       tier: "student_yearly" as const,
-      name: "Student Yearly",
+      name: "Annual Learner",
       price: "₹3,999 / yr",
-      features: ["Save 33% vs monthly", "Offline study on web & desktop", "All quiz & video lessons"],
-    },
-    {
-      tier: "teacher_pro" as const,
-      name: "Teacher Pro",
-      price: "₹1,499 / mo",
-      features: ["Student mastery & progress dashboard", "Grant free access to 50 students", "Assign homework & due dates"],
+      features: ["Save 33% vs monthly", "Offline study on web & desktop", "Full video guides & interactive quizzes"],
     },
   ];
 
@@ -103,7 +97,7 @@ function PricingPage() {
         </div>
       )}
 
-      <div className="grid gap-6 md:grid-cols-3">
+      <div className="grid gap-6 md:grid-cols-2 max-w-3xl">
         {plans.map((p) => (
           <div key={p.tier} className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
             <div>
