@@ -121,7 +121,13 @@ function buildQuestions(lesson: LessonData, lang: "en" | "bn"): InteractiveQuest
   return questions;
 }
 
-export function InteractiveExercises({ lesson }: { lesson: LessonData }) {
+export function InteractiveExercises({
+  lesson,
+  onComplete,
+}: {
+  lesson: LessonData;
+  onComplete?: (accuracy: number) => void;
+}) {
   const { lang } = useLang();
   const questions = useMemo(() => buildQuestions(lesson, lang), [lesson, lang]);
 
@@ -184,6 +190,8 @@ export function InteractiveExercises({ lesson }: { lesson: LessonData }) {
 
   function handleNext() {
     if (idx + 1 >= questions.length) {
+      const accuracy = Math.round((correctCount / questions.length) * 100);
+      onComplete?.(accuracy);
       setFinished(true);
       return;
     }

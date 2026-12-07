@@ -266,6 +266,161 @@ export const appRouter = router({
       return memberships;
     }),
 
+    myAssignments: protectedProcedure.query(async ({ ctx }) => {
+      const memberships = await ctx.db
+        .select({ classId: classMembers.classId })
+        .from(classMembers)
+        .where(eq(classMembers.studentId, ctx.user.id));
+
+      if (memberships.length === 0) return [];
+      const myProg = await ctx.db
+        .select()
+        .from(lessonProgress)
+        .where(eq(lessonProgress.userId, ctx.user.id));
+
+      const allAssigns = [];
+      for (const m of memberships) {
+        const rows = await ctx.db
+          .select()
+          .from(assignments)
+          .where(eq(assignments.classId, m.classId))
+          .orderBy(desc(assignments.createdAt));
+        for (const a of rows) {
+          const prog = myProg.find((p) => p.course === a.course && p.lessonNum === a.lessonNum);
+          const isDone =
+            a.skillType === "vocab"
+              ? Boolean(prog?.vocabDone)
+              : a.skillType === "grammar"
+                ? Boolean(prog?.grammarDone)
+                : a.skillType === "writing"
+                  ? Boolean(prog?.writingDone)
+                  : a.skillType === "video"
+                    ? Boolean(prog?.videoDone)
+                    : a.skillType === "quiz"
+                      ? (prog?.quizScore ?? 0) >= 60
+                      : Boolean(prog && (prog.quizScore >= 60 || (prog.vocabDone && prog.writingDone)));
+          allAssigns.push({
+            id: a.id,
+            title: a.title,
+            course: a.course,
+            lessonNum: a.lessonNum,
+            skillType: a.skillType,
+            dueAt: a.dueAt,
+            completed: isDone,
+            quizScore: prog?.quizScore ?? 0,
+          });
+        }
+      }
+      return allAssigns;
+    }),
+
+    dashboardData: teacherProcedure.query(async ({ ctx }) => {
+      const teacherClasses = await ctx.db
+        .select()
+        .from(classes)
+        .where(eq(classes.teacherId, ctx.user.id));
+
+      const classIds = teacherClasses.map((c) => c.id);
+      const studentMap = new Map<
+        string,
+        {
+          id: string;
+          name: string;
+          email: string;
+          xp: number;
+          streakDays: number;
+          progress: Array<{
+            course: string;
+            lessonNum: number;
+            vocabDone: boolean;
+            writingDone: boolean;
+            videoDone: boolean;
+            quizScore: number;
+            masteryStatus: string;
+          }>;
+        }
+      >();
+
+      for (const cid of classIds) {
+        const members = await ctx.db
+          .select({
+            id: user.id,
+            name: user.name,
+            email: user.email,
+            xp: user.xp,
+            streakDays: user.streakDays,
+          })
+          .from(classMembers)
+          .innerJoin(user, eq(classMembers.studentId, user.id))
+          .where(eq(classMembers.classId, cid));
+
+        for (const st of members) {
+          if (!studentMap.has(st.id)) {
+            const prog = await ctx.db
+              .select({
+                course: lessonProgress.course,
+                lessonNum: lessonProgress.lessonNum,
+                vocabDone: lessonProgress.vocabDone,
+                writingDone: lessonProgress.writingDone,
+                videoDone: lessonProgress.videoDone,
+                quizScore: lessonProgress.quizScore,
+                masteryStatus: lessonProgress.masteryStatus,
+              })
+              .from(lessonProgress)
+              .where(eq(lessonProgress.userId, st.id));
+            studentMap.set(st.id, { ...st, progress: prog });
+          }
+        }
+      }
+
+      const students = Array.from(studentMap.values());
+      const assignmentList = [];
+      for (const cid of classIds) {
+        const rows = await ctx.db
+          .select()
+          .from(assignments)
+          .where(eq(assignments.classId, cid))
+          .orderBy(desc(assignments.createdAt));
+
+        for (const a of rows) {
+          const completedBy: string[] = [];
+          const missingBy: string[] = [];
+          for (const st of students) {
+            const p = st.progress.find((pr) => pr.course === a.course && pr.lessonNum === a.lessonNum);
+            const done =
+              a.skillType === "vocab"
+                ? Boolean(p?.vocabDone)
+                : a.skillType === "writing"
+                  ? Boolean(p?.writingDone)
+                  : a.skillType === "video"
+                    ? Boolean(p?.videoDone)
+                    : a.skillType === "quiz"
+                      ? (p?.quizScore ?? 0) >= 60
+                      : Boolean(p && (p.quizScore >= 60 || (p.vocabDone && p.writingDone)));
+            if (done) completedBy.push(st.name);
+            else missingBy.push(st.name);
+          }
+          assignmentList.push({
+            id: a.id,
+            classId: a.classId,
+            title: a.title,
+            course: a.course,
+            lessonNum: a.lessonNum,
+            skillType: a.skillType,
+            dueAt: a.dueAt,
+            completedBy,
+            missingBy,
+          });
+        }
+      }
+
+      return {
+        classes: teacherClasses,
+        students,
+        assignments: assignmentList,
+      };
+    }),
+
     assignHomework: teacherProcedure
       .input(
         z.object({

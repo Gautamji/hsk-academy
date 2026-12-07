@@ -51,6 +51,31 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
   const writerRef = useRef<HTMLDivElement | null>(null);
   const writerInstanceRef = useRef<HanziWriter | null>(null);
 
+  const courseKey = lesson.course.replace(/\s+/g, "").toUpperCase() === "HSK2" ? "HSK2" : "HSK1";
+
+  function saveProgress(
+    step: "vocabDone" | "dialogueDone" | "grammarDone" | "writingDone" | "videoDone",
+    quizScore?: number
+  ) {
+    fetch("/api/trpc/progress.saveLessonStep", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        course: courseKey,
+        lessonNum: lesson.lesson_num,
+        step,
+        quizScore,
+      }),
+    }).catch(() => {});
+  }
+
+  useEffect(() => {
+    if (tab === "vocab") saveProgress("vocabDone");
+    else if (tab === "dialogue") saveProgress("dialogueDone");
+    else if (tab === "grammar") saveProgress("grammarDone");
+    else if (tab === "video") saveProgress("videoDone");
+  }, [tab, courseKey, lesson.lesson_num]);
+
   useEffect(() => {
     const courseKey = lesson.course.replace(/\s+/g, "").toUpperCase();
     const inputJson = encodeURIComponent(JSON.stringify({ course: courseKey, lessonNum: lesson.lesson_num }));
@@ -76,7 +101,11 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
       radicalColor: "#2563eb",
     });
     writerInstanceRef.current = writer;
-    writer.quiz();
+    writer.quiz({
+      onComplete: () => {
+        saveProgress("writingDone");
+      },
+    });
     return () => {
       writerInstanceRef.current = null;
     };
@@ -322,7 +351,12 @@ export function LessonWorkspace({ lesson }: { lesson: LessonData }) {
         </div>
       )}
 
-      {tab === "quiz" && <InteractiveExercises lesson={lesson} />}
+      {tab === "quiz" && (
+        <InteractiveExercises
+          lesson={lesson}
+          onComplete={(accuracy) => saveProgress("vocabDone", accuracy)}
+        />
+      )}
     </div>
   );
 }

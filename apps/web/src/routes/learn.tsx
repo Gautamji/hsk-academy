@@ -14,6 +14,18 @@ function LearnPathPage() {
   const [myTeachers, setMyTeachers] = useState<Array<{ className: string; teacherName: string; teacherEmail: string }>>(
     []
   );
+  const [myAssignments, setMyAssignments] = useState<
+    Array<{
+      id: string;
+      title: string;
+      course: "HSK1" | "HSK2";
+      lessonNum: number;
+      skillType: string;
+      dueAt: string | null;
+      completed: boolean;
+      quizScore: number;
+    }>
+  >([]);
 
   useEffect(() => {
     if (!session?.user) return;
@@ -22,6 +34,30 @@ function LearnPathPage() {
       .then((json: { result?: { data?: Array<{ className: string; teacherName: string; teacherEmail: string }> } } | null) => {
         if (json?.result?.data) setMyTeachers(json.result.data);
       })
+      .catch(() => {});
+
+    fetch("/api/trpc/classroom.myAssignments")
+      .then((r) => (r.ok ? r.json() : null))
+      .then(
+        (
+          json: {
+            result?: {
+              data?: Array<{
+                id: string;
+                title: string;
+                course: "HSK1" | "HSK2";
+                lessonNum: number;
+                skillType: string;
+                dueAt: string | null;
+                completed: boolean;
+                quizScore: number;
+              }>;
+            };
+          } | null
+        ) => {
+          if (json?.result?.data) setMyAssignments(json.result.data);
+        }
+      )
       .catch(() => {});
   }, [session?.user]);
 
@@ -118,6 +154,41 @@ function LearnPathPage() {
                   {t.teacherName} · {t.className}
                 </span>
               ))}
+            </div>
+          )}
+
+          {myAssignments.length > 0 && (
+            <div className="mt-5 border-t border-slate-100 pt-4">
+              <h3 className="text-sm font-bold text-slate-900">Your Assigned Homework</h3>
+              <div className="mt-2.5 grid gap-2.5 sm:grid-cols-2">
+                {myAssignments.map((a) => (
+                  <Link
+                    key={a.id}
+                    to="/lesson/$course/$num"
+                    params={{ course: a.course, num: String(a.lessonNum) }}
+                    className={`flex items-center justify-between rounded-xl border p-3 transition ${
+                      a.completed
+                        ? "border-emerald-200 bg-emerald-50/50"
+                        : "border-amber-200 bg-amber-50/50 hover:border-red-300"
+                    }`}
+                  >
+                    <div>
+                      <div className="text-sm font-bold text-slate-900">{a.title}</div>
+                      <div className="text-xs text-slate-500">
+                        {a.course} Lesson {a.lessonNum} · {a.skillType.replace("_", " ")}
+                        {a.dueAt ? ` · Due ${new Date(a.dueAt).toLocaleDateString()}` : ""}
+                      </div>
+                    </div>
+                    <span
+                      className={`rounded-full px-2.5 py-1 text-xs font-bold ${
+                        a.completed ? "bg-emerald-600 text-white" : "bg-amber-400 text-slate-900"
+                      }`}
+                    >
+                      {a.completed ? "Done ✓" : "Start →"}
+                    </span>
+                  </Link>
+                ))}
+              </div>
             </div>
           )}
         </section>

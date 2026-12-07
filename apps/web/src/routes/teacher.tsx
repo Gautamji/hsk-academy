@@ -35,7 +35,87 @@ function TeacherDashboardPage() {
   const [sessDesc, setSessDesc] = useState("");
   const [sessStatus, setSessStatus] = useState<string | null>(null);
 
-  const classJoinCode = "H1-9K2M";
+  // Live D1 Classroom Data (Students, Progress, Homework)
+  const [classesList, setClassesList] = useState<Array<{ id: string; name: string; joinCode: string }>>([]);
+  const [liveStudents, setLiveStudents] = useState<
+    Array<{
+      id: string;
+      name: string;
+      email: string;
+      xp: number;
+      progress: Array<{ course: string; lessonNum: number; quizScore: number; masteryStatus: string }>;
+    }>
+  >([]);
+  const [liveAssignments, setLiveAssignments] = useState<
+    Array<{
+      id: string;
+      title: string;
+      course: string;
+      lessonNum: number;
+      skillType: string;
+      dueAt: string | null;
+      completedBy: string[];
+      missingBy: string[];
+    }>
+  >([]);
+
+  // Assign Homework form
+  const [hwTitle, setHwTitle] = useState("");
+  const [hwCourse, setHwCourse] = useState<"HSK1" | "HSK2">("HSK1");
+  const [hwLesson, setHwLesson] = useState(1);
+  const [hwSkill, setHwSkill] = useState<"full_lesson" | "vocab" | "grammar" | "writing" | "quiz" | "video">(
+    "full_lesson"
+  );
+  const [hwDue, setHwDue] = useState("");
+  const [hwStatus, setHwStatus] = useState<string | null>(null);
+
+  function loadDashboard() {
+    fetch("/api/trpc/classroom.dashboardData")
+      .then((r) => (r.ok ? r.json() : null))
+      .then(
+        (
+          json: {
+            result?: {
+              data?: {
+                classes: Array<{ id: string; name: string; joinCode: string }>;
+                students: Array<{
+                  id: string;
+                  name: string;
+                  email: string;
+                  xp: number;
+                  progress: Array<{ course: string; lessonNum: number; quizScore: number; masteryStatus: string }>;
+                }>;
+                assignments: Array<{
+                  id: string;
+                  title: string;
+                  course: string;
+                  lessonNum: number;
+                  skillType: string;
+                  dueAt: string | null;
+                  completedBy: string[];
+                  missingBy: string[];
+                }>;
+              };
+            };
+          } | null
+        ) => {
+          if (json?.result?.data) {
+            setClassesList(json.result.data.classes);
+            setLiveStudents(json.result.data.students);
+            setLiveAssignments(json.result.data.assignments);
+          }
+        }
+      )
+      .catch(() => {});
+  }
+
+  useEffect(() => {
+    if (userRole === "teacher" || userRole === "admin" || userRole === "super_admin") {
+      loadDashboard();
+    }
+  }, [userRole]);
+
+  const classJoinCode = classesList[0]?.joinCode ?? "H1-9K2M";
   const joinUrl =
     typeof window !== "undefined" ? `${window.location.origin}/join?code=${classJoinCode}` : `/join?code=${classJoinCode}`;
 
@@ -95,12 +175,6 @@ function TeacherDashboardPage() {
       </div>
     );
   }
-
-  const sampleStudents = [
-    { name: "Alice Chen", mastery: ["mastered", "mastered", "practicing", "not_started", "needs_help"] },
-    { name: "Marco Rossi", mastery: ["mastered", "practicing", "practicing", "not_started", "not_started"] },
-    { name: "Priya Sharma", mastery: ["mastered", "mastered", "mastered", "practicing", "not_started"] },
-  ] as const;
 
   const badgeStyle: Record<string, string> = {
     mastered: "bg-emerald-500 text-white",
@@ -366,42 +440,199 @@ function TeacherDashboardPage() {
         </section>
       </div>
 
+      {/* Assign Homework & Accountability Tracker (Who Did What) */}
+      <div className="grid gap-6 md:grid-cols-2">
+        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <h2 className="text-base font-bold text-slate-900">Assign Homework</h2>
+          <p className="mt-1 text-xs text-slate-500">
+            Assign any lesson, stroke practice, or quiz with a due date so students know exactly what to finish.
+          </p>
+          <div className="mt-3 space-y-2.5">
+            <input
+              type="text"
+              value={hwTitle}
+              onChange={(e) => setHwTitle(e.target.value)}
+              placeholder="Homework title (e.g. Practice Lesson 1 Strokes & Quiz)"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <div className="flex flex-wrap gap-2">
+              <select
+                value={hwCourse}
+                onChange={(e) => setHwCourse(e.target.value as "HSK1" | "HSK2")}
+                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm"
+              >
+                <option value="HSK1">HSK 1</option>
+                <option value="HSK2">HSK 2</option>
+              </select>
+              <select
+                value={hwLesson}
+                onChange={(e) => setHwLesson(Number(e.target.value))}
+                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm"
+              >
+                {Array.from({ length: 15 }, (_, i) => i + 1).map((n) => (
+                  <option key={n} value={n}>
+                    Lesson {String(n).padStart(2, "0")}
+                  </option>
+                ))}
+              </select>
+              <select
+                value={hwSkill}
+                onChange={(e) =>
+                  setHwSkill(
+                    e.target.value as "full_lesson" | "vocab" | "grammar" | "writing" | "quiz" | "video"
+                  )
+                }
+                className="flex-1 rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm"
+              >
+                <option value="full_lesson">Full Lesson</option>
+                <option value="vocab">Vocabulary</option>
+                <option value="writing">Stroke Practice</option>
+                <option value="quiz">Interactive Quiz</option>
+                <option value="video">Video &amp; Guide</option>
+                <option value="grammar">Grammar</option>
+              </select>
+            </div>
+            <input
+              type="date"
+              value={hwDue}
+              onChange={(e) => setHwDue(e.target.value)}
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <button
+              type="button"
+              onClick={async () => {
+                if (!hwTitle.trim()) return;
+                let targetClassId = classesList[0]?.id;
+                if (!targetClassId) {
+                  const cRes = await fetch("/api/trpc/classroom.createClass", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ name: "My Chinese Class", courseLevel: "BOTH" }),
+                  });
+                  if (cRes.ok) {
+                    const cJson = (await cRes.json()) as { result?: { data?: { id: string } } };
+                    targetClassId = cJson?.result?.data?.id;
+                  }
+                }
+                if (!targetClassId) return;
+                const res = await fetch("/api/trpc/classroom.assignHomework", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    classId: targetClassId,
+                    title: hwTitle.trim(),
+                    course: hwCourse,
+                    lessonNum: hwLesson,
+                    skillType: hwSkill,
+                    dueAtIso: hwDue ? new Date(hwDue).toISOString() : undefined,
+                  }),
+                });
+                if (res.ok) {
+                  setHwTitle("");
+                  setHwStatus("Homework assigned!");
+                  loadDashboard();
+                } else {
+                  setHwStatus("Could not assign homework.");
+                }
+              }}
+              className="w-full rounded-lg bg-red-600 py-2 text-xs font-bold text-white hover:bg-red-700"
+            >
+              Assign Homework
+            </button>
+            {hwStatus && <p className="text-xs text-emerald-700">{hwStatus}</p>}
+          </div>
+        </section>
+
+        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <h2 className="text-base font-bold text-slate-900">Homework Accountability (Who Did What)</h2>
+          <p className="mt-1 text-xs text-slate-500">
+            Instantly see which students finished each assignment and who still needs a reminder.
+          </p>
+          {liveAssignments.length === 0 ? (
+            <p className="mt-4 text-xs text-slate-400">No homework assigned yet.</p>
+          ) : (
+            <div className="mt-3 space-y-3 max-h-72 overflow-y-auto">
+              {liveAssignments.map((a) => (
+                <div key={a.id} className="rounded-lg border border-slate-200 p-3 text-xs">
+                  <div className="flex items-center justify-between font-bold text-slate-900">
+                    <span>{a.title}</span>
+                    <span className="text-slate-500">
+                      {a.course} L{a.lessonNum}
+                    </span>
+                  </div>
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {a.completedBy.map((name) => (
+                      <span key={name} className="rounded bg-emerald-100 px-2 py-0.5 font-semibold text-emerald-800">
+                        ✓ {name}
+                      </span>
+                    ))}
+                    {a.missingBy.map((name) => (
+                      <span key={name} className="rounded bg-rose-100 px-2 py-0.5 font-semibold text-rose-800">
+                        ! {name}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+      </div>
+
       {/* Mastery Matrix */}
       <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
         <h2 className="text-lg font-bold text-slate-900">Student Mastery Overview</h2>
         <p className="mt-1 text-xs text-slate-500">
-          See at a glance which lessons each student has mastered, is practicing, or needs help with.
+          Live progress for every student in your class across HSK 1 lessons.
         </p>
 
-        <div className="mt-4 overflow-x-auto">
-          <table className="w-full border-collapse text-left text-sm">
-            <thead>
-              <tr className="border-b border-slate-200 text-xs text-slate-500">
-                <th className="py-2 pr-4">Student</th>
-                {HSK1_LESSONS.slice(0, 5).map((l) => (
-                  <th key={l.lesson_num} className="px-2 py-2 text-center">
-                    L{String(l.lesson_num).padStart(2, "0")}
-                    <div className="text-[11px] font-normal">{l.title_zh}</div>
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {sampleStudents.map((st) => (
-                <tr key={st.name} className="border-b border-slate-100">
-                  <td className="py-3 pr-4 font-semibold text-slate-800">{st.name}</td>
-                  {st.mastery.map((status, idx) => (
-                    <td key={idx} className="px-2 py-2 text-center">
-                      <span className={`inline-block rounded-md px-2.5 py-1 text-xs font-semibold ${badgeStyle[status]}`}>
-                        {status.replace("_", " ")}
-                      </span>
-                    </td>
+        {liveStudents.length === 0 ? (
+          <p className="mt-4 text-sm text-slate-500">
+            No students in your roster yet. Add a student by email above or share your QR code!
+          </p>
+        ) : (
+          <div className="mt-4 overflow-x-auto">
+            <table className="w-full border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-slate-200 text-xs text-slate-500">
+                  <th className="py-2 pr-4">Student</th>
+                  {HSK1_LESSONS.slice(0, 5).map((l) => (
+                    <th key={l.lesson_num} className="px-2 py-2 text-center">
+                      L{String(l.lesson_num).padStart(2, "0")}
+                      <div className="text-[11px] font-normal">{l.title_zh}</div>
+                    </th>
                   ))}
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+              </thead>
+              <tbody>
+                {liveStudents.map((st) => (
+                  <tr key={st.id} className="border-b border-slate-100">
+                    <td className="py-3 pr-4">
+                      <div className="font-semibold text-slate-800">{st.name}</div>
+                      <div className="text-xs text-slate-400">{st.email}</div>
+                    </td>
+                    {HSK1_LESSONS.slice(0, 5).map((l) => {
+                      const p = st.progress.find((pr) => pr.course === "HSK1" && pr.lessonNum === l.lesson_num);
+                      const status = p?.masteryStatus ?? "not_started";
+                      return (
+                        <td key={l.lesson_num} className="px-2 py-2 text-center">
+                          <span
+                            className={`inline-block rounded-md px-2.5 py-1 text-xs font-semibold ${
+                              badgeStyle[status] ?? badgeStyle.not_started
+                            }`}
+                          >
+                            {status.replace("_", " ")}
+                            {p && p.quizScore > 0 ? ` (${p.quizScore}%)` : ""}
+                          </span>
+                        </td>
+                      );
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
       </section>
     </div>
   );
