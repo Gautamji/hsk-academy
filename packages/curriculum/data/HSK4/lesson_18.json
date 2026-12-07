@@ -1,0 +1,1044 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 18,
+  "title_zh": "科技改变生活",
+  "title_en": "Technology changes life",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流新技术应用、科技进步改变生活等方面的话题。",
+      "en": "Be able to understand and discuss topics such as the application of new technologies and how technological progress changes our lives."
+    },
+    {
+      "zh": "能够口头或书面表达怎样拍摄短视频、对短视频的看法等。",
+      "en": "Be able to explain how to shoot short videos and share your views on them orally or in writing."
+    },
+    {
+      "zh": "了解中国的共享单车、短视频、上门经济等新经济形态。",
+      "en": "Understand China's emerging economic trends, such as bike-sharing, short videos, and the on-demand home service economy."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "猜",
+      "pinyin": "cāi",
+      "pos": "v.",
+      "english": "guess",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "共享单车",
+      "pinyin": "gòngxiǎng dānchē",
+      "pos": "",
+      "english": "shared bicycle",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出口",
+      "pinyin": "chūkǒu",
+      "pos": "n.",
+      "english": "exit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "推",
+      "pinyin": "tuī",
+      "pos": "v.",
+      "english": "push",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "pos": "v.",
+      "english": "direct at",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "二维码",
+      "pinyin": "èrwéimǎ",
+      "pos": "n.",
+      "english": "QR code",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "注册",
+      "pinyin": "zhùcè",
+      "pos": "v.",
+      "english": "register",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "费用",
+      "pinyin": "fèiyong",
+      "pos": "n.",
+      "english": "cost",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "说明",
+      "pinyin": "shuōmíng",
+      "pos": "n./v.",
+      "english": "instruction; explain",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "办事",
+      "pinyin": "bànshì",
+      "pos": "v.",
+      "english": "deal with affairs",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "差点儿",
+      "pinyin": "chàdiǎnr",
+      "pos": "adv.",
+      "english": "almost",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "拍",
+      "pinyin": "pāi",
+      "pos": "v.",
+      "english": "shoot",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "各个",
+      "pinyin": "gègè",
+      "pos": "pron./adv.",
+      "english": "each; one by one",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "小组",
+      "pinyin": "xiǎozǔ",
+      "pos": "n.",
+      "english": "(small) group",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "讨论",
+      "pinyin": "tǎolùn",
+      "pos": "v.",
+      "english": "discuss",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "演",
+      "pinyin": "yǎn",
+      "pos": "v.",
+      "english": "play",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "厨师",
+      "pinyin": "chúshī",
+      "pos": "n.",
+      "english": "cook",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "各地",
+      "pinyin": "gèdì",
+      "pos": "n.",
+      "english": "every locality",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "著名",
+      "pinyin": "zhùmíng",
+      "pos": "adj.",
+      "english": "famous",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "小吃",
+      "pinyin": "xiǎochī",
+      "pos": "n.",
+      "english": "snack",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "互联网",
+      "pinyin": "hùliánwǎng",
+      "pos": "n.",
+      "english": "internet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "点赞",
+      "pinyin": "diǎnzàn",
+      "pos": "v.",
+      "english": "click Like button",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "AI眼镜",
+      "pinyin": "AI yǎnjìng",
+      "pos": "",
+      "english": "AI glasses",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "3D打印机",
+      "pinyin": "3D dǎyìnjī",
+      "pos": "",
+      "english": "three-dimensional printer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "上门",
+      "pinyin": "shàngmén",
+      "pos": "v.",
+      "english": "call (at sb); visit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "pos": "adv.",
+      "english": "used in questions for emphasis",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "仅",
+      "pinyin": "jǐn",
+      "pos": "adv.",
+      "english": "only",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "多样",
+      "pinyin": "duōyàng",
+      "pos": "adj.",
+      "english": "various",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "推出",
+      "pinyin": "tuīchū",
+      "pos": "v.",
+      "english": "release; introduce",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "预约",
+      "pinyin": "yùyuē",
+      "pos": "v.",
+      "english": "make an appointment",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "取",
+      "pinyin": "qǔ",
+      "pos": "v.",
+      "english": "take; fetch",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "原因",
+      "pinyin": "yuányīn",
+      "pos": "n.",
+      "english": "reason",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "然而",
+      "pinyin": "rán'ér",
+      "pos": "conj.",
+      "english": "however",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不必",
+      "pinyin": "búbì",
+      "pos": "adv.",
+      "english": "not necessarily",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "亲戚",
+      "pinyin": "qīnqi",
+      "pos": "n.",
+      "english": "relative",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "按",
+      "pinyin": "àn",
+      "pos": "prep./v.",
+      "english": "according to; press",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "提出",
+      "pinyin": "tíchū",
+      "pos": "v.",
+      "english": "propose",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大大",
+      "pinyin": "dàdà",
+      "pos": "adv.",
+      "english": "greatly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "现有",
+      "pinyin": "xiànyǒu",
+      "pos": "adj.",
+      "english": "readily available",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "周末下午，安妮骑共享单车到白家月、陈天中所在的学校，三人在学校咖啡馆聊天儿。One weekend afternoon, Annie rode a shared bike to Bai Jiayue and Chen Tianzhong's university, where the three of them chatted in the campus café.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "安妮，我们在这儿呢。",
+          "pinyin": "Ānnī, wǒmen zài zhèr ne.",
+          "english": "Annie, we're over here."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "天中、家月，你们猜我是怎么过来的？",
+          "pinyin": "Tiānzhōng, Jiāyuè, nǐmen cāi wǒ shì zěnme guòlái de?",
+          "english": "Tianzhong, Jiayue, guess how I got here?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "坐公交车吗？",
+          "pinyin": "Zuò gōngjiāochē ma?",
+          "english": "By bus?"
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "我先坐的公交车，然后骑共享单车，快到那边那个出口时又推了一小段。",
+          "pinyin": "Wǒ xiān zuò de gōngjiāochē, ránhòu qí gòngxiǎng dānchē, kuài dào nàbiān nàge chūkǒu shí yòu tuī le yì xiǎo duàn.",
+          "english": "I took the bus first, then rode a shared bike, and when I was almost at that exit over there, I pushed it for a short stretch."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我看很多人都骑共享单车，我还没骑过呢。",
+          "pinyin": "Wǒ kàn hěn duō rén dōu qí gòngxiǎng dānchē, wǒ hái méi qíguo ne.",
+          "english": "I see a lot of people riding shared bikes; I haven't ridden one yet."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我骑过，很方便的。第一次骑的时候，你打开微信，对着共享单车上的二维码扫一下，在App上完成注册就可以了，怎么使用、费用标准什么的App上都有说明。",
+          "pinyin": "Wǒ qíguo, hěn fāngbiàn de. Dì-yī cì qí de shíhou, nǐ dǎkāi Wēixìn, duìzhe gòngxiǎng dānchē shàng de èrwéimǎ sǎo yíxià, zài App shàng wánchéng zhùcè jiù kěyǐ le, zěnme shǐyòng, fèiyong biāozhǔn shénme de App shàng dōu yǒu shuōmíng.",
+          "english": "I've ridden them; they're very convenient. The first time you ride, you open WeChat, scan the QR code on the shared bike, and complete registration on the app. The app has instructions on how to use it, the fee standards, and everything."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "好啊！哪天我出去办事时也试试。",
+          "pinyin": "Hǎo a! Nǎtiān wǒ chūqù bànshì shí yě shìshi.",
+          "english": "Sounds good! Next time I go out to run errands, I'll try it too."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "安妮和白家月、陈天中在学校咖啡馆继续聊天儿。Annie, Bai Jiayue, and Chen Tianzhong continued their conversation in the campus café.",
+      "lines": [
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "差点儿忘了，我给你们看个短视频。",
+          "pinyin": "Chàdiǎnr wàng le, wǒ gěi nǐmen kàn ge duǎn shìpín.",
+          "english": "I almost forgot—let me show you a short video."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "啊？你们拍的？真不错！",
+          "pinyin": "Á? Nǐmen pāi de? Zhēn búcuò!",
+          "english": "Huh? You guys shot this? Really nice!"
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "对！前段时间老师留了个作业，叫各个小组拍个短视频，介绍中国美食。我们小组讨论后决定，由AI小语演厨师，做出中国各地的著名小吃。拍完后，老师说很不错。",
+          "pinyin": "Duì! Qián duàn shíjiān lǎoshī liú le ge zuòyè, jiào gègè xiǎozǔ pāi ge duǎn shìpín, jièshào Zhōngguó měishí. Wǒmen xiǎozǔ tǎolùn hòu juédìng, yóu AI Xiǎoyǔ yǎn chúshī, zuòchū Zhōngguó gèdì de zhùmíng xiǎochī. Pāiwán hòu, lǎoshī shuō hěn búcuò.",
+          "english": "Yes! Some time ago the teacher assigned homework asking each group to shoot a short video introducing Chinese cuisine. After discussing, our group decided to have AI Xiaoyu play a chef making famous snacks from all over China. After we finished filming, the teacher said it was very good."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "嗯，语言也很幽默！",
+          "pinyin": "Ń, yǔyán yě hěn yōumò!",
+          "english": "Yeah, the language is very humorous too!"
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "后来这个视频让我同学放到了互联网上，很多人都来点赞。",
+          "pinyin": "Hòulái zhège shìpín ràng wǒ tóngxué fàngdào le hùliánwǎng shàng, hěn duō rén dōu lái diǎnzàn.",
+          "english": "Later my classmate posted this video on the internet, and many people came to like it."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "看来大家都喜欢这个视频。",
+          "pinyin": "Kànlái dàjiā dōu xǐhuan zhège shìpín.",
+          "english": "It seems everyone likes this video."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "后边我们打算拍第二个、第三个，让小语带大家到中国各地走一走、看一看。",
+          "pinyin": "Hòubian wǒmen dǎsuàn pāi dì-èr ge, dì-sān ge, ràng Xiǎoyǔ dài dàjiā dào Zhōngguó gèdì zǒu yì zǒu, kàn yí kàn.",
+          "english": "Next we plan to shoot a second and third one, having Xiaoyu take everyone to walk around and see different places in China."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "这样大家就能通过你们的视频了解中国了，我支持你们！",
+          "pinyin": "Zhèyàng dàjiā jiù néng tōngguò nǐmen de shìpín liǎojiě Zhōngguó le, wǒ zhīchí nǐmen!",
+          "english": "That way everyone can learn about China through your videos—I support you!"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "科技正在改变我们的生活 Technology Is Changing Our Lives",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "安妮骑共享单车到了白家月、陈天中的学校，三人从共享单车聊到AI眼镜和3D打印机，从绿色经济聊到上门经济。科技到底对世界产生了怎样的影响？他们都认为，科技确实改变了人们的生活。",
+          "pinyin": "Ānnī qí gòngxiǎng dānchē dào le Bái Jiāyuè, Chén Tiānzhōng de xuéxiào, sānrén cóng gòngxiǎng dānchē liáodào AI yǎnjìng hé 3D dǎyìnjī, cóng lǜsè jīngjì liáodào shàngmén jīngjì. Kējì dàodǐ duì shìjiè chǎnshēng le zěnyàng de yǐngxiǎng? Tāmen dōu rènwéi, kējì quèshí gǎibiàn le rénmen de shēnghuó.",
+          "english": "Annie rode a shared bike to Bai Jiayue and Chen Tianzhong's school, and the three of them chatted about everything from shared bikes to AI glasses and 3D printers, and from the green economy to the on-demand home service economy. What kind of impact has technology really had on the world? They all believe that technology has indeed changed people's lives."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "接着，安妮给大家看了她和同学们拍的短视频。安妮说，短视频是用手机拍的，他们装了一些免费的App，仅用几天就拍完了。视频里，小语做的小吃丰富多样，看起来好吃极了。短视频推出后，大家认为非常精彩，白家月和陈天中看后也特别喜欢，并且表示支持他们拍更多的视频。",
+          "pinyin": "Jiēzhe, Ānnī gěi dàjiā kàn le tā hé tóngxuémen pāi de duǎn shìpín. Ānnī shuō, duǎn shìpín shì yòng shǒujī pāi de, tāmen zhuāng le yìxiē miǎnfèi de App, jǐn yòng jǐ tiān jiù pāiwán le. Shìpín lǐ, Xiǎoyǔ zuò de xiǎochī fēngfù duōyàng, kàn qǐlái hǎochī jí le. Duǎn shìpín tuīchū hòu, dàjiā rènwéi fēicháng jīngcǎi, Bái Jiāyuè hé Chén Tiānzhōng kàn hòu yě tèbié xǐhuan, bìngqiě biǎoshì zhīchí tāmen pāi gèng duō de shìpín.",
+          "english": "Next, Annie showed everyone the short video she and her classmates made. Annie said the short video was shot with a mobile phone; they installed some free apps and finished filming in just a few days. In the video, the snacks Xiaoyu made were rich and varied, looking extremely delicious. After the short video was released, everyone thought it was fantastic; after watching it, Bai Jiayue and Chen Tianzhong also liked it very much and expressed their support for making more videos."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "当代新经济——上门经济 The Emerging Economy: On-Demand Home Services",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "随着互联网技术的发展，现在又出现了一种新的服务方式——上门经济，就是预约者通过网上预约，让服务人员在合适的时间到家里或者约好的地点服务，服务内容有上门做饭、照顾小动物、取东西等。赵女士养了一只猫，由于工作等原因，她需要经常出差，然而又很担心猫的安全。有了上门服务后，她觉得方便多了，不必再找亲戚帮忙。每次出差，在网上预约并支付费用后，服务人员就会按她提出的要求上门照顾小猫，大大减轻了她的压力，赵女士也特别满意。",
+          "pinyin": "Suízhe hùliánwǎng jìshù de fāzhǎn, xiànzài yòu chūxiàn le yì zhǒng xīn de fúwù fāngshì——shàngmén jīngjì, jiù shì yùyuēzhě tōngguò wǎngshàng yùyuē, ràng fúwù rényuán zài héshì de shíjiān dào jiālǐ huòzhě yuēhǎo de dìdiǎn fúwù, fúwù nèiróng yǒu shàngmén zuòfàn, zhàogù xiǎo dòngwù, qǔ dōngxi děng. Zhào nǚshì yǎng le yì zhī māo, yóuyú gōngzuò děng yuányīn, tā xūyào jīngcháng chūchāi, rán'ér yòu hěn dānxīn māo de ānquán. Yǒu le shàngmén fúwù hòu, tā juéde fāngbiàn duō le, búbì zài zhǎo qīnqi bāngmáng. Měi cì chūchāi, zài wǎngshàng yùyuē bìng zhīfù fèiyong hòu, fúwù rényuán jiù huì àn tā tíchū de yāoqiú shàngmén zhàogù xiǎo māo, dàdà jiǎnqīng le tā de yālì, Zhào nǚshì yě tèbié mǎnyì.",
+          "english": "With the development of internet technology, a new service model has emerged—the on-demand home service economy (door-to-door economy). It means that customers make appointments online for service personnel to come to their homes or an agreed location at a suitable time to provide services such as cooking at home, taking care of pets, picking up items, etc. Ms. Zhao has a cat; due to work and other reasons, she needs to travel on business frequently, yet she is very worried about her cat's safety. With on-demand home services, she feels it is much more convenient and she no longer needs to ask relatives for help. Every time she goes on a business trip, after booking online and paying the fee, the service staff will come to her home according to her requirements to care for the kitten, greatly reducing her stress, and Ms. Zhao is especially satisfied."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "当然，上门经济也有一些问题，特别是现有服务人员有些还不够专业，需要重新学习，提高服务质量。",
+          "pinyin": "Dāngrán, shàngmén jīngjì yě yǒu yìxiē wèntí, tèbié shì xiànyǒu fúwù rényuán yǒuxiē hái búgòu zhuānyè, xūyào chóngxīn xuéxí, tígāo fúwù zhìliàng.",
+          "english": "Of course, the on-demand home service economy also has some problems, especially that some existing service personnel are not yet professional enough and need to retrain to improve service quality."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "“数词+形容词+量词”结构",
+      "title_en": "“Numeral+Adjective+Measure Word” Structure",
+      "explanation": "“数词+形容词+量词”结构带有夸张语气，主观上强调量的大小，数词常为“一”，形容词常为“大、小”等单音节词，量词常为临时名量词。口语中常用。The “Numeral+Adjective+Measure Word” structure carries an exaggerated tone and subjectively emphasizes the size or amount. The numeral is often “一”, and the adjective is often a monosyllabic word such as “大” or “小”. The measure words are typically temporary noun measure words. It is commonly used in spoken Chinese.",
+      "examples": [
+        {
+          "hanzi": "快到那边那个出口时又推了一小段。",
+          "pinyin": "Kuài dào nàbiān nàge chūkǒu shí yòu tuī le yì xiǎo duàn.",
+          "english": "When I was almost at that exit over there, I pushed it for a short stretch."
+        },
+        {
+          "hanzi": "今天早上我没吃饭就去上班了，中午饿极了，吃了一大碗面条儿。",
+          "pinyin": "Jīntiān zǎoshang wǒ méi chīfàn jiù qù shàngbān le, zhōngwǔ è jí le, chī le yí dà wǎn miàntiáor.",
+          "english": "This morning I went to work without eating; at noon I was starving and ate a huge bowl of noodles."
+        },
+        {
+          "hanzi": "我今天又收到了妈妈寄来的快递，打开一看，除了衣服外，里边还有一大包巧克力。",
+          "pinyin": "Wǒ jīntiān yòu shōudào le māma jìlái de kuàidì, dǎkāi yí kàn, chúle yīfu wài, lǐbian hái yǒu yí dà bāo qiǎokèlì.",
+          "english": "Today I received another package from my mom; when I opened it, besides clothes, there was a big bag of chocolates inside."
+        }
+      ]
+    },
+    {
+      "title_zh": "被动句“主语+让/叫+宾语+动词+其他成分”",
+      "title_en": "Passive Sentence “Subject+让/叫+Object+Verb+Other Elements”",
+      "explanation": "被动句“主语+让/叫+宾语+动词+其他成分”表示被动。主语为受事者（动作承受者），由“让”或“叫”引出施事者（动作发出者）。多用于口语中。基本结构：受事主语+让/叫+施事宾语+动词（常带“给”或补语、动态助词）。The structure “Subject+让/叫+Object+Verb+Other Elements” is used to indicate the passive voice, where the subject represents the patient (the recipient of the action) and “让” or “叫” introduces the agent (the performer of the action). It is commonly used in spoken Chinese.",
+      "examples": [
+        {
+          "hanzi": "后来这个视频让我同学放到了互联网上。",
+          "pinyin": "Hòulái zhège shìpín ràng wǒ tóngxué fàngdào le hùliánwǎng shàng.",
+          "english": "Later this video was posted on the internet by my classmate."
+        },
+        {
+          "hanzi": "门叫小明给关上了。",
+          "pinyin": "Mén jiào Xiǎomíng gěi guānshàng le.",
+          "english": "The door was closed by Xiaoming."
+        },
+        {
+          "hanzi": "不好意思，月饼都让我吃了。",
+          "pinyin": "Bù hǎoyìsi, yuèbǐng dōu ràng wǒ chī le.",
+          "english": "Sorry, the mooncakes were all eaten by me."
+        }
+      ]
+    },
+    {
+      "title_zh": "语气副词“到底”",
+      "title_en": "Adverb of Mood “到底”",
+      "explanation": "语气副词“到底”用于问句中，表示追问、深究。常用在口语中。In questions, the adverb of mood “到底” indicates persistent inquiry or a demand for a definitive answer. It is commonly used in spoken Chinese.",
+      "examples": [
+        {
+          "hanzi": "科技到底对世界产生了怎样的影响？",
+          "pinyin": "Kējì dàodǐ duì shìjiè chǎnshēng le zěnyàng de yǐngxiǎng?",
+          "english": "What kind of impact has technology really had on the world?"
+        },
+        {
+          "hanzi": "你们到底还来不来？",
+          "pinyin": "Nǐmen dàodǐ hái lái bu lái?",
+          "english": "Are you guys coming or not?"
+        },
+        {
+          "hanzi": "你到底是怎么想的？为什么不同意？",
+          "pinyin": "Nǐ dàodǐ shì zěnme xiǎng de? Wèishénme bù tóngyì?",
+          "english": "What on earth are you thinking? Why don't you agree?"
+        }
+      ]
+    },
+    {
+      "title_zh": "转折复句“……，然而……”",
+      "title_en": "Adversative Complex Sentence “……，然而……”",
+      "explanation": "转折复句“……，然而……”中，“然而”用在后一分句的开头，表示转折。“然而”后边的情况或与前边的情况形成对比，或与前边的预期不一致。In the adversative complex sentence “……，然而……”, “然而” is placed at the beginning of the second clause to indicate a contrast. What follows “然而” either contrasts with the first clause or goes against expectations.",
+      "examples": [
+        {
+          "hanzi": "由于工作等原因，她需要经常出差，然而又很担心猫的安全。",
+          "pinyin": "Yóuyú gōngzuò děng yuányīn, tā xūyào jīngcháng chūchāi, rán'ér yòu hěn dānxīn māo de ānquán.",
+          "english": "Due to work and other reasons, she needs to travel on business frequently, however she is also very worried about her cat's safety."
+        },
+        {
+          "hanzi": "毕业旅行现在越来越流行，然而由于学生没什么社会和生活经验，可能会遇到各种问题。",
+          "pinyin": "Bìyè lǚxíng xiànzài yuèláiyuè liúxíng, rán'ér yóuyú xuésheng méi shénme shèhuì hé shēnghuó jīngyàn, kěnéng huì yùdào gè zhǒng wèntí.",
+          "english": "Graduation trips are becoming more and more popular nowadays; however, because students lack social and life experience, they may encounter various problems."
+        },
+        {
+          "hanzi": "春天应该是花开的季节，然而由于前一段时间下大雪，现在花都没开。",
+          "pinyin": "Chūntiān yīnggāi shì huā kāi de jìjié, rán'ér yóuyú qián yí duàn shíjiān xià dà xuě, xiànzài huā dōu méi kāi.",
+          "english": "Spring should be the season when flowers bloom; however, because it snowed heavily a while ago, none of the flowers have bloomed yet."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (hand taking a parcel from a locker)",
+          "answer": "E 取",
+          "filled_sentence": "E 取 (qǔ)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (traditional snacks/dim sum on a table)",
+          "answer": "C 小吃",
+          "filled_sentence": "C 小吃 (xiǎochī)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (chef in a kitchen)",
+          "answer": "A 厨师",
+          "filled_sentence": "A 厨师 (chúshī)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (man pushing a shopping cart)",
+          "answer": "B 推",
+          "filled_sentence": "B 推 (tuī)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (3D printer printing vases)",
+          "answer": "F 3D打印机",
+          "filled_sentence": "F 3D打印机 (3D dǎyìnjī)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (hand holding a phone shooting a video of a bridge)",
+          "answer": "D 拍",
+          "filled_sentence": "D 拍 (pāi)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你喜欢看什么样的短视频？",
+          "answer": "我喜欢看介绍美食和旅游的短视频。",
+          "filled_sentence": "我喜欢看介绍美食和旅游的短视频。",
+          "note": "Sample speaking answer."
+        },
+        {
+          "num": "2",
+          "question": "你拍过短视频吗？如果拍过，请介绍一下你拍的短视频；如果没拍过，你想不想试试拍短视频？",
+          "answer": "我拍过短视频，主要是记录我和朋友出去旅游的快乐时光。",
+          "filled_sentence": "我拍过短视频，主要是记录我和朋友出去旅游的快乐时光。",
+          "note": "Sample speaking answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮是怎么到白家月的学校的？（ ） A 先骑车后坐地铁  B 先坐地铁后骑车  C 先骑车后坐公交车  D 先坐公交车后骑车",
+          "answer": "D",
+          "filled_sentence": "安妮先坐公交车，然后骑共享单车。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "2",
+          "question": "第一次骑共享单车，需要扫码后再在App上：（ ） A 进行支付  B 完成注册  C 查看信息  D 找回密码",
+          "answer": "B",
+          "filled_sentence": "第一次骑共享单车，需要扫码后再在App上完成注册。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月骑过共享单车吗？如果没骑过，她想什么时候骑？",
+          "answer": "白家月还没骑过共享单车，她想哪天出去办事时试试。",
+          "filled_sentence": "白家月还没骑过共享单车，她想哪天出去办事时试试。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "第一次骑共享单车时应该做些什么？了解些什么？",
+          "answer": "打开微信，对着共享单车上的二维码扫一下，在App上完成注册，并且可以在App上了解怎么使用、费用标准等说明。",
+          "filled_sentence": "打开微信扫二维码，在App上完成注册，并了解怎么使用、费用标准等。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (Grammar 1 Practice)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这________，够热闹的。 B：今天是我生日，请朋友们来家里一起聚聚，热闹热闹。",
+          "answer": "一大屋子人 / 一大桌菜",
+          "filled_sentence": "A：这一大屋子人，够热闹的。",
+          "note": "Sample answer using 数词+形容词+量词."
+        },
+        {
+          "num": "2",
+          "question": "A：最近天气有些热，我天天喝绿茶。 B：我也是，昨天又买了________。",
+          "answer": "一大盒 / 一大包绿茶",
+          "filled_sentence": "B：我也是，昨天又买了一大包绿茶。",
+          "note": "Sample answer using 数词+形容词+量词."
+        },
+        {
+          "num": "3",
+          "question": "A：您太客气了，怎么做了________。 B：不客气，你们好不容易来一次，我特别开心。",
+          "answer": "一大桌子菜",
+          "filled_sentence": "A：您太客气了，怎么做了这么一大桌子菜。",
+          "note": "Sample answer using 数词+形容词+量词."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "老师留的短视频作业是关于什么的？（ ） A 中国美食  B 饮料广告  C 校园生活  D 著名景点",
+          "answer": "A",
+          "filled_sentence": "老师留的短视频作业是关于中国美食的。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "大家觉得安妮他们小组拍的短视频怎么样？（ ） A 有些无聊  B 效果一般  C 非常精彩  D 让人感动",
+          "answer": "C",
+          "filled_sentence": "大家觉得安妮他们小组拍的短视频非常精彩。",
+          "note": "Based on Text 2 & 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "老师留作业后，安妮和同学们拍了什么样的短视频？",
+          "answer": "他们拍了一个介绍中国美食的短视频，由AI小语演厨师，做出中国各地的著名小吃。",
+          "filled_sentence": "他们拍了一个介绍中国美食的短视频，由AI小语演厨师，做出中国各地的著名小吃。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "安妮后边还想拍什么短视频？",
+          "answer": "她打算拍第二个、第三个，让小语带大家到中国各地走一走、看一看。",
+          "filled_sentence": "她打算拍第二个、第三个，让小语带大家到中国各地走一走、看一看。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (Grammar 2 Practice)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：那双鞋你没买到吗？ B：对，________买去了。",
+          "answer": "让别人 / 叫别人",
+          "filled_sentence": "B：对，让别人买去了。",
+          "note": "Sample answer using 主语+让/叫+宾语+动词+其他成分."
+        },
+        {
+          "num": "2",
+          "question": "A：杯子在哪儿呢？ B：杯子________。",
+          "answer": "让我摔坏了 / 叫弟弟拿走了",
+          "filled_sentence": "B：杯子叫弟弟拿走了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A：你的手机呢？ B：________。",
+          "answer": "我的手机让我忘在家里了 / 叫朋友借走了",
+          "filled_sentence": "B：我的手机让我忘在家里了。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮和朋友们怎么看科技的发展？（ ） A 科技发展很快  B 科技不影响世界  C 科技改变了人们的生活  D 科技能帮人减轻工作压力",
+          "answer": "C",
+          "filled_sentence": "他们都认为科技确实改变了人们的生活。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "安妮他们的短视频是用什么拍的？（ ） A 相机  B 手机  C 电脑  D 电视",
+          "answer": "B",
+          "filled_sentence": "短视频是用手机拍的。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮和同学们的短视频是怎么拍的？",
+          "answer": "是用手机拍的，他们装了一些免费的App，仅用几天就拍完了。",
+          "filled_sentence": "是用手机拍的，他们装了一些免费的App，仅用几天就拍完了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "对于安妮他们拍的短视频，白家月和陈天中有什么想法？",
+          "answer": "白家月和陈天中看后特别喜欢，并且表示支持他们拍更多的视频。",
+          "filled_sentence": "白家月和陈天中看后特别喜欢，并且表示支持他们拍更多的视频。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (Grammar 3 Practice)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你们________呢？（点赞）",
+          "answer": "到底给谁点赞",
+          "filled_sentence": "你们到底给谁点赞呢？",
+          "note": "Sample answer using 到底."
+        },
+        {
+          "num": "2",
+          "question": "这个AI眼镜________？还是请他________。（说明）",
+          "answer": "到底怎么用 / 给我们说明一下吧",
+          "filled_sentence": "这个AI眼镜到底怎么用？还是请他给我们说明一下吧。",
+          "note": "Sample answer using 到底."
+        },
+        {
+          "num": "3",
+          "question": "这次旅行________？咱们还是一起算一下吧。（费用）",
+          "answer": "到底需要多少费用",
+          "filled_sentence": "这次旅行到底需要多少费用？咱们还是一起算一下吧。",
+          "note": "Sample answer using 到底."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "根据课文，上门服务怎么预约？（ ） A 直接打电话  B 在网上预约  C 在线下预约  D 让服务员预约",
+          "answer": "B",
+          "filled_sentence": "预约者通过网上预约上门服务。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "赵女士觉得上门服务怎么样？（ ） A 很方便  B 难预约  C 价格低  D 不安全",
+          "answer": "A",
+          "filled_sentence": "赵女士觉得有了上门服务后方便多了，也特别满意。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "什么是上门经济？",
+          "answer": "就是预约者通过网上预约，让服务人员在合适的时间到家里或者约好的地点服务，服务内容有上门做饭、照顾小动物、取东西等。",
+          "filled_sentence": "就是预约者通过网上预约，让服务人员在合适的时间到家里或者约好的地点服务。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "上门经济还有什么问题？",
+          "answer": "现有服务人员有些还不够专业，需要重新学习，提高服务质量。",
+          "filled_sentence": "现有服务人员有些还不够专业，需要重新学习，提高服务质量。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (Grammar 4 Practice)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我们计划了一周，________，天却下起了大雨。",
+          "answer": "然而到了出发那天",
+          "filled_sentence": "我们计划了一周，然而到了出发那天，天却下起了大雨。",
+          "note": "Sample answer using 然而."
+        },
+        {
+          "num": "2",
+          "question": "他想站起来，________，怎么也站不起来。",
+          "answer": "然而腿疼得厉害",
+          "filled_sentence": "他想站起来，然而腿疼得厉害，怎么也站不起来。",
+          "note": "Sample answer using 然而."
+        },
+        {
+          "num": "3",
+          "question": "他很想出去旅行，________。",
+          "answer": "然而最近工作太忙，一直没有时间",
+          "filled_sentence": "他很想出去旅行，然而最近工作太忙，一直没有时间。",
+          "note": "Sample answer using 然而."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (Comprehensive Exercises - Fill in the blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 互联网  B 猜  C 提出  D 按  E 差点儿  F 各地)",
+      "items": [
+        {
+          "num": "1",
+          "question": "请大家________一下，我手里拿的是什么东西？",
+          "answer": "B 猜",
+          "filled_sentence": "请大家猜一下，我手里拿的是什么东西？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "你从手机上打开使用说明，________说明一步一步做就行了。",
+          "answer": "D 按",
+          "filled_sentence": "你从手机上打开使用说明，按说明一步一步做就行了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "春节前，________火车站都增加了服务人员，保证大家出行安全。",
+          "answer": "F 各地",
+          "filled_sentence": "春节前，各地火车站都增加了服务人员，保证大家出行安全。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "他们________了一个能够更好地保护环境的建议。",
+          "answer": "C 提出",
+          "filled_sentence": "他们提出了一个能够更好地保护环境的建议。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "由于早上起晚了，他们________没赶上飞机。",
+          "answer": "E 差点儿",
+          "filled_sentence": "由于早上起晚了，他们差点儿没赶上飞机。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "________让我们的生活越来越方便，我们可以在网上购物，也可以和在外地的父母视频聊天儿。",
+          "answer": "A 互联网",
+          "filled_sentence": "互联网让我们的生活越来越方便，我们可以在网上购物，也可以和在外地的父母视频聊天儿。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (Comprehensive Exercises - Fill in the blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 推出  B 不必  C 到底  D 讨论  E 仅  F 取)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：经理，这次调查发现，还是有一些客人对我们酒店的服务不太满意。 B：我们周五开个会，________下怎么解决这个问题。",
+          "answer": "D 讨论",
+          "filled_sentence": "B：我们周五开个会，讨论下怎么解决这个问题。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：这是什么菜？味道真好，我以前都没吃过。 B：您好，这是我们新________的一道菜，叫香辣鱼块。",
+          "answer": "A 推出",
+          "filled_sentence": "B：您好，这是我们新推出的一道菜，叫香辣鱼块。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：你们的这个小船________是不是用纸做的？ B：是用纸做的，但不是普通的纸。",
+          "answer": "C 到底",
+          "filled_sentence": "A：你们的这个小船到底是不是用纸做的？",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：我去________个快递，顺便买个早餐，你想吃什么？ B：给我带两个包子吧。",
+          "answer": "F 取",
+          "filled_sentence": "A：我去取个快递，顺便买个早餐，你想吃什么？",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：这把伞我明天就还给你。 B：你用吧，________还给我了，我还有一把。",
+          "answer": "B 不必",
+          "filled_sentence": "B：你用吧，不必还给我了，我还有一把。",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：这道题我们都做不出来，他________用不到五分钟就做出来了。 B：我知道他特别聪明。",
+          "answer": "E 仅",
+          "filled_sentence": "A：这道题我们都做不出来，他仅用不到五分钟就做出来了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (Complete the passage)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the short passage. (A 线上看病一般分为以下几步  B 病人只要有手机和网络  C 给人们看病提供了方便  D 最后才能和医生线上交流)",
+      "items": [
+        {
+          "num": "1",
+          "question": "随着科技的发展，社会上有了一种新的看病方式——线上看病，互联网医院就这样出现了。________，就可以在互联网医院线上看病。",
+          "answer": "B",
+          "filled_sentence": "病人只要有手机和网络，就可以在互联网医院线上看病。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "________：首先病人根据病情（bìngqíng, patient's condition）选择好医院和科室（kēshì, department），",
+          "answer": "A",
+          "filled_sentence": "线上看病一般分为以下几步：首先病人根据病情选择好医院和科室，",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "然后在网上填写姓名、身体情况和看病经历等，________。",
+          "answer": "D",
+          "filled_sentence": "然后在网上填写姓名、身体情况和看病经历等，最后才能和医生线上交流。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "互联网医院的出现，________，这种方式也越来越受到欢迎。",
+          "answer": "C",
+          "filled_sentence": "互联网医院的出现，给人们看病提供了方便，这种方式也越来越受到欢迎。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (Make sentences from pictures)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小组 (picture of colleagues in a small group looking at laptops together)",
+          "answer": "我们小组正在一起讨论这个项目。",
+          "filled_sentence": "我们小组正在一起讨论这个项目。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "亲戚 (picture of a large family gathering around a dinner table)",
+          "answer": "春节的时候，亲戚们常常聚在一起吃饭。",
+          "filled_sentence": "春节的时候，亲戚们常常聚在一起吃饭。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "办事 (picture of people at a service counter)",
+          "answer": "他今天上午去银行办事了。",
+          "filled_sentence": "他今天上午去银行办事了。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 (Task-Based Activities)",
+      "prompt": "小组讨论 Group Discussion & 写作 Writing",
+      "items": [
+        {
+          "num": "1",
+          "question": "小组讨论：三至四人一组，根据亲身经历，谈谈科技的发展给人们生活带来的便利，讨论后由一人报告小组讨论结果。",
+          "answer": "科技发展带来了很多便利，比如出行可以用共享单车、购物和预约服务可以通过互联网、拍视频只需用手机和免费App。",
+          "filled_sentence": "科技的发展让出行、购物和沟通都变得更方便。",
+          "note": "Group discussion activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：安妮和同学们拍的短视频很有意思，很多人点赞。请以“我也想拍个短视频”为题目，写一篇短文，谈谈你想拍什么样的短视频，想怎么拍，不少于140字。",
+          "answer": "我也想拍个短视频。我打算拍一个介绍我最喜欢的城市美食的短视频。现在大家都喜欢看轻松、有趣的内容，所以我想用手机拍摄，再下载一个免费的剪辑App。视频里，我会先介绍当地最有名的小吃，然后带大家逛一逛热闹的夜市，最后自己试吃并分享感受。为了让大家更喜欢，我还会加上幽默的语言和清楚的字幕，希望我的视频推出后能得到很多人的点赞！",
+          "filled_sentence": "我也想拍个短视频。我打算拍一个介绍我最喜欢的城市美食的短视频……",
+          "note": "Sample writing (approx. 165 Chinese characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: 绿色经济是兼顾经济发展、节约资源和保护环境的经济模式。A green economy is an economic model that balances economic development, resource conservation, and environmental protection.",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 中国的共享经济新形态——“租享万物” China's New Sharing Economy: Everything for Rent"
+  ]
+}

@@ -1,0 +1,897 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 18,
+  "title_zh": "我学会了包饺子",
+  "title_en": "I've learned how to make jiaozi",
+  "objectives": [
+    {
+      "zh": "能听懂并描述生活中的变化和成长经历。",
+      "en": "Be able to understand and describe life changes and personal growth."
+    },
+    {
+      "zh": "能听懂并使用概数表达不确定的数量。",
+      "en": "Be able to understand and use approximate numbers to express approximate quantities."
+    },
+    {
+      "zh": "掌握“只要”的用法，能表达充分条件和结果。",
+      "en": "Master the use of “只要” to express a sufficient condition and its result."
+    },
+    {
+      "zh": "了解中国传统节日“春节”的习俗。",
+      "en": "Gain an understanding of the customs of the traditional Chinese festival, Spring Festival."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "怎样",
+      "pinyin": "zěnyàng",
+      "pos": "pron.",
+      "english": "(used to inquire about the nature, condition, manner, etc. of sth) how",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "过节",
+      "pinyin": "guòjié",
+      "pos": "v.",
+      "english": "celebrate a festival",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "pos": "n.",
+      "english": "festival",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "节日",
+      "pinyin": "jiérì",
+      "pos": "n.",
+      "english": "festival",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "联欢",
+      "pinyin": "liánhuān",
+      "pos": "v.",
+      "english": "have a get-together",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大概",
+      "pinyin": "dàgài",
+      "pos": "adv./adj.",
+      "english": "probably; rough",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "阿姨",
+      "pinyin": "āyí",
+      "pos": "n.",
+      "english": "aunt",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "叔叔",
+      "pinyin": "shūshu",
+      "pos": "n.",
+      "english": "uncle",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "pos": "v.",
+      "english": "accept",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "总",
+      "pinyin": "zǒng",
+      "pos": "adv.",
+      "english": "always",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "起",
+      "pinyin": "qǐ",
+      "pos": "v.",
+      "english": "used after a verb to indicate the person or thing involved in the action",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "pos": "v.",
+      "english": "meet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "矿泉水",
+      "pinyin": "kuàngquánshuǐ",
+      "pos": "n.",
+      "english": "mineral water",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "刚刚",
+      "pinyin": "gānggāng",
+      "pos": "adv.",
+      "english": "just now",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "pos": "v.",
+      "english": "depart",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不久",
+      "pinyin": "bùjiǔ",
+      "pos": "adj.",
+      "english": "soon",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "发生",
+      "pinyin": "fāshēng",
+      "pos": "v.",
+      "english": "happen",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "pos": "adv.",
+      "english": "(only a very short time ago) just",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "只要",
+      "pinyin": "zhǐyào",
+      "pos": "conj.",
+      "english": "as long as",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "学期",
+      "pinyin": "xuéqī",
+      "pos": "n.",
+      "english": "semester",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bìyè",
+      "pos": "v.",
+      "english": "graduate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出生",
+      "pinyin": "chūshēng",
+      "pos": "v.",
+      "english": "be born",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "pos": "n.",
+      "english": "past",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "懂得",
+      "pinyin": "dǒngde",
+      "pos": "v.",
+      "english": "understand; know",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiānchí",
+      "pos": "v.",
+      "english": "persevere in",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "完成",
+      "pinyin": "wánchéng",
+      "pos": "v.",
+      "english": "complete; finish",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "目标",
+      "pinyin": "mùbiāo",
+      "pos": "n.",
+      "english": "goal",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "发展",
+      "pinyin": "fāzhǎn",
+      "pos": "v.",
+      "english": "develop",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "春节",
+      "pinyin": "Chūnjié",
+      "pos": "",
+      "english": "Chinese New Year",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在飞机上，白家月和李文在聊天儿。On the plane, Bai Jiayue and Li Wen were chatting.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我要在中国过年，真开心。",
+          "pinyin": "Wǒ yào zài Zhōngguó guònián, zhēn kāixīn.",
+          "english": "I'm going to celebrate Chinese New Year in China; I'm so happy."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "第一次请外国朋友来家里过春节，我也很高兴。",
+          "pinyin": "Dì-yī cì qǐng wàiguó péngyou lái jiā lǐ guò Chūnjié, wǒ yě hěn gāoxìng.",
+          "english": "Inviting a foreign friend to my home for the Spring Festival for the first time makes me very happy too."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "你们怎样过节？",
+          "pinyin": "Nǐmen zěnyàng guòjié?",
+          "english": "How do you celebrate the festival?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "春节是中国最重要的节日，我们一般会回家，跟家人一起过。",
+          "pinyin": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì, wǒmen yìbān huì huí jiā, gēn jiārén yìqǐ guò.",
+          "english": "Spring Festival is China's most important festival; we generally go home and spend it with family."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "那你跟家人会一起做什么？",
+          "pinyin": "Nà nǐ gēn jiārén huì yìqǐ zuò shénme?",
+          "english": "Then what do you do together with your family?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我们家会一边包饺子，一边看春节联欢晚会，一直到十二点以后才睡觉。",
+          "pinyin": "Wǒmen jiā huì yìbiān bāo jiǎozi, yìbiān kàn Chūnjié liánhuān wǎnhuì, yìzhí dào shí'èr diǎn yǐhòu cái shuìjiào.",
+          "english": "Our family makes dumplings while watching the Spring Festival Gala, and we don't go to sleep until after twelve o'clock."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "听起来很有意思。春节放几天假？",
+          "pinyin": "Tīng qǐlái hěn yǒu yìsi. Chūnjié fàng jǐ tiān jià?",
+          "english": "That sounds very interesting. How many days off do you get for Spring Festival?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "大概七八天。",
+          "pinyin": "Dàgài qī bā tiān.",
+          "english": "About seven or eight days."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在李文家，白家月给李文的父母拜年。At Li Wen's home, Bai Jiayue wished Li Wen's parents a Happy New Year.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "张阿姨，李叔叔。过年好！这是我准备的礼物，请收下。",
+          "pinyin": "Zhāng āyí, Lǐ shūshu. Guònián hǎo! Zhè shì wǒ zhǔnbèi de lǐwù, qǐng shōuxià.",
+          "english": "Auntie Zhang, Uncle Li. Happy New Year! This is a gift I prepared; please accept it."
+        },
+        {
+          "speaker": "李叔叔 (Uncle Li)",
+          "hanzi": "谢谢家月，你太客气了！",
+          "pinyin": "Xièxie Jiāyuè, nǐ tài kèqi le!",
+          "english": "Thank you, Jiayue, you're too polite!"
+        },
+        {
+          "speaker": "张阿姨 (Auntie Zhang)",
+          "hanzi": "总听小文说起你，今天终于有机会见面了。",
+          "pinyin": "Zǒng tīng Xiǎowén shuōqǐ nǐ, jīntiān zhōngyú yǒu jīhuì jiànmiàn le.",
+          "english": "We always hear Xiaowen talk about you; today we finally have the chance to meet."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "谢谢您和叔叔请我来家里做客。",
+          "pinyin": "Xièxie nín hé shūshu qǐng wǒ lái jiā lǐ zuòkè.",
+          "english": "Thank you and Uncle for inviting me to your home as a guest."
+        },
+        {
+          "speaker": "李叔叔 (Uncle Li)",
+          "hanzi": "桌子上有饮料，还有矿泉水，你想喝什么就自己拿。",
+          "pinyin": "Zhuōzi shang yǒu yǐnliào, hái yǒu kuàngquánshuǐ, nǐ xiǎng hē shénme jiù zìjǐ ná.",
+          "english": "There are drinks on the table, and mineral water too; help yourself to whatever you want to drink."
+        },
+        {
+          "speaker": "张阿姨 (Auntie Zhang)",
+          "hanzi": "你先坐着看会儿电视，饺子很快就包好了。",
+          "pinyin": "Nǐ xiān zuòzhe kànhuìr diànshì, jiǎozi hěn kuài jiù bāohǎo le.",
+          "english": "Sit and watch TV for a while first; the dumplings will be wrapped soon."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我刚刚看视频学会了包饺子，我跟你们一起包吧。",
+          "pinyin": "Wǒ gānggāng kàn shìpín xuéhuì le bāo jiǎozi, wǒ gēn nǐmen yìqǐ bāo ba.",
+          "english": "I just learned how to make dumplings from watching a video; let me make them with you."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在李文家，李文妈妈和白家月在聊天儿。At Li Wen's home, Li Wen's mother and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这张照片是李文出国前照的吗？",
+          "pinyin": "Zhè zhāng zhàopiàn shì Lǐ Wén chū guó qián zhào de ma?",
+          "english": "Was this photo taken before Li Wen went abroad?"
+        },
+        {
+          "speaker": "张阿姨 (Auntie Zhang)",
+          "hanzi": "对，这是他从北京出发时，我们全家在机场照的。",
+          "pinyin": "Duì, zhè shì tā cóng Běijīng chūfā shí, wǒmen quánjiā zài jīchǎng zhào de.",
+          "english": "Yes, this was taken by our whole family at the airport when he departed from Beijing."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "那是三四年前吧？",
+          "pinyin": "Nà shì sān sì nián qián ba?",
+          "english": "That was three or four years ago, right?"
+        },
+        {
+          "speaker": "张阿姨 (Auntie Zhang)",
+          "hanzi": "是啊，时间过得真快，好像是不久前发生的一样。",
+          "pinyin": "Shì a, shíjiān guò de zhēn kuài, hǎoxiàng shì bùjiǔ qián fāshēng de yíyàng.",
+          "english": "Yes, time passes so fast; it feels like it happened just a short while ago."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "您一定特别想李文吧？",
+          "pinyin": "Nín yídìng tèbié xiǎng Lǐ Wén ba?",
+          "english": "You must miss Li Wen very much, right?"
+        },
+        {
+          "speaker": "张阿姨 (Auntie Zhang)",
+          "hanzi": "他刚离开家时，我很不习惯，只要几天不跟他视频，就很想他。",
+          "pinyin": "Tā gāng líkāi jiā shí, wǒ hěn bù xíguàn, zhǐyào jǐ tiān bù gēn tā shìpín, jiù hěn xiǎng tā.",
+          "english": "When he first left home, I wasn't used to it at all; as long as I didn't video-call him for a few days, I would miss him terribly."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "还有最后一个学期就要毕业了，他很快就会回来了。",
+          "pinyin": "Hái yǒu zuìhòu yí gè xuéqī jiùyào bìyè le, tā hěn kuài jiù huì huílái le.",
+          "english": "There's only one last semester left before he graduates; he'll be back very soon."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，白家月在写日记。At home, Bai Jiayue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这次来中国，我最高兴的是认识了李文的父母。他们给我看了李文出生时的照片，还给我讲了很多他过去的故事。李文高中的时候想学医，从那时起就努力学习。高三的时候，因为成绩特别好，他得到了出国留学的机会。在他身上，我懂得了，只要一直坚持，就能完成自己的目标。我相信，他以后一定会发展得更好。",
+          "pinyin": "Zhè cì lái Zhōngguó, wǒ zuì gāoxìng de shì rènshi le Lǐ Wén de fùmǔ. Tāmen gěi wǒ kàn le Lǐ Wén chūshēng shí de zhàopiàn, hái gěi wǒ jiǎng le hěn duō tā guòqù de gùshi. Lǐ Wén gāozhōng de shíhou xiǎng xué yī, cóng nà shí qǐ jiù nǔlì xuéxí. Gāosān de shíhou, yīnwèi chéngjì tèbié hǎo, tā dédào le chū guó liúxué de jīhuì. Zài tā shēnshang, wǒ dǒngde le, zhǐyào yìzhí jiānchí, jiù néng wánchéng zìjǐ de mùbiāo. Wǒ xiāngxìn, tā yǐhòu yídìng huì fāzhǎn de gèng hǎo.",
+          "english": "On this trip to China, what made me happiest was meeting Li Wen's parents. They showed me photos of when Li Wen was born and told me many stories about his past. When Li Wen was in high school, he wanted to study medicine, and from then on he studied hard. In his third year of high school, because his grades were especially good, he got the opportunity to study abroad. From him, I came to understand that as long as you keep persevering, you can achieve your goals. I believe he will definitely develop even better in the future."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "point": "1. 概数表达法 Approximate Numbers",
+      "explanation": "汉语中相邻的两个数字连用，表示不确定的数量。In Chinese, two adjacent numbers used together indicate an approximate quantity.",
+      "examples": [
+        {
+          "zh": "春节大概放七八天假。",
+          "en": "The Spring Festival holiday is about seven or eight days."
+        },
+        {
+          "zh": "教室里来了五六个学生。",
+          "en": "Five or six students came to the classroom."
+        },
+        {
+          "zh": "这些照片是三四年前照的吧？",
+          "en": "Were these photos taken three or four years ago?"
+        }
+      ]
+    },
+    {
+      "point": "2. “刚才”和“刚刚” Comparison of “刚才” and “刚刚”",
+      "explanation": "“刚才”是时间名词，表示很短的时间以前，一般来说就是几分钟以前。“刚才”可以放在句首，也可以放在主语后面，动词前面。“刚刚”是时间副词，表示对说话人来说事情发生的时间不长，可能是几分钟、几天甚至几个月。“刚刚”应该放在主语后面，动词前面。“刚才” is a time noun that refers to the immediate past, usually just a few minutes ago. It can be placed at the beginning of a sentence, or between the subject and the verb. “刚刚” is an adverb of time indicating that an event happened not long ago from the speaker's perspective. It could be minutes, days, or even months ago. It is placed after the subject, before the verb.",
+      "examples": [
+        {
+          "zh": "刚才的电话是我妈妈打来的。",
+          "en": "The phone call just now was from my mom."
+        },
+        {
+          "zh": "我刚才看过一遍，不想再看了。",
+          "en": "I just watched it once a moment ago; I don't want to watch it again."
+        },
+        {
+          "zh": "我刚刚看视频学会了包饺子。",
+          "en": "I just learned how to make dumplings by watching a video."
+        },
+        {
+          "zh": "他刚刚来北京两个月。",
+          "en": "He has just been in Beijing for two months."
+        }
+      ]
+    },
+    {
+      "point": "3. 条件复句“只要……，就……” Conditional Complex Sentence “只要……，就……”",
+      "explanation": "条件复句“只要……，就……”中，“只要”后面是所需要的充分条件，有这个条件就能产生“就”后面的结果。主语可以放在“只要”前，也可以放在“只要”后。如果句子有两个主语，第二个主语要放在“就”前面。In the conditional complex sentence “只要……，就……”, the clause after “只要” presents a sufficient condition that guarantees the result following “就”. The subject can be placed either before or after “只要”. If there are two subjects, the second subject must be placed before “就”.",
+      "examples": [
+        {
+          "zh": "我只要几天不跟他视频，就很想他。",
+          "en": "As long as I don't video-call him for a few days, I miss him very much."
+        },
+        {
+          "zh": "只要你同意，我们就这么决定了。",
+          "en": "As long as you agree, we'll decide it like this."
+        },
+        {
+          "zh": "只要你坚持每天早睡，身体就一定会好起来。",
+          "en": "As long as you insist on going to bed early every day, your health will definitely improve."
+        }
+      ]
+    },
+    {
+      "point": "4. 固定格式“从……起” Fixed Pattern “从……起”",
+      "explanation": "固定格式“从……起”有“从……开始”的意思，多表示时间。常用在句首，作状语。The fixed pattern “从……起” means “从……开始” (starting from...) and is often used to indicate time. It is usually placed at the beginning of a sentence as an adverbial.",
+      "examples": [
+        {
+          "zh": "他从那时起就努力学习。",
+          "en": "Starting from that time, he studied hard."
+        },
+        {
+          "zh": "从那天起，我们就变成了好朋友。",
+          "en": "Starting from that day, we became good friends."
+        },
+        {
+          "zh": "从那次旅游起，我对中国文化更有兴趣了。",
+          "en": "Starting from that trip, I became even more interested in Chinese culture."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the phrases with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left: family greeting with couplets)",
+          "question": "A 包饺子  B 给红包  C 说“过年好”  D 吃年夜饭  E 打扫房子  F 看春节联欢晚会",
+          "answer": "C 说“过年好”",
+          "filled_sentence": "C 说“过年好” (shuō “guònián hǎo”)",
+          "note": ""
+        },
+        {
+          "num": "2 (top-middle: elder giving red envelope to child)",
+          "question": "A 包饺子  B 给红包  C 说“过年好”  D 吃年夜饭  E 打扫房子  F 看春节联欢晚会",
+          "answer": "B 给红包",
+          "filled_sentence": "B 给红包 (gěi hóngbāo)",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right: family eating reunion dinner)",
+          "question": "A 包饺子  B 给红包  C 说“过年好”  D 吃年夜饭  E 打扫房子  F 看春节联欢晚会",
+          "answer": "D 吃年夜饭",
+          "filled_sentence": "D 吃年夜饭 (chī niányèfàn)",
+          "note": ""
+        },
+        {
+          "num": "4 (bottom-left: hands wrapping dumplings)",
+          "question": "A 包饺子  B 给红包  C 说“过年好”  D 吃年夜饭  E 打扫房子  F 看春节联欢晚会",
+          "answer": "A 包饺子",
+          "filled_sentence": "A 包饺子 (bāo jiǎozi)",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle: family watching TV gala)",
+          "question": "A 包饺子  B 给红包  C 说“过年好”  D 吃年夜饭  E 打扫房子  F 看春节联欢晚会",
+          "answer": "F 看春节联欢晚会",
+          "filled_sentence": "F 看春节联欢晚会 (kàn Chūnjié liánhuān wǎnhuì)",
+          "note": ""
+        },
+        {
+          "num": "6 (bottom-right: person cleaning house)",
+          "question": "A 包饺子  B 给红包  C 说“过年好”  D 吃年夜饭  E 打扫房子  F 看春节联欢晚会",
+          "answer": "E 打扫房子",
+          "filled_sentence": "E 打扫房子 (dǎsǎo fángzi)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力及问答 Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "白家月为什么很开心？ A 可以去北京  B 可以去李文家  C 可以在中国过春节",
+          "answer": "C",
+          "filled_sentence": "C 可以在中国过春节",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "中国人一般怎么过春节？ A 去朋友家过节  B 出去旅游过节  C 跟家人一起过节",
+          "answer": "C",
+          "filled_sentence": "C 跟家人一起过节",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "李文为什么很高兴？",
+          "answer": "因为这是第一次请外国朋友来家里过春节。",
+          "filled_sentence": "因为这是他第一次请外国朋友来家里过春节。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "李文和家人春节的时候会做什么？",
+          "answer": "会一边包饺子，一边看春节联欢晚会，一直到十二点以后才睡觉。",
+          "filled_sentence": "他们会一边包饺子，一边看春节联欢晚会，一直到十二点以后才睡觉。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "春节大概放几天假？",
+          "answer": "大概七八天。",
+          "filled_sentence": "大概七八天。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 练习 Grammar 1 Practice",
+      "prompt": "用“概数表达法”回答问题。Answer the questions using “approximate numbers”.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你一般晚上几点睡觉？",
+          "answer": "我一般晚上十一点半左右 / 十点十一点睡觉。",
+          "filled_sentence": "我一般晚上十点十一点睡觉。",
+          "note": "Uses adjacent numbers for approximate quantity."
+        },
+        {
+          "num": "2",
+          "question": "你每天学习多长时间汉语？",
+          "answer": "我每天学习一两个小时汉语。",
+          "filled_sentence": "我每天学习一两个小时汉语。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "你们国家新年一般放几天假？",
+          "answer": "我们国家新年一般放两三天假。",
+          "filled_sentence": "我们国家新年一般放两三天假。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力及问答 Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "白家月为什么去李文家？ A 送礼物  B 学包饺子  C 一起过年",
+          "answer": "C",
+          "filled_sentence": "C 一起过年",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "李文家今天晚上吃什么？ A 饺子  B 包子  C 面条儿",
+          "answer": "A",
+          "filled_sentence": "A 饺子",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "白家月送礼物的时候说什么了？",
+          "answer": "她说：“张阿姨，李叔叔。过年好！这是我准备的礼物，请收下。”",
+          "filled_sentence": "她说：“张阿姨，李叔叔。过年好！这是我准备的礼物，请收下。”",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "李文的家人是怎么欢迎白家月的？",
+          "answer": "李叔叔说“你太客气了”，让她想喝什么就自己拿；张阿姨说总听小文说起她，让她先坐着看会儿电视。",
+          "filled_sentence": "他们非常热情，让白家月自己拿饮料和矿泉水，还请她先坐着看会儿电视。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "白家月想跟李文的家人一起做什么？",
+          "answer": "一起包饺子。",
+          "filled_sentence": "白家月想跟李文的家人一起包饺子。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 练习 Grammar 2 Practice",
+      "prompt": "用“刚刚”或者“刚才”填空。Fill in the blanks using “刚刚” or “刚才”.",
+      "items": [
+        {
+          "num": "1",
+          "question": "请你再说一遍______的问题。",
+          "answer": "刚才",
+          "filled_sentence": "请你再说一遍刚才的问题。",
+          "note": "刚才 can modify a noun with 的 (time noun)."
+        },
+        {
+          "num": "2",
+          "question": "你______来了两三天就要走，为什么？",
+          "answer": "刚刚",
+          "filled_sentence": "你刚刚来了两三天就要走，为什么？",
+          "note": "两三天 is longer than a few minutes, so 刚刚 is used."
+        },
+        {
+          "num": "3",
+          "question": "我不是______开始学习中文的，我已经学了一年了。",
+          "answer": "刚刚",
+          "filled_sentence": "我不是刚刚开始学习中文的，我已经学了一年了。",
+          "note": "刚刚 is used as an adverb before 开始."
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力及问答 Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "白家月和李文妈妈在做什么？ A 一起看电视  B 一起看视频  C 一起看照片",
+          "answer": "C",
+          "filled_sentence": "C 一起看照片",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "李文什么时候毕业？ A 一个月以后  B 一个学期以后  C 三四年以后",
+          "answer": "B",
+          "filled_sentence": "B 一个学期以后",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "李文第一次出国留学，是从哪儿出发的？",
+          "answer": "从北京出发的。",
+          "filled_sentence": "李文是从北京出发的。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "李文全家的照片是什么时候照的？",
+          "answer": "是三四年前李文从北京出发时，全家在机场照的。",
+          "filled_sentence": "是三四年前他从北京出发时，全家在机场照的。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "李文刚离开家的时候，张阿姨怎么样？",
+          "answer": "她很不习惯，只要几天不跟他视频，就很想他。",
+          "filled_sentence": "张阿姨很不习惯，只要几天不跟他视频，就很想他。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 练习 Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你对大家都这么好啊？ B：我相信只要我对别人好，______。",
+          "answer": "别人就会对我好",
+          "filled_sentence": "B：我相信只要我对别人好，别人也会对我好。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：只要你努力学习，______。 B：老师，我一定会努力的。",
+          "answer": "就一定能考好 / 成绩就会提高",
+          "filled_sentence": "A：只要你努力学习，就一定能学好中文。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：张阿姨，谢谢您做了这么多菜，一定累得很。 B：不累，______，我就不觉得累。",
+          "answer": "只要你们喜欢吃",
+          "filled_sentence": "B：不累，只要你们喜欢吃，我就不觉得累。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 听力及问答 Text 4 Listening & Comprehension",
+      "prompt": "听两遍课文，选择正确答案。/ 朗读课文，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "白家月这次来中国，让她最高兴的事是什么？ A 过春节  B 吃饺子  C 认识李文的父母",
+          "answer": "C",
+          "filled_sentence": "C 认识李文的父母",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "在李文身上，白家月学到了什么？ A 如果想学医，就要努力学习  B 只有成绩好，才能出国留学  C 只要坚持努力，就能完成目标",
+          "answer": "C",
+          "filled_sentence": "C 只要坚持努力，就能完成目标",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "李文的父母给白家月看什么了？",
+          "answer": "李文出生时的照片。",
+          "filled_sentence": "他们给白家月看了李文出生时的照片。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "白家月从李文的父母那里了解到什么了？",
+          "answer": "了解了很多李文过去的故事。",
+          "filled_sentence": "白家月了解了很多李文过去的故事。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "李文为什么能得到出国留学的机会？",
+          "answer": "因为高三的时候，他的成绩特别好。",
+          "filled_sentence": "因为高三的时候，李文的成绩特别好。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 练习 Grammar 4 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "从搬到北京起，______。",
+          "answer": "我就开始学习中文了",
+          "filled_sentence": "从搬到北京起，我就喜欢上了这里的生活。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "从______起，我每天都锻炼二三十分钟。",
+          "answer": "今年 / 上个月",
+          "filled_sentence": "从上个月起，我每天都锻炼二三十分钟。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______，我就开始喜欢拍照了。",
+          "answer": "从那次旅游起 / 从买相机起",
+          "filled_sentence": "从那次旅游起，我就开始喜欢拍照了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 选词填空 Comprehensive Exercises - Fill in the blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我______来中国几个月，还没在中国过过春节。（A 刚  B 总  C 起  D 收  E 见面）",
+          "answer": "A",
+          "filled_sentence": "我刚来中国几个月，还没在中国过过春节。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "这是我给您和叔叔准备的小礼物，请您______下。（A 刚  B 总  C 起  D 收  E 见面）",
+          "answer": "D",
+          "filled_sentence": "这是我给您和叔叔准备的小礼物，请您收下。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "过年的时候，小孩子______会收到大人给的红包。（A 刚  B 总  C 起  D 收  E 见面）",
+          "answer": "B",
+          "filled_sentence": "过年的时候，小孩子总会收到大人给的红包。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "从上个月______，妈妈就开始为春节做准备了。（A 刚  B 总  C 起  D 收  E 见面）",
+          "answer": "C",
+          "filled_sentence": "从上个月起，妈妈就开始为春节做准备了。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "春节的时候只要有时间，就一定要跟小时候的朋友们______。（A 刚  B 总  C 起  D 收  E 见面）",
+          "answer": "E",
+          "filled_sentence": "春节的时候只要有时间，就一定要跟小时候的朋友们见面。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：你想______过今年的春节？ B：我好几年没回爸爸妈妈家了，今年打算回去过节。（A 完成  B 坚持  C 发生  D 怎样  E 大概）",
+          "answer": "D",
+          "filled_sentence": "A：你想怎样过今年的春节？",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：这一年______了很多开心的事。 B：希望明年更好，祝我们大家都新年快乐！（A 完成  B 坚持  C 发生  D 怎样  E 大概）",
+          "answer": "C",
+          "filled_sentence": "A：这一年发生了很多开心的事。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你今年怎么过春节？ B：我回家住______三四天，然后出去旅游。（A 完成  B 坚持  C 发生  D 怎样  E 大概）",
+          "answer": "E",
+          "filled_sentence": "B：我回家住大概三四天，然后出去旅游。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：快12点了，你是不是想睡觉了？ B：我一定要______到12点，新的一年开始以后再睡觉。（A 完成  B 坚持  C 发生  D 怎样  E 大概）",
+          "answer": "B",
+          "filled_sentence": "B：我一定要坚持到12点，新的一年开始以后再睡觉。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：新年就要到了，可是今年的目标还没______呢。 B：没关系，明年我们一起努力吧。（A 完成  B 坚持  C 发生  D 怎样  E 大概）",
+          "answer": "A",
+          "filled_sentence": "A：新年就要到了，可是今年的目标还没完成呢。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 描述图片 Comprehensive Exercises - Describe the pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：马上就要过春节了，你______？ B：我刚刚______，要和家人一起过。 A：太好了，你和家人已经很久没______了吧？ B：是啊，我大概______没回家过春节了。",
+          "answer": "回家过年吗 / 买好火车票（机票） / 见面 / 三四年",
+          "filled_sentence": "A：马上就要过春节了，你回家吗？ B：我刚刚买好火车票，要和家人一起过。 A：太好了，你和家人已经很久没见面了吧？ B：是啊，我大概三四年没回家过春节了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：行李都准备好了吗？什么时候______？ B：还有大概______。我一想到自己在外国生活就难过。 A：别难过，你______，就跟我视频。 B：好的。从______，我要学会照顾自己。",
+          "answer": "出发 / 一两个小时 / 只要想我了 / 今天起",
+          "filled_sentence": "A：行李都准备好了吗？什么时候出发？ B：还有大概一两个小时。我一想到自己在外国生活就难过。 A：别难过，你只要想家了，就跟我视频。 B：好的。从今天起，我要学会照顾自己。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：你是在哪儿______的？ B：在一个小城市，那里这几年______。 A：我听说你们国家工作机会很多，______，就能找到好工作。 B：没错，所以你应该从______努力学习，以后来我们国家。",
+          "answer": "出生 / 发展得很快 / 只要努力 / 现在起",
+          "filled_sentence": "A：你是在哪儿出生的？ B：在一个小城市，那里这几年发展得很快。 A：我听说你们国家工作机会很多，只要有能力（只要努力），就能找到好工作。 B：没错，所以你应该从现在起努力学习，以后来我们国家。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": []
+}

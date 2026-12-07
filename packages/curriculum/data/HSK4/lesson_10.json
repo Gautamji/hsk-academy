@@ -1,0 +1,1038 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 10,
+  "title_zh": "南方不懂北方的冷",
+  "title_en": "Southerners just don’t get the Northern cold",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流气候与环境、生活的关系等话题。",
+      "en": "Be able to understand and discuss topics related to the relationship of climate to the environment and life."
+    },
+    {
+      "zh": "能够口头或书面表达保护环境的重要性和具体做法。",
+      "en": "Be able to describe the importance of environmental protection and specific measures orally or in writing."
+    },
+    {
+      "zh": "了解中国南北方的气候差异及社会生活等方面的不同。",
+      "en": "Understand the differences in climate, social life, and other aspects between northern and southern China."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "小伙子",
+      "pinyin": "xiǎohuǒzi",
+      "pos": "n.",
+      "english": "young fellow",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "气温",
+      "pinyin": "qìwēn",
+      "pos": "n.",
+      "english": "temperature",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "零下",
+      "pinyin": "líng xià",
+      "pos": "",
+      "english": "below zero",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "度",
+      "pinyin": "dù",
+      "pos": "m.",
+      "english": "degree",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "冻",
+      "pinyin": "dòng",
+      "pos": "v.",
+      "english": "feel very cold; freeze",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "后悔",
+      "pinyin": "hòuhuǐ",
+      "pos": "v.",
+      "english": "regret",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "pos": "adv.",
+      "english": "yes; that's right",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "温度",
+      "pinyin": "wēndù",
+      "pos": "n.",
+      "english": "temperature",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "差别",
+      "pinyin": "chābié",
+      "pos": "n.",
+      "english": "difference",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "厚",
+      "pinyin": "hòu",
+      "pos": "adj.",
+      "english": "thick",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "广州",
+      "pinyin": "Guǎngzhōu",
+      "pos": "",
+      "english": "Guangzhou",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "哈尔滨",
+      "pinyin": "Hā'ěrbīn",
+      "pos": "",
+      "english": "Harbin",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "寒假",
+      "pinyin": "hánjià",
+      "pos": "n.",
+      "english": "winter vacation",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "暖和",
+      "pinyin": "nuǎnhuo",
+      "pos": "adj./v.",
+      "english": "nice and warm; warm (up)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "低于",
+      "pinyin": "dīyú",
+      "pos": "v.",
+      "english": "below",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "摄氏度",
+      "pinyin": "shèshìdù",
+      "pos": "m.",
+      "english": "degree Celsius",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "受不了",
+      "pinyin": "shòubuliǎo",
+      "pos": "v.",
+      "english": "cannot stand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "举办",
+      "pinyin": "jǔbàn",
+      "pos": "v.",
+      "english": "hold; host",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "各种",
+      "pinyin": "gèzhǒng",
+      "pos": "pron.",
+      "english": "various",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "植物",
+      "pinyin": "zhíwù",
+      "pos": "n.",
+      "english": "plant",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "公里",
+      "pinyin": "gōnglǐ",
+      "pos": "m.",
+      "english": "kilometer (km)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "气候",
+      "pinyin": "qìhòu",
+      "pos": "n.",
+      "english": "climate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "pos": "conj.",
+      "english": "but; yet; and; used between an adverbial element of purpose, cause, manner, etc. and a verb to be modified",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "此外",
+      "pinyin": "cǐwài",
+      "pos": "conj.",
+      "english": "in addition",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "方言",
+      "pinyin": "fāngyán",
+      "pos": "n.",
+      "english": "dialect",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "普通话",
+      "pinyin": "pǔtōnghuà",
+      "pos": "n.",
+      "english": "putonghua (standard spoken Chinese)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "较",
+      "pinyin": "jiào",
+      "pos": "adv.",
+      "english": "comparatively; relatively",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "使用",
+      "pinyin": "shǐyòng",
+      "pos": "v.",
+      "english": "use",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "引起",
+      "pinyin": "yǐnqǐ",
+      "pos": "v.",
+      "english": "cause",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "误会",
+      "pinyin": "wùhuì",
+      "pos": "n./v.",
+      "english": "misunderstanding; misunderstand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "亲爱",
+      "pinyin": "qīn'ài",
+      "pos": "adj.",
+      "english": "dear",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "再次",
+      "pinyin": "zàicì",
+      "pos": "adv.",
+      "english": "once more/again",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "开展",
+      "pinyin": "kāizhǎn",
+      "pos": "v.",
+      "english": "launch",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "绿色",
+      "pinyin": "lǜsè",
+      "pos": "adj.",
+      "english": "environment-friendly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "环保",
+      "pinyin": "huánbǎo",
+      "pos": "n./adj.",
+      "english": "environmental protection; environmentally friendly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "拒绝",
+      "pinyin": "jùjué",
+      "pos": "v.",
+      "english": "refuse",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "浪费",
+      "pinyin": "làngfèi",
+      "pos": "v.",
+      "english": "waste",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "节约",
+      "pinyin": "jiéyuē",
+      "pos": "v.",
+      "english": "save; conserve",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "资源",
+      "pinyin": "zīyuán",
+      "pos": "n.",
+      "english": "resources",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "光",
+      "pinyin": "guāng",
+      "pos": "adj.",
+      "english": "finished off",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "垃圾",
+      "pinyin": "lājī",
+      "pos": "n.",
+      "english": "garbage; trash",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "分类",
+      "pinyin": "fēnlèi",
+      "pos": "v.",
+      "english": "categorize",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "日常",
+      "pinyin": "rìcháng",
+      "pos": "adj.",
+      "english": "everyday",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，刘明和王一雪说他在网上看到的一条信息。At home, Liu Ming told Wang Yixue about something he had found online.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "你看，这个小伙子从广州去哈尔滨出差，没想到哈尔滨的气温降到了零下二十几度，把他冻坏了。",
+          "pinyin": "Nǐ kàn, zhège xiǎohuǒzi cóng Guǎngzhōu qù Hā'ěrbīn chūchāi, méi xiǎngdào Hā'ěrbīn de qìwēn jiàngdào le líng xià èrshí jǐ dù, bǎ tā dònghuài le.",
+          "english": "Look, this young guy went from Guangzhou to Harbin on a business trip and didn't expect the temperature in Harbin to drop to below minus twenty degrees—he froze!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "他一定后悔自己穿少了吧？",
+          "pinyin": "Tā yídìng hòuhuǐ zìjǐ chuān shǎo le ba?",
+          "english": "He must regret wearing too little, right?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "是啊，这就叫南方不懂北方的冷。",
+          "pinyin": "Shì a, zhè jiù jiào nánfāng bù dǒng běifāng de lěng.",
+          "english": "Yes, that's what they mean by 'southerners just don't get the northern cold'."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "就是呢，冬天北方和南方的温度差别还是很大的。",
+          "pinyin": "Jiùshì ne, dōngtiān běifāng hé nánfāng de wēndù chābié háishi hěn dà de.",
+          "english": "That's right, the temperature difference between the north and the south in winter is quite huge."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "所以冬天来北方，尤其是东北，一定要提前查好目的地的天气，看看下不下雪，气温怎么样。",
+          "pinyin": "Suǒyǐ dōngtiān lái běifāng, yóuqí shì Dōngběi, yídìng yào tíqián cháhǎo mùdìdì de tiānqì, kànkan xià bu xià xuě, qìwēn zěnmeyàng.",
+          "english": "So when coming to the north in winter, especially the Northeast, you must check the destination's weather in advance—see if it's snowing and what the temperature is like."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "对。更重要的是，说什么也得穿上厚一点儿的衣服。",
+          "pinyin": "Duì. Gèng zhòngyào de shì, shuō shénme yě děi chuānshàng hòu yìdiǎnr de yīfu.",
+          "english": "Right. More importantly, no matter what, you have to wear thicker clothes."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在校园里，王一飞下课后遇到陈天中和白家月。On campus, Wang Yifei ran into Chen Tianzhong and Bai Jiayue after class.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "寒假你们打算做什么呢？",
+          "pinyin": "Hánjià nǐmen dǎsuàn zuò shénme ne?",
+          "english": "What do you plan to do during winter vacation?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我们刚刚还说呢，家月春节时要去广州，我计划去哈尔滨。",
+          "pinyin": "Wǒmen gānggāng hái shuō ne, Jiāyuè Chūnjié shí yào qù Guǎngzhōu, wǒ jìhuà qù Hā'ěrbīn.",
+          "english": "We were just talking about it—Jiayue is going to Guangzhou during Spring Festival, and I plan to go to Harbin."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "那时候广州暖和，但哈尔滨特别冷，气温一般都低于零下十摄氏度甚至零下二十摄氏度，这么低的温度你受不了吧？",
+          "pinyin": "Nà shíhou Guǎngzhōu nuǎnhuo, dàn Hā'ěrbīn tèbié lěng, qìwēn yìbān dōu dīyú líng xià shí shèshìdù shènzhì líng xià èrshí shèshìdù, zhème dī de wēndù nǐ shòubuliǎo ba?",
+          "english": "At that time Guangzhou is warm, but Harbin is especially cold—the temperature is generally below minus ten degrees Celsius or even minus twenty degrees Celsius. Can you stand such a low temperature?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "没问题，受得了，我有的是厚衣服。我去哈尔滨主要是想看雪，听说春节时那里会举办很多活动。",
+          "pinyin": "Méi wèntí, shòudeliǎo, wǒ yǒudeshì hòu yīfu. Wǒ qù Hā'ěrbīn zhǔyào shì xiǎng kàn xuě, tīngshuō Chūnjié shí nàlǐ huì jǔbàn hěn duō huódòng.",
+          "english": "No problem, I can handle it—I have plenty of thick clothes. I'm going to Harbin mainly to see snow; I heard they hold many activities there during Spring Festival."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我想在广州过年，那里冬天比较暖和。而且我喜欢看花，听说广州的鲜花市场很有名，里面有各种植物。",
+          "pinyin": "Wǒ xiǎng zài Guǎngzhōu guònián, nàlǐ dōngtiān bǐjiào nuǎnhuo. Érqiě wǒ xǐhuan kàn huā, tīngshuō Guǎngzhōu de xiānhuā shìchǎng hěn yǒumíng, lǐmiàn yǒu gèzhǒng zhíwù.",
+          "english": "I want to spend Chinese New Year in Guangzhou; the winter there is relatively warm. Also, I like looking at flowers—I heard Guangzhou's flower market is very famous, with all kinds of plants inside."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "真不错！听你们这么一说，我也想外出旅游了。",
+          "pinyin": "Zhēn búcuò! Tīng nǐmen zhème yì shuō, wǒ yě xiǎng wàichū lǚyóu le.",
+          "english": "Sounds great! Hearing you talk like this makes me want to travel too."
+        }
+      ]
+    },
+    {
+      "section": "Text 3: 广州与哈尔滨的不同 Differences Between Guangzhou and Harbin",
+      "setting": "Informative passage comparing the climate and dialects of Guangzhou and Harbin.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "广州和哈尔滨，一个在南方，一个在北方，两个城市之间的距离有三千多公里，气候也大不相同。广州基本上没有冬天，而哈尔滨的冬天一般会从十月开始，到第二年的三四月才结束。广州四季开满鲜花，所以又叫“花城”；哈尔滨冬天冰雪多，所以也叫“冰城”。",
+          "pinyin": "Guǎngzhōu hé Hā'ěrbīn, yí gè zài nánfāng, yí gè zài běifāng, liǎng gè chéngshì zhījiān de jùlí yǒu sānqiān duō gōnglǐ, qìhòu yě dà bù xiāngtóng. Guǎngzhōu jīběnshàng méiyǒu dōngtiān, ér Hā'ěrbīn de dōngtiān yìbān huì cóng shíyuè kāishǐ, dào dì-èr nián de sān sì yuè cái jiéshù. Guǎngzhōu sìjì kāimǎn xiānhuā, suǒyǐ yòu jiào “Huāchéng”; Hā'ěrbīn dōngtiān bīngxuě duō, suǒyǐ yě jiào “Bīngchéng”.",
+          "english": "Guangzhou and Harbin—one is in the south and one is in the north. The distance between the two cities is over three thousand kilometers, and their climates are also vastly different. Guangzhou basically has no winter, whereas Harbin's winter generally starts in October and doesn't end until March or April of the next year. Guangzhou is filled with blooming flowers all four seasons, so it is also called the 'Flower City'; Harbin has lots of ice and snow in winter, so it is also called the 'Ice City'."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "此外，两地的方言也不一样。哈尔滨方言和普通话听起来比较像，而广州方言和普通话差别较大。如果广州人和哈尔滨人都只使用自己的方言，那么交流就很困难，甚至还可能引起误会。其实，中国很多地方都有自己的方言，所以，为了顺利交流，中国人从小都要学习普通话。",
+          "pinyin": "Cǐwài, liǎng dì de fāngyán yě bù yíyàng. Hā'ěrbīn fāngyán hé pǔtōnghuà tīng qǐlái bǐjiào xiàng, ér Guǎngzhōu fāngyán hé pǔtōnghuà chābié jiào dà. Rúguǒ Guǎngzhōurén hé Hā'ěrbīnrén dōu zhǐ shǐyòng zìjǐ de fāngyán, nàme jiāoliú jiù hěn kùnnan, shènzhì hái kěnéng yǐnqǐ wùhuì. Qíshí, Zhōngguó hěn duō dìfang dōu yǒu zìjǐ de fāngyán, suǒyǐ, wèile shùnlì jiāoliú, Zhōngguórén cóngxiǎo dōu yào xuéxí pǔtōnghuà.",
+          "english": "In addition, the dialects of the two places are also different. The Harbin dialect sounds relatively similar to Putonghua, whereas the Guangzhou dialect differs quite a lot from Putonghua. If people from Guangzhou and Harbin only used their own dialects, communication would be very difficult and could even cause misunderstandings. In fact, many places in China have their own dialects, so in order to communicate smoothly, Chinese people all learn Putonghua from a young age."
+        }
+      ]
+    },
+    {
+      "section": "Text 4: 世界环境日倡议书 World Environment Day Initiative",
+      "setting": "“世界环境日”那天，刘小雪学校学生会发布了一份活动发起书。On World Environment Day, the Student Union of Liu Xiaoxue's school issued an activity initiative.",
+      "lines": [
+        {
+          "speaker": "校学生会 (School Student Union)",
+          "hanzi": "亲爱的同学们：\n今年的“世界环境日”，我们再次开展“绿色生活”活动，希望同学们做到：\n一、绿色出行\n绿色一小步，环保一大步。根据距离选择绿色交通方式。距离短时可以走路或者骑自行车，距离长时多乘坐公交车或者地铁。\n二、拒绝浪费\n节约资源，坚持一水多用、人走灯关、餐餐都“光盘”。\n三、垃圾分类\n积极参加校园、小区环保活动，学习垃圾分类知识，从小事做起，做好垃圾分类。\n保护环境是每一个人的责任。同学们，让我们共同努力，让绿色生活成为我们的日常习惯！\n校学生会\n2026年6月5日",
+          "pinyin": "Qīn'ài de tóngxuémen:\nJīnnián de “Shìjiè Huánjìngrì”, wǒmen zàicì kāizhǎn “Lǜsè Shēnghuó” huódòng, xīwàng tóngxuémen zuòdào:\nYī, Lǜsè chūxíng\nLǜsè yì xiǎo bù, huánbǎo yí dà bù. Gēnjù jùlí xuǎnzé lǜsè jiāotōng fāngshì. Jùlí duǎn shí kěyǐ zǒulù huòzhě qí zìxíngchē, jùlí cháng shí duō chéngzuò gōngjiāochē huòzhě dìtiě.\nÈr, Jùjué làngfèi\nJiéyuē zīyuán, jiānchí yì shuǐ duō yòng, rén zǒu dēng guān, cāncān dōu “guāngpán”.\nSān, Lājī fēnlèi\nJījí cānjiā xiàoyuán, xiǎoqū huánbǎo huódòng, xuéxí lājī fēnlèi zhīshi, cóng xiǎoshì zuòqǐ, zuòhǎo lājī fēnlèi.\nBǎohù huánjìng shì měi yí gè rén de zérèn. Tóngxuémen, ràng wǒmen gòngtóng nǔlì, ràng lǜsè shēnghuó chéngwéi wǒmen de rìcháng xíguàn!\nXiào Xuéshēnghuì\n2026 nián 6 yuè 5 rì",
+          "english": "Dear classmates:\nOn this year's 'World Environment Day', we are once again launching the 'Green Living' campaign, and hope all students will do the following:\n1. Green Travel\nA small step in green living, a big step in environmental protection. Choose green modes of transportation based on distance. For short distances you can walk or ride a bicycle; for long distances take the bus or subway more often.\n2. Refuse Waste\nConserve resources: reuse water, turn off lights when leaving, and finish all food on your plate at every meal.\n3. Garbage Sorting\nActively participate in campus and community environmental activities, learn garbage sorting knowledge, start with small things, and sort garbage properly.\nProtecting the environment is everyone's responsibility. Classmates, let's work together to make green living our daily habit!\nSchool Student Union\nJune 5, 2026"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“说什么/怎么（着）也得×”",
+      "title_en": "Fixed Pattern “说什么/怎么（着）也得×”",
+      "explanation": "固定格式“说什么/怎么（着）也得×”表示必须、一定，常用于口语中。The fixed pattern “说什么/怎么（着）也得×” indicates necessity and determination, and is often used in spoken Chinese.",
+      "examples": [
+        {
+          "hanzi": "更重要的是，说什么也得穿上厚一点儿的衣服。",
+          "pinyin": "Gèng zhòngyào de shì, shuō shénme yě děi chuānshàng hòu yìdiǎnr de yīfu.",
+          "english": "More importantly, no matter what, you have to put on thicker clothes."
+        },
+        {
+          "hanzi": "假期还有两天就结束了，我明天说什么也得把作业做完了。",
+          "pinyin": "Jiàqī hái yǒu liǎng tiān jiù jiéshù le, wǒ míngtiān shuō shénme yě děi bǎ zuòyè zuòwán le.",
+          "english": "The vacation ends in two days; tomorrow I must finish my homework no matter what."
+        },
+        {
+          "hanzi": "我很后悔上次没参加这个活动，这次怎么着也得去。",
+          "pinyin": "Wǒ hěn hòuhuǐ shàngcì méi cānjiā zhège huódòng, zhè cì zěnmezhe yě děi qù.",
+          "english": "I really regret not participating in this event last time; this time I must go no matter what."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定短语“有的是”",
+      "title_en": "Set Phrase “有的是”",
+      "explanation": "固定短语“有的是”常用于口语中，表示多得很，强调很多。The set phrase “有的是” is commonly used in spoken Chinese, indicating that there is plenty of something, emphasizing abundance.",
+      "examples": [
+        {
+          "hanzi": "没问题，受得了，我有的是厚衣服。",
+          "pinyin": "Méi wèntí, shòudeliǎo, wǒ yǒudeshì hòu yīfu.",
+          "english": "No problem, I can stand it—I have plenty of thick clothes."
+        },
+        {
+          "hanzi": "过年时，家里有的是好吃的、好喝的，孩子们特别开心。",
+          "pinyin": "Guònián shí, jiālǐ yǒudeshì hǎochī de, hǎohē de, háizimen tèbié kāixīn.",
+          "english": "During Chinese New Year, there is plenty of delicious food and drink at home, and the children are especially happy."
+        },
+        {
+          "hanzi": "这个市场特别大，有的是水果和菜，你想买什么菜都能买到。",
+          "pinyin": "Zhège shìchǎng tèbié dà, yǒudeshì shuǐguǒ hé cài, nǐ xiǎng mǎi shénme cài dōu néng mǎidào.",
+          "english": "This market is huge and has plenty of fruits and vegetables; whatever vegetables you want to buy, you can find."
+        }
+      ]
+    },
+    {
+      "title_zh": "连词“而”",
+      "title_en": "Conjunction “而”",
+      "explanation": "连词“而”连接动词、形容词或短语、分句等，表示的意义有多种，这里介绍三种用法：（1）表示转折，“而”连接语意相反的成分；（2）表示语意相承相接；（3）表示事理上前后相因。The conjunction “而” connects verbs, adjectives, phrases, clauses, etc. and has various meanings. Three of them are introduced here: (1) indicating contrast, where the elements connected by “而” are opposite in meaning; (2) indicating continuity or connection in meaning; (3) indicating a cause-and-effect relationship between preceding and following elements.",
+      "examples": [
+        {
+          "hanzi": "广州基本上没有冬天，而哈尔滨的冬天一般会从十月开始，到第二年的三四月才结束。",
+          "pinyin": "Guǎngzhōu jīběnshàng méiyǒu dōngtiān, ér Hā'ěrbīn de dōngtiān yìbān huì cóng shíyuè kāishǐ, dào dì-èr nián de sān sì yuè cái jiéshù.",
+          "english": "Guangzhou basically has no winter, whereas Harbin's winter generally starts in October and doesn't end until March or April of the following year."
+        },
+        {
+          "hanzi": "在这个紧张而兴奋（xīngfèn, exciting）的日子里，我们都走出教室，为运动员们加油。",
+          "pinyin": "Zài zhège jǐnzhāng ér xīngfèn de rìzi lǐ, wǒmen dōu zǒuchū jiàoshì, wèi yùndòngyuánmen jiāyóu.",
+          "english": "On this tense yet exciting day, we all walked out of the classroom to cheer for the athletes."
+        },
+        {
+          "hanzi": "冬天，这个城市因为天气暖和而吸引了很多游客。",
+          "pinyin": "Dōngtiān, zhège chéngshì yīnwèi tiānqì nuǎnhuo ér xīyǐn le hěn duō yóukè.",
+          "english": "In winter, this city attracts many tourists because of its warm weather."
+        }
+      ]
+    },
+    {
+      "title_zh": "频率副词“再次”",
+      "title_en": "Adverb of Frequency “再次”",
+      "explanation": "频率副词“再次”位于动词前，表示第二次、又一次。The adverb of frequency “再次” is placed before a verb, meaning “for a second time” or “once more/again”.",
+      "examples": [
+        {
+          "hanzi": "今年的“世界环境日”，我们再次开展“绿色生活”活动。",
+          "pinyin": "Jīnnián de “Shìjiè Huánjìngrì”, wǒmen zàicì kāizhǎn “Lǜsè Shēnghuó” huódòng.",
+          "english": "On this year's 'World Environment Day', we are once again launching the 'Green Living' campaign."
+        },
+        {
+          "hanzi": "我去年冬天去过一次哈尔滨，很喜欢那里的雪；今年冬天，我计划再次去哈尔滨看雪。",
+          "pinyin": "Wǒ qùnián dōngtiān qùguo yí cì Hā'ěrbīn, hěn xǐhuan nàlǐ de xuě; jīnnián dōngtiān, wǒ jìhuà zàicì qù Hā'ěrbīn kàn xuě.",
+          "english": "I went to Harbin once last winter and really liked the snow there; this winter, I plan to go to Harbin again to see snow."
+        },
+        {
+          "hanzi": "再次感谢您的支持与关心！",
+          "pinyin": "Zàicì gǎnxiè nín de zhīchí yǔ guānxīn!",
+          "english": "Thank you once again for your support and care!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. Options: A 寒假 (hánjià), B 温度 (wēndù), C 误会 (wùhuì), D 植物 (zhíwù), E 拒绝 (jùjué), F 垃圾 (lājī)",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Thermometer against a bright sunny sky]",
+          "answer": "B 温度 (wēndù)",
+          "filled_sentence": "温度",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Potted green plants by a window]",
+          "answer": "D 植物 (zhíwù)",
+          "filled_sentence": "植物",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Children in winter coats playing in the snow]",
+          "answer": "A 寒假 (hánjià)",
+          "filled_sentence": "寒假",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture 4: Man holding up his hand to decline/refuse]",
+          "answer": "E 拒绝 (jùjué)",
+          "filled_sentence": "拒绝",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "[Picture 5: Pile of plastic bottles and trash]",
+          "answer": "F 垃圾 (lājī)",
+          "filled_sentence": "垃圾",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "[Picture 6: Two people turning away / misunderstanding each other]",
+          "answer": "C 误会 (wùhuì)",
+          "filled_sentence": "误会",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你住的地方气候怎么样？对你们的生活有什么影响？",
+          "answer": "我住的地方四季分明，冬天比较冷，需要穿厚衣服；夏天比较热，大家喜欢喝冷饮、开空调。",
+          "filled_sentence": "我住的地方冬天很冷，所以大家冬天出门都要穿厚衣服，也很喜欢吃热腾腾的火锅。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        },
+        {
+          "num": "2",
+          "question": "你喜欢比较冷还是比较热的天气？为什么？",
+          "answer": "我喜欢比较暖和的天气，因为出门方便，不用穿太厚的衣服，也可以看到很多鲜花和植物。",
+          "filled_sentence": "我更喜欢比较冷的天气，因为可以去滑冰、看雪。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小伙子去哈尔滨出差，那里的气温降到了多少度？（ ） A 零下二十几度 B 零下十几度 C 十几度 D 二十度",
+          "answer": "A 零下二十几度",
+          "filled_sentence": "那里的气温降到了零下二十几度。",
+          "note": "Based on Text 1: 没想到哈尔滨的气温降到了零下二十几度。"
+        },
+        {
+          "num": "2",
+          "question": "“南方不懂北方的冷”是什么意思？（ ） A 南方人比北方人更怕冷 B 南方人不知道北方天天下雪 C 南方人不知道北方的冬天有多冷 D 南方人不了解北方的冬天有多长",
+          "answer": "C 南方人不知道北方的冬天有多冷",
+          "filled_sentence": "“南方不懂北方的冷”的意思是南方人不知道北方的冬天有多冷。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "课文1 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小伙子为什么后悔自己穿少了？",
+          "answer": "因为他从广州去哈尔滨出差，没想到哈尔滨的气温降到了零下二十几度，把他冻坏了。",
+          "filled_sentence": "因为哈尔滨的气温降到了零下二十几度，把他冻坏了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "南方人冬天来北方，尤其是东北，刘明和王一雪有什么建议？",
+          "answer": "刘明建议一定要提前查好目的地的天气，看看下不下雪，气温怎么样；王一雪建议说什么也得穿上厚一点儿的衣服。",
+          "filled_sentence": "要提前查好目的地的天气，并且说什么也得穿上厚一点儿的衣服。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明和王一雪说他在网上看到的一条信息：一个小伙子从广州去……，没想到……降到了……，把他……。王一雪说，小伙子一定后悔……。刘明说这就叫……不懂……。王一雪认为，冬天北方和南方的温度……。所以，刘明建议，冬天来北方，……，一定要提前查好……。王一雪也说，更重要的是，说什么也得穿上……。",
+          "answer": "哈尔滨出差 / 哈尔滨的气温 / 零下二十几度 / 冻坏了 / 自己穿少了 / 南方 / 北方的冷 / 差别还是很大的 / 尤其是东北 / 目的地的天气 / 厚一点儿的衣服",
+          "filled_sentence": "刘明和王一雪说他在网上看到的一条信息：一个小伙子从广州去哈尔滨出差，没想到哈尔滨的气温降到了零下二十几度，把他冻坏了。王一雪说，小伙子一定后悔自己穿少了。刘明说这就叫南方不懂北方的冷。王一雪认为，冬天北方和南方的温度差别还是很大的。所以，刘明建议，冬天来北方，尤其是东北，一定要提前查好目的地的天气。王一雪也说，更重要的是，说什么也得穿上厚一点儿的衣服。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 完成对话",
+      "prompt": "完成对话（使用固定格式“说什么/怎么（着）也得×”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你要出去跑步吗？\nB：是的，我已经好几天没运动了，今天________。",
+          "answer": "说什么也得去跑跑步（/怎么着也得运动一下）",
+          "filled_sentence": "是的，我已经好几天没运动了，今天说什么也得去跑一会儿。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：我这个蛋糕做得不好吃，你别吃了。\nB：那怎么行？这是你专门为我做的，________。",
+          "answer": "我怎么着也得尝一尝（/说什么也得吃一点儿）",
+          "filled_sentence": "那怎么行？这是你专门为我做的，我怎么着也得尝一口。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：火车票和飞机票都卖完了，我们只能坐汽车回家过年了。\nB：那也行。我们平时没时间，过年________。",
+          "answer": "说什么也得回家看看父母（/怎么着也得回家）",
+          "filled_sentence": "那也行。我们平时没时间，过年说什么也得回家。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月春节时打算做什么？（ ） A 去广州看花 B 去广州看海 C 去哈尔滨过年 D 去哈尔滨看雪",
+          "answer": "A 去广州看花",
+          "filled_sentence": "白家月春节时打算去广州看花。",
+          "note": "Based on Text 2: 我想在广州过年……而且我喜欢看花，听说广州的鲜花市场很有名。"
+        },
+        {
+          "num": "2",
+          "question": "陈天中春节时去哈尔滨，王一飞担心他什么？（ ） A 受不了那里的雪 B 受不了那里的气温 C 不爱吃那里的食物 D 听不懂那里的人说话",
+          "answer": "B 受不了那里的气温",
+          "filled_sentence": "王一飞担心他受不了那里的气温。",
+          "note": "Based on Text 2: 这么低的温度你受不了吧？"
+        }
+      ]
+    },
+    {
+      "section": "课文2 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "春节时，陈天中为什么要去哈尔滨？",
+          "answer": "他去哈尔滨主要是想看雪，听说春节时那里会举办很多活动。",
+          "filled_sentence": "他去哈尔滨主要是想看雪，还听说春节时那里会举办很多活动。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "听完陈天中和白家月的计划，王一飞有什么想法？",
+          "answer": "她也想外出旅游了。",
+          "filled_sentence": "听完陈天中和白家月的计划，王一飞也想外出旅游了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 完成对话",
+      "prompt": "完成对话（使用固定短语“有的是”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：今天上午你能陪孩子出去玩吗？\nB：没问题，我________。",
+          "answer": "今天有的是时间",
+          "filled_sentence": "没问题，我今天有的是时间。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：我的房子都一个多月了还没租出去呢。\nB：别急，你的房子位置好，一定________。",
+          "answer": "有的是人想租",
+          "filled_sentence": "别急，你的房子位置好，一定有的是人想租。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：我这次没有申请到出国交流的机会。\nB：没事，________。",
+          "answer": "以后有的是机会",
+          "filled_sentence": "没事，以后有的是机会。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力选择",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "广州和哈尔滨之间有多远？（ ） A 三千公里 B 三千多公里 C 坐飞机要三个小时 D 坐高铁要三个小时",
+          "answer": "B 三千多公里",
+          "filled_sentence": "广州和哈尔滨之间的距离有三千多公里。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "关于广州和哈尔滨，可以知道什么？（ ） A 广州冬天很长 B 广州人才学普通话 C 人们讲相同的方言 D 哈尔滨冬天经常下雪",
+          "answer": "D 哈尔滨冬天经常下雪",
+          "filled_sentence": "哈尔滨冬天冰雪多，经常下雪。",
+          "note": "Based on Text 3: 哈尔滨冬天冰雪多，所以也叫“冰城”。"
+        }
+      ]
+    },
+    {
+      "section": "课文3 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "广州和哈尔滨都有哪些不同？",
+          "answer": "第一，气候大不相同：广州基本没有冬天、四季开花，哈尔滨冬天很长、冰雪多；第二，方言不一样：哈尔滨方言和普通话比较像，而广州方言和普通话差别较大。",
+          "filled_sentence": "广州和哈尔滨在气候和方言两方面都有很大不同。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "中国人为什么从小都要学习普通话？",
+          "answer": "因为中国很多地方都有自己的方言，如果只使用自己的方言，交流就很困难，甚至可能引起误会。为了顺利交流，中国人从小都要学习普通话。",
+          "filled_sentence": "因为中国各地有很多方言，为了顺利交流、避免误会，中国人从小都要学习普通话。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "广州和哈尔滨，一个在……，一个在……，两个城市之间的距离有……，气候……。广州基本上……，而哈尔滨的冬天一般会……，到……才结束。广州四季……，所以又叫“花城”；哈尔滨冬天……，所以也叫“冰城”。此外，……也不一样。哈尔滨方言和普通话……，而广州方言和普通话……。如果广州人和哈尔滨人都只使用……，那么交流……，甚至还……。其实，中国很多地方……，所以，为了……，中国人从小都要……。",
+          "answer": "南方 / 北方 / 三千多公里 / 也大不相同 / 没有冬天 / 从十月开始 / 第二年的三四月 / 开满鲜花 / 冰雪多 / 两地的方言 / 听起来比较像 / 差别较大 / 自己的方言 / 就很困难 / 可能引起误会 / 都有自己的方言 / 顺利交流 / 学习普通话",
+          "filled_sentence": "广州和哈尔滨，一个在南方，一个在北方，两个城市之间的距离有三千多公里，气候也大不相同。广州基本上没有冬天，而哈尔滨的冬天一般会从十月开始，到第二年的三四月才结束。广州四季开满鲜花，所以又叫“花城”；哈尔滨冬天冰雪多，所以也叫“冰城”。此外，两地的方言也不一样。哈尔滨方言和普通话听起来比较像，而广州方言和普通话差别较大。如果广州人和哈尔滨人都只使用自己的方言，那么交流就很困难，甚至还可能引起误会。其实，中国很多地方都有自己的方言，所以，为了顺利交流，中国人从小都要学习普通话。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 完成句子",
+      "prompt": "完成句子（使用连词“而”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天________________特别高，________________，下午三点才结束。（气温）",
+          "answer": "气温 / 而我们的比赛还在继续",
+          "filled_sentence": "今天气温特别高，而我们的比赛从早上一直进行，下午三点才结束。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他________________，客户对他非常满意。（表现）",
+          "answer": "工作细心而表现积极",
+          "filled_sentence": "他工作细心而表现积极，客户对他非常满意。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "热闹的校园因为放寒假________________。（安静）",
+          "answer": "而变得十分安静",
+          "filled_sentence": "热闹的校园因为放寒假而变得十分安静。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 快速阅读",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "“世界环境日”时，校学生会再次开展：（ ） A “保护环境”活动 B “垃圾分类”活动 C “绿色生活”活动 D “节约水资源”活动",
+          "answer": "C “绿色生活”活动",
+          "filled_sentence": "“世界环境日”时，校学生会再次开展“绿色生活”活动。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "下列哪项不是课文中说的节约资源的方法？（ ） A 人走灯关 B 少开空调 C 一水多用 D 餐餐“光盘”",
+          "answer": "B 少开空调",
+          "filled_sentence": "“少开空调”不是课文中说的节约资源的方法。",
+          "note": "Based on Text 4: 坚持一水多用、人走灯关、餐餐都“光盘”。"
+        }
+      ]
+    },
+    {
+      "section": "课文4 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "怎样做到绿色出行？",
+          "answer": "根据距离选择绿色交通方式：距离短时可以走路或者骑自行车，距离长时多乘坐公交车或者地铁。",
+          "filled_sentence": "距离短时走路或骑自行车，距离长时多乘坐公交车或地铁。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "关于垃圾分类，应该做些什么？",
+          "answer": "积极参加校园、小区环保活动，学习垃圾分类知识，从小事做起，做好垃圾分类。",
+          "filled_sentence": "积极参加环保活动，学习垃圾分类知识，从小事做起，做好垃圾分类。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 完成句子",
+      "prompt": "完成句子（使用频率副词“再次”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "欢迎您________________。",
+          "answer": "再次来到中国（/再次光临）",
+          "filled_sentence": "欢迎您再次来到中国！",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "________________老同学，大家都特别高兴。",
+          "answer": "能再次见到",
+          "filled_sentence": "能再次见到老同学，大家都特别高兴。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他出门前________________，看看东西都带好了没有。",
+          "answer": "再次检查了一下包",
+          "filled_sentence": "他出门前再次检查了一下背包，看看东西都带好了没有。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (1-5)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 此外, B 节约, C 引起, D 厚, E 举办",
+      "items": [
+        {
+          "num": "1",
+          "question": "这个时候你还是不要乱说话，否则可能会________更大的误会。",
+          "answer": "C 引起",
+          "filled_sentence": "这个时候你还是不要乱说话，否则可能会引起更大的误会。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "为了保护环境，我们学校每年都________垃圾分类活动。",
+          "answer": "E 举办",
+          "filled_sentence": "为了保护环境，我们学校每年都举办垃圾分类活动。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "老师说我们一定要学好知识、打好基础，________，还要多出去走走，了解市场情况。",
+          "answer": "A 此外",
+          "filled_sentence": "老师说我们一定要学好知识、打好基础，此外，还要多出去走走，了解市场情况。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这本书太________了，一个星期都看不完。",
+          "answer": "D 厚",
+          "filled_sentence": "这本书太厚了，一个星期都看不完。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "每个人平时都应该注意________用水，不要浪费。",
+          "answer": "B 节约",
+          "filled_sentence": "每个人平时都应该注意节约用水，不要浪费。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (6-10)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 受不了, B 环保, C 普通话, D 就是, E 摄氏度",
+      "items": [
+        {
+          "num": "6",
+          "question": "A：老师今天怎么一直咳嗽？\nB：________啊，是不是感冒了？",
+          "answer": "D 就是",
+          "filled_sentence": "就是啊，是不是感冒了？",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：北京那天只有零下五________，你们还是去了长城？\nB：是的，我们去爬了长城。虽然温度低，但风不大，不觉得冷。",
+          "answer": "E 摄氏度",
+          "filled_sentence": "北京那天只有零下五摄氏度，你们还是去了长城？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你怎么回来了？\nB：那里太冷了，我实在________那儿的气候。",
+          "answer": "A 受不了",
+          "filled_sentence": "那里太冷了，我实在受不了那儿的气候。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：不好意思，我________说得不太好。\nB：没有啊，我觉得您说得挺好的。",
+          "answer": "C 普通话",
+          "filled_sentence": "不好意思，我普通话说得不太好。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：这些垃圾不能放在一起，不________。\nB：好的，我们马上就把它们分好类。",
+          "answer": "B 环保",
+          "filled_sentence": "这些垃圾不能放在一起，不环保。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选择合适的内容完成短文",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. Options: A 温度能达到二十几度, B 而南方的气候比较好, C 一到冬天, D 还可以去超市买新鲜的水果和菜等",
+      "items": [
+        {
+          "num": "1",
+          "question": "现在，____(1)____，越来越多生活在北方，特别是东北的老年人就会到南方生活一段时间。这是因为冬天的北方比较冷，____(2)____，很暖和，特别是云南、海南的一些城市，____(3)____，很适合老年人。除了气候，在南方城市的生活和北方没有很大差别，老人平时可以去家附近的公园活动活动，____(4)____。冬天结束后，老人们才回到自己北方的家。",
+          "answer": "(1) C 一到冬天; (2) B 而南方的气候比较好; (3) A 温度能达到二十几度; (4) D 还可以去超市买新鲜的水果和菜等",
+          "filled_sentence": "现在，一到冬天，越来越多生活在北方，特别是东北的老年人就会到南方生活一段时间。这是因为冬天的北方比较冷，而南方的气候比较好，很暖和，特别是云南、海南的一些城市，温度能达到二十几度，很适合老年人。除了气候，在南方城市的生活和北方没有很大差别，老人平时可以去家附近的公园活动活动，还可以去超市买新鲜的水果和菜等。冬天结束后，老人们才回到自己北方的家。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 看图，用词语造句",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Pink spring blossoms against a blue sky] 暖和",
+          "answer": "春天来了，天气变得暖和了，花儿都开了。",
+          "filled_sentence": "春天来了，天气变得暖和了，花儿都开了。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Person scraping leftover food into a trash bin] 浪费",
+          "answer": "我们应该拒绝浪费粮食，坚持“光盘”。",
+          "filled_sentence": "我们应该拒绝浪费粮食，坚持“光盘”。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Student with head down on desk looking regretful] 后悔",
+          "answer": "他没有好好复习，现在非常后悔。",
+          "filled_sentence": "他没有好好复习，现在非常后悔。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 Task-Based Activities",
+      "prompt": "小组讨论与写作。Group Discussion and Writing.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小组讨论：三人一组，说说各自的寒假/暑假旅行计划，包括：打算去哪儿？那里的气候、气温怎么样？根据气候、气温情况，你需要做哪些准备？",
+          "answer": "Students share destination, climate/temperature details, and packing preparations.",
+          "filled_sentence": "寒假我打算去哈尔滨看雪，那里气温零下二十多摄氏度，所以我得准备厚衣服和帽子。",
+          "note": "Group discussion activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：自然环境与人们的生活紧密相关，保护环境意义重大。请围绕环境保护的重要性和具体做法写一篇短文，不少于120字。",
+          "answer": "Sample essay (>= 120 characters) on the importance of environmental protection and specific green living practices.",
+          "filled_sentence": "自然环境与我们的日常生活紧密相关，保护环境是每一个人的责任。如果环境受到影响，不仅空气和水资源会变差，我们的健康也会受到影响。因此，保护环境必须从日常小事做起。首先，我们可以坚持绿色出行，距离短时走路或骑自行车，距离长时多乘坐公交车或地铁。其次，要拒绝浪费，注意节约资源，做到一水多用、人走灯关和餐餐“光盘”。此外，还要积极学习垃圾分类知识，认真做好垃圾分类。只要大家共同努力，绿色生活一定能成为日常习惯，我们的地球也会变得更加美好。",
+          "note": "Writing task (>= 120 characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content (10-1): 哈尔滨的冰雪艺术 Harbin's Ice and Snow Art"
+  ]
+}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { HSK1_LESSONS, HSK2_LESSONS } from "@hsk/curriculum";
+import { HSK1_LESSONS, HSK2_LESSONS, HSK3_LESSONS, HSK4_LESSONS } from "@hsk/curriculum";
 import { useSession } from "@hsk/auth/client";
 
 export const Route = createFileRoute("/learn")({
@@ -116,6 +116,18 @@ function LearnPathPage() {
       label: "HSK 2 — Everyday Conversations",
       subtitle: "15 Lessons · 214 New Words · Travel, Food, Hobbies, Comparisons",
       lessons: HSK2_LESSONS,
+    },
+    {
+      id: "HSK3",
+      label: "HSK 3 — Intermediate Fluency",
+      subtitle: "18 Lessons · 491 Words · Work, Travel, Stories & Complex Grammar",
+      lessons: HSK3_LESSONS,
+    },
+    {
+      id: "HSK4",
+      label: "HSK 4 (4A & 4B) — Upper Intermediate",
+      subtitle: "20 Lessons · 836 Words · Culture, Society, Idioms & Formal Mandarin",
+      lessons: HSK4_LESSONS,
     },
   ] as const;
 

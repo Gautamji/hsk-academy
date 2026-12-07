@@ -1,0 +1,913 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 4,
+  "title_zh": "这家宾馆跟别的都不一样",
+  "title_en": "This hotel is unlike any other",
+  "objectives": [
+    {
+      "zh": "能听懂并谈论假期计划，能表达旅游过程中的感受。",
+      "en": "Be able to understand and talk about vacation plans, and express feelings during travel."
+    },
+    {
+      "zh": "能听懂并表达完全否定的意义。",
+      "en": "Be able to understand and express the meaning of complete negation."
+    },
+    {
+      "zh": "掌握“除了”的用法，能表达排除或补充的意义。",
+      "en": "Master the use of “除了” to express exclusion or addition."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "假期",
+      "pinyin": "jiàqī",
+      "pos": "n.",
+      "english": "vacation; holiday",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "海",
+      "pinyin": "hǎi",
+      "pos": "n.",
+      "english": "sea",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "草原",
+      "pinyin": "cǎoyuán",
+      "pos": "n.",
+      "english": "grassland",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "主意",
+      "pinyin": "zhǔyi",
+      "pos": "n.",
+      "english": "idea",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "pos": "v.",
+      "english": "ride",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "pos": "n.",
+      "english": "horse",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "羊",
+      "pinyin": "yáng",
+      "pos": "n.",
+      "english": "sheep; goat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "pos": "n.",
+      "english": "moon",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "pos": "adv.",
+      "english": "certainly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "pos": "m.",
+      "english": "quarter (of an hour)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "起飞",
+      "pinyin": "qǐfēi",
+      "pos": "v.",
+      "english": "take off",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "宾馆",
+      "pinyin": "bīnguǎn",
+      "pos": "n.",
+      "english": "hotel",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "pos": "adj./adv.",
+      "english": "special; especially",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "别的",
+      "pinyin": "biéde",
+      "pos": "pron.",
+      "english": "other",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "pos": "adj.",
+      "english": "the same",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "牛",
+      "pinyin": "niú",
+      "pos": "n.",
+      "english": "cattle",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "相机",
+      "pinyin": "xiàngjī",
+      "pos": "n.",
+      "english": "camera",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huānyíng",
+      "pos": "v.",
+      "english": "welcome",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "司机",
+      "pinyin": "sījī",
+      "pos": "n.",
+      "english": "driver",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "晚点",
+      "pinyin": "wǎndiǎn",
+      "pos": "v.",
+      "english": "(of a train, ship, etc.) be late",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "pos": "adj.",
+      "english": "long",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "pos": "prep.",
+      "english": "besides; except",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "以外",
+      "pinyin": "yǐwài",
+      "pos": "n.",
+      "english": "other than; except",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "pos": "adv.",
+      "english": "first",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "pos": "adv.",
+      "english": "all along",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "pos": "adj.",
+      "english": "clean",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "满意",
+      "pinyin": "mǎnyì",
+      "pos": "v.",
+      "english": "be satisfied",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在王一飞家客厅，杨同乐和王一飞在聊天儿。In Wang Yifei's living room, Yang Tongle and Wang Yifei were chatting.",
+      "lines": [
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "这个假期咱们去哪儿玩玩吧。",
+          "pinyin": "Zhège jiàqī zánmen qù nǎr wánwan ba.",
+          "english": "Let's go somewhere to have fun this vacation."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "好啊，你想去哪儿，咱们就去哪儿。",
+          "pinyin": "Hǎo a, nǐ xiǎng qù nǎr, zánmen jiù qù nǎr.",
+          "english": "Sure, wherever you want to go, we'll go there."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "你喜欢海，找个海边住几天，怎么样？",
+          "pinyin": "Nǐ xǐhuan hǎi, zhǎo ge hǎibiān zhù jǐ tiān, zěnmeyàng?",
+          "english": "You like the sea—how about finding a seaside place to stay for a few days?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "现在去海边有点儿冷。",
+          "pinyin": "Xiànzài qù hǎibiān yǒudiǎnr lěng.",
+          "english": "It's a bit cold to go to the seaside right now."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "那去草原吧？草原一点儿也不冷。",
+          "pinyin": "Nà qù cǎoyuán ba? Cǎoyuán yìdiǎnr yě bù lěng.",
+          "english": "Then how about going to the grassland? The grassland isn't cold at all."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "这个主意好！我好久没骑马了。",
+          "pinyin": "Zhège zhǔyi hǎo! Wǒ hǎojiǔ méi qí mǎ le.",
+          "english": "That's a great idea! I haven't ridden a horse in a long time."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "对，在草原上骑马、吃羊肉、看月亮，一定很有意思。",
+          "pinyin": "Duì, zài cǎoyuán shàng qí mǎ, chī yángròu, kàn yuèliang, yídìng hěn yǒu yìsi.",
+          "english": "Yes, riding horses, eating mutton, and watching the moon on the grassland will definitely be very fun."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在王一飞家客厅，杨同乐和王一飞在聊天儿。In Wang Yifei's living room, Yang Tongle and Wang Yifei were chatting.",
+      "lines": [
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "出去玩的机票买好了吗？",
+          "pinyin": "Chūqù wán de jīpiào mǎi hǎo le ma?",
+          "english": "Have you bought the plane tickets for our trip?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "买好了。星期六上午十点一刻起飞。",
+          "pinyin": "Mǎi hǎo le. Xīngqīliù shàngwǔ shí diǎn yí kè qǐfēi.",
+          "english": "Yes. It takes off at 10:15 on Saturday morning."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "宾馆也选好了吗？",
+          "pinyin": "Bīnguǎn yě xuǎn hǎo le ma?",
+          "english": "Have you chosen the hotel too?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "是的，这家宾馆很特别，跟别的都不一样，一出门就能看见牛和羊！",
+          "pinyin": "Shì de, zhè jiā bīnguǎn hěn tèbié, gēn biéde dōu bù yíyàng, yì chūmén jiù néng kànjiàn niú hé yáng!",
+          "english": "Yes, this hotel is very special, unlike any other—as soon as you step outside, you can see cattle and sheep!"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "太好了！你看看要带什么东西？",
+          "pinyin": "Tài hǎo le! Nǐ kànkan yào dài shénme dōngxi?",
+          "english": "Awesome! Check what things we need to bring."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "我们不用带太多东西，别忘了拿上新买的相机。",
+          "pinyin": "Wǒmen búyòng dài tài duō dōngxi, bié wàng le ná shàng xīn mǎi de xiàngjī.",
+          "english": "We don't need to bring too many things; don't forget to take the newly bought camera."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "一定不会忘带的。我现在就去准备行李。",
+          "pinyin": "Yídìng bú huì wàng dài de. Wǒ xiànzài jiù qù zhǔnbèi xíngli.",
+          "english": "I definitely won't forget to bring it. I'll go pack our luggage right now."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在机场，杨同乐和王一飞走出来，跟他们预约的司机兼导游见面。At the airport, Yang Tongle and Wang Yifei came out and met the driver-guide they had booked.",
+      "lines": [
+        {
+          "speaker": "小李 (Xiao Li)",
+          "hanzi": "欢迎你们！我是你们的司机，我姓李，叫我小李就可以了。",
+          "pinyin": "Huānyíng nǐmen! Wǒ shì nǐmen de sījī, wǒ xìng Lǐ, jiào wǒ Xiǎo Lǐ jiù kěyǐ.",
+          "english": "Welcome! I'm your driver. My surname is Li; you can just call me Xiao Li."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "您好！不好意思，飞机晚点了，让您久等了。",
+          "pinyin": "Nín hǎo! Bù hǎoyìsi, fēijī wǎndiǎn le, ràng nín jiǔ děng le.",
+          "english": "Hello! Sorry, the plane was delayed, we kept you waiting for a long time."
+        },
+        {
+          "speaker": "小李 (Xiao Li)",
+          "hanzi": "没关系。除了这个行李箱以外，还有别的东西吗？",
+          "pinyin": "Méi guānxi. Chúle zhège xínglixiāng yǐwài, hái yǒu biéde dōngxi ma?",
+          "english": "It's okay. Besides this suitcase, do you have anything else?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "还有一个包，我自己拿就可以。",
+          "pinyin": "Hái yǒu yí ge bāo, wǒ zìjǐ ná jiù kěyǐ.",
+          "english": "There's also a bag; I can carry it myself."
+        },
+        {
+          "speaker": "小李 (Xiao Li)",
+          "hanzi": "车在一层，请跟我来。",
+          "pinyin": "Chē zài yì céng, qǐng gēn wǒ lái.",
+          "english": "The car is on the first floor, please follow me."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "我们住的宾馆离机场远吗？",
+          "pinyin": "Wǒmen zhù de bīnguǎn lí jīchǎng yuǎn ma?",
+          "english": "Is the hotel we're staying at far from the airport?"
+        },
+        {
+          "speaker": "小李 (Xiao Li)",
+          "hanzi": "不远，三十分钟就能到。两位到了可以先休息休息，晚饭的时候我叫你们。",
+          "pinyin": "Bù yuǎn, sānshí fēnzhōng jiù néng dào. Liǎng wèi dào le kěyǐ xiān xiūxi xiūxi, wǎnfàn de shíhou wǒ jiào nǐmen.",
+          "english": "Not far, we can get there in thirty minutes. Once you two arrive, you can rest first, and I'll call you when it's time for dinner."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在宾馆房间，王一飞在写日记。In the hotel room, Wang Yifei was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "今天是我们旅游的第一天。我们很早就起床去机场了，没想到飞机晚点了。我们到的时候，天已经黑了，但是司机小李一直在机场等我们，一点儿也没着急。他特别热情，路上给我们介绍了很多东西，还准备了水果。宾馆的房间跟我想的一样漂亮，又大又干净，我非常满意。",
+          "pinyin": "Jīntiān shì wǒmen lǚyóu de dì-yī tiān. Wǒmen hěn zǎo jiù qǐchuáng qù jīchǎng le, méi xiǎngdào fēijī wǎndiǎn le. Wǒmen dào de shíhou, tiān yǐjīng hēi le, dànshì sījī Xiǎo Lǐ yìzhí zài jīchǎng děng wǒmen, yìdiǎnr yě méi zháojí. Tā tèbié rèqíng, lùshang gěi wǒmen jièshào le hěn duō dōngxi, hái zhǔnbèi le shuǐguǒ. Bīnguǎn de fángjiān gēn wǒ xiǎng de yíyàng piàoliang, yòu dà yòu gānjìng, wǒ fēicháng mǎnyì.",
+          "english": "Today is the first day of our trip. We got up very early to go to the airport, and didn't expect the plane to be delayed. When we arrived, it was already dark, but driver Xiao Li had been waiting for us at the airport the whole time and wasn't anxious at all. He is especially warm—on the way he introduced many things to us and even prepared fruit. The hotel room is just as pretty as I imagined, both big and clean; I'm very satisfied."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“一……也/都+不/没……”",
+      "title_en": "Fixed Pattern “一……也/都+不/没……”",
+      "explanation": "固定格式“一……也/都+不/没……”表示完全否定。有时候，上面的“一+量词”还可以用“一点儿”来表示。当谓语是形容词时，通常用“一点儿也/都+不/没+形容词”表示完全否定。The fixed pattern “一……也/都+不/没……” expresses complete negation. Sometimes, “一+Measure Word” can be replaced by “一点儿”. When the predicate is an adjective, the pattern “一点儿也/都+不/没+Adjective” is commonly used to express complete negation.",
+      "examples": [
+        {
+          "zh": "她一件衣服都不想买。",
+          "pinyin": "Tā yí jiàn yīfu dōu bù xiǎng mǎi.",
+          "en": "She doesn't want to buy a single piece of clothing."
+        },
+        {
+          "zh": "我一个中国电影也没看过。",
+          "pinyin": "Wǒ yí ge Zhōngguó diànyǐng yě méi kàn guo.",
+          "en": "I haven't seen a single Chinese movie."
+        },
+        {
+          "zh": "我一点儿东西也不想吃。",
+          "pinyin": "Wǒ yìdiǎnr dōngxi yě bù xiǎng chī.",
+          "en": "I don't want to eat anything at all."
+        },
+        {
+          "zh": "他对打球一点儿兴趣（xìngqù, interest）都没有。",
+          "pinyin": "Tā duì dǎ qiú yìdiǎnr xìngqù dōu méiyǒu.",
+          "en": "He has no interest in playing ball at all."
+        },
+        {
+          "zh": "草原一点儿也不冷。",
+          "pinyin": "Cǎoyuán yìdiǎnr yě bù lěng.",
+          "en": "The grassland isn't cold at all."
+        },
+        {
+          "zh": "他们一点儿也没着急。",
+          "pinyin": "Tāmen yìdiǎnr yě méi zháojí.",
+          "en": "They weren't worried at all."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句（9）",
+      "title_en": "Comparative Sentences (9)",
+      "explanation": "比较句“A跟B一样”表示A和B比较后，结果相同。“一样”的后面可以用形容词表示比较的某一方面，基本结构：A跟B一样+形容词。否定形式是在“一样”的前面加“不”。The comparative sentence “A跟B一样” indicates that A and B are the same after comparison. The word “一样” can be followed by an adjective to specify the aspect being compared. Basic structure: A跟B一样+Adjective. In the negative form, “不” is placed before “一样”.",
+      "examples": [
+        {
+          "zh": "这家宾馆跟别的都不一样。",
+          "pinyin": "Zhè jiā bīnguǎn gēn biéde dōu bù yíyàng.",
+          "en": "This hotel is unlike any other."
+        },
+        {
+          "zh": "他买的新手机跟我的一样。",
+          "pinyin": "Tā mǎi de xīn shǒujī gēn wǒ de yíyàng.",
+          "en": "The new phone he bought is the same as mine."
+        },
+        {
+          "zh": "这个房间跟那个房间一样大。",
+          "pinyin": "Zhège fángjiān gēn nàge fángjiān yíyàng dà.",
+          "en": "This room is as big as that room."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“除了……（以外），……都/还/也……”",
+      "title_en": "Fixed Pattern “除了……（以外），……都/还/也……”",
+      "explanation": "“除了……（以外），……都……”表示在一个范围内，排除一部分，其他的都存在相同的情况，其中“以外”可以省略。“除了……（以外），……还/也……”表示排除一部分，补充其他的。句子的主语放在句首，或者放在“还/也”的前面。The pattern “除了……（以外），……都……” indicates that within a certain scope, a part is excluded, while all the others share the same situation. The word “以外” can be omitted. The pattern “除了……（以外），……还/也……” indicates excluding a part and adding others. The subject is placed at the beginning of the sentence or before “还/也”.",
+      "examples": [
+        {
+          "zh": "除了我以外，大家都在玩手机。",
+          "pinyin": "Chúle wǒ yǐwài, dàjiā dōu zài wán shǒujī.",
+          "en": "Except for me, everyone is playing on their phones."
+        },
+        {
+          "zh": "除了这个汉字，别的汉字我都会写。",
+          "pinyin": "Chúle zhège Hànzì, biéde Hànzì wǒ dōu huì xiě.",
+          "en": "Except for this Chinese character, I can write all the other characters."
+        },
+        {
+          "zh": "除了这个行李箱以外，还有别的东西吗？",
+          "pinyin": "Chúle zhège xínglixiāng yǐwài, hái yǒu biéde dōngxi ma?",
+          "en": "Besides this suitcase, do you have anything else?"
+        },
+        {
+          "zh": "除了唱歌以外，他也喜欢跳舞。",
+          "pinyin": "Chúle chànggē yǐwài, tā yě xǐhuan tiàowǔ.",
+          "en": "Besides singing, he also likes dancing."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures.",
+      "items": [
+        {
+          "num": "Picture 1 (top-left: hotel bedroom)",
+          "question": "Match picture 1 with A 相机 / B 羊 / C 月亮 / D 宾馆 / E 骑马 / F 海",
+          "answer": "D",
+          "filled_sentence": "D 宾馆 (bīnguǎn)",
+          "note": "Shows a hotel room."
+        },
+        {
+          "num": "Picture 2 (top-middle: person riding a white horse)",
+          "question": "Match picture 2 with A 相机 / B 羊 / C 月亮 / D 宾馆 / E 骑马 / F 海",
+          "answer": "E",
+          "filled_sentence": "E 骑马 (qí mǎ)",
+          "note": "Shows riding a horse."
+        },
+        {
+          "num": "Picture 3 (top-right: full moon in night sky)",
+          "question": "Match picture 3 with A 相机 / B 羊 / C 月亮 / D 宾馆 / E 骑马 / F 海",
+          "answer": "C",
+          "filled_sentence": "C 月亮 (yuèliang)",
+          "note": "Shows the moon."
+        },
+        {
+          "num": "Picture 4 (bottom-left: two goats/sheep lying down)",
+          "question": "Match picture 4 with A 相机 / B 羊 / C 月亮 / D 宾馆 / E 骑马 / F 海",
+          "answer": "B",
+          "filled_sentence": "B 羊 (yáng)",
+          "note": "Shows goats/sheep."
+        },
+        {
+          "num": "Picture 5 (bottom-middle: camera on tripod)",
+          "question": "Match picture 5 with A 相机 / B 羊 / C 月亮 / D 宾馆 / E 骑马 / F 海",
+          "answer": "A",
+          "filled_sentence": "A 相机 (xiàngjī)",
+          "note": "Shows a camera."
+        },
+        {
+          "num": "Picture 6 (bottom-right: aerial view of ocean waves and surfer)",
+          "question": "Match picture 6 with A 相机 / B 羊 / C 月亮 / D 宾馆 / E 骑马 / F 海",
+          "answer": "F",
+          "filled_sentence": "F 海 (hǎi)",
+          "note": "Shows the sea."
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况对话。Work in pairs and have a dialogue based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你喜欢旅游吗？为什么？Do you like traveling? Why?",
+          "answer": "我非常喜欢旅游，因为可以去不同的地方，吃很多好吃的东西。",
+          "filled_sentence": "我很喜欢旅游，可以看到不一样的风景。",
+          "note": "Oral pair-work prompt; sample response provided."
+        },
+        {
+          "num": "2",
+          "question": "下一个假期，你打算去哪儿旅游？Where do you plan to travel for your next vacation?",
+          "answer": "下一个假期，我打算去草原骑马、看月亮。",
+          "filled_sentence": "下一个假期，我打算去海边玩几天。",
+          "note": "Oral pair-work prompt; sample response provided."
+        }
+      ]
+    },
+    {
+      "section": "课文 1 听力练习 Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞和杨同乐在说什么？（ ） A 明天的天气  B 喜欢吃什么  C 假期做什么",
+          "answer": "C",
+          "filled_sentence": "C 假期做什么",
+          "note": "They are discussing where to go for the vacation."
+        },
+        {
+          "num": "2",
+          "question": "杨同乐觉得草原怎么样？（ ） A 草原天气不好  B 草原比海边冷  C 草原很有意思",
+          "answer": "C",
+          "filled_sentence": "C 草原很有意思",
+          "note": "He says: 在草原上骑马、吃羊肉、看月亮，一定很有意思。"
+        }
+      ]
+    },
+    {
+      "section": "课文 1 问答 Text 1 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞为什么不想去海边？",
+          "answer": "因为现在去海边有点儿冷。",
+          "filled_sentence": "因为现在去海边有点儿冷。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一飞为什么觉得去草原好？",
+          "answer": "因为草原一点儿也不冷，而且她好久没骑马了。",
+          "filled_sentence": "因为草原不冷，她还可以骑马。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他们在草原上可以做什么？",
+          "answer": "可以骑马、吃羊肉、看月亮。",
+          "filled_sentence": "他们在草原上可以骑马、吃羊肉、看月亮。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习 Grammar 1 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "这件衣服________________，你买吧。（贵）",
+          "answer": "一点儿也不贵",
+          "filled_sentence": "这件衣服一点儿也不贵，你买吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我们上个月搬家了，________________。（认识）",
+          "answer": "这里的人我一个也不认识",
+          "filled_sentence": "我们上个月搬家了，这里的人我一个也不认识。",
+          "note": "Sample answer using 一……也/都+不/没……."
+        },
+        {
+          "num": "3",
+          "question": "这个星期我太忙了，________________。（时间）",
+          "answer": "一点儿时间都没有",
+          "filled_sentence": "这个星期我太忙了，一点儿时间都没有。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "课文 2 听力练习 Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞觉得这次出去玩要带什么东西？（ ） A 什么都不用带  B 带新买的相机  C 要带很多东西",
+          "answer": "B",
+          "filled_sentence": "B 带新买的相机",
+          "note": "She says: 我们不用带太多东西，别忘了拿上新买的相机。"
+        },
+        {
+          "num": "2",
+          "question": "杨同乐现在去做什么？（ ） A 买机票  B 选宾馆  C 准备行李",
+          "answer": "C",
+          "filled_sentence": "C 准备行李",
+          "note": "He says: 我现在就去准备行李。"
+        }
+      ]
+    },
+    {
+      "section": "课文 2 问答 Text 2 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们什么时候坐飞机出去玩？",
+          "answer": "星期六上午十点一刻。",
+          "filled_sentence": "他们星期六上午十点一刻坐飞机出去玩。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一飞选的宾馆怎么样？",
+          "answer": "很特别，跟别的都不一样，一出门就能看见牛和羊。",
+          "filled_sentence": "这家宾馆很特别，跟别的都不一样，一出门就能看见牛和羊。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "杨同乐说一定不会忘带什么？",
+          "answer": "一定不会忘带新买的相机。",
+          "filled_sentence": "杨同乐说一定不会忘带新买的相机。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习 Grammar 2 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我的杯子________________。",
+          "answer": "跟你的不一样 / 跟他的一样",
+          "filled_sentence": "我的杯子跟你的一样。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "今天学习的词________________。",
+          "answer": "跟昨天的不一样 / 跟昨天的一样多",
+          "filled_sentence": "今天学习的词跟昨天的一样多。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "________________一样高。",
+          "answer": "我跟弟弟 / 李文跟杨同乐不",
+          "filled_sentence": "我跟弟弟一样高。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "课文 3 听力练习 Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小李是谁？（ ） A 同乐的朋友  B 同乐的司机  C 宾馆的服务员",
+          "answer": "B",
+          "filled_sentence": "B 同乐的司机",
+          "note": "Xiao Li says: 我是你们的司机。"
+        },
+        {
+          "num": "2",
+          "question": "他们到宾馆后先做什么？（ ） A 休息  B 吃晚饭  C 等朋友",
+          "answer": "A",
+          "filled_sentence": "A 休息",
+          "note": "Xiao Li says: 两位到了可以先休息休息，晚饭的时候我叫你们。"
+        }
+      ]
+    },
+    {
+      "section": "课文 3 问答 Text 3 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们为什么到晚了？",
+          "answer": "因为飞机晚点了。",
+          "filled_sentence": "因为飞机晚点了，所以他们到晚了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他们有几个行李箱？",
+          "answer": "一个行李箱（还有一个包）。",
+          "filled_sentence": "他们有一个行李箱。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "宾馆离机场远吗？",
+          "answer": "不远，三十分钟就能到。",
+          "filled_sentence": "不远，三十分钟就能到。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习 Grammar 3 Practice",
+      "prompt": "改写句子。Rewrite the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "妈妈喜欢喝咖啡，也喜欢喝茶。",
+          "answer": "妈妈除了喜欢喝咖啡以外，也喜欢喝茶。",
+          "filled_sentence": "妈妈除了喜欢喝咖啡以外，也喜欢喝茶。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王老师是中国人，别的老师都是外国人。",
+          "answer": "除了王老师以外，别的老师都是外国人。",
+          "filled_sentence": "除了王老师以外，别的老师都是外国人。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我只想吃水果，别的东西都不想吃。",
+          "answer": "除了水果以外，别的东西我都不想吃。",
+          "filled_sentence": "除了水果以外，别的东西我都不想吃。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文 4 听力练习 Text 4 Listening",
+      "prompt": "听两遍课文，选择正确答案。Listen to the text twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "飞机晚点后，司机做什么了？（ ） A 去宾馆了  B 去买水果了  C 一直在机场等",
+          "answer": "C",
+          "filled_sentence": "C 一直在机场等",
+          "note": "Text 4 says: 司机小李一直在机场等我们，一点儿也没着急。"
+        },
+        {
+          "num": "2",
+          "question": "他们是什么时候到的？（ ） A 上午  B 中午  C 晚上",
+          "answer": "C",
+          "filled_sentence": "C 晚上",
+          "note": "Text 4 says: 我们到的时候，天已经黑了。"
+        }
+      ]
+    },
+    {
+      "section": "课文 4 问答 Text 4 Questions",
+      "prompt": "朗读课文，读后回答问题。Read the text and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们是怎么去宾馆的？",
+          "answer": "司机小李开车带他们去的。",
+          "filled_sentence": "他们坐司机小李的车去宾馆的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一飞为什么觉得小李很热情？",
+          "answer": "因为小李一直在机场等他们，一点儿也没着急，路上还给他们介绍了很多东西，还准备了水果。",
+          "filled_sentence": "因为小李路上给他们介绍了很多东西，还准备了水果。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "宾馆的房间怎么样？",
+          "answer": "跟她想的一样漂亮，又大又干净。",
+          "filled_sentence": "宾馆的房间跟王一飞想的一样漂亮，又大又干净。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：选词填空 Comprehensive Exercises: Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "已经八点一______了，快起床吧。（A 先  B 久  C 刻  D 满意  E 特别）",
+          "answer": "C",
+          "filled_sentence": "已经八点一刻了，快起床吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "飞机晚点了，小李在机场等了很______。（A 先  B 久  C 刻  D 满意  E 特别）",
+          "answer": "B",
+          "filled_sentence": "飞机晚点了，小李在机场等了很久。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我______打车过去，你们可以慢慢走过去。（A 先  B 久  C 刻  D 满意  E 特别）",
+          "answer": "A",
+          "filled_sentence": "我先打车过去，你们可以慢慢走过去。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "我对这里的服务非常______，下次还会再来。（A 先  B 久  C 刻  D 满意  E 特别）",
+          "answer": "D",
+          "filled_sentence": "我对这里的服务非常满意，下次还会再来。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "我们这次在草原上住的宾馆很______，跟别的都不一样。（A 先  B 久  C 刻  D 满意  E 特别）",
+          "answer": "E",
+          "filled_sentence": "我们这次在草原上住的宾馆很特别，跟别的都不一样。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：草原真是太漂亮了，跟我想的______。 B：我觉得草原比我想的更漂亮。（A 一直  B 一样  C 一定  D 欢迎  E 别的）",
+          "answer": "B",
+          "filled_sentence": "A：草原真是太漂亮了，跟我想的一样。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：我们搬家了，______你来我们的新家玩。 B：好啊，有时间我一定去。（A 一直  B 一样  C 一定  D 欢迎  E 别的）",
+          "answer": "D",
+          "filled_sentence": "A：我们搬家了，欢迎你来我们的新家玩。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：除了要买几个纸箱，还买______东西吗？ B：没有了，谢谢你帮我买。（A 一直  B 一样  C 一定  D 欢迎  E 别的）",
+          "answer": "E",
+          "filled_sentence": "A：除了要买几个纸箱，还买别的东西吗？",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：喂，小李，这边天气不好，我们还没起飞呢。 B：没关系，我会______在机场等您。（A 一直  B 一样  C 一定  D 欢迎  E 别的）",
+          "answer": "A",
+          "filled_sentence": "B：没关系，我会一直在机场等您。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：行李准备好了，你看看还需要带什么东西？ B：______别忘了带护照。（A 一直  B 一样  C 一定  D 欢迎  E 别的）",
+          "answer": "C",
+          "filled_sentence": "B：一定别忘了带护照。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：看图描述 Comprehensive Exercises: Picture Description",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这几个月累坏了，每天除了工作，______。 B：______马上就要到了，你想去哪儿玩？ A：我______，都听你的吧。 B：好吧，我上网看看，咱们去哪儿休息休息。",
+          "answer": "什么都没做 / 假期 / 去哪儿都可以",
+          "filled_sentence": "A：这几个月累坏了，每天除了工作，什么都没做。 B：假期马上就要到了，你想去哪儿玩？ A：我去哪儿都可以，都听你的吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你觉得咱们去海边怎么样？找一个______，多住几天。 B：每次旅游都去海边，能不能看看______？ A：除了______，还______，但是要坐飞机去。 B：这个主意好，我早就想去了。",
+          "answer": "海边的宾馆 / 别的地方 / 骑马 / 可以看牛和羊",
+          "filled_sentence": "A：你觉得咱们去海边怎么样？找一个海边的宾馆，多住几天。 B：每次旅游都去海边，能不能看看别的地方？ A：除了骑马，还可以看牛和羊，但是要坐飞机去。",
+          "note": "Referring to going to the grassland instead."
+        },
+        {
+          "num": "3",
+          "question": "A：你们怎么这么晚才到宾馆？______，别的人都到了。 B：我们的飞机______三个多小时。 A：你们一定累坏了吧，来，看看房间喜欢不喜欢？ B：太漂亮了，这个房间______。我觉得______。",
+          "answer": "除了你们以外 / 晚点了 / 跟我想的一样 / 非常满意",
+          "filled_sentence": "A：你们怎么这么晚才到宾馆？除了你们以外，别的人都到了。 B：我们的飞机晚点了三个多小时。 B：太漂亮了，这个房间跟我想的一样。我觉得非常满意。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 Classroom Activity: Group Work",
+      "prompt": "四人一组，设计一个假期旅游计划。计划内容包括旅游的地点、交通方式、住宿安排、每日活动等，并说明这样设计的原因。Work in groups of four. Design a vacation travel plan...",
+      "items": [
+        {
+          "num": "1",
+          "question": "设计一个假期旅游计划，包括旅游地点、交通方式、住宿安排、每日活动等，并说明原因。",
+          "answer": "我们打算去草原旅游，坐飞机去。我们选了一家很特别的宾馆，跟别的都不一样，一出门就能看见牛和羊。每天可以骑马、吃羊肉、看月亮。",
+          "filled_sentence": "Sample travel plan using 假期, 宾馆, 除了……以外, 跟……一样/不一样, etc.",
+          "note": "Oral group activity."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": []
+}

@@ -1,0 +1,894 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 3,
+  "title_zh": "这个小区挺好的",
+  "title_en": "This neighborhood is pretty nice",
+  "objectives": [
+    {
+      "zh": "能听懂并谈论居住环境和居家情况。",
+      "en": "Be able to understand and talk about one's living environments and home life."
+    },
+    {
+      "zh": "能听懂并使用“挺”“坏了”表达程度。",
+      "en": "Be able to understand and use “挺” and “坏了” to express degree or intensity."
+    },
+    {
+      "zh": "掌握“就”和“才”的用法，能表达动作发生的早晚、快慢等信息。",
+      "en": "Master the use of “就” and “才” to express the timing and speed of actions."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "初中",
+      "pinyin": "chūzhōng",
+      "pos": "n.",
+      "english": "middle school",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "咱们",
+      "pinyin": "zánmen",
+      "pos": "pron.",
+      "english": "we; us",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "pos": "v.",
+      "english": "change",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "pos": "n.",
+      "english": "house",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "小区",
+      "pinyin": "xiǎoqū",
+      "pos": "n.",
+      "english": "residential complex",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "环境",
+      "pinyin": "huánjìng",
+      "pos": "n.",
+      "english": "surroundings; environment",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "pos": "adv.",
+      "english": "quite; very",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "空调",
+      "pinyin": "kōngtiáo",
+      "pos": "n.",
+      "english": "air conditioner",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "洗衣机",
+      "pinyin": "xǐyījī",
+      "pos": "n.",
+      "english": "washing machine",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "层",
+      "pinyin": "céng",
+      "pos": "m.",
+      "english": "floor",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "花园",
+      "pinyin": "huāyuán",
+      "pos": "n.",
+      "english": "garden",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "灯",
+      "pinyin": "dēng",
+      "pos": "n.",
+      "english": "light",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "pos": "v.",
+      "english": "turn off",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "冰箱",
+      "pinyin": "bīngxiāng",
+      "pos": "n.",
+      "english": "refrigerator; fridge",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "卫生间",
+      "pinyin": "wèishēngjiān",
+      "pos": "n.",
+      "english": "bathroom",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "打扫",
+      "pinyin": "dǎsǎo",
+      "pos": "v.",
+      "english": "clean",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "搬家",
+      "pinyin": "bānjiā",
+      "pos": "v.",
+      "english": "move (house)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "办",
+      "pinyin": "bàn",
+      "pos": "v.",
+      "english": "do; handle",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "pos": "n.",
+      "english": "credit card",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "huán",
+      "pos": "v.",
+      "english": "return",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "听说",
+      "pinyin": "tīngshuō",
+      "pos": "v.",
+      "english": "hear about",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "银行",
+      "pinyin": "yínháng",
+      "pos": "n.",
+      "english": "bank",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "pos": "adv.",
+      "english": "not until",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "纸",
+      "pinyin": "zhǐ",
+      "pos": "n.",
+      "english": "paper",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "pos": "v.",
+      "english": "move",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "pos": "v./n.",
+      "english": "need",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，刘明和王一雪在聊天儿。At home, Liu Ming and Wang Yixue were chatting.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "小雪的初中离家有点儿远，咱们换一个近点儿的房子吧。",
+          "pinyin": "Xiǎoxuě de chūzhōng lí jiā yǒudiǎnr yuǎn, zánmen huàn yí ge jìn diǎnr de fángzi ba.",
+          "english": "Xiaoxue's middle school is a bit far from home; let's move to a closer house."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "好啊，我上网看看。你觉得这个小区怎么样？",
+          "pinyin": "Hǎo a, wǒ shàngwǎng kànkan. Nǐ juéde zhège xiǎoqū zěnmeyàng?",
+          "english": "Okay, I'll look online. What do you think of this residential complex?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "环境挺好的，离地铁站还不远。",
+          "pinyin": "Huánjìng tǐng hǎo de, lí dìtiězhàn hái bù yuǎn.",
+          "english": "The environment is pretty nice, and it's not far from the subway station."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "房子里面也不错，空调和洗衣机都是新的。",
+          "pinyin": "Fángzi lǐmiàn yě búcuò, kōngtiáo hé xǐyījī dōu shì xīn de.",
+          "english": "The inside of the house is nice too; the air conditioner and washing machine are both new."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "是不错，但是我不喜欢住一层。",
+          "pinyin": "Shì búcuò, dànshì wǒ bù xǐhuan zhù yì céng.",
+          "english": "It is nice, but I don't like living on the first floor."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "这个一层带一个小花园，我觉得咱们可以去看看。",
+          "pinyin": "Zhège yì céng dài yí ge xiǎo huāyuán, wǒ juéde zánmen kěyǐ qù kànkan.",
+          "english": "This first-floor unit comes with a small garden; I think we can go take a look."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在新家，王一雪在收拾房间，刘明进来了。In their new home, Wang Yixue was tidying up the room when Liu Ming came in.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我今天早上来的时候，灯还开着。",
+          "pinyin": "Wǒ jīntiān zǎoshang lái de shíhou, dēng hái kāi zhe.",
+          "english": "When I came this morning, the light was still on."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "我这几天忙坏了，可能走的时候忘关了。",
+          "pinyin": "Wǒ zhè jǐ tiān máng huài le, kěnéng zǒu de shíhou wàng guān le.",
+          "english": "I've been extremely busy these past few days; I probably forgot to turn it off when I left."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "冰箱不能用，这些吃的东西放在哪儿？",
+          "pinyin": "Bīngxiāng bù néng yòng, zhèxiē chī de dōngxi fàng zài nǎr?",
+          "english": "The fridge can't be used; where should we put this food?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "不可能吧？冰箱是新买的，我来看看。",
+          "pinyin": "Bù kěnéng ba? Bīngxiāng shì xīn mǎi de, wǒ lái kànkan.",
+          "english": "No way? The fridge is newly bought, let me take a look."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "洗衣机也坏了吗？",
+          "pinyin": "Xǐyījī yě huài le ma?",
+          "english": "Is the washing machine broken too?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "没坏，但是卫生间没打扫好，还不能洗衣服。",
+          "pinyin": "Méi huài, dànshì wèishēngjiān méi dǎsǎo hǎo, hái bù néng xǐ yīfu.",
+          "english": "It's not broken, but the bathroom hasn't been cleaned yet, so we can't wash clothes yet."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "星期天我们真的能搬家吗？",
+          "pinyin": "Xīngqītiān wǒmen zhēn de néng bānjiā ma?",
+          "english": "Can we really move on Sunday?"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在家里，刘明和王一雪在客厅聊天儿。At home, Liu Ming and Wang Yixue were chatting in the living room.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "这个月花了不少钱。",
+          "pinyin": "Zhège yuè huā le bùshǎo qián.",
+          "english": "We spent quite a bit of money this month."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "是的，我们买了很多搬家时要用的东西。",
+          "pinyin": "Shì de, wǒmen mǎi le hěn duō bānjiā shí yào yòng de dōngxi.",
+          "english": "Yes, we bought a lot of things needed for moving."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "咱们办张信用卡吧，花的钱可以慢慢还。听说中国银行的服务不错，办了信用卡买东西还能便宜。",
+          "pinyin": "Zánmen bàn zhāng xìnyòngkǎ ba, huā de qián kěyǐ mànmàn huán. Tīngshuō Zhōngguó Yínháng de fúwù búcuò, bàn le xìnyòngkǎ mǎi dōngxi hái néng piányi.",
+          "english": "Let's apply for a credit card; we can pay back the money we spend slowly. I heard Bank of China's service is pretty good, and if you get a credit card, buying things can even be cheaper."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "好啊！中国银行很近，走路几分钟就能到。咱们什么时候去？",
+          "pinyin": "Hǎo a! Zhōngguó Yínháng hěn jìn, zǒulù jǐ fēnzhōng jiù néng dào. Zánmen shénme shíhou qù?",
+          "english": "Great! Bank of China is very close; you can get there in a few minutes on foot. When should we go?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "今天下午？",
+          "pinyin": "Jīntiān xiàwǔ?",
+          "english": "This afternoon?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "我下午要去医院，很晚才能回来。",
+          "pinyin": "Wǒ xiàwǔ yào qù yīyuàn, hěn wǎn cái néng huílái.",
+          "english": "I have to go to the hospital this afternoon and won't be able to come back until very late."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "那我下午自己去吧。",
+          "pinyin": "Nà wǒ xiàwǔ zìjǐ qù ba.",
+          "english": "Then I'll go by myself this afternoon."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，刘明和王一雪讨论搬家计划。At home, Liu Ming and Wang Yixue were discussing their moving plans.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "我觉得这个星期就能搬家。我明天去买一些纸箱，很快就能准备好。搬家那天，我想请几位朋友来帮忙，最多一天就能搬完。",
+          "pinyin": "Wǒ juéde zhège xīngqī jiù néng bānjiā. Wǒ míngtiān qù mǎi yìxiē zhǐxiāng, hěn kuài jiù néng zhǔnbèi hǎo. Bānjiā nà tiān, wǒ xiǎng qǐng jǐ wèi péngyou lái bāngmáng, zuìduō yì tiān jiù néng bān wán.",
+          "english": "I think we can move this week. I'll go buy some cardboard boxes tomorrow, and we can get ready very quickly. On moving day, I'd like to ask a few friends to come help; we can finish moving in one day at most."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我觉得下个月才能搬家。这周开始准备，下周去打扫新家，这么多事情最少需要两个星期才能做完。搬家那天，我们应该找一家搬家公司。",
+          "pinyin": "Wǒ juéde xià ge yuè cái néng bānjiā. Zhè zhōu kāishǐ zhǔnbèi, xià zhōu qù dǎsǎo xīnjiā, zhème duō shìqing zuìshǎo xūyào liǎng ge xīngqī cái néng zuò wán. Bānjiā nà tiān, wǒmen yīnggāi zhǎo yì jiā bānjiā gōngsī.",
+          "english": "I think we won't be able to move until next month. We'll start preparing this week and clean the new house next week; with so many things to do, it will take at least two weeks to finish. On moving day, we should hire a moving company."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "程度副词“挺”",
+      "title_en": "Adverb of Degree “挺”",
+      "explanation": "程度副词“挺”用在形容词或心理动词前，表示程度较高，常用于口语中。基本结构：挺+形容词/心理动词+的。The adverb of degree “挺” is used before adjectives or psychological verbs to indicate a relatively high degree. It is often used in colloquial speech. Basic structure: 挺+Adjective/Psychological Verb+的.",
+      "examples": [
+        {
+          "zh": "这个小区环境挺好的。",
+          "pinyin": "Zhège xiǎoqū huánjìng tǐng hǎo de.",
+          "en": "The environment of this residential complex is pretty nice."
+        },
+        {
+          "zh": "这家饭馆的菜挺好吃的。",
+          "pinyin": "Zhè jiā fànguǎn de cài tǐng hǎochī de.",
+          "en": "The dishes at this restaurant are quite delicious."
+        },
+        {
+          "zh": "买这个吧，我挺喜欢这个颜色的。",
+          "pinyin": "Mǎi zhège ba, wǒ tǐng xǐhuan zhège yánsè de.",
+          "en": "Buy this one; I quite like this color."
+        }
+      ]
+    },
+    {
+      "title_zh": "程度补语（1）",
+      "title_en": "Complement of Degree (1)",
+      "explanation": "程度补语“坏了”用在形容词的后面，表示程度非常高，带有夸张的语气，常用在负面的情况中。The complement of degree “坏了” is used after adjectives to indicate an extremely high degree, often with an exaggerated tone. It is typically used in negative situations.",
+      "examples": [
+        {
+          "zh": "我这几天忙坏了。",
+          "pinyin": "Wǒ zhè jǐ tiān máng huài le.",
+          "en": "I've been extremely busy these past few days."
+        },
+        {
+          "zh": "我渴坏了，哪里能买水？",
+          "pinyin": "Wǒ kě huài le, nǎlǐ néng mǎi shuǐ?",
+          "en": "I'm terribly thirsty—where can I buy water?"
+        },
+        {
+          "zh": "这几天非常忙，大家都累坏了。",
+          "pinyin": "Zhè jǐ tiān fēicháng máng, dàjiā dōu lèi huài le.",
+          "en": "These past few days have been very busy; everyone is exhausted."
+        }
+      ]
+    },
+    {
+      "title_zh": "“就”和“才”",
+      "title_en": "Comparison of “就” and “才”",
+      "explanation": "副词“就”和“才”用在动词前面作状语，“就”表示说话人认为动作发生得早，进行得快、顺利；“才”表示说话人认为动作发生得晚，进行得慢、不顺利。The adverbs “就” and “才” are used as adverbials before verbs. “就” indicates that the speaker perceives the action as happening early, or progressing quickly and smoothly, while “才” indicates that the speaker perceives the action as happening late, progressing slowly, or not going smoothly.",
+      "examples": [
+        {
+          "zh": "中国银行很近，走路几分钟就能到。",
+          "pinyin": "Zhōngguó Yínháng hěn jìn, zǒulù jǐ fēnzhōng jiù néng dào.",
+          "en": "Bank of China is very close; you can get there in a few minutes on foot."
+        },
+        {
+          "zh": "我下午要去医院，很晚才能回来。",
+          "pinyin": "Wǒ xiàwǔ yào qù yīyuàn, hěn wǎn cái néng huílái.",
+          "en": "I have to go to the hospital this afternoon and won't be able to come back until very late."
+        },
+        {
+          "zh": "我早上五点就起床了。",
+          "pinyin": "Wǒ zǎoshang wǔ diǎn jiù qǐchuáng le.",
+          "en": "I got up as early as 5 a.m."
+        },
+        {
+          "zh": "坐火车去北京，五个小时才能到。",
+          "pinyin": "Zuò huǒchē qù Běijīng, wǔ ge xiǎoshí cái néng dào.",
+          "en": "Taking the train to Beijing, it takes five hours to arrive."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "Picture 1 (top-left: open fridge full of food)",
+          "question": "Match picture 1 with A 卫生间 / B 空调 / C 冰箱 / D 洗衣机 / E 灯 / F 花园",
+          "answer": "C",
+          "filled_sentence": "C 冰箱 (bīngxiāng)",
+          "note": "Shows an open refrigerator."
+        },
+        {
+          "num": "Picture 2 (top-middle: air conditioner with remote)",
+          "question": "Match picture 2 with A 卫生间 / B 空调 / C 冰箱 / D 洗衣机 / E 灯 / F 花园",
+          "answer": "B",
+          "filled_sentence": "B 空调 (kōngtiáo)",
+          "note": "Shows an air conditioner and remote control."
+        },
+        {
+          "num": "Picture 3 (top-right: front-loading washing machine)",
+          "question": "Match picture 3 with A 卫生间 / B 空调 / C 冰箱 / D 洗衣机 / E 灯 / F 花园",
+          "answer": "D",
+          "filled_sentence": "D 洗衣机 (xǐyījī)",
+          "note": "Shows a washing machine."
+        },
+        {
+          "num": "Picture 4 (bottom-left: colorful flower garden)",
+          "question": "Match picture 4 with A 卫生间 / B 空调 / C 冰箱 / D 洗衣机 / E 灯 / F 花园",
+          "answer": "F",
+          "filled_sentence": "F 花园 (huāyuán)",
+          "note": "Shows a garden with flowers."
+        },
+        {
+          "num": "Picture 5 (bottom-middle: bathroom with sink and mirror)",
+          "question": "Match picture 5 with A 卫生间 / B 空调 / C 冰箱 / D 洗衣机 / E 灯 / F 花园",
+          "answer": "A",
+          "filled_sentence": "A 卫生间 (wèishēngjiān)",
+          "note": "Shows a bathroom."
+        },
+        {
+          "num": "Picture 6 (bottom-right: lit table lamp)",
+          "question": "Match picture 6 with A 卫生间 / B 空调 / C 冰箱 / D 洗衣机 / E 灯 / F 花园",
+          "answer": "E",
+          "filled_sentence": "E 灯 (dēng)",
+          "note": "Shows a lamp/light."
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况对话。Work in pairs and have a dialogue based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你喜欢现在住的房子吗？为什么？Do you like your current home? Why?",
+          "answer": "我挺喜欢现在住的房子的，因为小区环境挺好的，离地铁站也很近。",
+          "filled_sentence": "我挺喜欢现在的房子的，又大又干净。",
+          "note": "Oral pair-work prompt; sample response provided."
+        },
+        {
+          "num": "2",
+          "question": "你搬过家吗？你是怎么找到新房子的？Have you ever moved? How did you find your new place?",
+          "answer": "我搬过家。我是在网上看信息，然后去看的房子。",
+          "filled_sentence": "我搬过一次家，是朋友介绍给我的。",
+          "note": "Oral pair-work prompt; sample response provided."
+        }
+      ]
+    },
+    {
+      "section": "课文 1 听力练习 Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘明想做什么？（ ） A 换房子  B 买空调  C 去女儿的初中",
+          "answer": "A",
+          "filled_sentence": "A 换房子",
+          "note": "Xiaoxue's middle school is far from home, so they want to change to a closer house."
+        },
+        {
+          "num": "2",
+          "question": "王一雪为什么不喜欢这个房子？（ ） A 房子太远  B 她不喜欢住一层  C 她不喜欢这个小区",
+          "answer": "B",
+          "filled_sentence": "B 她不喜欢住一层",
+          "note": "She says: 是不错，但是我不喜欢住一层。"
+        }
+      ]
+    },
+    {
+      "section": "课文 1 问答 Text 1 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们为什么要换房子？",
+          "answer": "因为小雪的初中离家有点儿远，他们想换一个近点儿的房子。",
+          "filled_sentence": "因为小雪的初中离家有点儿远。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪觉得新小区怎么样？",
+          "answer": "环境挺好的，离地铁站还不远。",
+          "filled_sentence": "王一雪觉得新小区环境挺好的，离地铁站还不远。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "刘明为什么喜欢这个房子？",
+          "answer": "因为房子里面不错，空调和洗衣机都是新的，而且一层带一个小花园。",
+          "filled_sentence": "因为空调和洗衣机都是新的，而且一层还带一个小花园。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习 Grammar 1 Practice",
+      "prompt": "用“挺……的”回答问题。Use “挺……的” to answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你爱游泳吗？",
+          "answer": "我挺爱游泳的。",
+          "filled_sentence": "我挺爱游泳的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "你的床舒服吗？",
+          "answer": "我的床挺舒服的。",
+          "filled_sentence": "我的床挺舒服的。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "你觉得现在的天气怎么样？",
+          "answer": "我觉得现在的天气挺好的 / 挺冷的 / 挺暖和的。",
+          "filled_sentence": "我觉得现在的天气挺好的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文 2 听力练习 Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "灯为什么开着？（ ） A 灯坏了  B 是王一雪打开的  C 刘明走的时候忘关了",
+          "answer": "C",
+          "filled_sentence": "C 刘明走的时候忘关了",
+          "note": "Liu Ming says: 我这几天忙坏了，可能走的时候忘关了。"
+        },
+        {
+          "num": "2",
+          "question": "现在新家是什么样的？（ ） A 冰箱是旧的  B 洗衣机是坏的  C 卫生间没打扫好",
+          "answer": "C",
+          "filled_sentence": "C 卫生间没打扫好",
+          "note": "Liu Ming says: 没坏，但是卫生间没打扫好，还不能洗衣服。"
+        }
+      ]
+    },
+    {
+      "section": "课文 2 问答 Text 2 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们家的冰箱怎么了？",
+          "answer": "冰箱不能用（可能没通电或出了问题）。",
+          "filled_sentence": "王一雪发现新买的冰箱不能用。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "为什么不能洗衣服？",
+          "answer": "因为卫生间没打扫好。",
+          "filled_sentence": "因为卫生间没打扫好，所以还不能洗衣服。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "你觉得星期天他们能不能搬家？为什么？",
+          "answer": "我觉得星期天可能不能搬家，因为冰箱不能用，卫生间还没打扫好。",
+          "filled_sentence": "我觉得可能不能，因为家里还有很多事情没准备好。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习 Grammar 2 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天搬家，我和刘明都________________。",
+          "answer": "累坏了 / 忙坏了",
+          "filled_sentence": "今天搬家，我和刘明都累坏了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我今天没吃午饭和晚饭，________________。",
+          "answer": "饿坏了",
+          "filled_sentence": "我今天没吃午饭和晚饭，饿坏了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "房间里没有空调，我们都________________。",
+          "answer": "热坏了",
+          "filled_sentence": "房间里没有空调，我们都热坏了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文 3 听力练习 Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和刘明为什么这个月花了不少钱？（ ） A 买衣服了  B 去饭店吃饭了  C 买了很多搬家要用的东西",
+          "answer": "C",
+          "filled_sentence": "C 买了很多搬家要用的东西",
+          "note": "Liu Ming says: 是的，我们买了很多搬家时要用的东西。"
+        },
+        {
+          "num": "2",
+          "question": "王一雪想去中国银行做什么？（ ） A 买东西  B 还信用卡  C 办信用卡",
+          "answer": "C",
+          "filled_sentence": "C 办信用卡",
+          "note": "She says: 咱们办张信用卡吧。"
+        }
+      ]
+    },
+    {
+      "section": "课文 3 问答 Text 3 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪为什么想办信用卡？",
+          "answer": "因为这个月花了不少钱，办了信用卡花的钱可以慢慢还，而且听说中国银行的服务不错，办了信用卡买东西还能便宜。",
+          "filled_sentence": "因为花的钱可以慢慢还，而且买东西还能便宜。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪想什么时候去银行？",
+          "answer": "今天下午。",
+          "filled_sentence": "王一雪想今天下午去银行。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "刘明为什么今天不能去银行？",
+          "answer": "因为他下午要去医院，很晚才能回来。",
+          "filled_sentence": "因为刘明下午要去医院，很晚才能回来。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习 Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你昨天几点回的家？ B：________________。",
+          "answer": "我昨天晚上十一点才回家 / 我昨天下午五点就回家了",
+          "filled_sentence": "B：我昨天晚上十一点才回家。",
+          "note": "Sample answer using 就 or 才."
+        },
+        {
+          "num": "2",
+          "question": "A：这本书你是什么时候看完的？ B：________________。",
+          "answer": "我昨天就看完了 / 我今天早上才看完",
+          "filled_sentence": "B：我昨天就看完了。",
+          "note": "Sample answer using 就 or 才."
+        },
+        {
+          "num": "3",
+          "question": "A：你觉得搬家要准备多长时间？ B：________________。",
+          "answer": "我觉得最少需要两个星期才能准备好 / 我觉得两天就能准备好",
+          "filled_sentence": "B：我觉得两天就能准备好。",
+          "note": "Sample answer using 就 or 才."
+        }
+      ]
+    },
+    {
+      "section": "课文 4 听力练习 Text 4 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明想什么时候搬家？（ ） A 明天  B 这个星期  C 下个星期",
+          "answer": "B",
+          "filled_sentence": "B 这个星期",
+          "note": "Liu Ming says: 我觉得这个星期就能搬家。"
+        },
+        {
+          "num": "2",
+          "question": "王一雪想什么时候搬家？（ ） A 这周  B 下周  C 下个月",
+          "answer": "C",
+          "filled_sentence": "C 下个月",
+          "note": "Wang Yixue says: 我觉得下个月才能搬家。"
+        }
+      ]
+    },
+    {
+      "section": "课文 4 问答 Text 4 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明明天去买什么？",
+          "answer": "去买一些纸箱。",
+          "filled_sentence": "刘明明天去买一些纸箱。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪打算（dǎsuàn, plan）下周做什么？",
+          "answer": "下周去打扫新家。",
+          "filled_sentence": "王一雪打算下周去打扫新家。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "刘明打算找谁搬家？王一雪呢？",
+          "answer": "刘明打算请几位朋友来帮忙；王一雪觉得应该找一家搬家公司。",
+          "filled_sentence": "刘明打算请朋友帮忙，王一雪打算找一家搬家公司。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：选词填空 Comprehensive Exercises: Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你走的时候要______灯。（A 才  B 挺  C 办  D 关  E 还）",
+          "answer": "D",
+          "filled_sentence": "你走的时候要关灯。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我要去银行______一张信用卡。（A 才  B 挺  C 办  D 关  E 还）",
+          "answer": "C",
+          "filled_sentence": "我要去银行办一张信用卡。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "搬家要准备的东西______多的。（A 才  B 挺  C 办  D 关  E 还）",
+          "answer": "B",
+          "filled_sentence": "搬家要准备的东西挺多的。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这本书不是我的，明天我要______给朋友。（A 才  B 挺  C 办  D 关  E 还）",
+          "answer": "E",
+          "filled_sentence": "这本书不是我的，明天我要还给朋友。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "我太忙了，没时间打扫新家，可能下个月______搬家。（A 才  B 挺  C 办  D 关  E 还）",
+          "answer": "A",
+          "filled_sentence": "我太忙了，没时间打扫新家，可能下个月才搬家。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：你去哪儿了？怎么这么晚才回来？ B：我一直在______新家，今天真是累坏了。（A 环境  B 需要  C 搬家  D 听说  E 打扫）",
+          "answer": "E",
+          "filled_sentence": "B：我一直在打扫新家，今天真是累坏了。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：这个小区离学校有点儿远。 B：虽然有点儿远，但是我们很喜欢这个小区的______。（A 环境  B 需要  C 搬家  D 听说  E 打扫）",
+          "answer": "A",
+          "filled_sentence": "B：虽然有点儿远，但是我们很喜欢这个小区的环境。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你知道她为什么不喜欢这个房子吗？ B：我______她不喜欢住一层。（A 环境  B 需要  C 搬家  D 听说  E 打扫）",
+          "answer": "D",
+          "filled_sentence": "B：我听说她不喜欢住一层。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：这个小区明天不能______，你知道吗？ B：我知道，我已经告诉搬家公司的人了，他们下周一再来。（A 环境  B 需要  C 搬家  D 听说  E 打扫）",
+          "answer": "C",
+          "filled_sentence": "A：这个小区明天不能搬家，你知道吗？",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：她家真大，还有个大花园。 B：因为她家人多，______一个大房子。（A 环境  B 需要  C 搬家  D 听说  E 打扫）",
+          "answer": "B",
+          "filled_sentence": "B：因为她家人多，需要一个大房子。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：看图描述 Comprehensive Exercises: Picture Description",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这个______很新，买东西方便吗？ B：______就有一个大超市。 A：那真的______。我也喜欢这里的环境，每家都有一个小花园。 B：是。后面的房子有两层，______再上去看看。",
+          "answer": "小区 / 旁边（附近） / 挺好的 / 咱们",
+          "filled_sentence": "A：这个小区很新，买东西方便吗？ B：附近就有一个大超市。 A：那真的挺好的。 B：是。后面的房子有两层，咱们再上去看看。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你知道______？ B：用护照就能办，你想在哪家银行办？ A：北京银行不错，今天下午我______。 B：我也听说______，咱们一起去吧。",
+          "answer": "怎么（在哪儿）办信用卡吗 / 就去办 / 北京银行的服务不错",
+          "filled_sentence": "A：你知道怎么办信用卡吗？ A：北京银行不错，今天下午我就去办。 B：我也听说北京银行的服务不错，咱们一起去吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：你们已经______？ B：还没有，我们______，也买了很多东西，每天都非常累。 A：我们什么时候去你的新家看看？ B：好啊，______就______，到时候来我家吃饭吧。",
+          "answer": "搬家了吗 / 这几天忙坏了 / 下个星期 / 搬家了",
+          "filled_sentence": "A：你们已经搬家了吗？ B：还没有，我们这几天忙坏了，也买了很多东西，每天都非常累。 B：好啊，下个星期就搬家了，到时候来我家吃饭吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 Classroom Activity: Group Work",
+      "prompt": "三人一组，参考以下内容，分享一次你最难忘的搬家经历。Work in groups of three. Refer to the prompts below and share your most unforgettable moving experience.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(1) 你为什么要搬家？ (2) 搬家前你准备了哪些东西？ (3) 你有没有请搬家公司？为什么？ (4) 搬家的时候遇到（yùdào, encounter）了什么问题？ (5) 搬进新家后，你觉得怎么样？",
+          "answer": "因为以前住的地方离学校有点儿远，所以搬家了。搬家前我买了很多纸箱。我请了一家搬家公司，因为东西挺多的。搬进新家后，我觉得环境挺好的。",
+          "filled_sentence": "Sample response sharing a moving experience using 就/才, 挺……的, 坏了, etc.",
+          "note": "Oral group activity."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content 3-1: 在中国租房 Renting an Apartment in China",
+    "学习小结 Learning Summary (Lessons 1-3): Self-assessment checklist for vocabulary and 9 grammar points from Lessons 1-3."
+  ]
+}

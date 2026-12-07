@@ -1,0 +1,863 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 9,
+  "title_zh": "打不好没关系",
+  "title_en": "It doesn't matter if you don't play well",
+  "objectives": [
+    {
+      "zh": "能听懂并介绍体育比赛的名称、运动员、影响等信息。",
+      "en": "Be able to understand and introduce the names, athletes, and influence of sports competitions."
+    },
+    {
+      "zh": "能听懂并使用可能补语说明情况的可能性。",
+      "en": "Be able to comprehend and use the complement of potentiality to express the likelihood of a situation."
+    },
+    {
+      "zh": "掌握“越A越B”格式的用法，能说明事物或情况的变化。",
+      "en": "Master the use of the pattern “越A越B” to describe changes in things or situations."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "校园",
+      "pinyin": "xiàoyuán",
+      "pos": "n.",
+      "english": "campus",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "卡",
+      "pinyin": "kǎ",
+      "pos": "n.",
+      "english": "card",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "球场",
+      "pinyin": "qiúchǎng",
+      "pos": "n.",
+      "english": "court",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "为了",
+      "pinyin": "wèile",
+      "pos": "prep.",
+      "english": "for",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "运动会",
+      "pinyin": "yùndònghuì",
+      "pos": "n.",
+      "english": "sports meet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "男生",
+      "pinyin": "nánshēng",
+      "pos": "n.",
+      "english": "boy student",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "练",
+      "pinyin": "liàn",
+      "pos": "v.",
+      "english": "practice",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "参加",
+      "pinyin": "cānjiā",
+      "pos": "v.",
+      "english": "join; take part in",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "网球",
+      "pinyin": "wǎngqiú",
+      "pos": "n.",
+      "english": "tennis",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "比赛",
+      "pinyin": "bǐsài",
+      "pos": "n./v.",
+      "english": "match; have a match",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "练习",
+      "pinyin": "liànxí",
+      "pos": "v./n.",
+      "english": "practice; exercise",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好多",
+      "pinyin": "hǎoduō",
+      "pos": "num.",
+      "english": "a lot of",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "几乎",
+      "pinyin": "jīhū",
+      "pos": "adv.",
+      "english": "almost",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "只是",
+      "pinyin": "zhǐshì",
+      "pos": "adv./conj.",
+      "english": "just; only",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "啤酒",
+      "pinyin": "píjiǔ",
+      "pos": "n.",
+      "english": "beer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "pos": "m.",
+      "english": "(used for happenings or events) piece",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "pos": "adj.",
+      "english": "nervous",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "pos": "adj.",
+      "english": "main; major",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "受到",
+      "pinyin": "shòudào",
+      "pos": "v.",
+      "english": "be subjected to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "影响",
+      "pinyin": "yǐngxiǎng",
+      "pos": "n./v.",
+      "english": "effect; affect",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "得分",
+      "pinyin": "défēn",
+      "pos": "v./n.",
+      "english": "score (points)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "体育",
+      "pinyin": "tǐyù",
+      "pos": "n.",
+      "english": "sports",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "pos": "n.",
+      "english": "world",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "运动员",
+      "pinyin": "yùndòngyuán",
+      "pos": "n.",
+      "english": "athlete",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "得到",
+      "pinyin": "dédào",
+      "pos": "v.",
+      "english": "get",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "pos": "n.",
+      "english": "result; achievement",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "奥运会",
+      "pinyin": "Àoyùnhuì",
+      "pos": "",
+      "english": "Olympic Games",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "刘长春",
+      "pinyin": "Liú Chángchūn",
+      "pos": "",
+      "english": "Liu Changchun",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在图书馆门口，李文向白家月跑过去。At the library entrance, Li Wen ran toward Bai Jiayue.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "家月，对不起，我昨天忘了还你校园卡了。",
+          "pinyin": "Jiāyuè, duìbuqǐ, wǒ zuótiān wàng le huán nǐ xiàoyuánkǎ le.",
+          "english": "Jiayue, I'm sorry, I forgot to return your campus card yesterday."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "没关系。你怎么这么快就过来了？",
+          "pinyin": "Méi guānxi. Nǐ zěnme zhème kuài jiù guòlái le?",
+          "english": "It's okay. How did you get here so fast?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我正在球场打球呢，接了你的电话就跑过来了。",
+          "pinyin": "Wǒ zhèngzài qiúchǎng dǎqiú ne, jiē le nǐ de diànhuà jiù pǎo guòlái le.",
+          "english": "I was playing ball at the court; as soon as I answered your call, I ran over."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "听说为了准备运动会，你们几个男生每天都练球。",
+          "pinyin": "Tīngshuō wèile zhǔnbèi yùndònghuì, nǐmen jǐ gè nánshēng měitiān dōu liànqiú.",
+          "english": "I heard that to prepare for the sports meet, you guys practice playing ball every day."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "是啊！你打算参加运动会吗？",
+          "pinyin": "Shì a! Nǐ dǎsuàn cānjiā yùndònghuì ma?",
+          "english": "Yes! Do you plan to participate in the sports meet?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我想参加网球比赛，最近一直在练习。",
+          "pinyin": "Wǒ xiǎng cānjiā wǎngqiú bǐsài, zuìjìn yìzhí zài liànxí.",
+          "english": "I want to join the tennis competition; I've been practicing recently."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "好，到时候我去看你的比赛。",
+          "pinyin": "Hǎo, dào shíhou wǒ qù kàn nǐ de bǐsài.",
+          "english": "Great, I'll go watch your match when the time comes."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在校园里，李文和白家月在聊天儿。On campus, Li Wen and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "家月，你跟我们一起打羽毛球吧？",
+          "pinyin": "Jiāyuè, nǐ gēn wǒmen yìqǐ dǎ yǔmáoqiú ba?",
+          "english": "Jiayue, why don't you play badminton with us?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我好多年没打羽毛球了，几乎忘了怎么打了。",
+          "pinyin": "Wǒ hǎoduō nián méi dǎ yǔmáoqiú le, jīhū wàng le zěnme dǎ le.",
+          "english": "I haven't played badminton for many years; I've almost forgotten how to play."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "不是比赛，打不好没关系。",
+          "pinyin": "Bú shì bǐsài, dǎ bu hǎo méi guānxi.",
+          "english": "It's not a competition; it doesn't matter if you don't play well."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这么多同学一起打，如果总是接不住球，就太不好意思了。",
+          "pinyin": "Zhème duō tóngxué yìqǐ dǎ, rúguǒ zǒngshì jiē bu zhù qiú, jiù tài bù hǎoyìsi le.",
+          "english": "With so many classmates playing together, if I can never return the shuttlecock, it would be too embarrassing."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "你想得太多了！大家打球只是为了锻炼身体。",
+          "pinyin": "Nǐ xiǎng de tài duō le! Dàjiā dǎqiú zhǐshì wèile duànliàn shēntǐ.",
+          "english": "You're overthinking it! Everyone is playing ball just to exercise."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我先自己练练吧，下周再跟你们一起打。",
+          "pinyin": "Wǒ xiān zìjǐ liànlian ba, xià zhōu zài gēn nǐmen yìqǐ dǎ.",
+          "english": "Let me practice by myself first, and I'll play with you guys next week."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我在教天中打羽毛球，你可以过来跟我们一起练。",
+          "pinyin": "Wǒ zài jiāo Tiānzhōng dǎ yǔmáoqiú, nǐ kěyǐ guòlái gēn wǒmen yìqǐ liàn.",
+          "english": "I'm teaching Tianzhong how to play badminton; you can come over and practice with us."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在李文家，李文、白家月和陈天中一起看电视。At Li Wen's home, Li Wen, Bai Jiayue, and Chen Tianzhong were watching TV together.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "足球比赛已经开始了，快过来看吧！",
+          "pinyin": "Zúqiú bǐsài yǐjīng kāishǐ le, kuài guòlái kàn ba!",
+          "english": "The football match has already started; come over and watch!"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "你们先看，冰箱里有啤酒和饮料，我去拿一下。",
+          "pinyin": "Nǐmen xiān kàn, bīngxiāng lǐ yǒu píjiǔ hé yǐnliào, wǒ qù ná yíxià.",
+          "english": "You guys watch first; there's beer and drinks in the fridge, I'll go get some."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "今天怎么回事？总是踢不进去！",
+          "pinyin": "Jīntiān zěnme huí shì? Zǒngshì tī bu jìnqù!",
+          "english": "What's going on today? They keep failing to kick it in!"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "几个老球员生病了，新球员第一次参加这么重要的比赛，太紧张了。",
+          "pinyin": "Jǐ gè lǎo qiúyuán shēngbìng le, xīn qiúyuán dì yī cì cānjiā zhème zhòngyào de bǐsài, tài jǐnzhāng le.",
+          "english": "Several veteran players are sick, and it's the new players' first time participating in such an important match, so they're too nervous."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "是啊，主要的球员没参加比赛，所以大家也都受到影响了。",
+          "pinyin": "Shì a, zhǔyào de qiúyuán méi cānjiā bǐsài, suǒyǐ dàjiā yě dōu shòudào yǐngxiǎng le.",
+          "english": "Yes, the main players didn't participate in the match, so everyone was affected too."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "越看越着急。我不看了，你们告诉我得分吧。",
+          "pinyin": "Yuè kàn yuè zháojí. Wǒ bú kàn le, nǐmen gàosu wǒ défēn ba.",
+          "english": "The more I watch, the more anxious I get. I'm not watching anymore; just tell me the score."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，李文准备演讲稿。At home, Li Wen prepared his speech.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我喜欢看体育比赛，最爱看的就是奥运会。奥运会是世界上影响最大的体育比赛。从1896年到2024年，每次奥运会都有非常多的运动员参加。第一位参加奥运会的中国运动员是刘长春，他1932年参加了100米和200米短跑比赛。虽然他没有得到好成绩，但是他让世界认识了中国。",
+          "pinyin": "Wǒ xǐhuan kàn tǐyù bǐsài, zuì ài kàn de jiùshì Àoyùnhuì. Àoyùnhuì shì shìjiè shàng yǐngxiǎng zuì dà de tǐyù bǐsài. Cóng yī bā jiǔ liù nián dào èr líng èr sì nián, měi cì Àoyùnhuì dōu yǒu fēicháng duō de yùndòngyuán cānjiā. Dì yī wèi cānjiā Àoyùnhuì de Zhōngguó yùndòngyuán shì Liú Chángchūn, tā yī jiǔ sān èr nián cānjiā le yìbǎi mǐ hé èrbǎi mǐ duǎnpǎo bǐsài. Suīrán tā méiyǒu dédào hǎo chéngjì, dànshì tā ràng shìjiè rènshi le Zhōngguó.",
+          "english": "I like watching sports competitions, and my favorite to watch is the Olympic Games. The Olympic Games are the most influential sports competition in the world. From 1896 to 2024, a huge number of athletes have participated in every Olympic Games. The first Chinese athlete to participate in the Olympic Games was Liu Changchun; in 1932, he competed in the 100m and 200m sprint events. Although he did not achieve good results, he made the world know China."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "目的复句“为了……，……”",
+      "title_en": "Purpose Complex Sentence “为了……，……”",
+      "explanation": "目的复句“为了……，……”中，“为了”后面的小句表示目的，另一个小句表示为了达到目的采取的行动。In the purpose complex sentence “为了……，……”, the clause following “为了” indicates the purpose, while the other clause indicates the action taken to achieve that purpose.",
+      "examples": [
+        {
+          "hanzi": "听说为了准备运动会，你们几个男生每天都练球。",
+          "pinyin": "Tīngshuō wèile zhǔnbèi yùndònghuì, nǐmen jǐ gè nánshēng měitiān dōu liànqiú.",
+          "english": "I heard that to prepare for the sports meet, you guys practice playing ball every day."
+        },
+        {
+          "hanzi": "为了考上大学，她每天努力学习。",
+          "pinyin": "Wèile kǎo shàng dàxué, tā měitiān nǔlì xuéxí.",
+          "english": "In order to get into university, she studies hard every day."
+        },
+        {
+          "hanzi": "为了早点儿到家，我打算坐飞机回去。",
+          "pinyin": "Wèile zǎo diǎnr dào jiā, wǒ dǎsuàn zuò fēijī huíqù.",
+          "english": "In order to get home a bit earlier, I plan to fly back."
+        }
+      ]
+    },
+    {
+      "title_zh": "可能补语",
+      "title_en": "Complement of Potentiality",
+      "explanation": "在动词和结果补语或趋向补语之间插入“得”或“不”构成可能补语，表示条件是否容许实现某种结果或趋向。肯定形式是“动词+得+补语”，否定形式是“动词+不+补语”，疑问形式是“动词+得+补语+动词+不+补语”或者“动词+得+补语+吗”。Inserting “得” or “不” between a verb and a complement of result or complement of direction forms a complement of potentiality. The affirmative form is “Verb+得+Complement”, the negative form is “Verb+不+Complement”, and the interrogative forms are “Verb+得+Complement+Verb+不+Complement” or “Verb+得+Complement+吗”.",
+      "examples": [
+        {
+          "hanzi": "打不好没关系。",
+          "pinyin": "Dǎ bu hǎo méi guānxi.",
+          "english": "It doesn't matter if you don't play well."
+        },
+        {
+          "hanzi": "这本书你看得懂看不懂？",
+          "pinyin": "Zhè běn shū nǐ kàn de dǒng kàn bu dǒng?",
+          "english": "Can you understand this book?"
+        },
+        {
+          "hanzi": "你只有一个星期的时间，学得会游泳吗？",
+          "pinyin": "Nǐ zhǐ yǒu yí gè xīngqī de shíjiān, xué de huì yóuyǒng ma?",
+          "english": "You only have one week; can you learn how to swim?"
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“越A越B”",
+      "title_en": "Fixed Pattern “越A越B”",
+      "explanation": "固定格式“越A越B”的句子中，A和B可以都是动词性短语或形容词性短语，也可以一个是动词性短语，另一个是形容词性短语，表示B随着A的变化而变化。In the fixed pattern “越A越B”, A and B can both be verbal phrases or adjectival phrases, or one can be verbal and the other adjectival. This pattern indicates that B changes along with the change of A.",
+      "examples": [
+        {
+          "hanzi": "今天的足球比赛我越看越着急。",
+          "pinyin": "Jīntiān de zúqiú bǐsài wǒ yuè kàn yuè zháojí.",
+          "english": "The more I watch today's football match, the more anxious I get."
+        },
+        {
+          "hanzi": "妈妈越说，他越不高兴。",
+          "pinyin": "Māma yuè shuō, tā yuè bù gāoxìng.",
+          "english": "The more Mom talks, the unhappier he gets."
+        },
+        {
+          "hanzi": "我想认识中国朋友，越多越好。",
+          "pinyin": "Wǒ xiǎng rènshi Zhōngguó péngyou, yuè duō yuè hǎo.",
+          "english": "I want to meet Chinese friends—the more the better."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "A",
+          "question": "球场 (qiúchǎng)",
+          "answer": "Row 1, Picture 3 (basketball/sports court)",
+          "filled_sentence": "A 球场 — outdoor sports court",
+          "note": ""
+        },
+        {
+          "num": "B",
+          "question": "得分 (défēn)",
+          "answer": "Row 1, Picture 1 (scoreboard showing 6 | 4)",
+          "filled_sentence": "B 得分 — scoreboard 6:4",
+          "note": ""
+        },
+        {
+          "num": "C",
+          "question": "羽毛球 (yǔmáoqiú)",
+          "answer": "Row 2, Picture 3 (shuttlecock and net)",
+          "filled_sentence": "C 羽毛球 — shuttlecock",
+          "note": ""
+        },
+        {
+          "num": "D",
+          "question": "网球 (wǎngqiú)",
+          "answer": "Row 1, Picture 2 (tennis balls and racket)",
+          "filled_sentence": "D 网球 — tennis balls and racket",
+          "note": ""
+        },
+        {
+          "num": "E",
+          "question": "足球 (zúqiú)",
+          "answer": "Row 2, Picture 2 (players kicking a soccer ball)",
+          "filled_sentence": "E 足球 — soccer ball",
+          "note": ""
+        },
+        {
+          "num": "F",
+          "question": "篮球 (lánqiú)",
+          "answer": "Row 2, Picture 1 (basketball on a court)",
+          "filled_sentence": "F 篮球 — basketball",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "李文昨天忘了做什么了？ A 去学校打球 B 还白家月校园卡 C 给白家月打电话",
+          "answer": "B",
+          "filled_sentence": "李文昨天忘了还白家月校园卡。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "(2)",
+          "question": "运动会的时候，李文要做什么？ A 游泳 B 踢足球 C 看白家月的比赛",
+          "answer": "C",
+          "filled_sentence": "运动会的时候，李文要去看白家月的比赛。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "李文为什么来得很快？",
+          "answer": "因为他正在球场打球，接了白家月的电话就跑过来了。",
+          "filled_sentence": "李文正在球场打球，接了白家月的电话就跑过来了。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "李文每天在做什么？",
+          "answer": "为了准备运动会，他（和几个男生）每天都练球。",
+          "filled_sentence": "李文每天都在球场练球。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "白家月最近在做什么？",
+          "answer": "她想参加网球比赛，最近一直在练习。",
+          "filled_sentence": "白家月最近一直在练习网球。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (Purpose Complex Sentence)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "________，我们决定搬家。",
+          "answer": "为了离公司近一点儿 / 为了让孩子上好学校",
+          "filled_sentence": "为了离公司近一点儿，我们决定搬家。",
+          "note": "Sample answer using 为了……"
+        },
+        {
+          "num": "(2)",
+          "question": "________，她每天都去锻炼身体。",
+          "answer": "为了健康 / 为了瘦一点儿",
+          "filled_sentence": "为了健康，她每天都去锻炼身体。",
+          "note": "Sample answer using 为了……"
+        },
+        {
+          "num": "(3)",
+          "question": "________，他们打算坐高铁去上海。",
+          "answer": "为了早点儿到 / 为了节省时间",
+          "filled_sentence": "为了早点儿到，他们打算坐高铁去上海。",
+          "note": "Sample answer using 为了……"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "李文和白家月在说什么？ A 运动会 B 打网球 C 打羽毛球",
+          "answer": "C",
+          "filled_sentence": "李文和白家月在说打羽毛球。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "(2)",
+          "question": "大家为什么一起打球？ A 为了比赛 B 为了锻炼身体 C 为了参加运动会",
+          "answer": "B",
+          "filled_sentence": "大家打球只是为了锻炼身体。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "李文叫白家月一起做什么？",
+          "answer": "李文叫白家月跟他们一起打羽毛球。",
+          "filled_sentence": "李文叫白家月跟他们一起打羽毛球。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "白家月为什么不想去？",
+          "answer": "因为她好多年没打羽毛球了，几乎忘了怎么打，怕总是接不住球太不好意思。",
+          "filled_sentence": "白家月好多年没打羽毛球了，怕接不住球不好意思。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "白家月想先做什么？",
+          "answer": "她想先自己练练，下周再跟他们一起打。",
+          "filled_sentence": "白家月想先自己练练。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (Complement of Potentiality)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "A: 我和你妈妈在门口等着你呢。 B: 机场人太多了，我________。",
+          "answer": "看不见你们 / 找不到你们 / 走不过去",
+          "filled_sentence": "B: 机场人太多了，我看不见你们。",
+          "note": "Uses negative complement of potentiality."
+        },
+        {
+          "num": "(2)",
+          "question": "A: 喂？喂？我说话你________？ B: 没问题，我听得见。",
+          "answer": "听得见吗 / 听得见听不见",
+          "filled_sentence": "A: 喂？喂？我说话你听得见吗？",
+          "note": "Uses interrogative complement of potentiality."
+        },
+        {
+          "num": "(3)",
+          "question": "A: 咱们还没做今天的作业呢，半个小时________？ B: 没问题，________，今天的作业一点儿也不多。",
+          "answer": "做得完吗 / 做得完",
+          "filled_sentence": "A: 咱们还没做今天的作业呢，半个小时做得完吗？ B: 没问题，做得完，今天的作业一点儿也不多。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "他们在做什么？ A 看足球比赛 B 准备踢足球 C 准备参加比赛",
+          "answer": "A",
+          "filled_sentence": "他们在看足球比赛。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "(2)",
+          "question": "白家月为什么着急？ A 老球员生病了 B 球一直踢不进去 C 看不到比赛的得分",
+          "answer": "B",
+          "filled_sentence": "因为球总是踢不进去，白家月越看越着急。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "李文要去冰箱里拿什么？",
+          "answer": "啤酒和饮料。",
+          "filled_sentence": "李文要去冰箱里拿啤酒和饮料。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "今天的足球比赛踢得怎么样？",
+          "answer": "踢得不太好，球总是踢不进去。",
+          "filled_sentence": "今天的足球比赛球总是踢不进去。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "球员们受到什么影响了？",
+          "answer": "几个老球员生病了，主要的球员没参加比赛，新球员太紧张，所以大家也都受到影响了。",
+          "filled_sentence": "因为几个老球员生病没参加比赛，新球员很紧张，大家都受到影响了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (Fixed Pattern 越A越B)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "我们越说________。",
+          "answer": "越高兴 / 越开心",
+          "filled_sentence": "我们越说越高兴。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "(2)",
+          "question": "这个电影越看________。",
+          "answer": "越有意思",
+          "filled_sentence": "这个电影越看越有意思。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "(3)",
+          "question": "她________，我越担心。",
+          "answer": "越不说话 / 越不接电话",
+          "filled_sentence": "她越不说话，我越担心。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，选择正确答案。Listen to the text twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "李文在说什么体育比赛？ A 奥运会 B 短跑比赛 C 中国的体育比赛",
+          "answer": "A",
+          "filled_sentence": "李文在说奥运会。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "(2)",
+          "question": "刘长春参加了哪个比赛？ A 100米短跑 B 200米游泳 C 5000米长跑",
+          "answer": "A",
+          "filled_sentence": "刘长春参加了100米和200米短跑比赛。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "朗读课文，读后回答问题。Read the text and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "奥运会是一个什么样的体育比赛？",
+          "answer": "奥运会是世界上影响最大的体育比赛，每次都有非常多的运动员参加。",
+          "filled_sentence": "奥运会是世界上影响最大的体育比赛。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "1932年，中国运动员的比赛成绩怎么样？",
+          "answer": "没有得到好成绩。",
+          "filled_sentence": "1932年，中国运动员刘长春没有得到好成绩。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "刘长春的影响是什么？",
+          "answer": "他让世界认识了中国。",
+          "filled_sentence": "他让世界认识了中国。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises - 选词填空",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "我的腿不舒服，所以没________这次网球比赛。(A 世界 B 成绩 C 球场 D 参加 E 影响)",
+          "answer": "D",
+          "filled_sentence": "我的腿不舒服，所以没参加这次网球比赛。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "学校的________上，每天都有很多同学在那儿做运动。(A 世界 B 成绩 C 球场 D 参加 E 影响)",
+          "answer": "C",
+          "filled_sentence": "学校的球场上，每天都有很多同学在那儿做运动。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "运动员们为了得到好________，每天要练十多个小时。(A 世界 B 成绩 C 球场 D 参加 E 影响)",
+          "answer": "B",
+          "filled_sentence": "运动员们为了得到好成绩，每天要练十多个小时。",
+          "note": ""
+        },
+        {
+          "num": "(4)",
+          "question": "受到天气的________，今天的足球比赛要晚两个小时开始。(A 世界 B 成绩 C 球场 D 参加 E 影响)",
+          "answer": "E",
+          "filled_sentence": "受到天气的影响，今天的足球比赛要晚两个小时开始。",
+          "note": ""
+        },
+        {
+          "num": "(5)",
+          "question": "这位运动员觉得________上最重要的运动会就是奥运会。(A 世界 B 成绩 C 球场 D 参加 E 影响)",
+          "answer": "A",
+          "filled_sentence": "这位运动员觉得世界上最重要的运动会就是奥运会。",
+          "note": ""
+        },
+        {
+          "num": "(6)",
+          "question": "A: 她游泳游得快吗？ B: 她________每天都游，现在游得特别快。(A 只是 B 几乎 C 主要 D 得到 E 受到)",
+          "answer": "B",
+          "filled_sentence": "B: 她几乎每天都游，现在游得特别快。",
+          "note": ""
+        },
+        {
+          "num": "(7)",
+          "question": "A: 他们以前每年都是第一名，为什么今年成绩这么不好？ B: 我觉得________是因为好多老球员病了。(A 只是 B 几乎 C 主要 D 得到 E 受到)",
+          "answer": "C",
+          "filled_sentence": "B: 我觉得主要是因为好多老球员病了。",
+          "note": ""
+        },
+        {
+          "num": "(8)",
+          "question": "A: 你打得这么好，是羽毛球运动员吗？ B: 打羽毛球________我的兴趣，我不是运动员。(A 只是 B 几乎 C 主要 D 得到 E 受到)",
+          "answer": "A",
+          "filled_sentence": "B: 打羽毛球只是我的兴趣，我不是运动员。",
+          "note": ""
+        },
+        {
+          "num": "(9)",
+          "question": "A: ________我爸爸的影响，我十几岁就开始打网球了。 B: 现在你也开始影响我，我也喜欢上了打网球。(A 只是 B 几乎 C 主要 D 得到 E 受到)",
+          "answer": "E",
+          "filled_sentence": "A: 受到我爸爸的影响，我十几岁就开始打网球了。",
+          "note": ""
+        },
+        {
+          "num": "(10)",
+          "question": "A: 我听说你参加了学校的运动会？ B: 是的。虽然没有________很好的成绩，但是我认识了很多新朋友。(A 只是 B 几乎 C 主要 D 得到 E 受到)",
+          "answer": "D",
+          "filled_sentence": "B: 是的。虽然没有得到很好的成绩，但是我认识了很多新朋友。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises - 看图描述",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 今天你们去____吗？ B: 去。为了____，我们每天下课后都去球场练习。 A: 我觉得这次____，你们一定能得到好成绩。 B: 谢谢。虽然____不是最重要的，但是我们也要努力。",
+          "answer": "练球（打篮球） / 准备运动会（比赛） / 比赛 / 成绩（得分）",
+          "filled_sentence": "A: 今天你们去练球吗？ B: 去。为了准备比赛，我们每天下课后都去球场练习。 A: 我觉得这次比赛，你们一定能得到好成绩。 B: 谢谢。虽然成绩不是最重要的，但是我们也要努力。",
+          "note": "Picture 1: students playing basketball on a court."
+        },
+        {
+          "num": "2",
+          "question": "A: 我看你每天都去打网球，你打得怎么样？ B: 我最近才开始学，打得不太好。 A: ____没关系，你的身体越____。 B: 你说得对，我运动只是为了____。",
+          "answer": "打不好 / 练越健康 / 锻炼身体",
+          "filled_sentence": "A: 打不好没关系，你的身体越练越健康。 B: 你说得对，我运动只是为了锻炼身体。",
+          "note": "Picture 2: man playing tennis."
+        },
+        {
+          "num": "3",
+          "question": "A: 为了____，我没吃饭就来了。没想到到现在一个球也没踢进去。 B: 可能受到____，每个运动员都很紧张。 A: 他们现在好好休息，一会儿一定会得分的。 B: 我不想看了，越____。",
+          "answer": "看足球比赛 / 天气（其他因素）的影响 / 看越着急",
+          "filled_sentence": "A: 为了看足球比赛，我没吃饭就来了。没想到到现在一个球也没踢进去。 B: 可能受到影响，每个运动员都很紧张。 A: 他们现在好好休息，一会儿一定会得分的。 B: 我不想看了，越看越着急。",
+          "note": "Picture 3: friends watching a football match on TV."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “接”的本义是托住、承受，这里“接球”的意思是回球或者把球打回去。The original meaning of “接” is to hold up or receive. Here, “接球” means to return the shuttlecock or hit it back."
+  ]
+}

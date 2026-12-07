@@ -1,0 +1,1013 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 14,
+  "title_zh": "合适才买",
+  "title_en": "Buy only what fits",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流线下购物时打折、商品比较等相关信息。",
+      "en": "Be able to understand and discuss information related to discounts and product comparisons when shopping offline."
+    },
+    {
+      "zh": "能够口头或书面表达购买意愿。",
+      "en": "Be able to express purchase intentions orally or in writing."
+    },
+    {
+      "zh": "了解中国人的消费观。",
+      "en": "Understand Chinese spending habits."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "茶叶",
+      "pinyin": "cháyè",
+      "pos": "n.",
+      "english": "tea; tea leaves",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "究竟",
+      "pinyin": "jiūjìng",
+      "pos": "adv.",
+      "english": "exactly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "分为",
+      "pinyin": "fēnwéi",
+      "pos": "v.",
+      "english": "divide into",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "pos": "adj.",
+      "english": "sorry",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "暂时",
+      "pinyin": "zànshí",
+      "pos": "adj.",
+      "english": "temporary",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "满",
+      "pinyin": "mǎn",
+      "pos": "v./adj.",
+      "english": "reach a certain limit; full",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "pos": "m.",
+      "english": "liang (a unit of weight, equal to 50 grams)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "超过",
+      "pinyin": "chāoguò",
+      "pos": "v.",
+      "english": "outweigh; exceed",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "盒子",
+      "pinyin": "hézi",
+      "pos": "n.",
+      "english": "box",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "装",
+      "pinyin": "zhuāng",
+      "pos": "v.",
+      "english": "load; install",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "各位",
+      "pinyin": "gèwèi",
+      "pos": "pron.",
+      "english": "everyone",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "顾客",
+      "pinyin": "gùkè",
+      "pos": "n.",
+      "english": "customer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "pos": "pron.",
+      "english": "one's own",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "假日",
+      "pinyin": "jiàrì",
+      "pos": "n.",
+      "english": "holiday",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "低价",
+      "pinyin": "dījià",
+      "pos": "n.",
+      "english": "low price",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "促销",
+      "pinyin": "cùxiāo",
+      "pos": "v.",
+      "english": "promote sales",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "广播",
+      "pinyin": "guǎngbō",
+      "pos": "n./v.",
+      "english": "broadcast",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "减",
+      "pinyin": "jiǎn",
+      "pos": "v.",
+      "english": "reduce",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "广告",
+      "pinyin": "guǎnggào",
+      "pos": "n.",
+      "english": "advertisement",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "首先",
+      "pinyin": "shǒuxiān",
+      "pos": "adv.",
+      "english": "first",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "牌子",
+      "pinyin": "páizi",
+      "pos": "n.",
+      "english": "brand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "降价",
+      "pinyin": "jiàngjià",
+      "pos": "v.",
+      "english": "reduce the price",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "样式",
+      "pinyin": "yàngshì",
+      "pos": "n.",
+      "english": "style",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "价钱",
+      "pinyin": "jiàqian",
+      "pos": "n.",
+      "english": "price",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "商业",
+      "pinyin": "shāngyè",
+      "pos": "n.",
+      "english": "business",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "商品",
+      "pinyin": "shāngpǐn",
+      "pos": "n.",
+      "english": "commodity",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "种类",
+      "pinyin": "zhǒnglèi",
+      "pos": "n.",
+      "english": "kind",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "盲盒",
+      "pinyin": "mánghé",
+      "pos": "n.",
+      "english": "blind box",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "缺",
+      "pinyin": "quē",
+      "pos": "v.",
+      "english": "be short of",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "许多",
+      "pinyin": "xǔduō",
+      "pos": "num.",
+      "english": "many; much",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "表示",
+      "pinyin": "biǎoshì",
+      "pos": "v.",
+      "english": "express",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "加上",
+      "pinyin": "jiāshàng",
+      "pos": "conj.",
+      "english": "moreover",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "态度",
+      "pinyin": "tàidù",
+      "pos": "n.",
+      "english": "manner",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "友好",
+      "pinyin": "yǒuhǎo",
+      "pos": "adj.",
+      "english": "friendly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "使得",
+      "pinyin": "shǐde",
+      "pos": "v.",
+      "english": "make",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "者",
+      "pinyin": "zhě",
+      "pos": "part.",
+      "english": "-er; -ist",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "仔细",
+      "pinyin": "zǐxì",
+      "pos": "adj.",
+      "english": "careful",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "对于",
+      "pinyin": "duìyú",
+      "pos": "prep.",
+      "english": "in regard to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不光",
+      "pinyin": "bùguāng",
+      "pos": "conj./adv.",
+      "english": "not only; not the only one",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "外套",
+      "pinyin": "wàitào",
+      "pos": "n.",
+      "english": "coat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "袜子",
+      "pinyin": "wàzi",
+      "pos": "n.",
+      "english": "socks",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "周六上午，安妮到茶叶店买茶叶。On Saturday morning, Annie went to a tea shop to buy some tea.",
+      "lines": [
+        {
+          "speaker": "售货员 (Shop Assistant)",
+          "hanzi": "您要什么茶？",
+          "pinyin": "Nín yào shénme chá?",
+          "english": "What kind of tea would you like?"
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "我先看看。这里茶叶这么多，究竟买哪种好呢？",
+          "pinyin": "Wǒ xiān kànkan. Zhèlǐ cháyè zhème duō, jiūjìng mǎi nǎ zhǒng hǎo ne?",
+          "english": "I'll look around first. There are so many kinds of tea here—which one should I buy?"
+        },
+        {
+          "speaker": "售货员 (Shop Assistant)",
+          "hanzi": "茶叶主要分为红茶、绿茶等，看您喜欢喝哪种。",
+          "pinyin": "Cháyè zhǔyào fēnwéi hóngchá, lǜchá děng, kàn nín xǐhuan hē nǎ zhǒng.",
+          "english": "Tea is mainly divided into black tea, green tea, and so on—it depends on which kind you like to drink."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "我想买一些自己喝，再买些送人。这种绿茶还有吗？",
+          "pinyin": "Wǒ xiǎng mǎi yìxiē zìjǐ hē, zài mǎi xiē sòngrén. Zhè zhǒng lǜchá hái yǒu ma?",
+          "english": "I want to buy some to drink myself, and also buy some as gifts. Do you still have this kind of green tea?"
+        },
+        {
+          "speaker": "售货员 (Shop Assistant)",
+          "hanzi": "抱歉，暂时没有。如果自己喝，可以买这个绿茶，今天满二两送半两，超过半斤再送小礼物；如果送人，可以买个盒子装进去。",
+          "pinyin": "Bàoqiàn, zànshí méiyǒu. Rúguǒ zìjǐ hē, kěyǐ mǎi zhège lǜchá, jīntiān mǎn èr liǎng sòng bàn liǎng, chāoguò bàn jīn zài sòng xiǎo lǐwù; rúguǒ sòngrén, kěyǐ mǎi ge hézi zhuāng jìnqù.",
+          "english": "Sorry, we don't have it at the moment. If it's for yourself, you can buy this green tea—today if you buy 2 liang (100g) you get half a liang free, and over half a jin (250g) comes with a small gift; if it's for gifting, you can buy a box to pack it in."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "嗯。那就先买六两这种绿茶吧，再买一个盒子。请帮我分着装，盒子里装半斤，剩下的用纸包一下就行。",
+          "pinyin": "Ń. Nà jiù xiān mǎi liù liǎng zhè zhǒng lǜchá ba, zài mǎi yí ge hézi. Qǐng bāng wǒ fēnzhe zhuāng, hézilǐ zhuāng bàn jīn, shèngxià de yòng zhǐ bāo yíxià jiù xíng.",
+          "english": "Okay. Then I'll buy 6 liang of this green tea first, plus one box. Please pack it separately for me: put half a jin (5 liang) in the box, and just wrap the rest in paper."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "周日下午，王一雪想买运动鞋，王一飞陪她去商场。On Sunday afternoon, Wang Yixue wanted to buy some sneakers, so Wang Yifei went with her to the mall.",
+      "lines": [
+        {
+          "speaker": "广播员 (Announcer)",
+          "hanzi": "各位顾客，本商场正在举办运动鞋假日低价促销活动，全场五折。",
+          "pinyin": "Gèwèi gùkè, běn shāngchǎng zhèngzài jǔbàn yùndòngxié jiàrì dījià cùxiāo huódòng, quán chǎng wǔ zhé.",
+          "english": "Dear customers, our mall is holding a holiday low-price promotional event on sneakers—50% off everything."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "一飞，广播里说价格减了一半呢，咱们过去看看？",
+          "pinyin": "Yīfēi, guǎngbō lǐ shuō jiàgé jiǎn le yíbàn ne, zánmen guòqù kànkan?",
+          "english": "Yifei, the announcement says prices are cut in half—shall we go over and take a look?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "好的。不过咱们也不能只听广告说什么，还得看质量。",
+          "pinyin": "Hǎo de. Búguò zánmen yě bù néng zhǐ tīng guǎnggào shuō shénme, hái děi kàn zhìliàng.",
+          "english": "Okay. But we shouldn't just listen to what the ads say—we also have to look at the quality."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "对，首先看样子喜不喜欢，然后再看质量怎么样、价格合适不合适。",
+          "pinyin": "Duì, shǒuxiān kàn yàngzi xǐ bu xǐhuan, ránhòu zài kàn zhìliàng zěnmeyàng, jiàgé héshì bu héshì.",
+          "english": "Right, first see if we like the look, and then see how the quality is and whether the price is right."
+        },
+        {
+          "speaker": "售货员 (Shop Assistant)",
+          "hanzi": "二位看看喜欢哪双？这个牌子质量很好，今天又降价，一双减300块。",
+          "pinyin": "Èr wèi kànkan xǐhuan nǎ shuāng? Zhège páizi zhìliàng hěn hǎo, jīntiān yòu jiàngjià, yì shuāng jiǎn sānbǎi kuài.",
+          "english": "Take a look, which pair do you two like? This brand has great quality, and today the price is reduced again—300 yuan off a pair."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "嗯，我知道这个牌子。一飞，你喜欢吗？你看，这个鞋的样式很新，价钱也不高。",
+          "pinyin": "Ń, wǒ zhīdào zhège páizi. Yīfēi, nǐ xǐhuan ma? Nǐ kàn, zhège xié de yàngshì hěn xīn, jiàqian yě bù gāo.",
+          "english": "Yeah, I know this brand. Yifei, do you like it? Look, the style of these shoes is very new, and the price isn't high either."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "你喜欢就买吧。我再看看别的。",
+          "pinyin": "Nǐ xǐhuan jiù mǎi ba. Wǒ zài kànkan biéde.",
+          "english": "If you like them, go ahead and buy them. I'll look at some others."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "好的。请给我拿一双37号的吧。",
+          "pinyin": "Hǎo de. Qǐng gěi wǒ ná yì shuāng sānshíqī hào de ba.",
+          "english": "Okay. Please get me a pair in size 37."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "适合，就受欢迎 The Right Fit Brings Popularity",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "李文的朋友徐前在商业区开了家小店，专门卖年轻人喜欢的东西。他的店里商品种类不少，既有几十年前的老游戏机，也有最近流行的盲盒等等，很吸引年轻人。",
+          "pinyin": "Lǐ Wén de péngyou Xú Qián zài shāngyèqū kāi le jiā xiǎodiàn, zhuānmén mài niánqīngrén xǐhuan de dōngxi. Tā de diànlǐ shāngpǐn zhǒnglèi bù shǎo, jì yǒu jǐshí nián qián de lǎo yóuxìjī, yě yǒu zuìjìn liúxíng de mánghé děngděng, hěn xīyǐn niánqīngrén.",
+          "english": "Li Wen's friend Xu Qian opened a small shop in the commercial district specializing in things young people like. His shop has quite a variety of goods—both old game consoles from decades ago and recently popular blind boxes, which really attract young people."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "徐前说，自己就是年轻人，知道年轻人喜欢什么。他也常和来店里的年轻顾客聊天儿，了解他们的兴趣爱好。前段时间刚进的盲盒很快就卖到了缺货。许多年轻人表示，在徐前的店里能感受到快乐。小店虽然小，但东西适合年轻人，加上店员态度友好，使得小店的生意越来越好。李文觉得自己的朋友真会做生意。",
+          "pinyin": "Xú Qián shuō, zìjǐ jiùshì niánqīngrén, zhīdào niánqīngrén xǐhuan shénme. Tā yě cháng hé lái diànlǐ de niánqīng gùkè liáotiānr, liǎojiě tāmen de xìngqù àihào. Qiánduàn shíjiān gāng jìn de mánghé hěn kuài jiù màidào le quēhuò. Xǔduō niánqīngrén biǎoshì, zài Xú Qián de diànlǐ néng gǎnshòudào kuàilè. Xiǎodiàn suīrán xiǎo, dàn dōngxi shìhé niánqīngrén, jiāshàng diànyuán tàidù yǒuhǎo, shǐde xiǎodiàn de shēngyi yuèláiyuè hǎo. Lǐ Wén juéde zìjǐ de péngyou zhēn huì zuò shēngyi.",
+          "english": "Xu Qian says that since he is a young person himself, he knows what young people like. He also often chats with young customers who come into the shop to learn about their interests and hobbies. The blind boxes he recently stocked quickly sold out. Many young people say they can feel happiness in Xu Qian's shop. Although the shop is small, the items suit young people, and combined with the staff's friendly attitude, the shop's business is getting better and better. Li Wen thinks his friend really knows how to do business."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "合适的才是最好的 What Fits Is Best",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "关于购物，你是一位冷静购物者，还是不冷静购物者？一般来说，冷静购物者往往是真正需要一件东西时才买。购买时，还会从质量、价格等各方面仔细比较。不冷静购物者看见一个东西时，只要感觉喜欢就买，不管需要不需要，结果常常买完就后悔，买的东西也成了“垃圾”，还不环保。王一飞说，她从来不随便买东西。对于想买的东西，她不光看质量，还看价格。无论是一件外套，还是一条裤子，甚至一双袜子，都是仔细比较后才决定买不买。",
+          "pinyin": "Guānyú gòuwù, nǐ shì yí wèi lěngjìng gòuwùzhě, háishi bù lěngjìng gòuwùzhě? Yìbān lái shuō, lěngjìng gòuwùzhě wǎngwǎng shì zhēnzhèng xūyào yí jiàn dōngxi shí cái mǎi. Gòumǎi shí, hái huì cóng zhìliàng, jiàgé děng gè fāngmiàn zǐxì bǐjiào. Bù lěngjìng gòuwùzhě kànjiàn yí ge dōngxi shí, zhǐyào gǎnjué xǐhuan jiù mǎi, bùguǎn xūyào bù xūyào, jiéguǒ chángcháng mǎiwán jiù hòuhuǐ, mǎi de dōngxi yě chéng le “lājī”, hái bù huánbǎo. Wáng Yīfēi shuō, tā cónglái bù suíbiàn mǎi dōngxi. Duìyú xiǎng mǎi de dōngxi, tā bùguāng kàn zhìliàng, hái kàn jiàgé. Wúlùn shì yí jiàn wàitào, háishi yì tiáo kùzi, shènzhì yì shuāng wàzi, dōu shì zǐxì bǐjiào hòu cái juédìng mǎi bù mǎi.",
+          "english": "When it comes to shopping, are you a calm shopper or an impulsive shopper? Generally speaking, calm shoppers only buy something when they truly need it. When buying, they also carefully compare various aspects such as quality and price. Impulsive shoppers, when they see something, buy it as long as they feel they like it, regardless of whether they need it or not; as a result, they often regret it right after buying, the things they buy become 'trash,' and it's not environmentally friendly either. Wang Yifei says she never buys things casually. For things she wants to buy, she looks not only at quality but also at price. Whether it's a coat, a pair of pants, or even a pair of socks, she always compares carefully before deciding whether to buy."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "其实，不仅是买东西，人生的很多事情都一样，选择合适的才是最好的。",
+          "pinyin": "Qíshí, bùjǐn shì mǎi dōngxi, rénshēng de hěn duō shìqing dōu yíyàng, xuǎnzé héshì de cái shì zuì hǎo de.",
+          "english": "In fact, not just with shopping, many things in life are the same—choosing what fits is what is best."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "语气副词“究竟”",
+      "title_en": "Adverb of Mood “究竟”",
+      "explanation": "语气副词“究竟”用在问句中，表示追究。The adverb of mood “究竟” is used in questions to press for the truth or a definite answer.",
+      "examples": [
+        {
+          "hanzi": "这里茶叶这么多，究竟买哪种好呢？",
+          "pinyin": "Zhèlǐ cháyè zhème duō, jiūjìng mǎi nǎ zhǒng hǎo ne?",
+          "english": "There is so much tea here—which kind should I actually buy?"
+        },
+        {
+          "hanzi": "我一直没找到他，他究竟去哪里了呢？",
+          "pinyin": "Wǒ yìzhí méi zhǎodào tā, tā jiūjìng qù nǎlǐ le ne?",
+          "english": "I haven't been able to find him—where on earth did he go?"
+        },
+        {
+          "hanzi": "究竟是对还是错？我现在也不清楚。",
+          "pinyin": "Jiūjìng shì duì háishi cuò? Wǒ xiànzài yě bù qīngchu.",
+          "english": "Is it right or wrong after all? I'm not sure right now either."
+        }
+      ]
+    },
+    {
+      "title_zh": "承接复句“首先……，然后/其次……”",
+      "title_en": "Successive Complex Sentence “首先……，然后/其次……”",
+      "explanation": "承接复句“首先……，然后/其次（qícì, then）……”表示先后顺序或主次之分。The successive complex sentence “首先……，然后/其次……” expresses a sequence of actions or events or a distinction between the primary and the secondary.",
+      "examples": [
+        {
+          "hanzi": "首先看样子喜不喜欢，然后再看质量怎么样、价格合适不合适。",
+          "pinyin": "Shǒuxiān kàn yàngzi xǐ bu xǐhuan, ránhòu zài kàn zhìliàng zěnmeyàng, jiàgé héshì bu héshì.",
+          "english": "First see if you like the style, and then see how the quality is and whether the price is suitable."
+        },
+        {
+          "hanzi": "遇到问题，首先想想问题为什么出现，然后再积极想办法解决。",
+          "pinyin": "Yùdào wèntí, shǒuxiān xiǎngxiang wèntí wèishénme chūxiàn, ránhòu zài jījí xiǎng bànfǎ jiějué.",
+          "english": "When encountering a problem, first think about why the problem appeared, and then actively figure out a way to solve it."
+        },
+        {
+          "hanzi": "请大家首先读一遍课文，然后根据课文完成课后练习。",
+          "pinyin": "Qǐng dàjiā shǒuxiān dú yí biàn kèwén, ránhòu gēnjù kèwén wánchéng kèhòu liànxí.",
+          "english": "Please first read the text once, and then complete the post-class exercises based on the text."
+        }
+      ]
+    },
+    {
+      "title_zh": "连词“加上”",
+      "title_en": "Conjunction “加上”",
+      "explanation": "连词“加上”承接上句，表示进一步，下句会有结果。The conjunction “加上” builds upon the previous clause to introduce an additional factor, and the following clause presents a result.",
+      "examples": [
+        {
+          "hanzi": "小店虽然小，但东西适合年轻人，加上店员态度友好，使得小店的生意越来越好。",
+          "pinyin": "Xiǎodiàn suīrán xiǎo, dàn dōngxi shìhé niánqīngrén, jiāshàng diànyuán tàidù yǒuhǎo, shǐde xiǎodiàn de shēngyi yuèláiyuè hǎo.",
+          "english": "Although the shop is small, its items suit young people, and moreover the staff's attitude is friendly, making the shop's business better and better."
+        },
+        {
+          "hanzi": "虽然这里是郊区，但周围交通很方便，加上房租便宜，所以很多年轻人都在这里租房子。",
+          "pinyin": "Suīrán zhèlǐ shì jiāoqū, dàn zhōuwéi jiāotōng hěn fāngbiàn, jiāshàng fángzū piányi, suǒyǐ hěn duō niánqīngrén dōu zài zhèlǐ zū fángzi.",
+          "english": "Although this is the suburbs, nearby transportation is very convenient, plus the rent is cheap, so many young people rent apartments here."
+        },
+        {
+          "hanzi": "他很聪明，加上一直非常努力，所以最后考上了理想的大学。",
+          "pinyin": "Tā hěn cōngming, jiāshàng yìzhí fēicháng nǔlì, suǒyǐ zuìhòu kǎoshàng le lǐxiǎng de dàxué.",
+          "english": "He is very smart, and in addition has always worked very hard, so in the end he got into his ideal university."
+        }
+      ]
+    },
+    {
+      "title_zh": "介词“对于”",
+      "title_en": "Preposition “对于”",
+      "explanation": "介词“对于”引出动作行为涉及的人、事、物等具体对象。The preposition “对于” is used to introduce the specific targets of an action, such as the people, matters, and objects involved.",
+      "examples": [
+        {
+          "hanzi": "对于想买的东西，她不光看质量，还看价格。",
+          "pinyin": "Duìyú xiǎng mǎi de dōngxi, tā bùguāng kàn zhìliàng, hái kàn jiàgé.",
+          "english": "Regarding things she wants to buy, she looks not only at quality, but also at price."
+        },
+        {
+          "hanzi": "对于他的做法，大家都很支持。",
+          "pinyin": "Duìyú tā de zuòfǎ, dàjiā dōu hěn zhīchí.",
+          "english": "Regarding his approach, everyone is very supportive."
+        },
+        {
+          "hanzi": "对于你们提的这个建议，我们一定好好研究。",
+          "pinyin": "Duìyú nǐmen tí de zhège jiànyì, wǒmen yídìng hǎohāo yánjiū.",
+          "english": "Regarding this suggestion you raised, we will definitely study it carefully."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (top-left: tea leaves in a basket with a teacup)",
+          "answer": "B 茶叶",
+          "filled_sentence": "B 茶叶 (cháyè - tea; tea leaves)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (top-middle: red 6折 discount sign)",
+          "answer": "C 降价",
+          "filled_sentence": "C 降价 (jiàngjià - reduce the price)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (top-right: open cardboard box)",
+          "answer": "A 盒子",
+          "filled_sentence": "A 盒子 (hézi - box)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (bottom-left: girl comforting/apologizing to a boy)",
+          "answer": "F 抱歉",
+          "filled_sentence": "F 抱歉 (bàoqiàn - sorry)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (bottom-middle: packing food into a bag)",
+          "answer": "E 装",
+          "filled_sentence": "E 装 (zhuāng - pack/load)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (bottom-right: red jacket/coat)",
+          "answer": "D 外套",
+          "filled_sentence": "D 外套 (wàitào - coat)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮想知道：（ ） A 红茶的价格 B 绿茶的价格 C 有没有红茶 D 买哪种茶合适",
+          "answer": "D",
+          "filled_sentence": "安妮想知道买哪种茶好。",
+          "note": "Based on Text 1: 这里茶叶这么多，究竟买哪种好呢？"
+        },
+        {
+          "num": "2",
+          "question": "安妮最后买了：（ ） A 半两绿茶 B 五两绿茶 C 六两绿茶 D 一斤绿茶",
+          "answer": "C",
+          "filled_sentence": "安妮最后买了六两绿茶。",
+          "note": "Based on Text 1: 那就先买六两这种绿茶吧。"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮为什么要买茶叶？",
+          "answer": "她想买一些自己喝，再买些送人。",
+          "filled_sentence": "安妮想买一些茶叶自己喝，再买些送人。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "关于买茶叶送人，售货员有什么建议？",
+          "answer": "售货员建议如果送人，可以买个盒子装进去。",
+          "filled_sentence": "售货员建议如果买茶叶送人，可以买个盒子装进去。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (究竟)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这件衣服她究竟______呢？ B：她说她很喜欢。",
+          "answer": "喜欢不喜欢",
+          "filled_sentence": "A：这件衣服她究竟喜欢不喜欢呢？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你______？ B：我快写完了，请再等两天。",
+          "answer": "究竟什么时候能写完",
+          "filled_sentence": "A：你究竟什么时候能写完报告？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：______？ B：我还没决定，我再想想吧。",
+          "answer": "你究竟去不去 / 你究竟想买哪一个",
+          "filled_sentence": "A：你究竟打不打算去参加这个活动？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "商场做的运动鞋促销活动是：（ ） A 打一折 B 打五折 C 打七折 D 打八五折",
+          "answer": "B",
+          "filled_sentence": "商场正在举办运动鞋假日低价促销活动，全场五折。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "关于运动鞋，王一飞更重视什么？（ ） A 价格高不高 B 质量好不好 C 降价没降价 D 好不好看",
+          "answer": "B",
+          "filled_sentence": "王一飞认为不能只听广告说什么，还得看质量。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "听了广播后，王一雪为什么要过去看看？",
+          "answer": "因为广播里说运动鞋假日低价促销，全场五折，价格减了一半。",
+          "filled_sentence": "因为广播里说价格减了一半，全场五折，所以王一雪想过去看看。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪是怎么决定买那双运动鞋的？",
+          "answer": "她知道那个牌子质量很好，而且鞋的样式很新，价钱也不高（降价后一双减300块）。",
+          "filled_sentence": "因为那个牌子质量很好，鞋的样式很新，而且降价后价钱也不高，所以她决定买下来。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (首先……，然后/其次……)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：请说说你们的计划。 B：我们的计划是，首先去做市场调查，______。",
+          "answer": "然后再决定开发什么新产品",
+          "filled_sentence": "B：我们的计划是，首先去做市场调查，然后再根据结果制定销售方案。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你们寒假是怎么安排的？ B：______；其次，______。",
+          "answer": "首先，我要回家陪父母过春节；其次，我打算和朋友去旅游",
+          "filled_sentence": "B：首先，我要回老家陪父母过年；其次，我想利用假期多读几本书。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：能谈谈你为什么觉得自己适合这份工作吗？ B：好的。首先我的专业是儿童教育，______。",
+          "answer": "其次我有两年的教学经验 / 然后我非常喜欢孩子",
+          "filled_sentence": "B：好的。首先我的专业是儿童教育，其次我非常喜欢和孩子们在一起。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "徐前店里卖的东西：（ ） A 不是很多 B 都很便宜 C 种类很多 D 只有游戏机",
+          "answer": "C",
+          "filled_sentence": "他的店里商品种类不少，既有老游戏机，也有盲盒等等。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "来徐前店里的顾客主要是：（ ） A 小孩子 B 年轻人 C 中年人 D 老年人",
+          "answer": "B",
+          "filled_sentence": "徐前专门卖年轻人喜欢的东西，来他店里的顾客主要是年轻人。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "年轻人为什么喜欢徐前店里的东西？",
+          "answer": "因为徐前专门卖年轻人喜欢的东西，商品种类多，而且徐前常和年轻顾客聊天，了解他们的兴趣爱好，让他们在店里能感受到快乐。",
+          "filled_sentence": "因为店里的商品种类多且适合年轻人，徐前也了解年轻人的兴趣爱好，让顾客在店里能感受到快乐。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "徐前店里的生意做得怎么样？",
+          "answer": "生意越来越好，刚进的盲盒很快就卖到了缺货。",
+          "filled_sentence": "徐前店里的生意越来越好，刚进的盲盒很快就卖到缺货。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (加上)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "这些茶叶闻着很香，______，我一下就买了两斤。（促销）",
+          "answer": "加上今天店里在做促销活动",
+          "filled_sentence": "这些茶叶闻着很香，加上今天正在促销，我一下就买了两斤。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "这个话剧（huàjù, drama）很有名，______，来剧院看演出的观众______。（超过）",
+          "answer": "加上演员很优秀，每天都超过一千人",
+          "filled_sentence": "这个话剧很有名，加上票价不贵，来剧院看演出的观众已经超过一万人了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "这位售货员很专业，______，很快就卖出去了好几个手机。（态度）",
+          "answer": "加上服务态度特别好",
+          "filled_sentence": "这位售货员很专业，加上态度友好，很快就卖出去了好几个手机。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "冷静购物者买东西时会怎么做？（ ） A 想买就买 B 喜欢就买 C 需要才买 D 很少买东西",
+          "answer": "C",
+          "filled_sentence": "冷静购物者往往是真正需要一件东西时才买。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "买东西时王一飞会怎么做？（ ） A 只看广告 B 问售货员 C 比较一下就买 D 仔细比较后才买",
+          "answer": "D",
+          "filled_sentence": "王一飞无论是买外套、裤子还是袜子，都是仔细比较后才决定买不买。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "冷静购物者和不冷静购物者最大的不同是什么？",
+          "answer": "冷静购物者是真正需要时才买，并且会仔细比较质量和价格；不冷静购物者只要喜欢就买，不管需不需要，常常买完就后悔。",
+          "filled_sentence": "冷静购物者真正需要才买并仔细比较；不冷静购物者只要喜欢就买，不管需不需要。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一飞是冷静购物者吗？为什么？",
+          "answer": "是的。因为她从来不随便买东西，对于想买的东西，她不光看质量，还看价格，总是仔细比较后才决定买不买。",
+          "filled_sentence": "是的，因为她从不随便买东西，总是看质量和价格并仔细比较后才决定买不买。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (对于)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "对于这份工作，______？",
+          "answer": "你有什么看法 / 你满意吗",
+          "filled_sentence": "对于这份工作，你有什么想法？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "______，你们觉得怎么样？",
+          "answer": "对于这个计划 / 对于我提的建议",
+          "filled_sentence": "对于这个安排，你们觉得怎么样？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______购物，你是想______，还是______？",
+          "answer": "对于；去商场买；在网上买",
+          "filled_sentence": "对于这次购物，你是想去商场买，还是想在网上买？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (选词填空)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Part 1: A 暂时 B 表示 C 减 D 态度 E 两 F 缺)",
+      "items": [
+        {
+          "num": "1",
+          "question": "这家饭馆不仅菜好吃，服务员服务______也特别好，所以我们经常来。",
+          "answer": "D 态度",
+          "filled_sentence": "这家饭馆不仅菜好吃，服务员服务态度也特别好，所以我们经常来。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "茶叶一次不用买太多，买六______就够喝一段时间了。",
+          "answer": "E 两",
+          "filled_sentence": "茶叶一次不用买太多，买六两就够喝一段时间了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "马上到景区了，大家准备下车，不需要的东西可以______放在车上。",
+          "answer": "A 暂时",
+          "filled_sentence": "马上到景区了，大家准备下车，不需要的东西可以暂时放在车上。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "网上商店正在做活动，除了直接降价外，还有满100______30的活动，挺值的。",
+          "answer": "C 减",
+          "filled_sentence": "网上商店正在做活动，除了直接降价外，还有满100减30的活动，挺值的。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "我要买的那个手机现在______货，过几天再去看看来没来货。",
+          "answer": "F 缺",
+          "filled_sentence": "我要买的那个手机现在缺货，过几天再去看看来没来货。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "高医生______，病人过几天如果没什么问题就可以出院了。",
+          "answer": "B 表示",
+          "filled_sentence": "高医生表示，病人过几天如果没什么问题就可以出院了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (选词填空)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Part 2: A 许多 B 者 C 不光 D 分为 E 友好 F 顾客)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：您的学生学习都很好！ B：是的，他们______学习成绩优秀，还经常帮助别人。",
+          "answer": "C 不光",
+          "filled_sentence": "B：是的，他们不光学习成绩优秀，还经常帮助别人。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：这家店人真多！ B：嗯，他们的商品种类多、价格合适，服务还特别好，所以很多______都喜欢来这里买东西。",
+          "answer": "F 顾客",
+          "filled_sentence": "B：所以很多顾客都喜欢来这里买东西。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：您能简单介绍一下武汉长江大桥吗？ B：这座桥全长1670米，______上下两层，是长江上的第一座大桥。",
+          "answer": "D 分为",
+          "filled_sentence": "B：这座桥全长1670米，分为上下两层，是长江上的第一座大桥。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：这个动物园虽然比较远，但动物特别多，有______我以前没见过的动物。 B：是吗？有机会我也去看看。",
+          "answer": "A 许多",
+          "filled_sentence": "A：有许多我以前没见过的动物。",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：你这次去那儿玩感觉怎么样？ B：挺不错的，那里的人都很热情、______，也给了我们很多帮助。",
+          "answer": "E 友好",
+          "filled_sentence": "B：那里的人都很热情、友好，也给了我们很多帮助。",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：电子邮件发出后，我才发现会议时间写错了。 B：那你快给参会______重新发邮件，向他们道歉，并告诉他们正确的时间。",
+          "answer": "B 者",
+          "filled_sentence": "B：那你快给参会者重新发邮件，向他们道歉，并告诉他们正确的时间。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (完成短文)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. (A 对于买衣服这件事 B 但现在她更喜欢在网上买 C 她都会仔细看商品介绍 D 既不浪费钱)",
+      "items": [
+        {
+          "num": "1",
+          "question": "吴红在一家公司上班，工资挺高的。和许多女孩子一样，她喜欢买衣服。______，她的想法是：不需要的就不买，只买对的，不买贵的。",
+          "answer": "A 对于买衣服这件事",
+          "filled_sentence": "对于买衣服这件事，她的想法是：不需要的就不买，只买对的，不买贵的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "以前，吴红喜欢去商场买衣服，______。",
+          "answer": "B 但现在她更喜欢在网上买",
+          "filled_sentence": "以前，吴红喜欢去商场买衣服，但现在她更喜欢在网上买。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "网上的选择多，每次看到喜欢的，______，看颜色、大小、样子是不是自己满意的，都看好了才付钱。",
+          "answer": "C 她都会仔细看商品介绍",
+          "filled_sentence": "每次看到喜欢的，她都会仔细看商品介绍，看颜色、大小、样子是不是自己满意的，都看好了才付钱。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这样买东西，______，又能买到自己喜欢的。每次穿上新衣服，她都挺开心的。",
+          "answer": "D 既不浪费钱",
+          "filled_sentence": "这样买东西，既不浪费钱，又能买到自己喜欢的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (看图造句)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(1) 商品 (Picture of shelves stocked with bowls and plates in a store)",
+          "answer": "这家超市里的商品种类非常丰富。",
+          "filled_sentence": "这家店里的商品种类很多，价格也很合适。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "(2) 仔细 (Picture of a boy looking closely at a plant/insect with a magnifying glass)",
+          "answer": "他正在用放大镜仔细观察植物。",
+          "filled_sentence": "他非常仔细地观察树叶上的小虫子。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "(3) 友好 (Picture of a young woman smiling and greeting an elderly woman)",
+          "answer": "她对老人非常友好。",
+          "filled_sentence": "这里的服务员态度十分友好。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语讲堂 Xiaoyu's Classroom: 语气副词“究竟”；承接复句“首先……，然后/其次……”；连词“加上”；介词“对于”。",
+    "任务活动 Task-Based Activities (Role-Play): 两人一组，一人扮演顾客，一人扮演售货员。顾客想买一个手机，售货员向顾客做介绍，最后顾客觉得合适，买下了这个手机。",
+    "写作 Writing: 你平时一般怎么购物？请根据你去超市或商场买东西的经历，写一篇短文，不少于140字。"
+  ]
+}

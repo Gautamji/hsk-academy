@@ -1,0 +1,1033 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 11,
+  "title_zh": "活到老学到老",
+  "title_en": "One is never too old to learn",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流终身教育、线上教学、网络学习等话题。",
+      "en": "Be able to understand and discuss topics such as lifelong learning, online teaching, and e-learning."
+    },
+    {
+      "zh": "能够口头或书面表达终身教育、网络学习的意义。",
+      "en": "Be able to express the significance of lifelong learning and e-learning orally or in writing."
+    },
+    {
+      "zh": "了解中国人的教育观。",
+      "en": "Understand Chinese views on education."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "老年",
+      "pinyin": "lǎonián",
+      "pos": "n.",
+      "english": "old age",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "散步",
+      "pinyin": "sànbù",
+      "pos": "v.",
+      "english": "take a walk",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "丰富",
+      "pinyin": "fēngfù",
+      "pos": "adj.",
+      "english": "plentiful",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "羡慕",
+      "pinyin": "xiànmù",
+      "pos": "v.",
+      "english": "admire",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "即使",
+      "pinyin": "jíshǐ",
+      "pos": "conj.",
+      "english": "even",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "活",
+      "pinyin": "huó",
+      "pos": "v./adj./n.",
+      "english": "live; lively; work",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "继续",
+      "pinyin": "jìxù",
+      "pos": "v.",
+      "english": "continue",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "网友",
+      "pinyin": "wǎngyǒu",
+      "pos": "n.",
+      "english": "Internet friend",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "无聊",
+      "pinyin": "wúliáo",
+      "pos": "adj.",
+      "english": "boring; bored",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "太极拳",
+      "pinyin": "Tàijíquán",
+      "pos": "",
+      "english": "Tai Chi",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "数字",
+      "pinyin": "shùzì",
+      "pos": "adj./n.",
+      "english": "digital; numeral",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "点名",
+      "pinyin": "diǎnmíng",
+      "pos": "v.",
+      "english": "call the roll",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "教授",
+      "pinyin": "jiàoshòu",
+      "pos": "n.",
+      "english": "professor",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "线上",
+      "pinyin": "xiànshàng",
+      "pos": "n.",
+      "english": "online",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "线下",
+      "pinyin": "xiànxià",
+      "pos": "n.",
+      "english": "offline",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "视频",
+      "pinyin": "shìpín",
+      "pos": "n.",
+      "english": "video",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jìlù",
+      "pos": "n.",
+      "english": "record",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "资料",
+      "pinyin": "zīliào",
+      "pos": "n.",
+      "english": "material",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "自学",
+      "pinyin": "zìxué",
+      "pos": "v.",
+      "english": "study on one's own",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "口语",
+      "pinyin": "kǒuyǔ",
+      "pos": "n.",
+      "english": "spoken language",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "科技",
+      "pinyin": "kējì",
+      "pos": "n.",
+      "english": "science and technology",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "获取",
+      "pinyin": "huòqǔ",
+      "pos": "v.",
+      "english": "obtain",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "礼貌",
+      "pinyin": "lǐmào",
+      "pos": "n./adj.",
+      "english": "courtesy; polite",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "打招呼",
+      "pinyin": "dǎ zhāohu",
+      "pos": "",
+      "english": "greet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "家长",
+      "pinyin": "jiāzhǎng",
+      "pos": "n.",
+      "english": "parent of a child",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "成功",
+      "pinyin": "chénggōng",
+      "pos": "adj./v.",
+      "english": "be successful; succeed (in)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "分数",
+      "pinyin": "fēnshù",
+      "pos": "n.",
+      "english": "mark",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "目的",
+      "pinyin": "mùdì",
+      "pos": "n.",
+      "english": "purpose",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "养成",
+      "pinyin": "yǎngchéng",
+      "pos": "v.",
+      "english": "cultivate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "pos": "v.",
+      "english": "reserve; stay",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "做法",
+      "pinyin": "zuòfǎ",
+      "pos": "n.",
+      "english": "way of doing or making a thing",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "棒",
+      "pinyin": "bàng",
+      "pos": "adj.",
+      "english": "excellent",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一生",
+      "pinyin": "yìshēng",
+      "pos": "n.",
+      "english": "all one's life",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "快速",
+      "pinyin": "kuàisù",
+      "pos": "adj.",
+      "english": "rapid; fast",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "优秀",
+      "pinyin": "yōuxiù",
+      "pos": "adj.",
+      "english": "excellent",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "律师",
+      "pinyin": "lǜshī",
+      "pos": "n.",
+      "english": "lawyer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "仍",
+      "pinyin": "réng",
+      "pos": "adv.",
+      "english": "still",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "pos": "adj.",
+      "english": "punctual",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "网页",
+      "pinyin": "wǎngyè",
+      "pos": "n.",
+      "english": "webpage",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "弹",
+      "pinyin": "tán",
+      "pos": "v.",
+      "english": "play (a musical instrument)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "钢琴",
+      "pinyin": "gāngqín",
+      "pos": "n.",
+      "english": "piano",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "重新",
+      "pinyin": "chóngxīn",
+      "pos": "adv.",
+      "english": "again",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "孔子",
+      "pinyin": "Kǒngzǐ",
+      "pos": "",
+      "english": "Confucius",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "李文和白家月在公园里散步聊天儿。In the park, Li Wen and Bai Jiayue were walking and chatting.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这里的老年人真不少。",
+          "pinyin": "Zhèlǐ de lǎoniánrén zhēn bù shǎo.",
+          "english": "There are really quite a few elderly people here."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "嗯，住在附近的老年人都会来这儿，有的散步，有的唱歌、跳舞，还有的打太极拳。",
+          "pinyin": "Ń, zhù zài fùjìn de lǎoniánrén dōu huì lái zhèr, yǒude sànbù, yǒude chànggē, tiàowǔ, háiyǒude dǎ Tàijíquán.",
+          "english": "Yeah, the elderly people living nearby all come here—some take walks, some sing and dance, and others do Tai Chi."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "他们的生活真丰富，让人羡慕。",
+          "pinyin": "Tāmen de shēnghuó zhēn fēngfù, ràng rén xiànmù.",
+          "english": "Their lives are so rich and enviable."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "是的。有些人即使年龄大了，也坚持去老年班学习。",
+          "pinyin": "Shì de. Yǒuxiē rén jíshǐ niánlíng dà le, yě jiānchí qù lǎoniánbān xuéxí.",
+          "english": "Yes. Some people, even though they are old, still insist on going to senior classes to study."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "真是活到老学到老啊。",
+          "pinyin": "Zhēn shì huó dào lǎo xué dào lǎo a.",
+          "english": "One really is never too old to learn."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "对，我爷爷就每周都去老年班学电脑。他总说，老年人也要继续学习，“你看，我都七八十岁了，还上网和网友们聊天儿呢，生活一点儿都不无聊。”",
+          "pinyin": "Duì, wǒ yéye jiù měi zhōu dōu qù lǎoniánbān xué diànnǎo. Tā zǒng shuō, lǎoniánrén yě yào jìxù xuéxí, “Nǐ kàn, wǒ dōu qībāshí suì le, hái shàngwǎng hé wǎngyǒumen liáotiānr ne, shēnghuó yìdiǎnr dōu bù wúliáo.”",
+          "english": "Right, my grandpa goes to a senior class every week to learn computers. He always says elderly people should keep learning too: 'Look, I'm already seventy or eighty years old, and I still go online to chat with internet friends; life isn't boring at all.'"
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在餐馆，李文请白家月、安妮一起吃饭。At the restaurant, Li Wen was treating Bai Jiayue and Annie to a meal.",
+      "lines": [
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "家月，我们今天的课是在数字教室上的，感觉挺不一样的。",
+          "pinyin": "Jiāyuè, wǒmen jīntiān de kè shì zài shùzì jiàoshì shàng de, gǎnjué tǐng bù yíyàng de.",
+          "english": "Jiayue, our class today was held in a digital classroom—it felt quite different."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "是的，数字教室可以拍照点名，教授在线上点名，不用像线下那样一个个叫名字，特别节约时间。",
+          "pinyin": "Shì de, shùzì jiàoshì kěyǐ pāizhào diǎnmíng, jiàoshòu zài xiànshàng diǎnmíng, búyòng xiàng xiànxià nàyàng yígègè jiào míngzi, tèbié jiéyuē shíjiān.",
+          "english": "Yes, in a digital classroom attendance can be taken by photo; the professor takes roll online instead of calling names one by one offline, which saves a lot of time."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "最方便的是，课上没听明白时，课后还能在学校网站上找到视频记录看。",
+          "pinyin": "Zuì fāngbiàn de shì, kèshàng méi tīng míngbai shí, kèhòu hái néng zài xuéxiào wǎngzhàn shàng zhǎodào shìpín jìlù kàn.",
+          "english": "The most convenient part is that when you don't understand something in class, you can still find the video recording on the school website to watch afterward."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "对，上课我都不用着急记笔记了。",
+          "pinyin": "Duì, shàngkè wǒ dōu búyòng zháojí jì bǐjì le.",
+          "english": "Right, I don't even have to rush to take notes in class anymore."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "不仅数字教室很方便，现在网上到处是学习资料，想查什么都能查到，自学也更方便了。",
+          "pinyin": "Bùjǐn shùzì jiàoshì hěn fāngbiàn, xiànzài wǎngshàng dàochù shì xuéxí zīliào, xiǎng chá shénme dōu néng chádào, zìxué yě gèng fāngbiàn le.",
+          "english": "Not only are digital classrooms convenient, but now there are study materials everywhere online—whatever you want to look up, you can find it, so self-study has become much easier too."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "是的，只要有手机或电脑，我就是不在教室，也可以学习中文，和同学一起练口语。",
+          "pinyin": "Shì de, zhǐyào yǒu shǒujī huò diànnǎo, wǒ jiùshì bú zài jiàoshì, yě kěyǐ xuéxí Zhōngwén, hé tóngxué yìqǐ liàn kǒuyǔ.",
+          "english": "Yes, as long as I have a phone or computer, even if I'm not in the classroom, I can still study Chinese and practice speaking with classmates."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "科技真是让获取知识变得简单多了。",
+          "pinyin": "Kējì zhēn shì ràng huòqǔ zhīshi biànde jiǎndān duō le.",
+          "english": "Technology really has made acquiring knowledge so much simpler."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "周六，白家月和李文去王一雪家玩。回来后，白家月在家写日记。On Saturday, Bai Jiayue and Li Wen went to Wang Yixue's place. After coming back, Bai Jiayue wrote in her diary at home.",
+      "lines": [
+        {
+          "speaker": "白家月 (日记) (Bai Jiayue's Diary)",
+          "hanzi": "今天星期六，我们去了一雪姐姐家。姐姐家的两个孩子很有礼貌，我们一进门，就马上和我们打招呼。",
+          "pinyin": "Jīntiān xīngqīliù, wǒmen qù le Yīxuě jiějie jiā. Jiějie jiā de liǎng ge háizi hěn yǒu lǐmào, wǒmen yí jìnmén, jiù mǎshàng hé wǒmen dǎ zhāohu.",
+          "english": "Today is Saturday, and we went to Sister Yixue's home. Her two children are very polite; as soon as we walked in, they immediately greeted us."
+        },
+        {
+          "speaker": "白家月 (日记) (Bai Jiayue's Diary)",
+          "hanzi": "在姐姐家，我们也聊到了孩子的教育。姐姐说，以前他们和很多家长一样，觉得孩子上个好大学，人生才是成功的。所以，他们只关心孩子的分数，结果孩子压力特别大，每天都很不开心。后来，他们认识到，教育的目的不是让孩子考高分，而是帮助孩子养成好习惯。于是，他们做出改变，每天都给孩子留出时间外出锻炼身体，或者看些自己感兴趣的书。",
+          "pinyin": "Zài jiějie jiā, wǒmen yě liáodào le háizi de jiàoyù. Jiějie shuō, yǐqián tāmen hé hěn duō jiāzhǎng yíyàng, juéde háizi shàng ge hǎo dàxué, rénshēng cái shì chénggōng de. Suǒyǐ, tāmen zhǐ guānxīn háizi de fēnshù, jiéguǒ háizi yālì tèbié dà, měitiān dōu hěn bù kāixīn. Hòulái, tāmen rènshidào, jiàoyù de mùdì bú shì ràng háizi kǎo gāofēn, ér shì bāngzhù háizi yǎngchéng hǎo xíguàn. Yúshì, tāmen zuòchū gǎibiàn, měitiān dōu gěi háizi liúchū shíjiān wàichū duànliàn shēntǐ, huòzhě kàn xiē zìjǐ gǎn xìngqù de shū.",
+          "english": "At her home, we also talked about children's education. Sister Yixue said that previously, like many parents, they thought life was only successful if their children got into a good university. So they only cared about their children's scores, which put huge pressure on the kids and made them unhappy every day. Later, they realized that the purpose of education isn't to make children get high scores, but to help them develop good habits. So they made a change, setting aside time every day for the children to go outside and exercise, or read books they are interested in."
+        },
+        {
+          "speaker": "白家月 (日记) (Bai Jiayue's Diary)",
+          "hanzi": "我觉得他们的做法真棒。",
+          "pinyin": "Wǒ juéde tāmen de zuòfǎ zhēn bàng.",
+          "english": "I think their approach is really great."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "学习，让生活更有意义 Learning Makes Life More Meaningful",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "“学而不厌”是两千多年前中国教育家孔子说过的话，意思是人要一直坚持学习，就是说，学习是人一生的事情，要活到老学到老。在世界快速变化的今天，“学而不厌”变得更加重要。",
+          "pinyin": "“Xué ér bú yàn” shì liǎngqiān duō nián qián Zhōngguó jiàoyùjiā Kǒngzǐ shuōguo de huà, yìsi shì rén yào yìzhí jiānchí xuéxí, jiùshì shuō, xuéxí shì rén yìshēng de shìqing, yào huó dào lǎo xué dào lǎo. Zài shìjiè kuàisù biànhuà de jīntiān, “xué ér bú yàn” biànde gèngjiā zhòngyào.",
+          "english": "'Never tire of learning' is a saying by the Chinese educator Confucius over two thousand years ago, meaning that people should always persist in learning—that is to say, learning is a lifelong matter, and one should learn as long as one lives. In today's rapidly changing world, 'never tire of learning' has become even more important."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "我有一位很优秀的律师朋友，他一直在学习新的法律知识。他说，这不仅是律师的要求和责任，也是提高自己能力的重要方法。",
+          "pinyin": "Wǒ yǒu yí wèi hěn yōuxiù de lǜshī péngyou, tā yìzhí zài xuéxí xīn de fǎlǜ zhīshi. Tā shuō, zhè bùjǐn shì lǜshī de yāoqiú hé zérèn, yě shì tígāo zìjǐ nénglì de zhòngyào fāngfǎ.",
+          "english": "I have a very accomplished lawyer friend who is constantly learning new legal knowledge. He says this is not only a requirement and responsibility of being a lawyer, but also an important way to improve his own abilities."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "同时我也认为，人就是不再工作了，坚持学习仍很重要。就像我爷爷，虽然七十多岁了，每天还准时去老年大学上课，学习做网页、弹钢琴。他说，重新当一回学生，生活更有意思了，也感觉自己变年轻了。",
+          "pinyin": "Tóngshí wǒ yě rènwéi, rén jiùshì bú zài gōngzuò le, jiānchí xuéxí réng hěn zhòngyào. Jiù xiàng wǒ yéye, suīrán qīshí duō suì le, měitiān hái zhǔnshí qù lǎonián dàxué shàngkè, xuéxí zuò wǎngyè, tán gāngqín. Tā shuō, chóngxīn dāng yì huí xuésheng, shēnghuó gèng yǒu yìsi le, yě gǎnjué zìjǐ biàn niánqīng le.",
+          "english": "At the same time, I also believe that even when people stop working, continuing to learn is still very important. Just like my grandpa—even though he is over seventy, he still goes to senior university on time every day to learn how to make webpages and play the piano. He says that being a student again makes life more interesting, and he also feels younger."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "让步复句“即使……，也……”",
+      "title_en": "Concessive Complex Sentence “即使……，也……”",
+      "explanation": "让步复句“即使……，也……”前一分句提出假设，所假设的一般是不利或极端的情况，后一分句表明结果不会改变或受影响。In the concessive complex sentence “即使……，也……”, the first clause presents a hypothetical situation, which is generally an unfavorable or extreme one, and the second clause indicates that the result remains unchanged or unaffected.",
+      "examples": [
+        {
+          "hanzi": "有些人即使年龄大了，也坚持去老年班学习。",
+          "pinyin": "Yǒuxiē rén jíshǐ niánlíng dà le, yě jiānchí qù lǎoniánbān xuéxí.",
+          "english": "Some people, even though they are old, still insist on going to senior classes to study."
+        },
+        {
+          "hanzi": "即使明天下大雨，我们也会按时出发。",
+          "pinyin": "Jíshǐ míngtiān xià dà yǔ, wǒmen yě huì ànshí chūfā.",
+          "english": "Even if it rains heavily tomorrow, we will still set off on time."
+        },
+        {
+          "hanzi": "即使大家都说很难，我也要试一试。",
+          "pinyin": "Jíshǐ dàjiā dōu shuō hěn nán, wǒ yě yào shìyishì.",
+          "english": "Even if everyone says it's very hard, I still want to give it a try."
+        }
+      ]
+    },
+    {
+      "title_zh": "让步复句“就是……，也……”",
+      "title_en": "Concessive Complex Sentence “就是……，也……”",
+      "explanation": "让步复句“就是……，也……”中的“就是”为连词，该复句常用于口语中。前一分句提出极端性的假设或让步条件，后一分句表示在上述条件下，结果仍不变，或者仍坚持某种态度、行动。“就是” in the concessive complex sentence “就是……，也……” is a conjunction. This complex sentence is commonly used in spoken Chinese. The first clause presents an extreme hypothesis or concessive condition, while the second clause indicates that under such conditions, the result remains unchanged, or that a certain attitude or action will still be maintained.",
+      "examples": [
+        {
+          "hanzi": "我就是不在教室，也可以学习中文，和同学一起练口语。",
+          "pinyin": "Wǒ jiùshì bú zài jiàoshì, yě kěyǐ xuéxí Zhōngwén, hé tóngxué yìqǐ liàn kǒuyǔ.",
+          "english": "Even if I'm not in the classroom, I can still study Chinese and practice speaking with classmates."
+        },
+        {
+          "hanzi": "锻炼身体很重要，就是再忙，也要坚持运动。",
+          "pinyin": "Duànliàn shēntǐ hěn zhòngyào, jiùshì zài máng, yě yào jiānchí yùndòng.",
+          "english": "Exercising is very important; even if you're super busy, you still have to keep working out."
+        },
+        {
+          "hanzi": "明天开会需要这份材料，我就是今晚不睡觉，也要把它改完。",
+          "pinyin": "Míngtiān kāihuì xūyào zhè fèn cáiliào, wǒ jiùshì jīnwǎn bú shuìjiào, yě yào bǎ tā gǎiwán.",
+          "english": "This material is needed for tomorrow's meeting; even if I don't sleep tonight, I'll finish revising it."
+        }
+      ]
+    },
+    {
+      "title_zh": "并列复句“不是……，而是……”",
+      "title_en": "Coordinate Complex Sentence “不是……，而是……”",
+      "explanation": "并列复句“不是……，而是……”否定前者的情况，肯定后者，强调前后的区别或对立。The coordinate complex sentence “不是……，而是……” negates the former clause, affirms the latter, and emphasizes the contrast or opposition between the two.",
+      "examples": [
+        {
+          "hanzi": "教育的目的不是让孩子考高分，而是帮助孩子养成好习惯。",
+          "pinyin": "Jiàoyù de mùdì bú shì ràng háizi kǎo gāofēn, ér shì bāngzhù háizi yǎngchéng hǎo xíguàn.",
+          "english": "The purpose of education is not to make children get high scores, but to help them develop good habits."
+        },
+        {
+          "hanzi": "我不是想喝茶，而是想喝水。",
+          "pinyin": "Wǒ bú shì xiǎng hē chá, ér shì xiǎng hē shuǐ.",
+          "english": "It's not that I want to drink tea, it's that I want to drink water."
+        },
+        {
+          "hanzi": "我放学后不是直接回家，而是先去超市买笔。",
+          "pinyin": "Wǒ fàngxué hòu bú shì zhíjiē huíjiā, ér shì xiān qù chāoshì mǎi bǐ.",
+          "english": "After school, I don't go straight home; instead, I go to the supermarket first to buy a pen."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定短语“就是说”",
+      "title_en": "Set Phrase “就是说”",
+      "explanation": "固定短语“就是说”是对前边的内容做进一步说明，换一种解释。The set phrase “就是说” is used to further elaborate on the preceding content, offering an alternative or clearer explanation.",
+      "examples": [
+        {
+          "hanzi": "人要一直坚持学习，就是说，学习是人一生的事情，要活到老学到老。",
+          "pinyin": "Rén yào yìzhí jiānchí xuéxí, jiùshì shuō, xuéxí shì rén yìshēng de shìqing, yào huó dào lǎo xué dào lǎo.",
+          "english": "People should always persist in learning—that is to say, learning is a lifelong matter, and one is never too old to learn."
+        },
+        {
+          "hanzi": "别着急写，就是说，别着急动笔，想好后再写。",
+          "pinyin": "Bié zháojí xiě, jiùshì shuō, bié zháojí dòngbǐ, xiǎnghǎo hòu zài xiě.",
+          "english": "Don't rush to write—meaning, don't start writing right away; think it through before writing."
+        },
+        {
+          "hanzi": "这份工作的工资是根据你工作的完成情况来发的，就是说，你完成得越多，工资越高。",
+          "pinyin": "Zhè fèn gōngzuò de gōngzī shì gēnjù nǐ gōngzuò de wánchéng qíngkuàng lái fā de, jiùshì shuō, nǐ wánchéng de yuè duō, gōngzī yuè gāo.",
+          "english": "The salary for this job is paid based on how much work you complete—in other words, the more you complete, the higher your pay."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (top-left: stack of papers/documents)",
+          "answer": "B 资料",
+          "filled_sentence": "B 资料 (zīliào - material)",
+          "note": "Image shows stacks of printed documents/materials."
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (top-middle: parents walking with a child)",
+          "answer": "F 家长",
+          "filled_sentence": "F 家长 (jiāzhǎng - parent of a child)",
+          "note": "Image shows parents walking with their schoolchild."
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (top-right: score 100)",
+          "answer": "A 分数",
+          "filled_sentence": "A 分数 (fēnshù - mark/score)",
+          "note": "Image shows a red '100' test score."
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (bottom-left: www. .com)",
+          "answer": "E 网页",
+          "filled_sentence": "E 网页 (wǎngyè - webpage)",
+          "note": "Image shows 'www.' and '.com' representing a webpage."
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (bottom-middle: grand piano)",
+          "answer": "D 钢琴",
+          "filled_sentence": "D 钢琴 (gāngqín - piano)",
+          "note": "Image shows a black grand piano."
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (bottom-right: student studying at a desk with a laptop)",
+          "answer": "C 自学",
+          "filled_sentence": "C 自学 (zìxué - study on one's own)",
+          "note": "Image shows a student studying independently with a computer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月觉得公园里老年人的生活怎么样？（ ） A 很开心 B 很丰富 C 很辛苦 D 很无聊",
+          "answer": "B",
+          "filled_sentence": "白家月觉得公园里老年人的生活很丰富。",
+          "note": "Based on Text 1: 他们的生活真丰富，让人羡慕。"
+        },
+        {
+          "num": "2",
+          "question": "李文的爷爷每周去老年班做什么？（ ） A 学电脑 B 学唱歌 C 学写字 D 学太极拳",
+          "answer": "A",
+          "filled_sentence": "李文的爷爷每周去老年班学电脑。",
+          "note": "Based on Text 1: 我爷爷就每周都去老年班学电脑。"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "在公园里，老年人都会做些什么活动？",
+          "answer": "有的散步，有的唱歌、跳舞，还有的打太极拳。",
+          "filled_sentence": "在公园里，老年人有的散步，有的唱歌、跳舞，还有的打太极拳。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文的爷爷为什么去老年班学习？",
+          "answer": "因为他认为老年人也要继续学习，而且学习（上网和网友聊天儿）让生活一点儿都不无聊。",
+          "filled_sentence": "李文的爷爷认为老年人也要继续学习，学电脑、上网和网友们聊天儿让生活一点儿都不无聊。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (即使……，也……)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：门前的花长得真不错！ B：是的，即使缺（quē, be short of）水，______。",
+          "answer": "它们也长得很好 / 它也能开得很漂亮",
+          "filled_sentence": "B：是的，即使缺水，它们也长得很好。",
+          "note": "Sample answer using 即使……，也……."
+        },
+        {
+          "num": "2",
+          "question": "A：即使不在一个学校了，______。 B：当然！平时没时间，假期也要多聚聚。",
+          "answer": "我们也要经常联系 / 我们也还是好朋友",
+          "filled_sentence": "A：即使不在一个学校了，我们也要经常联系。",
+          "note": "Sample answer matching B's response about getting together during holidays."
+        },
+        {
+          "num": "3",
+          "question": "A：任务这么重，你们能完成吗？ B：______，______。",
+          "answer": "即使任务很重，我们也能按时完成",
+          "filled_sentence": "B：即使任务很重，我们也能按时完成。",
+          "note": "Sample answer using 即使……，也……."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月认为线上点名怎么样？（ ） A 节约时间 B 不太方便 C 比较随意 D 很吸引学生",
+          "answer": "A",
+          "filled_sentence": "白家月认为线上点名特别节约时间。",
+          "note": "Based on Text 2: 教授在线上点名，不用像线下那样一个个叫名字，特别节约时间。"
+        },
+        {
+          "num": "2",
+          "question": "对安妮来说，线上上课时，自己不用急着做的事情是：（ ） A 写作业 B 找资料 C 记笔记 D 提问题",
+          "answer": "C",
+          "filled_sentence": "对安妮来说，线上上课时，自己不用急着记笔记了。",
+          "note": "Based on Text 2: 对，上课我都不用着急记笔记了。"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文说，线上上课时，如果没听懂，课后还可以怎么做？",
+          "answer": "课后还能在学校网站上找到视频记录看。",
+          "filled_sentence": "如果课上没听明白，课后还能在学校网站上找到视频记录看。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "人们自学为什么变得越来越方便了？",
+          "answer": "因为现在网上到处是学习资料，想查什么都能查到，只要有手机或电脑就能学习。",
+          "filled_sentence": "因为现在网上到处是学习资料，想查什么都能查到，而且只要有手机或电脑，不在教室也能学习。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (就是……，也……)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：经理不来，我们怎么办呢？ B：经理就是不来，______。",
+          "answer": "我们也要按时开会 / 会议也要继续进行",
+          "filled_sentence": "B：经理就是不来，我们也要按时开会。",
+          "note": "Sample answer using 就是……，也……."
+        },
+        {
+          "num": "2",
+          "question": "A：外边下小雨呢，我们还去吗？ B：______，我们也得去。",
+          "answer": "就是下大雨",
+          "filled_sentence": "B：就是下大雨，我们也得去。",
+          "note": "Sample answer using 就是……，也……."
+        },
+        {
+          "num": "3",
+          "question": "A：李教授不在北京，这个问题咱们怎么解决呢？ B：______，______。咱们可以和他在线上交流。",
+          "answer": "他就是不在北京，我们也能解决",
+          "filled_sentence": "B：他就是不在北京，我们也能解决。咱们可以和他在线上交流。",
+          "note": "Sample answer using 就是……，也……."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "以前，王一雪和刘明认为孩子的人生怎样才是成功的？（ ） A 变得有名 B 有很多钱 C 上个好大学 D 有个好工作",
+          "answer": "C",
+          "filled_sentence": "以前，王一雪和刘明觉得孩子上个好大学，人生才是成功的。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "后来，王一雪和刘明认为教育是为了让孩子：（ ） A 获得高分 B 按时做作业 C 有个好身体 D 养成好习惯",
+          "answer": "D",
+          "filled_sentence": "后来，他们认识到，教育的目的是帮助孩子养成好习惯。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "以前，王一雪的孩子为什么不开心？",
+          "answer": "因为父母只关心孩子的分数，孩子压力特别大，所以每天都很不开心。",
+          "filled_sentence": "因为王一雪和刘明只关心孩子的分数，孩子压力特别大，所以每天都很不开心。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪和刘明做出了什么样的改变？",
+          "answer": "他们每天都给孩子留出时间外出锻炼身体，或者看些自己感兴趣的书。",
+          "filled_sentence": "他们每天都给孩子留出时间外出锻炼身体，或者看些自己感兴趣的书。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (不是……，而是……)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们不是在聊天儿，______。（线上会议）",
+          "answer": "而是在开线上会议",
+          "filled_sentence": "他们不是在聊天儿，而是在开线上会议。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他______，而是在练口语。（游戏）",
+          "answer": "不是在玩游戏",
+          "filled_sentence": "他不是在玩游戏，而是在练口语。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______，而是______。（礼貌）",
+          "answer": "他不是不高兴，而是很注重礼貌 / 这样做不是为了自己，而是为了表示礼貌",
+          "filled_sentence": "这样做不是害羞，而是很有礼貌。",
+          "note": "Sample answer using 不是……，而是…… with 礼貌."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "“学而不厌”是孔子什么时候说的？（ ） A 二十多年前 B 两百多年前 C 两千多年前 D 五千多年前",
+          "answer": "C",
+          "filled_sentence": "“学而不厌”是两千多年前中国教育家孔子说过的话。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "坚持学习，爷爷觉得怎么样？（ ） A 很开心 B 有点儿累 C 更健康了 D 年轻起来了",
+          "answer": "D",
+          "filled_sentence": "坚持学习，爷爷觉得生活更有意思了，也感觉自己变年轻了。",
+          "note": "Based on Text 4: 也感觉自己变年轻了。"
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "“活到老学到老”是什么意思？",
+          "answer": "意思是人要一直坚持学习，学习是人一生的事情。",
+          "filled_sentence": "“活到老学到老”的意思是人要一直坚持学习，学习是人一生的事情。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "那位律师为什么一直坚持学习法律知识？",
+          "answer": "因为这不仅是律师的要求和责任，也是提高自己能力的重要方法。",
+          "filled_sentence": "因为这不仅是律师的要求和责任，也是提高自己能力的重要方法。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (就是说)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他想了想才回答，就是说，______。",
+          "answer": "他并不是马上就知道答案 / 他经过了认真思考",
+          "filled_sentence": "他想了想才回答，就是说，他经过了认真思考。",
+          "note": "Sample answer using 就是说."
+        },
+        {
+          "num": "2",
+          "question": "______，______，我们要注意学习方法。",
+          "answer": "学习不能只靠死记硬背，就是说",
+          "filled_sentence": "学习不能只靠努力，就是说，我们要注意学习方法。",
+          "note": "Sample answer using 就是说."
+        },
+        {
+          "num": "3",
+          "question": "______，______，休息好，你的病才能快点儿好起来。",
+          "answer": "生病了不要太劳累，就是说",
+          "filled_sentence": "吃药的同时还要多睡觉，就是说，休息好，你的病才能快点儿好起来。",
+          "note": "Sample answer using 就是说."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (选词填空)",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks. (Part 1: A 一生 B 打招呼 C 丰富 D 留 E 弹 F 优秀)",
+      "items": [
+        {
+          "num": "1",
+          "question": "即使每天工作很忙，我也会______出时间读书。",
+          "answer": "D 留",
+          "filled_sentence": "即使每天工作很忙，我也会留出时间读书。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我刚坐下，她就过来和我______。",
+          "answer": "B 打招呼",
+          "filled_sentence": "我刚坐下，她就过来和我打招呼。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他______只做了一件事，那就是研究数学，最后他成为了一位很有名的数学家。",
+          "answer": "A 一生",
+          "filled_sentence": "他一生只做了一件事，那就是研究数学，最后他成为了一位很有名的数学家。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "小雪很喜欢______钢琴，每天都会练习至少两个小时。",
+          "answer": "E 弹",
+          "filled_sentence": "小雪很喜欢弹钢琴，每天都会练习至少两个小时。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "他非常______，把任务交给他，我很放心。",
+          "answer": "F 优秀",
+          "filled_sentence": "他非常优秀，把任务交给他，我很放心。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "老王工作三十年了，有很______的工作经验，这个问题他能解决。",
+          "answer": "C 丰富",
+          "filled_sentence": "老王工作三十年了，有很丰富的工作经验，这个问题他能解决。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (选词填空)",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks. (Part 2: A 羡慕 B 礼貌 C 律师 D 数字 E 继续 F 口语)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：你们还要______加班吗？ B：对，今天必须要把这些货全部发出去。",
+          "answer": "E 继续",
+          "filled_sentence": "A：你们还要继续加班吗？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你觉得怎样才能学好外语？ B：我自己学外语的经验是，开始学习时要特别重视______，多听多说。",
+          "answer": "F 口语",
+          "filled_sentence": "B：我自己学外语的经验是，开始学习时要特别重视口语，多听多说。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：你女儿真有______。 B：谢谢，从小我们就教她要尊重别人，得到别人的帮助时，要说“谢谢”。",
+          "answer": "B 礼貌",
+          "filled_sentence": "A：你女儿真有礼貌。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：你们做______的，平时工作一定很忙吧？ B：也不一定，有时候周末也不能休息，有时候就能按时下班。",
+          "answer": "C 律师",
+          "filled_sentence": "A：你们做律师的，平时工作一定很忙吧？",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：姐姐，我太______你的工作了！从来不加班，而且工资高。 B：可是我们经常出差，很累的。",
+          "answer": "A 羡慕",
+          "filled_sentence": "A：姐姐，我太羡慕你的工作了！",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：真是______社会啊，我要的信息马上就查到了。 B：是啊，不仅是查资料，现在很多事情也都可以网上解决了。",
+          "answer": "D 数字",
+          "filled_sentence": "A：真是数字社会啊，我要的信息马上就查到了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (完成短文)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. (A 还可以直接给大家放视频 B 第一个进教室的人 C 老师和学生都觉得方便 D 上课时)",
+      "items": [
+        {
+          "num": "1",
+          "question": "现在有了数字教室，上课方式和以前大不相同了。______，只要按（àn, press）下门口的“上课”，灯和空调就会自己打开，不用一个一个去开。",
+          "answer": "B 第一个进教室的人",
+          "filled_sentence": "第一个进教室的人，只要按下门口的“上课”，灯和空调就会自己打开，不用一个一个去开。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "______，用到的“黑板”是一块能上网的电子屏幕（píngmù, screen），",
+          "answer": "D 上课时",
+          "filled_sentence": "上课时，用到的“黑板”是一块能上网的电子屏幕，",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "老师不仅可以在上面写字，______。",
+          "answer": "A 还可以直接给大家放视频",
+          "filled_sentence": "老师不仅可以在上面写字，还可以直接给大家放视频。",
+          "note": "Pairs with 不仅……，还……."
+        },
+        {
+          "num": "4",
+          "question": "数字教室里的桌椅也分成几个小组（xiǎozǔ, group），小组里的人聚在一起，都能互相看到对方，这样方便大家交流。这些变化让上课方式丰富了不少，______，所以数字教室很受欢迎。",
+          "answer": "C 老师和学生都觉得方便",
+          "filled_sentence": "这些变化让上课方式丰富了不少，老师和学生都觉得方便，所以数字教室很受欢迎。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (看图造句)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words/phrases.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(1) 老年人 (Picture of an elderly couple smiling together)",
+          "answer": "这两位老年人看起来很开心。 / 许多老年人喜欢一起聊天散步。",
+          "filled_sentence": "这两位老年人每天都开开心心地生活在一起。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "(2) 准时 (Picture of an airplane taking off)",
+          "answer": "这架飞机准时起飞了。",
+          "filled_sentence": "今天天气很好，飞机准时起飞了。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "(3) 散步 (Picture of two people walking together along a boardwalk at sunset)",
+          "answer": "他们喜欢傍晚的时候在海边散步。",
+          "filled_sentence": "傍晚，他们经常一起去海边散步。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语讲堂 Xiaoyu's Classroom: 让步复句“即使……，也……”、“就是……，也……”；并列复句“不是……，而是……”；固定短语“就是说”。",
+    "任务活动 Task-Based Activities (Group Discussion): 以“网络给我们带来的影响”为题，从好的影响（如方便查资料、线上学习、与朋友联系）和坏的影响（如容易分散注意力、减少面对面交流、影响视力）两方面进行讨论。",
+    "写作 Writing: 根据你的经历，写一篇短文，说说你喜欢的课堂教学方式，并说明理由，不少于140字。"
+  ]
+}

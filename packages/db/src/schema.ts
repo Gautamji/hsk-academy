@@ -69,7 +69,7 @@ export const classes = sqliteTable("classes", {
     .references(() => user.id, { onDelete: "cascade" }),
   name: text("name").notNull(),
   joinCode: text("join_code").notNull().unique(),
-  courseLevel: text("course_level", { enum: ["HSK1", "HSK2", "BOTH"] }).notNull().default("HSK1"),
+  courseLevel: text("course_level", { enum: ["HSK1", "HSK2", "HSK3", "HSK4", "BOTH"] }).notNull().default("HSK1"),
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
 
@@ -97,7 +97,7 @@ export const assignments = sqliteTable("assignments", {
     .notNull()
     .references(() => user.id, { onDelete: "cascade" }),
   title: text("title").notNull(),
-  course: text("course", { enum: ["HSK1", "HSK2"] }).notNull(),
+  course: text("course", { enum: ["HSK1", "HSK2", "HSK3", "HSK4"] }).notNull(),
   lessonNum: integer("lesson_num").notNull(),
   skillType: text("skill_type", {
     enum: ["full_lesson", "vocab", "grammar", "writing", "quiz", "video"],
@@ -119,7 +119,7 @@ export const lessonProgress = sqliteTable(
     userId: text("user_id")
       .notNull()
       .references(() => user.id, { onDelete: "cascade" }),
-    course: text("course", { enum: ["HSK1", "HSK2"] }).notNull(),
+    course: text("course", { enum: ["HSK1", "HSK2", "HSK3", "HSK4"] }).notNull(),
     lessonNum: integer("lesson_num").notNull(),
     vocabDone: integer("vocab_done", { mode: "boolean" }).notNull().default(false),
     dialogueDone: integer("dialogue_done", { mode: "boolean" }).notNull().default(false),
@@ -162,7 +162,7 @@ export const flashcardReviews = sqliteTable(
 export const videoLessons = sqliteTable("video_lessons", {
   id: text("id").primaryKey(),
   teacherId: text("teacher_id").references(() => user.id, { onDelete: "set null" }),
-  course: text("course", { enum: ["HSK1", "HSK2"] }).notNull(),
+  course: text("course", { enum: ["HSK1", "HSK2", "HSK3", "HSK4"] }).notNull(),
   lessonNum: integer("lesson_num").notNull(),
   title: text("title").notNull(),
   instructions: text("instructions"), // Coursera-style guided instructions
@@ -316,7 +316,7 @@ export const studentAccessGrants = sqliteTable(
     studentEmail: text("student_email").notNull(),
     studentId: text("student_id").references(() => user.id, { onDelete: "set null" }),
     classId: text("class_id").references(() => classes.id, { onDelete: "set null" }),
-    courseScope: text("course_scope", { enum: ["HSK1", "HSK2", "ALL"] }).notNull().default("ALL"),
+    courseScope: text("course_scope", { enum: ["HSK1", "HSK2", "HSK3", "HSK4", "ALL"] }).notNull().default("ALL"),
     status: text("status", { enum: ["active", "revoked"] }).notNull().default("active"),
     note: text("note"),
     expiresAt: integer("expires_at", { mode: "timestamp" }),

@@ -1,0 +1,1105 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 19,
+  "title_zh": "他们都很棒",
+  "title_en": "They were all fantastic",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流文学、艺术方面的话题。",
+      "en": "Be able to understand and discuss topics related to literature and art."
+    },
+    {
+      "zh": "能够口头或书面介绍一部作品或一种艺术形式。",
+      "en": "Be able to introduce a creative work or an art form orally or in writing."
+    },
+    {
+      "zh": "了解中国国粹之一——京剧。",
+      "en": "Learn about Peking Opera, a cornerstone of traditional Chinese culture."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "话剧",
+      "pinyin": "huàjù",
+      "pos": "n.",
+      "english": "stage play",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "排",
+      "pinyin": "pái",
+      "pos": "v.",
+      "english": "rehearse",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "艺术",
+      "pinyin": "yìshù",
+      "pos": "n.",
+      "english": "art",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "内心",
+      "pinyin": "nèixīn",
+      "pos": "n.",
+      "english": "heart",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "自信",
+      "pinyin": "zìxìn",
+      "pos": "adj./n./v.",
+      "english": "confident; self-confidence; be confident",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "少年",
+      "pinyin": "shàonián",
+      "pos": "n.",
+      "english": "teenager; young man",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "歌手",
+      "pinyin": "gēshǒu",
+      "pos": "n.",
+      "english": "singer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "歌声",
+      "pinyin": "gēshēng",
+      "pos": "n.",
+      "english": "singing (voice)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "度假",
+      "pinyin": "dùjià",
+      "pos": "v.",
+      "english": "go on holiday",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "演员",
+      "pinyin": "yǎnyuán",
+      "pos": "n.",
+      "english": "performer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "演唱",
+      "pinyin": "yǎnchàng",
+      "pos": "v.",
+      "english": "sing (in a performance)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "留下",
+      "pinyin": "liúxia",
+      "pos": "v.",
+      "english": "leave",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "青年",
+      "pinyin": "qīngnián",
+      "pos": "n.",
+      "english": "youth; young people",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "观众",
+      "pinyin": "guānzhòng",
+      "pos": "n.",
+      "english": "audience",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "功课",
+      "pinyin": "gōngkè",
+      "pos": "n.",
+      "english": "preparation; schoolwork",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "转发",
+      "pinyin": "zhuǎnfā",
+      "pos": "v.",
+      "english": "forward; repost",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "入口",
+      "pinyin": "rùkǒu",
+      "pos": "n.",
+      "english": "entrance",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "国家大剧院",
+      "pinyin": "Guójiā Dàjùyuàn",
+      "pos": "",
+      "english": "National Center for the Performing Arts",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "京剧",
+      "pinyin": "Jīngjù",
+      "pos": "",
+      "english": "Peking Opera",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "梅兰芳",
+      "pinyin": "Méi Lánfāng",
+      "pos": "",
+      "english": "Mei Lanfang",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "入",
+      "pinyin": "rù",
+      "pos": "v.",
+      "english": "go into; enter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "指",
+      "pinyin": "zhǐ",
+      "pos": "v.",
+      "english": "point at",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "功夫",
+      "pinyin": "gōngfu",
+      "pos": "n.",
+      "english": "skill; workmanship",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "获奖",
+      "pinyin": "huòjiǎng",
+      "pos": "v.",
+      "english": "win a prize",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "奖",
+      "pinyin": "jiǎng",
+      "pos": "n.",
+      "english": "award; prize",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "期待",
+      "pinyin": "qīdài",
+      "pos": "v.",
+      "english": "look forward to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "鼓掌",
+      "pinyin": "gǔzhǎng",
+      "pos": "v.",
+      "english": "clap one's hands",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "邀请",
+      "pinyin": "yāoqǐng",
+      "pos": "v.",
+      "english": "invite",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "庆祝",
+      "pinyin": "qìngzhù",
+      "pos": "v.",
+      "english": "celebrate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "点头",
+      "pinyin": "diǎntóu",
+      "pos": "v.",
+      "english": "nod (one's head)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "作品",
+      "pinyin": "zuòpǐn",
+      "pos": "n.",
+      "english": "works (of literature and art)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "作者",
+      "pinyin": "zuòzhě",
+      "pos": "n.",
+      "english": "author",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "世纪",
+      "pinyin": "shìjì",
+      "pos": "n.",
+      "english": "century",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "读者",
+      "pinyin": "dúzhě",
+      "pos": "n.",
+      "english": "reader",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "作家",
+      "pinyin": "zuòjiā",
+      "pos": "n.",
+      "english": "writer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "版",
+      "pinyin": "bǎn",
+      "pos": "n.",
+      "english": "edition",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "文章",
+      "pinyin": "wénzhāng",
+      "pos": "n.",
+      "english": "essay; article",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "全部",
+      "pinyin": "quánbù",
+      "pos": "n.",
+      "english": "all; whole",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "整理",
+      "pinyin": "zhěnglǐ",
+      "pos": "v.",
+      "english": "sort out",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "文字",
+      "pinyin": "wénzì",
+      "pos": "n.",
+      "english": "writing (as regards form or style)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "图片",
+      "pinyin": "túpiàn",
+      "pos": "n.",
+      "english": "picture",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "报考",
+      "pinyin": "bàokǎo",
+      "pos": "v.",
+      "english": "enter oneself for an examination",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "文学",
+      "pinyin": "wénxué",
+      "pos": "n.",
+      "english": "literature",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "马可·波罗",
+      "pinyin": "Mǎkě·Bōluó",
+      "pos": "",
+      "english": "Marco Polo",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "意大利",
+      "pinyin": "Yìdàlì",
+      "pos": "",
+      "english": "Italy",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "马可·波罗游记",
+      "pinyin": "Mǎkě·Bōluó Yóujì",
+      "pos": "",
+      "english": "The Travels of Marco Polo",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "东方旅行日记",
+      "pinyin": "Dōngfāng Lǚxíng Rìjì",
+      "pos": "",
+      "english": "Travel Diary of the East",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，王一雪和刘小雪谈小雪学校艺术节节目排练情况。At home, Wang Yixue and Liu Xiaoxue were talking about the rehearsals for Xiaoxue's school arts festival.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "小雪，你们的话剧排好了吗？",
+          "pinyin": "Xiǎoxuě, nǐmen de huàjù pái hǎo le ma?",
+          "english": "Xiaoxue, have you finished rehearsing your stage play?"
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "差不多了，妈妈。艺术节周五大下午开始，我内心还是有些紧张，有时候不是忘词，就是忘记做动作。",
+          "pinyin": "Chàbuduō le, māma. Yìshùjié Zhōuwǔ xiàwǔ kāishǐ, wǒ nèixīn háishì yǒuxiē jǐnzhāng, yǒu shíhou bú shì wàng cí, jiù shì wàngjì zuò dòngzuò.",
+          "english": "Almost, Mom. The arts festival starts Friday afternoon; I'm still a bit nervous inside—sometimes I either forget my lines or forget to do the movements."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "没事，妈妈相信你一定可以。放松些，再自信些！",
+          "pinyin": "Méishì, māma xiāngxìn nǐ yídìng kěyǐ. Fàngsōng xiē, zài zìxìn xiē!",
+          "english": "It's okay, Mom believes you can definitely do it. Relax a bit and be more confident!"
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "好的，我同学演少年歌手，他的歌声美极了。我演他的妈妈，不知道像不像呢。",
+          "pinyin": "Hǎo de, wǒ tóngxué yǎn shàonián gēshǒu, tā de gēshēng měi jí le. Wǒ yǎn tā de māma, bù zhīdào xiàng bu xiàng ne.",
+          "english": "Okay. My classmate plays a teenage singer, and his singing voice is wonderful. I play his mother—I wonder if I look the part."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "没问题的，努力做最好的自己就好。演出时，我和你爸都去给你加油。",
+          "pinyin": "Méi wèntí de, nǔlì zuò zuì hǎo de zìjǐ jiù hǎo. Yǎnchū shí, wǒ hé nǐ bà dōu qù gěi nǐ jiāyóu.",
+          "english": "No problem, just try your best to be the best version of yourself. When you perform, your dad and I will both go cheer you on."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "好的，谢谢妈妈！",
+          "pinyin": "Hǎo de, xièxie māma!",
+          "english": "Okay, thank you, Mom!"
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "周六，李文和白家月、安妮、陈天中视频通话。On Saturday, Li Wen was having a video call with Bai Jiayue, Annie, and Chen Tianzhong.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "下周六晚上，我请大家去国家大剧院看京剧，怎么样？",
+          "pinyin": "Xià Zhōuliù wǎnshang, wǒ qǐng dàjiā qù Guójiā Dàjùyuàn kàn Jīngjù, zěnmeyàng?",
+          "english": "Next Saturday evening, I'll treat everyone to see Peking Opera at the National Center for the Performing Arts—how does that sound?"
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "好啊。我小时候在加拿大度假时，在宾馆的电视上看过一次，是梅兰芳等演员演的，演员们都非常棒，他们演唱得好听极了，给我留下的印象特别深。",
+          "pinyin": "Hǎo a. Wǒ xiǎoshíhou zài Jiānádà dùjià shí, zài bīnguǎn de diànshì shàng kànguo yí cì, shì Méi Lánfāng děng yǎnyuán yǎn de, yǎnyuánmen dōu fēicháng bàng, tāmen yǎnchàng de hǎotīng jí le, gěi wǒ liúxia de yìnxiàng tèbié shēn.",
+          "english": "Sounds great! When I was on vacation in Canada as a child, I saw it once on the hotel TV—it was performed by Mei Lanfang and other actors. The performers were all fantastic, their singing was super pleasant, and it left a very deep impression on me."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "梅兰芳先生是中国著名京剧艺术家。咱们要看的这个京剧是青年演员们演的，要去的观众也特别多。",
+          "pinyin": "Méi Lánfāng xiānsheng shì Zhōngguó zhùmíng Jīngjù yìshùjiā. Zánmen yào kàn de zhège Jīngjù shì qīngnián yǎnyuánmen yǎn de, yào qù kàn de guānzhòng yě tèbié duō.",
+          "english": "Mr. Mei Lanfang is a famous Chinese Peking Opera artist. The Peking Opera we're going to see is performed by young actors, and there are especially many audience members going to watch."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "不知道我们能不能看懂。",
+          "pinyin": "Bù zhīdào wǒmen néng bu néng kàndǒng.",
+          "english": "I wonder if we'll be able to understand it."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "咱们先做做功课，提前了解下，能懂一点儿是一点儿。",
+          "pinyin": "Zánmen xiān zuòzuo gōngkè, tíqián liǎojiě xià, néng dǒng yìdiǎnr shì yìdiǎnr.",
+          "english": "Let's do some homework first and learn about it in advance—every little bit we can understand helps."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "对，我先去网上查资料，查完后也转发给你们。",
+          "pinyin": "Duì, wǒ xiān qù wǎngshàng chá zīliào, cháwán hòu yě zhuǎnfā gěi nǐmen.",
+          "english": "Right, I'll look up information online first and forward it to you guys after I finish."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "谢谢天中！",
+          "pinyin": "Xièxie Tiānzhōng!",
+          "english": "Thanks, Tianzhong!"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "那我就在网上订票了，到时候咱们在大剧院入口见。",
+          "pinyin": "Nà wǒ jiù zài wǎngshàng dìngpiào le, dào shíhou zánmen zài Dàjùyuàn rùkǒu jiàn.",
+          "english": "Then I'll book the tickets online, and we'll meet at the entrance of the Grand Theater."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "精彩的演出 Wonderful Performance",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "周六晚上，李文等四人来到国家大剧院观看京剧演出。入座后，李文指着节目表说：“这些演员很专业，功夫很深，在京剧比赛中获过很多奖，有的还是国家、国际大奖。我特别期待这场演出。”",
+          "pinyin": "Zhōuliù wǎnshang, Lǐ Wén děng sì rén láidào Guójiā Dàjùyuàn guānkàn Jīngjù yǎnchū. Rùzuò hòu, Lǐ Wén zhǐzhe jiémùbiǎo shuō: “Zhèxiē yǎnyuán hěn zhuānyè, gōngfu hěn shēn, zài Jīngjù bǐsài zhōng huòguo hěn duō jiǎng, yǒude háishì guójiā, guójì dàjiǎng. Wǒ tèbié qīdài zhè chǎng yǎnchū.”",
+          "english": "On Saturday evening, Li Wen and the other three came to the National Center for the Performing Arts to watch a Peking Opera performance. After taking their seats, Li Wen pointed at the program and said: \"These performers are very professional and have deep skills; they have won many prizes in Peking Opera competitions, some even national and international grand prizes. I'm especially looking forward to this performance.\""
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "演出开始后，他们看到演员们做的动作很难，但是做得都特别好，观众们不断鼓掌。因为李文他们提前把故事了解了一遍，所以差不多都看懂了。演出结束后，演员们邀请观众和他们一起庆祝演出成功。",
+          "pinyin": "Yǎnchū kāishǐ hòu, tāmen kàndào yǎnyuánmen zuò de dòngzuò hěn nán, dànshì zuò de dōu tèbié hǎo, guānzhòngmen búduàn gǔzhǎng. Yīnwèi Lǐ Wén tāmen tíqián bǎ gùshi liǎojiě le yí biàn, suǒyǐ chàbuduō dōu kàndǒng le. Yǎnchū jiéshù hòu, yǎnyuánmen yāoqǐng guānzhòng hé tāmen yìqǐ qìngzhù yǎnchū chénggōng.",
+          "english": "After the performance began, they saw that the movements the performers did were very difficult, yet they performed them all extraordinarily well, and the audience applauded continuously. Because Li Wen and the others had learned about the story once in advance, they understood almost all of it. After the performance ended, the performers invited the audience to celebrate the success of the show together with them."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "回来的路上，大家特别激动，觉得京剧很有意思，演员演得很精彩。李文点头说：“是啊，以后咱们还来看。”",
+          "pinyin": "Huílái de lùshang, dàjiā tèbié jīdòng, juéde Jīngjù hěn yǒuyìsi, yǎnyuán yǎn de hěn jīngcǎi. Lǐ Wén diǎntóu shuō: “Shì a, yǐhòu zánmen hái lái kàn.”",
+          "english": "On the way back, everyone was especially excited, feeling that Peking Opera is very interesting and the actors performed wonderfully. Li Wen nodded and said: \"Yes, we'll come watch again in the future.\""
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "白家月的日记 Bai Jiayue's Diary",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "马可·波罗是意大利旅行家，在1275年和家人来到中国，在中国大约生活了17年，最后完成了一部作品——《马可·波罗游记》。在这部影响很大的作品中，作者向世界介绍了13世纪时的中国。",
+          "pinyin": "Mǎkě·Bōluó shì Yìdàlì lǚxíngjiā, zài 1275 nián hé jiārén láidào Zhōngguó, zài Zhōngguó dàyuē shēnghuó le 17 nián, zuìhòu wánchéng le yí bù zuòpǐn——《Mǎkě·Bōluó Yóujì》. Zài zhè bù yǐngxiǎng hěn dà de zuòpǐn zhōng, zuòzhě xiàng shìjiè jièshào le 13 shìjì shí de Zhōngguó.",
+          "english": "Marco Polo was an Italian traveler who came to China with his family in 1275, lived in China for about 17 years, and finally completed a work—The Travels of Marco Polo. In this highly influential work, the author introduced 13th-century China to the world."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "作为读者，读完这部作品后，我也很想成为作家，更想来中国看看。来到中国后，我发现现在的中国和书里的中国已有很大不同。",
+          "pinyin": "Zuòwéi dúzhě, dúwán zhè bù zuòpǐn hòu, wǒ yě hěn xiǎng chéngwéi zuòjiā, gèng xiǎng lái Zhōngguó kànkan. Láidào Zhōngguó hòu, wǒ fāxiàn xiànzài de Zhōngguó hé shūlǐ de Zhōngguó yǐ yǒu hěn dà bùtóng.",
+          "english": "As a reader, after finishing this work, I also really wanted to become a writer, and even more wanted to come see China. After coming to China, I discovered that present-day China is already very different from the China in the book."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "前两天，我去书店看到了中文版的《马可·波罗游记》，马上买了一本，到家后又把这本书看了两天。看完后，我决定把自己来中国后写的文章、日记等全部整理出来，完成一部文字加图片的作品——《东方旅行日记》，再次把中国介绍给世界。同时我也想继续学习中文和中国文化，报考中国语言文学专业的研究生。",
+          "pinyin": "Qián liǎng tiān, wǒ qù shūdiàn kàndào le Zhōngwénbǎn de 《Mǎkě·Bōluó Yóujì》, mǎshàng mǎi le yì běn, dào jiā hòu yòu bǎ zhè běn shū kàn le liǎng tiān. Kànwán hòu, wǒ juédìng bǎ zìjǐ lái Zhōngguó hòu xiě de wénzhāng, rìjì děng quánbù zhěnglǐ chūlái, wánchéng yí bù wénzì jiā túpiàn de zuòpǐn——《Dōngfāng Lǚxíng Rìjì》, zàicì bǎ Zhōngguó jièshào gěi shìjiè. Tóngshí wǒ yě xiǎng jìxù xuéxí Zhōngwén hé Zhōngguó wénhuà, bàokǎo Zhōngguó yǔyán wénxué zhuānyè de yánjiūshēng.",
+          "english": "A couple of days ago, I went to a bookstore and saw the Chinese edition of The Travels of Marco Polo, so I bought a copy right away, and after getting home I spent two days reading it again. After finishing it, I decided to sort out all the essays and diaries I wrote after coming to China to complete a work of text plus pictures—Travel Diary of the East—to introduce China to the world once again. At the same time, I also want to continue studying Chinese language and culture and apply for a graduate program in Chinese Language and Literature."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "选择复句“不是……，就是……”",
+      "title_en": "Alternative Complex Sentence “不是……，就是……”",
+      "explanation": "复句“不是……，就是……”表示选择关系，意思是从两种情况中选择一种。The complex sentence “不是……，就是……” expresses alternatives. It means choosing one of two options.",
+      "examples": [
+        {
+          "hanzi": "有时候不是忘词，就是忘记做动作。",
+          "pinyin": "Yǒu shíhou bú shì wàng cí, jiù shì wàngjì zuò dòngzuò.",
+          "english": "Sometimes I either forget my lines or forget to do the movements."
+        },
+        {
+          "hanzi": "周末的时候，小文不是在家看书，就是出去看演出。",
+          "pinyin": "Zhōumò de shíhou, Xiǎowén bú shì zài jiā kànshū, jiù shì chūqù kàn yǎnchū.",
+          "english": "On weekends, Xiaowen is either reading at home or going out to watch a show."
+        },
+        {
+          "hanzi": "杨同乐最近很忙，不是去外地出差，就是在公司加班。",
+          "pinyin": "Yáng Tónglè zuìjìn hěn máng, bú shì qù wàidì chūchāi, jiù shì zài gōngsī jiābān.",
+          "english": "Yang Tongle has been very busy lately; he's either away on a business trip or working overtime at the company."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“动词+一×是一×”",
+      "title_en": "Fixed Pattern “Verb+一×是一×”",
+      "explanation": "固定格式“动词+一×是一×”强调在一定条件下尽力去做。The fixed pattern “Verb+一×是一×” emphasizes doing as much as possible under the circumstances.",
+      "examples": [
+        {
+          "hanzi": "咱们先做做功课，提前了解下，能懂一点儿是一点儿。",
+          "pinyin": "Zánmen xiān zuòzuo gōngkè, tíqián liǎojiě xià, néng dǒng yìdiǎnr shì yìdiǎnr.",
+          "english": "Let's do some homework first and learn about it in advance; every little bit we can understand helps."
+        },
+        {
+          "hanzi": "虽然这本书很厚，但是我还是要看，看一页是一页，最后一定能看完。",
+          "pinyin": "Suīrán zhè běn shū hěn hòu, dànshì wǒ háishì yào kàn, kàn yí yè shì yí yè, zuìhòu yídìng néng kànwán.",
+          "english": "Although this book is very thick, I still want to read it; every page read counts, and eventually I'll definitely finish it."
+        },
+        {
+          "hanzi": "你能多吃一点儿是一点儿，这样身体才能好起来。",
+          "pinyin": "Nǐ néng duō chī yìdiǎnr shì yìdiǎnr, zhèyàng shēntǐ cái néng hǎo qǐlái.",
+          "english": "Eat as much more as you can; that way your body can recover."
+        }
+      ]
+    },
+    {
+      "title_zh": "“把”字句“主语+把+宾语+动词+动量补语”",
+      "title_en": "“把” Sentence “Subject+把+Object+Verb+Complement of Frequency”",
+      "explanation": "“主语+把+宾语+动词+动量补语”是“把”字句的一种，强调动作施加于宾语的次数或频率。“动量补语”是“数词+动量词”结构，该结构在动词后做补语。“Subject+把+Object+Verb+Complement of Frequency” is a type of “把” sentence. It emphasizes the number of times or the frequency an action is performed on the object.",
+      "examples": [
+        {
+          "hanzi": "因为李文他们提前把故事了解了一遍，所以差不多都看懂了。",
+          "pinyin": "Yīnwèi Lǐ Wén tāmen tíqián bǎ gùshi liǎojiě le yí biàn, suǒyǐ chàbuduō dōu kàndǒng le.",
+          "english": "Because Li Wen and the others learned about the story once in advance, they understood almost all of it."
+        },
+        {
+          "hanzi": "他把这个动作做了好几次，最后终于做对了。",
+          "pinyin": "Tā bǎ zhège dòngzuò zuò le hǎo jǐ cì, zuìhòu zhōngyú zuòduì le.",
+          "english": "He did this movement several times, and finally got it right."
+        },
+        {
+          "hanzi": "白家月又把这本书看了几遍，越看越喜欢。",
+          "pinyin": "Bái Jiāyuè yòu bǎ zhè běn shū kàn le jǐ biàn, yuè kàn yuè xǐhuan.",
+          "english": "Bai Jiayue read this book several more times, liking it more the more she read."
+        }
+      ]
+    },
+    {
+      "title_zh": "“把”字句“主语+把+宾语+动词+时量补语”",
+      "title_en": "“把” Sentence “Subject+把+Object+Verb+Complement of Duration”",
+      "explanation": "“主语+把+宾语+动词+时量补语”是“把”字句的一种，强调主语对宾语施加动作持续的时间长度。表示时间长短的时量词语作补语时被称为“时量补语”。“Subject+把+Object+Verb+Complement of Duration” is a type of “把” sentence. It emphasizes the length of time that the subject performs the action on the object.",
+      "examples": [
+        {
+          "hanzi": "（我）到家后又把这本书看了两天。",
+          "pinyin": "(Wǒ) dào jiā hòu yòu bǎ zhè běn shū kàn le liǎng tiān.",
+          "english": "After getting home, I read this book for another two days."
+        },
+        {
+          "hanzi": "王老师把这个问题又讲了十分钟，大家才明白。",
+          "pinyin": "Wáng lǎoshī bǎ zhège wèntí yòu jiǎng le shí fēnzhōng, dàjiā cái míngbai.",
+          "english": "Ms. Wang explained this question for another ten minutes before everyone understood."
+        },
+        {
+          "hanzi": "陈天中把这个动作又练了一小时。",
+          "pinyin": "Chén Tiānzhōng bǎ zhège dòngzuò yòu liàn le yì xiǎoshí.",
+          "english": "Chen Tianzhong practiced this movement for another hour."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (teenagers playing basketball)",
+          "answer": "C 少年",
+          "filled_sentence": "C 少年 (shàonián)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (people queuing at a theater entrance)",
+          "answer": "D 入口",
+          "filled_sentence": "D 入口 (rùkǒu)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (family celebrating a birthday with a cake)",
+          "answer": "B 庆祝",
+          "filled_sentence": "B 庆祝 (qìngzhù)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (a singer performing with a guitar and microphone)",
+          "answer": "E 歌手",
+          "filled_sentence": "E 歌手 (gēshǒu)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (a wall/gallery of pictures)",
+          "answer": "F 图片",
+          "filled_sentence": "F 图片 (túpiàn)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (a hand holding up a trophy)",
+          "answer": "A 获奖",
+          "filled_sentence": "A 获奖 (huòjiǎng)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你过生日时会怎么庆祝？",
+          "answer": "我过生日时一般会和家人、朋友一起吃顿饭，还会买一个生日蛋糕。",
+          "filled_sentence": "我过生日时一般会和家人、朋友一起吃顿饭，还会买一个生日蛋糕。",
+          "note": "Sample speaking answer."
+        },
+        {
+          "num": "2",
+          "question": "你喜欢看什么书？",
+          "answer": "我喜欢看历史书和游记，比如《马可·波罗游记》。",
+          "filled_sentence": "我喜欢看历史书和游记，比如《马可·波罗游记》。",
+          "note": "Sample speaking answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小雪和同学们的话剧排得怎么样了？（ ） A 排好了  B 还差很多  C 还没开始排  D 基本上排好了",
+          "answer": "D",
+          "filled_sentence": "小雪和同学们的话剧差不多排好了（基本上排好了）。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "2",
+          "question": "小雪的同学唱歌怎么样？（ ） A 很爱忘词  B 比较一般  C 很有感情  D 特别好听",
+          "answer": "D",
+          "filled_sentence": "小雪的同学演少年歌手，他的歌声美极了（特别好听）。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小雪紧张时会怎么样？",
+          "answer": "她有时候不是忘词，就是忘记做动作。",
+          "filled_sentence": "她有时候不是忘词，就是忘记做动作。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "小雪演出时，妈妈和爸爸会去看吗？",
+          "answer": "会的，演出时妈妈和爸爸都会去给她加油。",
+          "filled_sentence": "会的，演出时妈妈和爸爸都会去给她加油。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (Grammar 1 Practice)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：明天天气看起来不太好啊。 B：是啊，估计________，就是下雨。",
+          "answer": "不是刮风 / 不是阴天",
+          "filled_sentence": "B：是啊，估计不是刮风，就是下雨。",
+          "note": "Sample answer using 不是……，就是……."
+        },
+        {
+          "num": "2",
+          "question": "A：听说老张病好了以后，开始天天锻炼身体了。 B：是的，他________，________。",
+          "answer": "每天不是跑步，就是打球",
+          "filled_sentence": "B：是的，他每天不是跑步，就是打球。",
+          "note": "Sample answer using 不是……，就是……."
+        },
+        {
+          "num": "3",
+          "question": "A：你明天去哪儿？ B：我明天________，________。",
+          "answer": "不是去图书馆，就是去健身房",
+          "filled_sentence": "B：我明天不是去图书馆，就是去健身房。",
+          "note": "Sample answer using 不是……，就是……."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "下周六晚上，李文请大家去做什么？（ ） A 散步  B 聚餐  C 看电影  D 看京剧",
+          "answer": "D",
+          "filled_sentence": "下周六晚上，李文请大家去国家大剧院看京剧。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "白家月说的“做功课”最可能是什么意思？（ ） A 提前了解  B 完成作业  C 翻译内容  D 学唱京剧",
+          "answer": "A",
+          "filled_sentence": "白家月说的“做功课”意思是提前了解。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "在加拿大时安妮就看过京剧，她觉得怎么样？",
+          "answer": "她觉得演员们都非常棒，他们演唱得好听极了，给她留下的印象特别深。",
+          "filled_sentence": "她觉得演员们都非常棒，他们演唱得好听极了，给她留下的印象特别深。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文最后说他要去做什么？",
+          "answer": "李文最后说他在网上订票。",
+          "filled_sentence": "李文最后说他在网上订票。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (Grammar 2 Practice)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：我们________，最后一定都能学会。 B：是的，现在就开始吧。",
+          "answer": "学一点儿是一点儿 / 记一个是一个",
+          "filled_sentence": "A：我们学一点儿是一点儿，最后一定都能学会。",
+          "note": "Sample answer using 动词+一×是一×."
+        },
+        {
+          "num": "2",
+          "question": "A：事情实在太多了，你能做完吗？ B：慢慢做，________。",
+          "answer": "做一件是一件",
+          "filled_sentence": "B：慢慢做，做一件是一件。",
+          "note": "Sample answer using 动词+一×是一×."
+        },
+        {
+          "num": "3",
+          "question": "A：这么多问题能解决完吗？ B：________，________。",
+          "answer": "没关系，解决一个是一个",
+          "filled_sentence": "B：没关系，解决一个是一个。",
+          "note": "Sample answer using 动词+一×是一×."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文很期待那场演出，因为：（ ） A 演员很专业  B 故事有意思  C 音乐很好听  D 内容很幽默",
+          "answer": "A",
+          "filled_sentence": "李文很期待那场演出，因为这些演员很专业，功夫很深，获过很多奖。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "演出结束后，演员们邀请观众一起做什么？（ ） A 回答问题  B 学京剧动作  C 继续演节目  D 庆祝演出成功",
+          "answer": "D",
+          "filled_sentence": "演出结束后，演员们邀请观众和他们一起庆祝演出成功。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "京剧演员们的表演怎么样？",
+          "answer": "演员们做的动作很难，但是做得都特别好，演得很精彩，观众们不断鼓掌。",
+          "filled_sentence": "演员们做的动作很难，但是做得都特别好，演得很精彩。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文为什么说以后还来看京剧演出？",
+          "answer": "因为大家觉得京剧很有意思，演员演得很精彩。",
+          "filled_sentence": "因为大家觉得京剧很有意思，演员演得很精彩。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (Grammar 3 Practice)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们小组特别认真，________，最后才定下来。（讨论）",
+          "answer": "把这个问题讨论了好几次",
+          "filled_sentence": "他们小组特别认真，把这个问题讨论了好几次，最后才定下来。",
+          "note": "Sample answer using 主语+把+宾语+动词+动量补语."
+        },
+        {
+          "num": "2",
+          "question": "我________，还是不满意。（计划书）",
+          "answer": "把计划书改了三遍",
+          "filled_sentence": "我把计划书改了三遍，还是不满意。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "我们________，最后所有人都记住了。（排）",
+          "answer": "把这个节目排了好几遍",
+          "filled_sentence": "我们把这个节目排了好几遍，最后所有人都记住了。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "《马可·波罗游记》介绍了什么内容？（ ） A 中国的经济  B 中国的教育  C 现在的中国  D 13世纪的中国",
+          "answer": "D",
+          "filled_sentence": "《马可·波罗游记》向世界介绍了13世纪时的中国。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "白家月看完中文版的《马可·波罗游记》之后打算做什么？（ ） A 去意大利玩  B 把它翻译给家人  C 完成自己的作品  D 再买一本送给朋友",
+          "answer": "C",
+          "filled_sentence": "白家月决定整理自己的文章、日记等，完成一部自己的作品《东方旅行日记》。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "马可·波罗写的游记怎么样？",
+          "answer": "这是一部影响很大的作品，向世界介绍了13世纪时的中国。",
+          "filled_sentence": "这是一部影响很大的作品，向世界介绍了13世纪时的中国。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "来到中国后，白家月有什么发现？她后来决定读什么专业？",
+          "answer": "她发现现在的中国和书里的中国已有很大不同。她后来决定报考中国语言文学专业的研究生。",
+          "filled_sentence": "她发现现在的中国和书里的中国已有很大不同。她决定报考中国语言文学专业的研究生。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (Grammar 4 Practice)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "桌子上的东西太多、太乱了，________。",
+          "answer": "我把桌子整理了半个小时",
+          "filled_sentence": "桌子上的东西太多、太乱了，我把桌子整理了半个小时。",
+          "note": "Sample answer using 主语+把+宾语+动词+时量补语."
+        },
+        {
+          "num": "2",
+          "question": "同学们________，终于都会写了。",
+          "answer": "把这个汉字练了十分钟",
+          "filled_sentence": "同学们把这个汉字练了十分钟，终于都会写了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "这本历史书太厚了，________才看完。",
+          "answer": "我把它看了一个月",
+          "filled_sentence": "这本历史书太厚了，我把它看了一个月才看完。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (Comprehensive Exercises - Fill in the blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 文字  B 留下  C 内心  D 艺术  E 自信  F 邀请)",
+      "items": [
+        {
+          "num": "1",
+          "question": "那部作品写得很棒，给我们________了很深的印象。",
+          "answer": "B 留下",
+          "filled_sentence": "那部作品写得很棒，给我们留下了很深的印象。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "收到演出________后，他们马上就开始排新节目。",
+          "answer": "F 邀请",
+          "filled_sentence": "收到演出邀请后，他们马上就开始排新节目。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "今年的________节，刘小雪参加了话剧表演。",
+          "answer": "D 艺术",
+          "filled_sentence": "今年的艺术节，刘小雪参加了话剧表演。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "虽然没说什么，但是我________很感动。",
+          "answer": "C 内心",
+          "filled_sentence": "虽然没说什么，但是我内心很感动。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "妈妈总是鼓励我要________，相信自己一定能做好。",
+          "answer": "E 自信",
+          "filled_sentence": "妈妈总是鼓励我要自信，相信自己一定能做好。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "这部小说（xiǎoshuō, novel）的________很美，我都看了好几遍了。",
+          "answer": "A 文字",
+          "filled_sentence": "这部小说的文字很美，我都看了好几遍了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (Comprehensive Exercises - Fill in the blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 作家  B 文章  C 点头  D 庆祝  E 度假  F 转发)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：女儿马上放假了，今年咱们全家去哪儿________？ B：郊区怎么样？那儿风景好，交通也方便。",
+          "answer": "E 度假",
+          "filled_sentence": "A：女儿马上放假了，今年咱们全家去哪儿度假？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：我已经把它读了好几遍了，还是记不住。 B：你理解这篇（piān, for articles）________的意思了吗？你要在理解的基础上记忆。",
+          "answer": "B 文章",
+          "filled_sentence": "B：你理解这篇文章的意思了吗？你要在理解的基础上记忆。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：报纸上说，在这个国家，“________”是“不”的意思。 B：是吗？我还是第一次听说。这就是文化上的不同啊！",
+          "answer": "C 点头",
+          "filled_sentence": "A：报纸上说，在这个国家，“点头”是“不”的意思。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：小赵，这个项目咱们怎么做？ B：听经理的吧。经理给我发了几条信息，我把他的信息________给你。",
+          "answer": "F 转发",
+          "filled_sentence": "B：听经理的吧。经理给我发了几条信息，我把他的信息转发给你。",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：下周五星妈妈的生日，咱们给她买个礼物吧。 B：好啊，我再给她做几个她爱吃的菜，一起________一下。",
+          "answer": "D 庆祝",
+          "filled_sentence": "B：好啊，我再给她做几个她爱吃的菜，一起庆祝一下。",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：我读过这本书，挺有意思的。 B：是啊，这个作者是现在最受欢迎的青年________。",
+          "answer": "A 作家",
+          "filled_sentence": "B：是啊，这个作者是现在最受欢迎的青年作家。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (Complete the passage)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. (A 老师的鼓励  B 上学后  C 只是觉得有趣  D 她成为了一名优秀作家)",
+      "items": [
+        {
+          "num": "1",
+          "question": "朱华从小就喜欢读书。________，她写的作文（zuòwén, composition）总会受到老师的表扬，老师经常把她的作文读给同学们听。",
+          "answer": "B",
+          "filled_sentence": "上学后，她写的作文总会受到老师的表扬，老师经常把她的作文读给同学们听。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "________，让朱华更加自信，也更加努力。",
+          "answer": "A",
+          "filled_sentence": "老师的鼓励，让朱华更加自信，也更加努力。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "上高中后，她开始写小说。十几年后，________。",
+          "answer": "D",
+          "filled_sentence": "上高中后，她开始写小说。十几年后，她成为了一名优秀作家。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "她常说，那时候写文章、写小说并不是为了当作家，________，就坚持下来了。",
+          "answer": "C",
+          "filled_sentence": "她常说，那时候写文章、写小说并不是为了当作家，只是觉得有趣，就坚持下来了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (Make sentences from pictures)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "观众 (picture of audience applauding in a theater)",
+          "answer": "演出很精彩，观众们不断地鼓掌。",
+          "filled_sentence": "演出很精彩，观众们不断地鼓掌。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "度假 (picture of two people relaxing on beach chairs by the sea)",
+          "answer": "夏天他们去海边度假了。",
+          "filled_sentence": "夏天他们去海边度假了。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "演唱 (picture of a female singer singing into a microphone)",
+          "answer": "那位青年歌手演唱得非常动听。",
+          "filled_sentence": "那位青年歌手演唱得非常动听。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 (Task-Based Activities)",
+      "prompt": "表演 Performance & 写作 Writing",
+      "items": [
+        {
+          "num": "1",
+          "question": "表演：三至五人一组，选择一个与本课话题有关的主题，排一个五分钟左右的小节目，可以是小话剧、对话表演、朗诵等。排完后在全班进行表演。",
+          "answer": "分组排练一个关于文学或艺术的小话剧/对话节目，并在全班表演。",
+          "filled_sentence": "三至五人一组排练五分钟左右的小话剧并在全班表演。",
+          "note": "Group performance activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：请介绍一部你喜欢的小说，描述一下主要故事情节，不少于140字。",
+          "answer": "我最喜欢的小说是《老人与海》。这部作品的作者是美国著名作家海明威。故事讲的是一位老人在海上连续八十四天没有打到鱼，但他没有放弃，决定一个人划船去更远的地方。最后他遇到了一条非常大的鱼，经过几天几夜的努力，终于抓住了它。虽然在回来的路上大鱼被其他鱼吃掉了，但老人勇敢坚持的精神让我非常感动，也给了我很多自信。",
+          "filled_sentence": "我最喜欢的小说是《老人与海》。这部作品的作者是美国著名作家海明威……",
+          "note": "Sample writing (approx. 155 Chinese characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content: 中国国家大剧院 National Center for the Performing Arts, China"
+  ]
+}

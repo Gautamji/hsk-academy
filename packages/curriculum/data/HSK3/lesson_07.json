@@ -1,0 +1,912 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 7,
+  "title_zh": "那条裙子比短裤更好看",
+  "title_en": "That skirt looks better than the shorts",
+  "objectives": [
+    {
+      "zh": "能听懂并介绍购物的经历。",
+      "en": "Be able to understand and talk about shopping experiences."
+    },
+    {
+      "zh": "能听懂并评价商品的特点。",
+      "en": "Be able to understand and evaluate the characteristics of products."
+    },
+    {
+      "zh": "掌握比较句（10）的用法，能对商品进行比较。",
+      "en": "Master the use of comparative sentences (10) to compare products."
+    },
+    {
+      "zh": "了解中国人的购物方式。",
+      "en": "Understand Chinese shopping habits."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "pos": "m.",
+      "english": "for vehicles",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "pos": "n.",
+      "english": "bicycle; bike",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "pos": "adj.",
+      "english": "old",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "矮",
+      "pinyin": "ǎi",
+      "pos": "adj.",
+      "english": "low (in height); short (in stature)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "pos": "v.",
+      "english": "try",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "黄色",
+      "pinyin": "huángsè",
+      "pos": "n.",
+      "english": "yellow",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "短裤",
+      "pinyin": "duǎnkù",
+      "pos": "n.",
+      "english": "shorts",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大小",
+      "pinyin": "dàxiǎo",
+      "pos": "n.",
+      "english": "size",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "pos": "adj.",
+      "english": "suitable",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "裙子",
+      "pinyin": "qúnzi",
+      "pos": "n.",
+      "english": "skirt",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "pos": "adv.",
+      "english": "more; still/even more",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "决定",
+      "pinyin": "juédìng",
+      "pos": "v./n.",
+      "english": "decide; decision",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "西瓜",
+      "pinyin": "xīguā",
+      "pos": "n.",
+      "english": "watermelon",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "新鲜",
+      "pinyin": "xīnxiān",
+      "pos": "adj.",
+      "english": "fresh",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "pos": "adj.",
+      "english": "sweet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "公斤",
+      "pinyin": "gōngjīn",
+      "pos": "m.",
+      "english": "kilogram",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "冰",
+      "pinyin": "bīng",
+      "pos": "v./n.",
+      "english": "freeze; ice",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "极",
+      "pinyin": "jí",
+      "pos": "adv.",
+      "english": "extremely",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "pos": "m.",
+      "english": "jin",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "pos": "n.",
+      "english": "banana",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一共",
+      "pinyin": "yígòng",
+      "pos": "adv.",
+      "english": "in all",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "毛",
+      "pinyin": "máo",
+      "pos": "m.",
+      "english": "mao",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "结婚",
+      "pinyin": "jiéhūn",
+      "pos": "v.",
+      "english": "marry",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不但",
+      "pinyin": "búdàn",
+      "pos": "conj.",
+      "english": "not only",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "而且",
+      "pinyin": "érqiě",
+      "pos": "conj.",
+      "english": "and; but also",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "声",
+      "pinyin": "shēng",
+      "pos": "m./n.",
+      "english": "used for sounds; sound",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "开机",
+      "pinyin": "kāijī",
+      "pos": "v.",
+      "english": "start; be power-on",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，王一雪和刘明商量去买东西。At home, Wang Yixue and Liu Ming were talking about going shopping.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "这辆自行车是小雪八岁的时候买的，看起来有点儿旧了。",
+          "pinyin": "Zhè liàng zìxíngchē shì Xiǎoxuě bā suì de shíhou mǎi de, kàn qǐlái yǒudiǎnr jiù le.",
+          "english": "This bicycle was bought when Xiaoxue was eight years old; it looks a bit old."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "是啊，她现在长高了，这辆车已经太矮了。",
+          "pinyin": "Shì a, tā xiànzài zhǎng gāo le, zhè liàng chē yǐjīng tài ǎi le.",
+          "english": "Yes, she has grown taller now, and this bike is already too short."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "商场里开了一家自行车店，咱们给她买辆新的吧。",
+          "pinyin": "Shāngchǎng lǐ kāi le yì jiā zìxíngchē diàn, zánmen gěi tā mǎi liàng xīn de ba.",
+          "english": "A bicycle shop opened in the mall; let's buy her a new one."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "好，咱们带小雪一起去，让她试一下。",
+          "pinyin": "Hǎo, zánmen dài Xiǎoxuě yìqǐ qù, ràng tā shì yíxià.",
+          "english": "Okay, let's take Xiaoxue with us and let her try it out."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "那今天就去吧！我也想再看看衣服。咱们怎么去？",
+          "pinyin": "Nà jīntiān jiù qù ba! Wǒ yě xiǎng zài kànkan yīfu. Zánmen zěnme qù?",
+          "english": "Then let's go today! I also want to look at some clothes. How should we get there?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "商场不远，咱们可以走着去。",
+          "pinyin": "Shāngchǎng bù yuǎn, zánmen kěyǐ zǒu zhe qù.",
+          "english": "The mall isn't far; we can walk there."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在商场，刘明和王一雪买完自行车，又来挑选衣服。At the mall, after buying a bicycle, Liu Ming and Wang Yixue came to choose some clothes.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "你看我穿这条黄色的短裤好看吗？",
+          "pinyin": "Nǐ kàn wǒ chuān zhè tiáo huángsè de duǎnkù hǎokàn ma?",
+          "english": "Do you think I look good in this pair of yellow shorts?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "大小合适，但我觉得那条裙子比短裤更好看。",
+          "pinyin": "Dàxiǎo héshì, dàn wǒ juéde nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn.",
+          "english": "The size fits well, but I think that skirt looks even better than the shorts."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "裙子比短裤贵一点儿。",
+          "pinyin": "Qúnzi bǐ duǎnkù guì yìdiǎnr.",
+          "english": "The skirt is a little more expensive than the shorts."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "贵多少？",
+          "pinyin": "Guì duōshao?",
+          "english": "How much more expensive?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "裙子480，短裤400。",
+          "pinyin": "Qúnzi sìbǎi bāshí, duǎnkù sìbǎi.",
+          "english": "The skirt is 480, and the shorts are 400."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "裙子不比短裤贵多少，还是买裙子吧，你穿裙子更好看。",
+          "pinyin": "Qúnzi bù bǐ duǎnkù guì duōshao, háishi mǎi qúnzi ba, nǐ chuān qúnzi gèng hǎokàn.",
+          "english": "The skirt isn't much more expensive than the shorts; you'd better buy the skirt, you look better in a skirt."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我多看看再决定。你看，那边有买二送一！",
+          "pinyin": "Wǒ duō kànkan zài juédìng. Nǐ kàn, nàbiān yǒu mǎi èr sòng yī!",
+          "english": "Let me look around a bit more before deciding. Look, over there they have 'buy two, get one free'!"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在商店，王一雪在买东西。At the store, Wang Yixue was buying things.",
+      "lines": [
+        {
+          "speaker": "店员 (Salesperson)",
+          "hanzi": "西瓜又大又新鲜，不甜不要钱！",
+          "pinyin": "Xīguā yòu dà yòu xīnxiān, bù tián bú yào qián!",
+          "english": "The watermelons are big and fresh; if they're not sweet, no charge!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "西瓜看起来不错，怎么卖？",
+          "pinyin": "Xīguā kàn qǐlái búcuò, zěnme mài?",
+          "english": "The watermelons look good; how are they sold?"
+        },
+        {
+          "speaker": "店员 (Salesperson)",
+          "hanzi": "五块钱一公斤。来，您先尝尝这块冰西瓜，甜极了！",
+          "pinyin": "Wǔ kuài qián yì gōngjīn. Lái, nín xiān chángchang zhè kuài bīng xīguā, tián jíle!",
+          "english": "Five yuan per kilogram. Come, taste this piece of iced watermelon first—it's extremely sweet!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "是挺甜的！帮我选个大点儿的，再来两斤香蕉。",
+          "pinyin": "Shì tǐng tián de! Bāng wǒ xuǎn gè dà diǎnr de, zài lái liǎng jīn xiāngjiāo.",
+          "english": "It really is quite sweet! Help me pick a bigger one, and also two jin of bananas."
+        },
+        {
+          "speaker": "店员 (Salesperson)",
+          "hanzi": "一共五十八块五毛。",
+          "pinyin": "Yígòng wǔshíbā kuài wǔ máo.",
+          "english": "In total, 58.5 yuan."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我买了这么多，便宜点儿吧。",
+          "pinyin": "Wǒ mǎi le zhème duō, piányi diǎnr ba.",
+          "english": "I bought so much; make it a little cheaper."
+        },
+        {
+          "speaker": "店员 (Salesperson)",
+          "hanzi": "您给我五十五吧，不能再便宜了。",
+          "pinyin": "Nín gěi wǒ wǔshíwǔ ba, bù néng zài piányi le.",
+          "english": "Give me 55 yuan; I can't make it any cheaper."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，刘明在看电视。At home, Liu Ming was watching TV.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "这几天我们在新家坐着看电视的时候，又发现了新问题。房子大了，电视看起来就有点儿小。这个电视是我们结婚时买的，是时候换个新电视了。今天我一直在网上选电视，没想到，现在的电视不但便宜，而且用着非常方便，有的电视叫它一声就能开机。我看了好几个，都很满意，晚上让一雪来决定吧。",
+          "pinyin": "Zhè jǐ tiān wǒmen zài xīn jiā zuò zhe kàn diànshì de shíhou, yòu fāxiàn le xīn wèntí. Fángzi dà le, diànshì kàn qǐlái jiù yǒudiǎnr xiǎo. Zhège diànshì shì wǒmen jiéhūn shí mǎi de, shì shíhou huàn gè xīn diànshì le. Jīntiān wǒ yìzhí zài wǎngshàng xuǎn diànshì, méi xiǎngdào, xiànzài de diànshì búdàn piányi, érqiě yòng zhe fēicháng fāngbiàn, yǒude diànshì jiào tā yì shēng jiù néng kāijī. Wǒ kàn le hǎo jǐ gè, dōu hěn mǎnyì, wǎnshang ràng Yīxuě lái juédìng ba.",
+          "english": "These past few days when we were sitting and watching TV in our new home, we discovered a new problem. Now that the house is bigger, the TV looks a bit small. This TV was bought when we got married; it's time to replace it with a new one. Today I've been choosing TVs online, and I didn't expect that today's TVs are not only cheap, but also very convenient to use—some TVs can even turn on when you call out to them once. I looked at quite a few and am very satisfied with them; I'll let Yixue decide tonight."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "连动句（2）",
+      "title_en": "Serial Verb Sentences (2)",
+      "explanation": "动态助词“着”用于连动句的第一个动词后面，表示进行第二个动作时的状态或方式。基本结构：动词₁+着+（宾语₁）+动词₂+（宾语₂）。The aspect particle “着” is used after the first verb in a serial verb sentence to indicate the state or manner of the second action. Basic structure: Verb₁+着+(Object₁)+Verb₂+(Object₂).",
+      "examples": [
+        {
+          "hanzi": "咱们可以走着去。",
+          "pinyin": "Zánmen kěyǐ zǒu zhe qù.",
+          "english": "We can walk there."
+        },
+        {
+          "hanzi": "弟弟吃着苹果写作业。",
+          "pinyin": "Dìdi chī zhe píngguǒ xiě zuòyè.",
+          "english": "My younger brother is eating an apple while doing his homework."
+        },
+        {
+          "hanzi": "他们坐着看电视。",
+          "pinyin": "Tāmen zuò zhe kàn diànshì.",
+          "english": "They are sitting and watching TV."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句（10）",
+      "title_en": "Comparative Sentences (10)",
+      "explanation": "“A不比B+形容词”的意思是A和B差不多。这个结构通常用于强调两者情况接近，或反驳别人说法的语境中。The pattern “A不比B+Adjective” means that A and B are about the same. It is often used to emphasize that the two situations are close, or to refute someone else's statement.",
+      "examples": [
+        {
+          "hanzi": "裙子不比短裤贵多少。",
+          "pinyin": "Qúnzi bù bǐ duǎnkù guì duōshao.",
+          "english": "The skirt isn't much more expensive than the shorts."
+        },
+        {
+          "hanzi": "他的中文不比你好。",
+          "pinyin": "Tā de Zhōngwén bù bǐ nǐ hǎo.",
+          "english": "His Chinese is no better than yours."
+        },
+        {
+          "hanzi": "他跑得不比我快多少。",
+          "pinyin": "Tā pǎo de bù bǐ wǒ kuài duōshao.",
+          "english": "He doesn't run much faster than I do."
+        }
+      ]
+    },
+    {
+      "title_zh": "程度补语（3）",
+      "title_en": "Complement of Degree (3)",
+      "explanation": "程度补语“极了”用在形容词或心理动词后面，表示人或事物的性质或者状态，或人的心理感受达到很高的程度。The complement of degree “极了” is used after an adjective or a psychological verb to indicate that the nature or state of a person or thing, or a person's psychological feeling, reaches a very high degree.",
+      "examples": [
+        {
+          "hanzi": "这块冰西瓜甜极了。",
+          "pinyin": "Zhè kuài bīng xīguā tián jíle.",
+          "english": "This piece of iced watermelon is extremely sweet."
+        },
+        {
+          "hanzi": "今年夏天热极了。",
+          "pinyin": "Jīnnián xiàtiān rè jíle.",
+          "english": "This summer is extremely hot."
+        },
+        {
+          "hanzi": "这本书我喜欢极了。",
+          "pinyin": "Zhè běn shū wǒ xǐhuan jíle.",
+          "english": "I like this book extremely much."
+        }
+      ]
+    },
+    {
+      "title_zh": "递进复句“不但……，而且……”",
+      "title_en": "Progressive Complex Sentence “不但……，而且……”",
+      "explanation": "递进复句“不但……，而且……”连接两个分句，表示递进关系。如果两个分句的主语相同，那么“不但”要放在第一个主语后面；如果两个分句的主语不同，那么“不但”要放在第一个主语的前面。The progressive complex sentence “不但……，而且……” connects two clauses to indicate a progressive relationship. If the subjects of the two clauses are the same, “不但” is placed after the first subject. If the subjects of the two clauses are different, “不但” should be placed before the first subject.",
+      "examples": [
+        {
+          "hanzi": "现在的电视不但便宜，而且用着非常方便。",
+          "pinyin": "Xiànzài de diànshì búdàn piányi, érqiě yòng zhe fēicháng fāngbiàn.",
+          "english": "Today's TVs are not only cheap, but also very convenient to use."
+        },
+        {
+          "hanzi": "家月不但喜欢唱歌，而且唱得很好听。",
+          "pinyin": "Jiāyuè búdàn xǐhuan chànggē, érqiě chàng de hěn hǎotīng.",
+          "english": "Jiayue not only likes singing, but also sings very nicely."
+        },
+        {
+          "hanzi": "不但家月会说汉语，而且天中也会说汉语。",
+          "pinyin": "Búdàn Jiāyuè huì shuō Hànyǔ, érqiě Tiānzhōng yě huì shuō Hànyǔ.",
+          "english": "Not only can Jiayue speak Chinese, but Tianzhong can also speak Chinese."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "根据图片写出合适的量词。Write the correct measure words according to the pictures.",
+      "items": [
+        {
+          "num": "A",
+          "question": "一（ ）西瓜 (yī ___ xīguā)",
+          "answer": "个",
+          "filled_sentence": "一个西瓜",
+          "note": "Picture shows one whole watermelon."
+        },
+        {
+          "num": "B",
+          "question": "两（ ）香蕉 (liǎng ___ xiāngjiāo)",
+          "answer": "斤",
+          "filled_sentence": "两斤香蕉",
+          "note": "Picture shows 1KG of bananas on a scale (1 kg = 2 jin)."
+        },
+        {
+          "num": "C",
+          "question": "一（ ）自行车 (yī ___ zìxíngchē)",
+          "answer": "辆",
+          "filled_sentence": "一辆自行车",
+          "note": "Picture shows a bicycle."
+        },
+        {
+          "num": "D",
+          "question": "一（ ）裙子 (yī ___ qúnzi)",
+          "answer": "条",
+          "filled_sentence": "一条裙子",
+          "note": "Picture shows a skirt."
+        },
+        {
+          "num": "E",
+          "question": "五（ ）钱 (wǔ ___ qián)",
+          "answer": "毛",
+          "filled_sentence": "五毛钱",
+          "note": "Picture shows a 5-jiao (五角/五毛) coin."
+        },
+        {
+          "num": "F",
+          "question": "一（ ）短裤 (yī ___ duǎnkù)",
+          "answer": "条",
+          "filled_sentence": "一条短裤",
+          "note": "Picture shows a pair of shorts."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "小雪的自行车是什么时候买的？ A 昨天买的 B 今天买的 C 她八岁的时候买的",
+          "answer": "C",
+          "filled_sentence": "小雪的自行车是她八岁的时候买的。",
+          "note": "Based on Text 1: 这辆自行车是小雪八岁的时候买的。"
+        },
+        {
+          "num": "(2)",
+          "question": "他们怎么去商场？ A 走路 B 打车 C 骑自行车",
+          "answer": "A",
+          "filled_sentence": "他们走路去商场。",
+          "note": "Based on Text 1: 商场不远，咱们可以走着去。"
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "他们为什么想给小雪买新自行车？",
+          "answer": "因为小雪的自行车看起来有点儿旧了，而且她现在长高了，那辆车已经太矮了。",
+          "filled_sentence": "因为小雪的自行车看起来有点儿旧了，而且她现在长高了，那辆车已经太矮了。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "他们为什么想带小雪一起去？",
+          "answer": "想让她试一下新自行车。",
+          "filled_sentence": "他们想带小雪一起去，让她试一下。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "王一雪还想买什么？",
+          "answer": "她还想看看衣服（买衣服）。",
+          "filled_sentence": "王一雪还想看看衣服。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (Serial Verb Sentences 2)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "王一雪________。",
+          "answer": "站着做饭 / 笑着做饭",
+          "filled_sentence": "王一雪站着做饭。",
+          "note": "Picture shows Wang Yixue standing in the kitchen cooking."
+        },
+        {
+          "num": "(2)",
+          "question": "刘小雪________。",
+          "answer": "坐着吃东西 / 拿着碗吃饭",
+          "filled_sentence": "刘小雪坐着吃东西。",
+          "note": "Picture shows Liu Xiaoxue sitting on the sofa eating from a bowl."
+        },
+        {
+          "num": "(3)",
+          "question": "服务员________。",
+          "answer": "站着跟客人说话 / 拿着菜单点菜",
+          "filled_sentence": "服务员站着跟客人说话。",
+          "note": "Picture shows a waitress standing with a tablet/menu talking to a seated customer."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "课文里说，下面哪个更贵？ A 短裤 B 裙子 C 运动鞋",
+          "answer": "B",
+          "filled_sentence": "裙子更贵。",
+          "note": "Based on Text 2: 裙子比短裤贵一点儿。"
+        },
+        {
+          "num": "(2)",
+          "question": "王一雪后来是怎么决定的？ A 买裙子 B 买裤子 C 看看再说",
+          "answer": "C",
+          "filled_sentence": "王一雪决定多看看再决定。",
+          "note": "Based on Text 2: 我多看看再决定。"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "刘明觉得短裤怎么样？",
+          "answer": "大小合适，但他觉得那条裙子比短裤更好看。",
+          "filled_sentence": "刘明觉得短裤大小合适，但裙子比短裤更好看。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "王一雪为什么不想买裙子？",
+          "answer": "因为裙子比短裤贵一点儿，而且她想多看看再决定。",
+          "filled_sentence": "因为裙子比短裤贵一点儿，她想多看看再决定。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "裙子比短裤贵多少？",
+          "answer": "贵80块（480-400=80）。",
+          "filled_sentence": "裙子比短裤贵80块钱。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (Comparative Sentences 10)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "A: 天中学中文的时间更长，他的中文水平比家月高吗？ B: ________。",
+          "answer": "他的中文水平不比家月高多少",
+          "filled_sentence": "B: 他的中文水平不比家月高多少。",
+          "note": "Sample answer using A不比B+Adjective."
+        },
+        {
+          "num": "(2)",
+          "question": "A: 你姐姐一个人住，她一定比你更会做饭吧？ B: ________。",
+          "answer": "她不比我更会做饭 / 她做饭不比我好多少",
+          "filled_sentence": "B: 她不比我更会做饭。",
+          "note": "Sample answer using A不比B+Adjective."
+        },
+        {
+          "num": "(3)",
+          "question": "A: 我觉得篮球比足球更有意思，你觉得呢？ B: ________，你多跟我去踢一踢足球就知道了。",
+          "answer": "篮球不比足球更有意思",
+          "filled_sentence": "B: 篮球不比足球更有意思，你多跟我去踢一踢足球就知道了。",
+          "note": "Sample answer using A不比B+Adjective."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "王一雪在买什么？ A 苹果 B 牛奶 C 西瓜和香蕉",
+          "answer": "C",
+          "filled_sentence": "王一雪在买西瓜和香蕉。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "(2)",
+          "question": "这些水果一共花了多少钱？ A 五十五块 B 五十八块 C 五十八块五毛",
+          "answer": "A",
+          "filled_sentence": "这些水果一共花了五十五块。",
+          "note": "Original total was 58.5, discounted to 55 yuan (您给我五十五吧)."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "西瓜多少钱一斤？",
+          "answer": "两块五一斤（五块钱一公斤）。",
+          "filled_sentence": "西瓜两块五一斤（五块钱一公斤）。",
+          "note": "1公斤 = 2斤."
+        },
+        {
+          "num": "(2)",
+          "question": "王一雪买了什么水果？",
+          "answer": "西瓜和两斤香蕉。",
+          "filled_sentence": "王一雪买了一个大西瓜和两斤香蕉。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "店员给王一雪便宜了多少钱？",
+          "answer": "便宜了三块五毛（58.5 - 55 = 3.5）。",
+          "filled_sentence": "店员给王一雪便宜了三块五毛。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (Complement of Degree 3)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "她做的中国菜________。",
+          "answer": "好吃极了",
+          "filled_sentence": "她做的中国菜好吃极了。",
+          "note": "Sample answer using 极了."
+        },
+        {
+          "num": "(2)",
+          "question": "我昨天晚上睡得________。",
+          "answer": "好极了 / 香极了",
+          "filled_sentence": "我昨天晚上睡得好极了。",
+          "note": "Sample answer using 极了."
+        },
+        {
+          "num": "(3)",
+          "question": "这些水果五块钱，真是________。",
+          "answer": "便宜极了",
+          "filled_sentence": "这些水果五块钱，真是便宜极了。",
+          "note": "Sample answer using 极了."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，选择正确答案。Listen to the text twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "刘明发现了什么新问题？ A 电视太旧了 B 房子太大了 C 电视有点儿小",
+          "answer": "C",
+          "filled_sentence": "房子大了，电视看起来就有点儿小。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "(2)",
+          "question": "刘明选电视的时候发现了什么？ A 新电视很方便 B 新电视不便宜 C 不能在网上选电视",
+          "answer": "A",
+          "filled_sentence": "现在的电视不但便宜，而且用着非常方便。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "朗读课文，读后回答问题。Read the text and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "刘明家的电视是什么时候买的？",
+          "answer": "是他们结婚时买的。",
+          "filled_sentence": "刘明家的电视是他们结婚时买的。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "刘明想在哪儿买新电视？",
+          "answer": "在网上买。",
+          "filled_sentence": "刘明想在网上买新电视。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "刘明为什么觉得新电视用着很方便？",
+          "answer": "因为有的电视叫它一声就能开机。",
+          "filled_sentence": "因为有的电视叫它一声就能开机。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (Progressive Complex Sentence)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "A: 为什么很多人喜欢坐高铁？ B: ________。",
+          "answer": "因为坐高铁不但很快，而且很舒服",
+          "filled_sentence": "B: 因为坐高铁不但很快，而且很舒服。",
+          "note": "Sample answer using 不但……，而且……"
+        },
+        {
+          "num": "(2)",
+          "question": "A: 你为什么喜欢在网上买东西？ B: ________。",
+          "answer": "因为网上的东西不但便宜，而且很方便",
+          "filled_sentence": "B: 因为网上的东西不但便宜，而且很方便。",
+          "note": "Sample answer using 不但……，而且……"
+        },
+        {
+          "num": "(3)",
+          "question": "A: 你们班谁会打篮球？ B: ________。",
+          "answer": "不但大卫会打篮球，而且天中也会打篮球",
+          "filled_sentence": "B: 不但大卫会打篮球，而且天中也会打篮球。",
+          "note": "Sample answer using 不但……，而且…… with different subjects."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises - 选词填空",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "你的手机很________，买个新的吧。(A 试 B 更 C 矮 D 旧 E 声)",
+          "answer": "D",
+          "filled_sentence": "你的手机很旧，买个新的吧。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "她比我大两岁，但是比我还________一点儿。(A 试 B 更 C 矮 D 旧 E 声)",
+          "answer": "C",
+          "filled_sentence": "她比我大两岁，但是比我还矮一点儿。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "这条短裤比那条________合适，买这条吧。(A 试 B 更 C 矮 D 旧 E 声)",
+          "answer": "B",
+          "filled_sentence": "这条短裤比那条更合适，买这条吧。",
+          "note": ""
+        },
+        {
+          "num": "(4)",
+          "question": "我们都听见了他在教室外面的笑________。(A 试 B 更 C 矮 D 旧 E 声)",
+          "answer": "E",
+          "filled_sentence": "我们都听见了他在教室外面的笑声。",
+          "note": ""
+        },
+        {
+          "num": "(5)",
+          "question": "上网买东西很方便，你应该________一下。(A 试 B 更 C 矮 D 旧 E 声)",
+          "answer": "A",
+          "filled_sentence": "上网买东西很方便，你应该试一下。",
+          "note": ""
+        },
+        {
+          "num": "(6)",
+          "question": "A: 假期的时候你们去哪儿旅游？ B: 我想去看海，不知道这个时间是不是________。(A 一共 B 合适 C 决定 D 结婚 E 开机)",
+          "answer": "B",
+          "filled_sentence": "B: 我想去看海，不知道这个时间是不是合适。",
+          "note": ""
+        },
+        {
+          "num": "(7)",
+          "question": "A: 你们两个准备什么时候________？ B: 可能今年10月，到时候一定告诉你。(A 一共 B 合适 C 决定 D 结婚 E 开机)",
+          "answer": "D",
+          "filled_sentence": "A: 你们两个准备什么时候结婚？",
+          "note": ""
+        },
+        {
+          "num": "(8)",
+          "question": "A: 你帮我看看，我的手机为什么不能________？ B: 让小李帮你看，你新买的这个手机跟他的不一样。(A 一共 B 合适 C 决定 D 结婚 E 开机)",
+          "answer": "E",
+          "filled_sentence": "A: 你帮我看看，我的手机为什么不能开机？",
+          "note": ""
+        },
+        {
+          "num": "(9)",
+          "question": "A: 网上的房子太多了，我还没有________去看哪一个。 B: 你可以先在网上看房，我教你。(A 一共 B 合适 C 决定 D 结婚 E 开机)",
+          "answer": "C",
+          "filled_sentence": "A: 网上的房子太多了，我还没有决定去看哪一个。",
+          "note": ""
+        },
+        {
+          "num": "(10)",
+          "question": "A: 请问，这些水果多少钱？ B: 苹果两斤，八块；香蕉四斤，十二块。________二十块。(A 一共 B 合适 C 决定 D 结婚 E 开机)",
+          "answer": "A",
+          "filled_sentence": "B: 苹果两斤，八块；香蕉四斤，十二块。一共二十块。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises - 看图描述",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 你觉得哪双鞋____？ B: 都挺好看的，我也不知道怎么决定。 A: 我觉得那双白色的____。 B: 这几个颜色的鞋你都____着____。",
+          "answer": "更好看 / 更好看（不比黄色的差） / 试 / 看看",
+          "filled_sentence": "A: 你觉得哪双鞋更好看？ B: 都挺好看的，我也不知道怎么决定。 A: 我觉得那双白色的更好看。 B: 这几个颜色的鞋你都试着穿穿（看看）。",
+          "note": "Picture 1: two women looking at yellow and white shoes."
+        },
+        {
+          "num": "2",
+          "question": "A: 这些西瓜看起来很新鲜，____？ B: 两块五一斤。今天的西瓜不但____，____。 A: 那我要两个大的，多少钱？ B: ____四十六块五毛。",
+          "answer": "怎么卖 / 又大（新鲜） / 而且很甜 / 一共",
+          "filled_sentence": "A: 这些西瓜看起来很新鲜，怎么卖？ B: 两块五一斤。今天的西瓜不但很新鲜，而且很甜。 A: 那我要两个大的，多少钱？ B: 一共四十六块五毛。",
+          "note": "Picture 2: choosing watermelons."
+        },
+        {
+          "num": "3",
+          "question": "A: 你站在这儿，试着____“小天小天，我要看电视”。 B: 小天小天，我要看电视。 A: 你看！你一____，它就____。 B: 是啊，方便____。买这个吧。",
+          "answer": "说 / 叫（说） / 开机了 / 极了",
+          "filled_sentence": "A: 你站在这儿，试着说“小天小天，我要看电视”。 B: 小天小天，我要看电视。 A: 你看！你一叫，它就开机了。 B: 是啊，方便极了。买这个吧。",
+          "note": "Picture 3: a couple looking at smart TVs in a store."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: 比较句中的形容词前面可以用副词“还”或者“更”表示程度加深。In comparative sentences, the adverb “还” or “更” can be placed before the adjective to indicate a deeper degree.",
+    "小语助力 Xiaoyu's Tip: “买二送一”是商店打折时常用的表达，意思是“你买两个东西，我送你一个东西”。当然有时候你也会看到“买一送一”“买三送一”这样的打折活动。“Buy Two, Get One Free” is a common expression used when stores offer discounts. It means “You buy two items, I give you one item for free”. Sometimes you may also see discount activities like “Buy One, Get One Free” or “Buy Three, Get One Free”.",
+    "小语助力 Xiaoyu's Tip: “不甜不要钱”常用在广告语中，这句话省略了主语，完整语句应该是：“如果这个西瓜不甜，我们就不要钱。” “Free if it isn't sweet” is a phrase commonly used in advertising slogans, with its subject omitted. The complete sentence should be: “If this watermelon isn't sweet, we won't charge you.”",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 中国人购物方式的转变 The Transformation of Chinese Shopping Habits"
+  ]
+}

@@ -1,0 +1,1065 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 16,
+  "title_zh": "计划赶不上变化",
+  "title_en": "Plans can't keep up with changes",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流生活和工作中的计划与变化。",
+      "en": "Be able to understand and discuss plans and changes in both life and work."
+    },
+    {
+      "zh": "能够口头或书面表达自己的计划安排和调整方式。",
+      "en": "Be able to describe your plans, arrangements, and adjustments orally or in writing."
+    },
+    {
+      "zh": "了解人们对做计划的不同看法以及如何应对变化。",
+      "en": "Understand people's different views on making plans and how they cope with changes."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "本来",
+      "pinyin": "běnlái",
+      "pos": "adv./adj.",
+      "english": "originally; original",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "只好",
+      "pinyin": "zhǐhǎo",
+      "pos": "adv.",
+      "english": "have to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "赶上",
+      "pinyin": "gǎnshàng",
+      "pos": "v.",
+      "english": "catch up with",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "旅行",
+      "pinyin": "lǚxíng",
+      "pos": "v.",
+      "english": "travel",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "推迟",
+      "pinyin": "tuīchí",
+      "pos": "v.",
+      "english": "delay",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "取消",
+      "pinyin": "qǔxiāo",
+      "pos": "v.",
+      "english": "cancel",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "可惜",
+      "pinyin": "kěxī",
+      "pos": "adj.",
+      "english": "regrettable",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "确实",
+      "pinyin": "quèshí",
+      "pos": "adv.",
+      "english": "really",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "等到",
+      "pinyin": "děngdào",
+      "pos": "prep.",
+      "english": "by the time",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "早晨",
+      "pinyin": "zǎochen",
+      "pos": "n.",
+      "english": "morning",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "忽然",
+      "pinyin": "hūrán",
+      "pos": "adv.",
+      "english": "suddenly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "增加",
+      "pinyin": "zēngjiā",
+      "pos": "v.",
+      "english": "increase",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "pos": "v.",
+      "english": "adjust",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "错误",
+      "pinyin": "cuòwù",
+      "pos": "n./adj.",
+      "english": "mistake; wrong",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "并且",
+      "pinyin": "bìngqiě",
+      "pos": "conj.",
+      "english": "and",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "例子",
+      "pinyin": "lìzi",
+      "pos": "n.",
+      "english": "example",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "关键",
+      "pinyin": "guānjiàn",
+      "pos": "n./adj.",
+      "english": "key; crucial",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "详细",
+      "pinyin": "xiángxì",
+      "pos": "adj.",
+      "english": "detailed",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "时间表",
+      "pinyin": "shíjiānbiǎo",
+      "pos": "n.",
+      "english": "schedule",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "把握",
+      "pinyin": "bǎwò",
+      "pos": "n.",
+      "english": "certainty",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "相反",
+      "pinyin": "xiāngfǎn",
+      "pos": "conj./adj.",
+      "english": "instead; opposite",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "部分",
+      "pinyin": "bùfen",
+      "pos": "n.",
+      "english": "part",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "轻松",
+      "pinyin": "qīngsōng",
+      "pos": "adj.",
+      "english": "relaxed",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "标准",
+      "pinyin": "biāozhǔn",
+      "pos": "adj./n.",
+      "english": "standard",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "严格",
+      "pinyin": "yángé",
+      "pos": "adj./v.",
+      "english": "strict; rigorously enforce",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "取得",
+      "pinyin": "qǔdé",
+      "pos": "v.",
+      "english": "gain",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "说不定",
+      "pinyin": "shuōbudìng",
+      "pos": "adv.",
+      "english": "perhaps",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "灵活",
+      "pinyin": "línghuó",
+      "pos": "adj.",
+      "english": "flexible",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一切",
+      "pinyin": "yíqiè",
+      "pos": "pron.",
+      "english": "everything",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "却",
+      "pinyin": "què",
+      "pos": "adv.",
+      "english": "but",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不得不",
+      "pinyin": "bùdébù",
+      "pos": "adv.",
+      "english": "have to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "pos": "v./adv.",
+      "english": "make an appointment; about",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不便",
+      "pinyin": "búbiàn",
+      "pos": "adj./v.",
+      "english": "inconvenient; be unsuitable (to do sth)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "失望",
+      "pinyin": "shīwàng",
+      "pos": "adj./v.",
+      "english": "disappointed; lose hope",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "也许",
+      "pinyin": "yěxǔ",
+      "pos": "adv.",
+      "english": "perhaps",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "逛",
+      "pinyin": "guàng",
+      "pos": "v.",
+      "english": "stroll",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有趣",
+      "pinyin": "yǒuqù",
+      "pos": "adj.",
+      "english": "interesting",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "观看",
+      "pinyin": "guānkàn",
+      "pos": "v.",
+      "english": "watch",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "部",
+      "pinyin": "bù",
+      "pos": "m.",
+      "english": "for books, films, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "无法",
+      "pinyin": "wúfǎ",
+      "pos": "v.",
+      "english": "have no way (in doing sth)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "接受",
+      "pinyin": "jiēshòu",
+      "pos": "v.",
+      "english": "accept",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在王一雪家，王一雪和白家月在聊天儿。At Wang Yixue's home, she and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "家月，周末你还打算去南京旅游吗？我去年去过那里，可以给你介绍一下。",
+          "pinyin": "Jiāyuè, zhōumò nǐ hái dǎsuàn qù Nánjīng lǚyóu ma? Wǒ qùnián qùguo nàli, kěyǐ gěi nǐ jièshào yíxià.",
+          "english": "Jiayue, are you still planning to travel to Nanjing this weekend? I went there last year, so I can tell you about it."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "本来都计划好了，可是昨天突然接到通知，下周学校要安排一次考试，所以周末只好在家复习了。",
+          "pinyin": "Běnlái dōu jìhuà hǎo le, kěshì zuótiān tūrán jiēdào tōngzhī, xiàzhōu xuéxiào yào ānpái yí cì kǎoshì, suǒyǐ zhōumò zhǐhǎo zài jiā fùxí le.",
+          "english": "Everything was originally planned, but yesterday I suddenly received a notice that the school is arranging an exam next week, so I have no choice but to stay home and review this weekend."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "真是计划赶不上变化啊！看来你的旅行计划只能推迟了。",
+          "pinyin": "Zhēn shì jìhuà gǎnbushàng biànhuà a! Kànlái nǐ de lǚxíng jìhuà zhǐnéng tuīchí le.",
+          "english": "Plans really can't keep up with changes! It looks like your travel plan will have to be postponed."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "是的，我已经把机票和酒店取消了。虽然有点儿可惜，但学习更重要。",
+          "pinyin": "Shì de, wǒ yǐjīng bǎ jīpiào hé jiǔdiàn qǔxiāo le. Suīrán yǒudiǎnr kěxī, dàn xuéxí gèng zhòngyào.",
+          "english": "Yes, I've already canceled the flight tickets and hotel. Although it's a bit regrettable, studying is more important."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "学习确实要放在第一位。等到考试结束后，你再找个时间去。",
+          "pinyin": "Xuéxí quèshí yào fàngzài dì-yī wèi. Děngdào kǎoshì jiéshù hòu, nǐ zài zhǎo ge shíjiān qù.",
+          "english": "Studying really should be put in first place. Once the exam is over, you can find another time to go."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我也是这么想的，以后肯定还有很多机会。",
+          "pinyin": "Wǒ yě shì zhème xiǎng de, yǐhòu kěndìng hái yǒu hěn duō jīhuì.",
+          "english": "I think so too; there will definitely be many more opportunities in the future."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在公司，王一雪和杨同乐在谈论工作。In the office, Wang Yixue and Yang Tongle were discussing work matters.",
+      "lines": [
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "刚接到通知，明天早晨的会议，时间改到下周了。",
+          "pinyin": "Gāng jiēdào tōngzhī, míngtiān zǎochen de huìyì, shíjiān gǎidào xiàzhōu le.",
+          "english": "I just received a notice that tomorrow morning's meeting has been rescheduled to next week."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "啊？时间都安排好了，怎么说变就变了？",
+          "pinyin": "Á? Shíjiān dōu ānpái hǎo le, zěnme shuō biàn jiù biàn le?",
+          "english": "Huh? The time was all arranged—how did it change so suddenly?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "是啊，没想到忽然要改时间。",
+          "pinyin": "Shì a, méi xiǎngdào hūrán yào gǎi shíjiān.",
+          "english": "Yeah, I didn't expect the time to be changed all of a sudden."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "好吧，那再看看有没有新的安排，或者增加的会议内容。",
+          "pinyin": "Hǎo ba, nà zài kànkan yǒu méiyǒu xīn de ānpái, huòzhě zēngjiā de huìyì nèiróng.",
+          "english": "Alright, then let's check if there are any new arrangements or added meeting content."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "好的。会议材料还需要调整吗？",
+          "pinyin": "Hǎo de. Huìyì cáiliào hái xūyào tiáozhěng ma?",
+          "english": "Okay. Do the meeting materials still need to be adjusted?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "再检查一下有没有细节上的错误，并且试着增加一些例子，把内容准备得更全一些。",
+          "pinyin": "Zài jiǎnchá yíxià yǒu méiyǒu xìjié shàng de cuòwù, bìngqiě shìzhe zēngjiā yìxiē lìzi, bǎ nèiróng zhǔnbèi de gèng quán yìxiē.",
+          "english": "Check again to see if there are any mistakes in the details, and try to add some examples to prepare the content more thoroughly."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "没问题，这样效果肯定会更好。",
+          "pinyin": "Méi wèntí, zhèyàng xiàoguǒ kěndìng huì gèng hǎo.",
+          "english": "No problem, the effect will definitely be better this way."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "看来有时候变化不一定是坏事，关键是我们怎么去适应变化。",
+          "pinyin": "Kànlái yǒu shíhou biànhuà bù yídìng shì huàishì, guānjiàn shì wǒmen zěnme qù shìyìng biànhuà.",
+          "english": "It seems that sometimes change isn't necessarily a bad thing; the key is how we adapt to change."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在课堂上，白家月表达自己对做计划的看法。In class, Bai Jiayue shared her thoughts on making plans.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "在生活和工作中，有的人喜欢做计划，他们会提前安排好每天要做的事情，然后按照详细的时间表去完成任务，觉得这样做更有把握。相反，也有一部分人不爱做计划，他们认为随意一些也很好，想到什么就去做什么，感觉这样比较轻松。",
+          "pinyin": "Zài shēnghuó hé gōngzuò zhōng, yǒude rén xǐhuan zuò jìhuà, tāmen huì tíqián ānpái hǎo měitiān yào zuò de shìqing, ránhòu ànzhào xiángxì de shíjiānbiǎo qù wánchéng rènwu, juéde zhèyàng zuò gèng yǒu bǎwò. Xiāngfǎn, yě yǒu yí bùfen rén bú ài zuò jìhuà, tāmen rènwéi suíyì yìxiē yě hěn hǎo, xiǎngdào shénme jiù qù zuò shénme, gǎnjué zhèyàng bǐjiào qīngsōng.",
+          "english": "In life and work, some people like to make plans; they arrange what they need to do each day in advance and then follow a detailed schedule to complete tasks, feeling more certain this way. On the contrary, there is also a portion of people who don't like making plans; they think being more casual is also good, doing whatever comes to mind, feeling more relaxed this way."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "其实，事前做计划是好是坏没有标准答案。严格按照计划做事，常常能取得不错的效果；而不做计划，说不定也会带来新的发现。无论做不做计划，只要既能按时完成任务，又能根据情况灵活调整，就是适合自己的方式。",
+          "pinyin": "Qíshí, shìqián zuò jìhuà shì hǎo shì huài méiyǒu biāozhǔn dá'àn. Yángé ànzhào jìhuà zuòshì, chángcháng néng qǔdé búcuò de xiàoguǒ; ér bú zuò jìhuà, shuōbudìng yě huì dàilái xīn de fāxiàn. Wúlùn zuò bu zuò jìhuà, zhǐyào jì néng ànshí wánchéng rènwu, yòu néng gēnjù qíngkuàng línghuó tiáozhěng, jiù shì shìhé zìjǐ de fāngshì.",
+          "english": "Actually, there is no standard answer as to whether making plans beforehand is good or bad. Following a plan strictly often yields good results, while not making plans might also bring new discoveries. Whether you make a plan or not, as long as you can complete tasks on time and adjust flexibly according to the situation, it is the method that suits you."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "计划与变化 Plans and Changes",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "人们常说“计划赶不上变化”。有时候，你准备好了一切，却突然出现了新情况，让你不得不改变计划。比如准备出去旅行，可能因为有事而取消；约好见朋友，可能因为天气不好而推迟。",
+          "pinyin": "Rénmen cháng shuō “jìhuà gǎnbushàng biànhuà”. Yǒu shíhou, nǐ zhǔnbèi hǎo le yíqiè, què tūrán chūxiàn le xīn qíngkuàng, ràng nǐ bùdébù gǎibiàn jìhuà. Bǐrú zhǔnbèi chūqù lǚxíng, kěnéng yīnwèi yǒushì ér qǔxiāo; yuēhǎo jiàn péngyou, kěnéng yīnwèi tiānqì bù hǎo ér tuīchí.",
+          "english": "People often say \"plans can't keep up with changes.\" Sometimes, you have prepared everything, yet a new situation suddenly arises, forcing you to change your plan. For example, preparing to go on a trip might be canceled because something comes up; an appointment to meet a friend might be postponed due to bad weather."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "虽然变化经常打乱计划，给我们带来不便，甚至让人感到失望，但这些变化也许会给生活带来新的可能。比如没去成旅行，于是在家门口的小公园逛了逛，发现那里也很有趣；没见到朋友，于是在家观看了一部电影，心情也变得很愉快。",
+          "pinyin": "Suīrán biànhuà jīngcháng dǎluàn jìhuà, gěi wǒmen dàilái búbiàn, shènzhì ràng rén gǎndào shīwàng, dàn zhèxiē biànhuà yěxǔ huì gěi shēnghuó dàilái xīn de kěnéng. Bǐrú méi qùchéng lǚxíng, yúshì zài jiāménkǒu de xiǎo gōngyuán guàng le guàng, fāxiàn nàli yě hěn yǒuqù; méi jiàndào péngyou, yúshì zài jiā guānkàn le yí bù diànyǐng, xīnqíng yě biànde hěn yúkuài.",
+          "english": "Although changes often disrupt plans, bring us inconvenience, and even make people feel disappointed, these changes might bring new possibilities to life. For instance, if you didn't make it on a trip, you stroll around the small park near your home and find it very interesting; if you didn't get to meet your friend, you watch a movie at home and your mood becomes very pleasant."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "生活中很多变化是无法提前知道的，我们要做的就是学会接受变化、适应变化，在变化中找到新的解决办法。这样不仅能锻炼自己在面对不同情况时解决问题的能力，也能让我们的生活更轻松。",
+          "pinyin": "Shēnghuó zhōng hěn duō biànhuà shì wúfǎ tíqián zhīdào de, wǒmen yào zuò de jiù shì xuéhuì jiēshòu biànhuà、shìyìng biànhuà, zài biànhuà zhōng zhǎodào xīn de jiějué bànfǎ. Zhèyàng bùjǐn néng duànliàn zìjǐ zài miànduì bùtóng qíngkuàng shí jiějué wèntí de nénglì, yě néng ràng wǒmen de shēnghuó gèng qīngsōng.",
+          "english": "Many changes in life cannot be known in advance; what we need to do is learn to accept changes, adapt to changes, and find new solutions within changes. This not only trains our ability to solve problems when facing different situations, but also makes our lives more relaxed."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "“把”字句“主语+把+宾语+动词+了”",
+      "title_en": "“把” Sentence “Subject+把+Object+Verb+了”",
+      "explanation": "“把”字句“主语+把+宾语+动词+了”表示对确定的人或事物做出相应的处置，并产生某种结果。The “把” sentence “Subject+把+Object+Verb+了” indicates that a targeted action is performed on a specific, definite person or object, resulting in a clear, completed outcome.",
+      "examples": [
+        {
+          "hanzi": "我已经把机票和酒店取消了。",
+          "pinyin": "Wǒ yǐjīng bǎ jīpiào hé jiǔdiàn qǔxiāo le.",
+          "english": "I have already canceled the flight tickets and hotel."
+        },
+        {
+          "hanzi": "你把灯关了吧，我想睡觉了。",
+          "pinyin": "Nǐ bǎ dēng guān le ba, wǒ xiǎng shuìjiào le.",
+          "english": "Turn off the light, I want to go to sleep."
+        },
+        {
+          "hanzi": "你别忘了把衣服洗了，明天还得穿呢。",
+          "pinyin": "Nǐ bié wàng le bǎ yīfu xǐ le, míngtiān hái děi chuān ne.",
+          "english": "Don't forget to wash the clothes; you still have to wear them tomorrow."
+        }
+      ]
+    },
+    {
+      "title_zh": "递进复句“……，并且……”",
+      "title_en": "Progressive Complex Sentence “……，并且……”",
+      "explanation": "递进复句“……，并且……”中的“并且”用来连接动作或情况，表示进一步说明。In the progressive complex sentence “……，并且……”, “并且” connects actions or situations to build on a point or add further detail.",
+      "examples": [
+        {
+          "hanzi": "再检查一下有没有细节上的错误，并且试着增加一些例子。",
+          "pinyin": "Zài jiǎnchá yíxià yǒu méiyǒu xìjié shàng de cuòwù, bìngqiě shìzhe zēngjiā yìxiē lìzi.",
+          "english": "Check again if there are any mistakes in the details, and try to add some examples."
+        },
+        {
+          "hanzi": "他按时完成了任务，并且做得很好。",
+          "pinyin": "Tā ànshí wánchéng le rènwu, bìngqiě zuò de hěn hǎo.",
+          "english": "He completed the task on time, and did it very well."
+        },
+        {
+          "hanzi": "人们的生活水平提高了，并且生活方式也发生了很大的变化。",
+          "pinyin": "Rénmen de shēnghuó shuǐpíng tígāo le, bìngqiě shēnghuó fāngshì yě fāshēng le hěn dà de biànhuà.",
+          "english": "People's living standards have improved, and their lifestyles have also undergone great changes."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定短语“说不定”",
+      "title_en": "Set Phrase “说不定”",
+      "explanation": "固定短语“说不定”表示对可能发生的情况或结果的推测、估计。The set phrase “说不定” indicates speculation and estimation about possibilities, likelihoods, or potential outcomes.",
+      "examples": [
+        {
+          "hanzi": "不做计划，说不定也会带来新的发现。",
+          "pinyin": "Bú zuò jìhuà, shuōbudìng yě huì dàilái xīn de fāxiàn.",
+          "english": "Not making plans might also bring new discoveries."
+        },
+        {
+          "hanzi": "今天这么阴，说不定会下雨。",
+          "pinyin": "Jīntiān zhème yīn, shuōbudìng huì xiàyǔ.",
+          "english": "It's so overcast today; maybe it will rain."
+        },
+        {
+          "hanzi": "你再试一次，说不定就成功了。",
+          "pinyin": "Nǐ zài shì yí cì, shuōbudìng jiù chénggōng le.",
+          "english": "Try one more time; maybe you'll succeed."
+        }
+      ]
+    },
+    {
+      "title_zh": "关联副词“却”",
+      "title_en": "Connective Adverb “却”",
+      "explanation": "关联副词“却”表示转折。The connective adverb “却” indicates a contrast or a turn in meaning.",
+      "examples": [
+        {
+          "hanzi": "你准备好了一切，却突然出现了新情况，让你不得不改变计划。",
+          "pinyin": "Nǐ zhǔnbèi hǎo le yíqiè, què tūrán chūxiàn le xīn qíngkuàng, ràng nǐ bùdébù gǎibiàn jìhuà.",
+          "english": "You had prepared everything, yet a new situation suddenly arose, forcing you to change your plan."
+        },
+        {
+          "hanzi": "他通过了面试，却一点儿也不激动。",
+          "pinyin": "Tā tōngguò le miànshì, què yìdiǎnr yě bù jīdòng.",
+          "english": "He passed the interview, yet he wasn't excited at all."
+        },
+        {
+          "hanzi": "她长得很像她姐姐，性格却完全不同。",
+          "pinyin": "Tā zhǎng de hěn xiàng tā jiějie, xìnggé què wánquán bùtóng.",
+          "english": "She looks very much like her older sister, yet their personalities are completely different."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (two travelers with backpacks)",
+          "answer": "E 旅行",
+          "filled_sentence": "E 旅行 (lǚxíng)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (opening curtains in the morning)",
+          "answer": "D 早晨",
+          "filled_sentence": "D 早晨 (zǎochen)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (planner/schedule with pen)",
+          "answer": "A 时间表",
+          "filled_sentence": "A 时间表 (shíjiānbiǎo)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (people watching TV on couch)",
+          "answer": "B 观看",
+          "filled_sentence": "B 观看 (guānkàn)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (upward arrow over coin stacks)",
+          "answer": "C 增加",
+          "filled_sentence": "C 增加 (zēngjiā)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (woman covering face looking disappointed)",
+          "answer": "F 失望",
+          "filled_sentence": "F 失望 (shīwàng)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你平时经常做计划吗？一般会做哪些计划？",
+          "answer": "我平时经常做计划，一般会做学习计划和旅行计划。",
+          "filled_sentence": "我平时经常做计划，一般会做学习计划和旅行计划。",
+          "note": "Sample speaking answer."
+        },
+        {
+          "num": "2",
+          "question": "你觉得做计划重要吗？为什么？",
+          "answer": "我觉得做计划很重要，因为这样做事更有把握，也能按时完成任务。",
+          "filled_sentence": "我觉得做计划很重要，因为这样做事更有把握，也能按时完成任务。",
+          "note": "Sample speaking answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月本来计划周末做什么？（ ） A 去旅游  B 买机票  C 订酒店  D 在家复习",
+          "answer": "A",
+          "filled_sentence": "白家月本来计划周末去旅游。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "2",
+          "question": "王一雪建议白家月什么时候去旅游？（ ） A 明天  B 这个周末  C 下个周末  D 考试结束后",
+          "answer": "D",
+          "filled_sentence": "王一雪建议白家月考试结束后去旅游。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions & Retelling",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月为什么周末不能去南京了？",
+          "answer": "因为昨天突然接到通知，下周学校要安排一次考试，所以她周末只好在家复习。",
+          "filled_sentence": "因为昨天突然接到通知，下周学校要安排一次考试，所以她周末只好在家复习。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "旅行计划推迟后，白家月做了什么？",
+          "answer": "她已经把机票和酒店取消了。",
+          "filled_sentence": "她已经把机票和酒店取消了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "根据给出的提示复述课文：白家月本来计划……，可是昨天突然……，下周学校要……。她周末需要……，旅行计划……。她已经把……，虽然……，但学习……。她打算……后，找个时间……。",
+          "answer": "白家月本来计划周末去南京旅游，可是昨天突然接到通知，下周学校要安排一次考试。她周末需要在家复习，旅行计划只能推迟了。她已经把机票和酒店取消了，虽然有点儿可惜，但学习更重要。她打算等到考试结束后，找个时间再去。",
+          "filled_sentence": "白家月本来计划周末去南京旅游，可是昨天突然接到通知，下周学校要安排一次考试。她周末需要在家复习，旅行计划只能推迟了。她已经把机票和酒店取消了，虽然有点儿可惜，但学习更重要。她打算等到考试结束后，找个时间再去。",
+          "note": "Retelling prompt."
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (Grammar 1 Practice)",
+      "prompt": "完成对话。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：________。 B：好，我也觉得房间里挺热的。",
+          "answer": "你把窗户打开了吧 / 你把空调打开了吧",
+          "filled_sentence": "A：你把窗户打开了吧。",
+          "note": "Sample answer using 主语+把+宾语+动词+了."
+        },
+        {
+          "num": "2",
+          "question": "A：________。 B：放心吧，我一会儿就去图书馆。",
+          "answer": "你别忘了把书还了 / 你把借的书还了吧",
+          "filled_sentence": "A：你别忘了把书还了。",
+          "note": "Sample answer using 主语+把+宾语+动词+了."
+        },
+        {
+          "num": "3",
+          "question": "A：快________，这样你才能快点儿好。 B：好的，吃完药我再睡一觉。",
+          "answer": "把药吃了吧",
+          "filled_sentence": "A：快把药吃了吧，这样你才能快点儿好。",
+          "note": "Sample answer using 把+宾语+动词+了."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐接到了什么通知？（ ） A 会议时间变化了  B 会议材料要调整  C 会议地点变化了  D 会议内容增加了",
+          "answer": "A",
+          "filled_sentence": "杨同乐接到通知，会议时间变化了。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "王一雪让杨同乐做什么？（ ） A 检查细节问题  B 重新准备材料  C 通知会议地点  D 安排会议时间",
+          "answer": "A",
+          "filled_sentence": "王一雪让杨同乐检查细节问题。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪建议怎么调整会议材料？",
+          "answer": "再检查一下有没有细节上的错误，并且试着增加一些例子，把内容准备得更全一些。",
+          "filled_sentence": "再检查一下有没有细节上的错误，并且试着增加一些例子，把内容准备得更全一些。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "对于变化，王一雪是怎么看的？",
+          "answer": "她认为有时候变化不一定是坏事，关键是我们怎么去适应变化。",
+          "filled_sentence": "她认为有时候变化不一定是坏事，关键是我们怎么去适应变化。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (Grammar 2 Practice)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你觉得小王这个人怎么样？ B：________。",
+          "answer": "他工作很认真，并且很喜欢帮助别人",
+          "filled_sentence": "B：他工作很认真，并且很喜欢帮助别人。",
+          "note": "Sample answer using ……，并且……."
+        },
+        {
+          "num": "2",
+          "question": "A：为什么你建议我看这本书？ B：________。",
+          "answer": "这本书内容很有趣，并且有很多有用的例子",
+          "filled_sentence": "B：这本书内容很有趣，并且有很多有用的例子。",
+          "note": "Sample answer using ……，并且……."
+        },
+        {
+          "num": "3",
+          "question": "A：明天的会议，你做好准备了吗？ B：________。",
+          "answer": "我检查了材料，并且增加了几个新例子",
+          "filled_sentence": "B：我检查了材料，并且增加了几个新例子。",
+          "note": "Sample answer using ……，并且……."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "有的人为什么喜欢做计划？（ ） A 可以省钱  B 可以省时间  C 做事更有把握  D 感觉比较轻松",
+          "answer": "C",
+          "filled_sentence": "有的人喜欢做计划是因为觉得这样做事更有把握。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "根据课文，不做计划可能会有什么结果？（ ） A 带来新的发现  B 让任务变简单  C 提前完成任务  D 增加工作压力",
+          "answer": "A",
+          "filled_sentence": "根据课文，不做计划说不定会带来新的发现。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions & Retelling",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "喜欢做计划的人一般是怎么安排事情的？",
+          "answer": "他们会提前安排好每天要做的事情，然后按照详细的时间表去完成任务。",
+          "filled_sentence": "他们会提前安排好每天要做的事情，然后按照详细的时间表去完成任务。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "事前做计划是好是坏？为什么？",
+          "answer": "事前做计划是好是坏没有标准答案。严格按照计划做事常常能取得不错的效果，而不做计划说不定也会带来新的发现。只要既能按时完成任务，又能根据情况灵活调整，就是适合自己的方式。",
+          "filled_sentence": "事前做计划是好是坏没有标准答案。严格按照计划做事常常能取得不错的效果，而不做计划说不定也会带来新的发现。只要既能按时完成任务，又能根据情况灵活调整，就是适合自己的方式。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (Grammar 3 Practice)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他今天没来，________。（有事）",
+          "answer": "说不定家里有事",
+          "filled_sentence": "他今天没来，说不定家里有事。",
+          "note": "Sample answer using 说不定."
+        },
+        {
+          "num": "2",
+          "question": "________，再等一会儿吧。（路上）",
+          "answer": "他现在说不定还在路上",
+          "filled_sentence": "他现在说不定还在路上，再等一会儿吧。",
+          "note": "Sample answer using 说不定."
+        },
+        {
+          "num": "3",
+          "question": "这件事你找经理说吧，________。（同意）",
+          "answer": "说不定他会同意的",
+          "filled_sentence": "这件事你找经理说吧，说不定他会同意的。",
+          "note": "Sample answer using 说不定."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "根据课文，变化可能会带来什么影响？（ ） A 心情变得更加愉快  B 以后不用再做计划  C 让事情更容易完成  D 给生活带来新可能",
+          "answer": "D",
+          "filled_sentence": "根据课文，这些变化也许会给生活带来新的可能。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "面对变化，人们应该怎么做？（ ） A 随意地安排计划  B 坚持本来的计划  C 发现并解决问题  D 接受并适应变化",
+          "answer": "D",
+          "filled_sentence": "面对变化，人们应该学会接受变化、适应变化。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "“计划赶不上变化”是什么意思？",
+          "answer": "有时候你准备好了一切，却突然出现了新情况，让你不得不改变计划。",
+          "filled_sentence": "有时候你准备好了一切，却突然出现了新情况，让你不得不改变计划。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我们为什么应该积极适应变化？",
+          "answer": "因为这样不仅能锻炼自己在面对不同情况时解决问题的能力，也能让我们的生活更轻松。",
+          "filled_sentence": "因为这样不仅能锻炼自己在面对不同情况时解决问题的能力，也能让我们的生活更轻松。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (Grammar 4 Practice)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他没有做太多准备，________。",
+          "answer": "却通过了这次考试 / 却讲得非常流利",
+          "filled_sentence": "他没有做太多准备，却通过了这次考试。",
+          "note": "Sample answer using 却."
+        },
+        {
+          "num": "2",
+          "question": "我觉得这个电影很有趣，________。",
+          "answer": "他却觉得很无聊 / 我朋友却不喜欢",
+          "filled_sentence": "我觉得这个电影很有趣，他却觉得很无聊。",
+          "note": "Sample answer using 却."
+        },
+        {
+          "num": "3",
+          "question": "这些打折的商品虽然便宜，________。",
+          "answer": "质量却非常好 / 我却一件也没买",
+          "filled_sentence": "这些打折的商品虽然便宜，质量却非常好。",
+          "note": "Sample answer using 却."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (Comprehensive Exercises - Fill in the blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 等到  B 关键  C 例子  D 本来  E 确实  F 可惜)",
+      "items": [
+        {
+          "num": "1",
+          "question": "要想提高成绩，________是坚持每天复习。",
+          "answer": "B 关键",
+          "filled_sentence": "要想提高成绩，关键是坚持每天复习。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他________说得很对，我也同意他的看法。",
+          "answer": "E 确实",
+          "filled_sentence": "他确实说得很对，我也同意他的看法。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "你没能参加文化节活动，真是太________了。",
+          "answer": "F 可惜",
+          "filled_sentence": "你没能参加文化节活动，真是太可惜了。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "________工作不那么忙了，我想和家人去旅游。",
+          "answer": "A 等到",
+          "filled_sentence": "等到工作不那么忙了，我想和家人去旅游。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "我________打算周末出去玩，可是后来有事，就没去成。",
+          "answer": "D 本来",
+          "filled_sentence": "我本来打算周末出去玩，可是后来有事，就没去成。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "王老师讲课时常常会用一些________，帮助学生们更好地理解。",
+          "answer": "C 例子",
+          "filled_sentence": "王老师讲课时常常会用一些例子，帮助学生们更好地理解。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (Comprehensive Exercises - Fill in the blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 约  B 标准  C 相反  D 详细  E 无法  F 一切)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：这次公司招聘的________是什么？ B：至少有五年的工作经验，并且有较强的个人工作能力。",
+          "answer": "B 标准",
+          "filled_sentence": "A：这次公司招聘的标准是什么？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：老师，这个问题可以讲得再________一点儿吗？ B：好的，我再给你讲一遍。",
+          "answer": "D 详细",
+          "filled_sentence": "A：老师，这个问题可以讲得再详细一点儿吗？",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：很久没有见到你了，你最近过得怎么样？ B：还不错，________都很顺利。",
+          "answer": "F 一切",
+          "filled_sentence": "B：还不错，一切都很顺利。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：我以为他会同意，没想到结果正好________。 B：是啊，看来他还是不太愿意参加。",
+          "answer": "C 相反",
+          "filled_sentence": "A：我以为他会同意，没想到结果正好相反。",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：你什么时候有时间？我想________你喝杯咖啡。 B：好啊，我也正想跟你聊聊呢。明天中午怎么样？",
+          "answer": "A 约",
+          "filled_sentence": "A：你什么时候有时间？我想约你喝杯咖啡。",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：经理，我明天有事，________参加会议，想跟您请假。 B：好的，那你提前把工作安排好吧。",
+          "answer": "E 无法",
+          "filled_sentence": "A：经理，我明天有事，无法参加会议，想跟您请假。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (Complete the passage)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. (A 虽然有点儿失望  B 天气忽然变阴了  C 他只好取消了爬山的计划  D 需要学会接受新的情况)",
+      "items": [
+        {
+          "num": "1",
+          "question": "小李周末本来计划和朋友去爬山，还提前准备好了水和食物。可是周六早晨，________，看起来可能会下雨。",
+          "answer": "B",
+          "filled_sentence": "可是周六早晨，天气忽然变阴了，看起来可能会下雨。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "为了安全，________。",
+          "answer": "C",
+          "filled_sentence": "为了安全，他只好取消了爬山的计划。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "________，但小李重新做了计划，用原来爬山的时间完成了一些学习任务。",
+          "answer": "A",
+          "filled_sentence": "虽然有点儿失望，但小李重新做了计划，用原来爬山的时间完成了一些学习任务。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这次经历让他明白，遇到变化时，________。只要灵活调整计划，就能把事情安排好，让自己过得轻松、愉快。",
+          "answer": "D",
+          "filled_sentence": "这次经历让他明白，遇到变化时，需要学会接受新的情况。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (Make sentences from pictures)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "逛 (picture of two friends shopping in a clothing store)",
+          "answer": "周末我和朋友一起去逛商店。",
+          "filled_sentence": "周末我和朋友一起去逛商店。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "有趣 (picture of a mother and child looking at a laptop together)",
+          "answer": "妈妈和孩子正在一起看一个有趣的视频。",
+          "filled_sentence": "妈妈和孩子正在一起看一个有趣的视频。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "错误 (picture of a manager pointing out an issue on a laptop to an employee)",
+          "answer": "经理发现文件里有一个细节上的错误。",
+          "filled_sentence": "经理发现文件里有一个细节上的错误。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 (Task-Based Activities)",
+      "prompt": "小组辩论 Group Debate & 写作 Writing",
+      "items": [
+        {
+          "num": "1",
+          "question": "小组辩论：全班分成两组，以“做计划是好是坏”为主题进行辩论。正方：做计划更好。反方：随意些更好。",
+          "answer": "正方观点：做计划能帮助我们合理安排时间，提高效率，做事更有把握。反方观点：生活充满变化，过于严格的计划会带来压力，随意些能让人更轻松，说不定还会带来新的发现。",
+          "filled_sentence": "正方：做计划更好；反方：随意些更好。",
+          "note": "Group debate activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：你的一个朋友最近总是完不成任务。请你根据上面辩论的内容，给他/她写一份建议，不少于140字。",
+          "answer": "你可以试着先制定一个简单、灵活的计划。每天早上列出两三件最重要的事情，按照时间表一步步完成，这样做事会更有把握，也不容易忘记任务。同时，不要把计划安排得太满、太严格，如果遇到突发变化，要学会灵活调整。只要既能按时完成主要任务，又能保持轻松的心情，效率一定会慢慢提高的。",
+          "filled_sentence": "你可以试着先制定一个简单、灵活的计划……",
+          "note": "Sample writing (approx. 145 Chinese characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “说+动词/形容词+就+动词/形容词”表示动作、状态或变化出现得快。例如：（他）说去就去、（天气）说冷就冷、（安排）说变就变。“说+Verb/Adjective+就+Verb/Adjective” indicates that an action, state, or change occurs rapidly or unexpectedly. For example: “(他)说去就去”, “(天气)说冷就冷”, and “(安排)说变就变”.",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 中国职场新哲学——你有“松弛感”吗？ China's New Workplace Philosophy: Do You Have a “Sense of Ease”?"
+  ]
+}

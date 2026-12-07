@@ -1,0 +1,1034 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 12,
+  "title_zh": "幸福的家庭",
+  "title_en": "Happy families",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流关于幸福家庭的话题。",
+      "en": "Be able to understand and discuss the topic of happy families."
+    },
+    {
+      "zh": "能够口头或书面讲述幸福家庭的生活故事。",
+      "en": "Be able to recount stories of happy family life orally or in writing."
+    },
+    {
+      "zh": "了解中国人的亲情文化特点。",
+      "en": "Understand the key features of Chinese family and kinship culture."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "毛衣",
+      "pinyin": "máoyī",
+      "pos": "n.",
+      "english": "sweater",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "样子",
+      "pinyin": "yàngzi",
+      "pos": "n.",
+      "english": "pattern",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "适合",
+      "pinyin": "shìhé",
+      "pos": "v.",
+      "english": "suit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "售货员",
+      "pinyin": "shòuhuòyuán",
+      "pos": "n.",
+      "english": "shop assistant",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "质量",
+      "pinyin": "zhìliàng",
+      "pos": "n.",
+      "english": "quality",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "强",
+      "pinyin": "qiáng",
+      "pos": "adj.",
+      "english": "superior (to); strong",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "年底",
+      "pinyin": "niándǐ",
+      "pos": "n.",
+      "english": "end of the year",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "全",
+      "pinyin": "quán",
+      "pos": "adj./adv.",
+      "english": "complete; completely",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "打折",
+      "pinyin": "dǎzhé",
+      "pos": "v.",
+      "english": "give a discount",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "值",
+      "pinyin": "zhí",
+      "pos": "adj./v.",
+      "english": "worth; be worth",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "估计",
+      "pinyin": "gūjì",
+      "pos": "v.",
+      "english": "guess",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "期",
+      "pinyin": "qī",
+      "pos": "m.",
+      "english": "(for things scheduled by periods) session",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "听力",
+      "pinyin": "tīnglì",
+      "pos": "n.",
+      "english": "hearing (ability)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "烦",
+      "pinyin": "fán",
+      "pos": "adj./v.",
+      "english": "fed up (with); annoy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "脱",
+      "pinyin": "tuō",
+      "pos": "v.",
+      "english": "take off",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "挂",
+      "pinyin": "guà",
+      "pos": "v.",
+      "english": "hang (up)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "脾气",
+      "pinyin": "píqi",
+      "pos": "n.",
+      "english": "(bad) temper",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "伤心",
+      "pinyin": "shāngxīn",
+      "pos": "adj.",
+      "english": "sad",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "批评",
+      "pinyin": "pīpíng",
+      "pos": "v.",
+      "english": "criticize",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "pos": "v.",
+      "english": "apologize",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "老家",
+      "pinyin": "lǎojiā",
+      "pos": "n.",
+      "english": "native place",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "自",
+      "pinyin": "zì",
+      "pos": "prep.",
+      "english": "since",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "父母",
+      "pinyin": "fùmǔ",
+      "pos": "n.",
+      "english": "parents",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "父子",
+      "pinyin": "fùzǐ",
+      "pos": "n.",
+      "english": "father and son",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "母子",
+      "pinyin": "mǔzǐ",
+      "pos": "n.",
+      "english": "mother and son",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "无论",
+      "pinyin": "wúlùn",
+      "pos": "conj.",
+      "english": "whatever",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "条件",
+      "pinyin": "tiáojiàn",
+      "pos": "n.",
+      "english": "condition",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "允许",
+      "pinyin": "yǔnxǔ",
+      "pos": "v.",
+      "english": "allow",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "pos": "adv./pron./conj.",
+      "english": "separately; another; besides",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "卫生",
+      "pinyin": "wèishēng",
+      "pos": "n./adj.",
+      "english": "sanitation; sanitary",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "母亲",
+      "pinyin": "mǔqīn",
+      "pos": "n.",
+      "english": "mother",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "待",
+      "pinyin": "dāi",
+      "pos": "v.",
+      "english": "stay",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "将",
+      "pinyin": "jiāng",
+      "pos": "prep.",
+      "english": "used in the same way as “把”",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "闻",
+      "pinyin": "wén",
+      "pos": "v.",
+      "english": "smell",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "味道",
+      "pinyin": "wèidào",
+      "pos": "n.",
+      "english": "smell; flavor",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "冷静",
+      "pinyin": "lěngjìng",
+      "pos": "adj.",
+      "english": "calm",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "鼻子",
+      "pinyin": "bízi",
+      "pos": "n.",
+      "english": "nose",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "父亲",
+      "pinyin": "fùqīn",
+      "pos": "n.",
+      "english": "father",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "城",
+      "pinyin": "chéng",
+      "pos": "n.",
+      "english": "city",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "鲜",
+      "pinyin": "xiān",
+      "pos": "adj.",
+      "english": "tasty",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "暖",
+      "pinyin": "nuǎn",
+      "pos": "adj.",
+      "english": "warm",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "勇敢",
+      "pinyin": "yǒnggǎn",
+      "pos": "adj.",
+      "english": "brave",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "商量",
+      "pinyin": "shāngliang",
+      "pos": "v.",
+      "english": "discuss",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在商场，杨同乐和王一飞在给父母买衣服。At the mall, Yang Tongle and Wang Yifei were buying clothes for their parents.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "你觉得老妈穿这件毛衣怎么样？",
+          "pinyin": "Nǐ juéde lǎomā chuān zhè jiàn máoyī zěnmeyàng?",
+          "english": "What do you think of Mom wearing this sweater?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "样子不错，就是颜色好像不怎么适合她。",
+          "pinyin": "Yàngzi búcuò, jiùshì yánsè hǎoxiàng bù zěnme shìhé tā.",
+          "english": "The style is nice, it's just that the color doesn't seem to suit her very well."
+        },
+        {
+          "speaker": "售货员 (Shop Assistant)",
+          "hanzi": "老年人穿这种颜色的衣服正合适，颜色不深，质量还特别好。您看那位阿姨正试着呢，是不是很好看？",
+          "pinyin": "Lǎoniánrén chuān zhè zhǒng yánsè de yīfu zhèng héshì, yánsè bù shēn, zhìliàng hái tèbié hǎo. Nín kàn nà wèi āyí zhèng shìzhe ne, shìbushì hěn hǎokàn?",
+          "english": "This color is just right for older people—it's not too dark, and the quality is especially good. Look at that lady trying it on over there, doesn't it look great?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "嗯，是挺不错的。同乐，我印象中，老妈也常穿这种颜色的衣服，她应该会喜欢的，买一件吧。",
+          "pinyin": "Ń, shì tǐng búcuò de. Tónglè, wǒ yìnxiàng zhōng, lǎomā yě cháng chuān zhè zhǒng yánsè de yīfu, tā yīnggāi huì xǐhuan de, mǎi yí jiàn ba.",
+          "english": "Hmm, it really is quite nice. Tongle, as I recall, Mom often wears clothes in this color too—she should like it, let's buy one."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "好的，老妈高兴比什么都强。",
+          "pinyin": "Hǎo de, lǎomā gāoxìng bǐ shénme dōu qiáng.",
+          "english": "Okay, Mom being happy is better than anything."
+        },
+        {
+          "speaker": "售货员 (Shop Assistant)",
+          "hanzi": "就是，老人开心最重要。我们店正好年底有活动，全场打七折呢，挺值的。",
+          "pinyin": "Jiùshì, lǎorén kāixīn zuì zhòngyào. Wǒmen diàn zhènghǎo niándǐ yǒu huódòng, quán chǎng dǎ qī zhé ne, tǐng zhí de.",
+          "english": "Exactly, making the elderly happy is what matters most. Our store happens to have a year-end promotion—30% off storewide, it's really worth it."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "刘明下班回到家中，和王一雪聊天儿。Liu Ming returned home from work and chatted with Wang Yixue.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "爷爷、奶奶还没回来呢？",
+          "pinyin": "Yéye, nǎinai hái méi huílai ne?",
+          "english": "Grandpa and Grandma aren't back yet?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "没呢，估计快了。下午老年班举办一期听力保护活动，他们去参加活动了。",
+          "pinyin": "Méi ne, gūjì kuài le. Xiàwǔ lǎoniánbān jǔbàn yì qī tīnglì bǎohù huódòng, tāmen qù cānjiā huódòng le.",
+          "english": "Not yet, probably soon. This afternoon the senior class held a session on hearing protection, so they went to attend it."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "他们的活动还挺丰富的！",
+          "pinyin": "Tāmen de huódòng hái tǐng fēngfù de!",
+          "english": "Their activities are quite varied!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "嗯。小明最近要考试，心里有点儿烦，昨天因为脱、挂衣服这点儿小事，就对奶奶发脾气了。",
+          "pinyin": "Ń. Xiǎomíng zuìjìn yào kǎoshì, xīnlǐ yǒudiǎnr fán, zuótiān yīnwèi tuō, guà yīfu zhè diǎnr xiǎoshì, jiù duì nǎinai fā píqi le.",
+          "english": "Yeah. Xiaoming has exams coming up and has been feeling a bit irritable; yesterday, over a small thing like taking off and hanging up his clothes, he lost his temper at Grandma."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "是吗？他这样做老人该伤心了。",
+          "pinyin": "Shì ma? Tā zhèyàng zuò lǎorén gāi shāngxīn le.",
+          "english": "Really? Acting like that must have made the elderly sad."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "就是啊。他也不是不知道自己错了，我批评他以后，他马上说放学回来就向奶奶道歉。",
+          "pinyin": "Jiùshì a. Tā yě bú shì bù zhīdào zìjǐ cuò le, wǒ pīpíng tā yǐhòu, tā mǎshàng shuō fàngxué huílai jiù xiàng nǎinai dàoqiàn.",
+          "english": "I know right. It's not that he didn't know he was wrong—after I criticized him, he immediately said he would apologize to Grandma as soon as he gets back from school."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "好的，我也再跟他聊聊。",
+          "pinyin": "Hǎo de, wǒ yě zài gēn tā liáoliao.",
+          "english": "Okay, I'll have a talk with him too."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "那就更好了。",
+          "pinyin": "Nà jiù gèng hǎo le.",
+          "english": "That would be even better."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "为幸福而努力 Strive for Happiness",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "杨同乐的老家在上海，他自毕业后一直在北京工作。虽然没和父母生活在一起，但父子、母子关系特别好。杨同乐很关心父母，无论平时工作有多忙，他每个周末都会给父母打电话。条件允许时，他会回上海看父母。",
+          "pinyin": "Yáng Tónglè de lǎojiā zài Shànghǎi, tā zì bìyè hòu yìzhí zài Běijīng gōngzuò. Suīrán méi hé fùmǔ shēnghuó zài yìqǐ, dàn fùzǐ, mǔzǐ guānxì tèbié hǎo. Yáng Tónglè hěn guānxīn fùmǔ, wúlùn píngshí gōngzuò yǒu duō máng, tā měi ge zhōumò dōu huì gěi fùmǔ dǎ diànhuà. Tiáojiàn yǔnxǔ shí, tā huì huí Shànghǎi kàn fùmǔ.",
+          "english": "Yang Tongle's hometown is Shanghai, and since graduating he has been working in Beijing. Although he doesn't live with his parents, the relationship between father and son and mother and son is especially good. Yang Tongle cares deeply about his parents; no matter how busy his work usually is, he calls them every weekend. When conditions allow, he goes back to Shanghai to visit them."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "刘明和王一雪结婚后，一直没有和父母生活在一起，他们平时会另外找时间去看父母，帮父母做做饭，打扫打扫卫生。这两年，刘明的母亲身体不太好，他们很担心，就把父母接到了自己家里照顾。父母待在他们身边，他们也终于能放心地去工作了。",
+          "pinyin": "Liú Míng hé Wáng Yīxuě jiéhūn hòu, yìzhí méiyǒu hé fùmǔ shēnghuó zài yìqǐ, tāmen píngshí huì lìngwài zhǎo shíjiān qù kàn fùmǔ, bāng fùmǔ zuòzuo fàn, dǎsǎo dǎsǎo wèishēng. Zhè liǎng nián, Liú Míng de mǔqīn shēntǐ bú tài hǎo, tāmen hěn dānxīn, jiù bǎ fùmǔ jiēdào le zìjǐ jiālǐ zhàogù. Fùmǔ dāi zài tāmen shēnbiān, tāmen yě zhōngyú néng fàngxīn de qù gōngzuò le.",
+          "english": "After Liu Ming and Wang Yixue got married, they hadn't lived with his parents; they would find extra time to visit them, help cook meals, and do some cleaning. In the past two years, Liu Ming's mother's health hasn't been great, so they were very worried and brought his parents to live with them to take care of them. With the parents staying by their side, they can finally go to work with peace of mind."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "幸福的味道 The Taste of Happiness",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "下班回家，林静静将父母从老家寄来的鸡汤热了热，当闻到从小就熟悉的味道时，平时冷静的她鼻子还是酸了。",
+          "pinyin": "Xiàbān huíjiā, Lín Jìngjìng jiāng fùmǔ cóng lǎojiā jìlai de jītāng rèle rè, dāng wéndào cóngxiǎo jiù shúxi de wèidào shí, píngshí lěngjìng de tā bízi háishi suān le.",
+          "english": "Coming home from work, Lin Jingjing warmed up the chicken soup her parents had sent from her hometown; when she smelled the familiar aroma from her childhood, even though she is usually calm, her nose tingled (she felt like crying)."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "林静静一个人来北京工作三年了，父母总是担心她为了节约时间而不好好吃饭，所以每个月都给她寄各种好吃的。这次母亲专门做了林静静最爱喝的鸡汤，为了让食物新鲜，父亲选择了城里最快的快递，上午寄出，下午就能收到。",
+          "pinyin": "Lín Jìngjìng yí ge rén lái Běijīng gōngzuò sān nián le, fùmǔ zǒngshì dānxīn tā wèile jiéyuē shíjiān ér bù hǎohāo chīfàn, suǒyǐ měi ge yuè dōu gěi tā jì gèzhǒng hǎochī de. Zhè cì mǔqīn zhuānmén zuò le Lín Jìngjìng zuì ài hē de jītāng, wèile ràng shíwù xīnxiān, fùqīn xuǎnzé le chénglǐ zuì kuài de kuàidì, shàngwǔ jìchū, xiàwǔ jiù néng shōudào.",
+          "english": "Lin Jingjing has been working alone in Beijing for three years. Her parents always worry that she skips proper meals to save time, so every month they send her all kinds of delicious food. This time her mother specially made Lin Jingjing's favorite chicken soup, and to keep the food fresh, her father chose the fastest courier in the city—sent out in the morning, it could be received in the afternoon."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "鸡汤很鲜，林静静心里更暖，她觉得父母好像就在身边。都说“儿行千里母担忧”，父母总对她说：“遇到困难别害怕，要勇敢面对，任何时候都可以和父母商量。”尽管在大城市生活压力有些大，但每当想到父母的这些话，尝到来自老家熟悉的味道，她就觉得又能笑着面对生活了。",
+          "pinyin": "Jītāng hěn xiān, Lín Jìngjìng xīnlǐ gèng nuǎn, tā juéde fùmǔ hǎoxiàng jiù zài shēnbiān. Dōu shuō “ér xíng qiānlǐ mǔ dānyōu”, fùmǔ zǒng duì tā shuō: “Yùdào kùnnan bié hàipà, yào yǒnggǎn miànduì, rènhé shíhou dōu kěyǐ hé fùmǔ shāngliang.” Jǐnguǎn zài dà chéngshì shēnghuó yālì yǒuxiē dà, dàn měidāng xiǎngdào fùmǔ de zhèxiē huà, chángdào láizì lǎojiā shúxi de wèidào, tā jiù juéde yòu néng xiàozhe miànduì shēnghuó le.",
+          "english": "The chicken soup was savory, and Lin Jingjing's heart felt even warmer—she felt as if her parents were right beside her. As the saying goes, 'When a child travels a thousand miles, the mother worries.' Her parents always tell her: 'Don't be afraid when you face difficulties, face them bravely, and you can discuss anything with us at any time.' Although life in a big city can be somewhat stressful, whenever she thinks of her parents' words and tastes the familiar flavor from home, she feels she can face life with a smile again."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定短语“不怎么”",
+      "title_en": "Set Phrase “不怎么”",
+      "explanation": "固定短语“不怎么”表示程度低，意思为“不太、不很、不常”。The set phrase “不怎么” indicates a low degree or infrequent occurrence, meaning “not very” or “not often”.",
+      "examples": [
+        {
+          "hanzi": "样子不错，就是颜色好像不怎么适合她。",
+          "pinyin": "Yàngzi búcuò, jiùshì yánsè hǎoxiàng bù zěnme shìhé tā.",
+          "english": "The style is nice, it's just that the color doesn't seem to suit her very well."
+        },
+        {
+          "hanzi": "他总是在图书馆看书，不怎么出去玩。",
+          "pinyin": "Tā zǒngshì zài túshūguǎn kànshū, bù zěnme chūqù wán.",
+          "english": "He is always reading in the library and doesn't go out to play very often."
+        },
+        {
+          "hanzi": "我爱吃饺子、包子，不怎么喜欢吃米饭。",
+          "pinyin": "Wǒ ài chī jiǎozi, bāozi, bù zěnme xǐhuan chī mǐfàn.",
+          "english": "I love eating dumplings and steamed buns; I don't really like eating rice."
+        }
+      ]
+    },
+    {
+      "title_zh": "双重否定",
+      "title_en": "Double Negation",
+      "explanation": "双重否定表达肯定意义，比普通肯定语气更强。常见的双重否定结构有“不是不、不能不、不得不”等等。Double negation expresses an affirmative meaning with a stronger tone than a simple affirmative statement. Common double negative structures include “不是不”, “不能不”, “不得不”, and so on.",
+      "examples": [
+        {
+          "hanzi": "他也不是不知道自己错了，我批评他以后，他马上说放学回来就向奶奶道歉。",
+          "pinyin": "Tā yě bú shì bù zhīdào zìjǐ cuò le, wǒ pīpíng tā yǐhòu, tā mǎshàng shuō fàngxué huílai jiù xiàng nǎinai dàoqiàn.",
+          "english": "It's not that he didn't know he was wrong—after I criticized him, he immediately said he would apologize to Grandma when he gets back from school."
+        },
+        {
+          "hanzi": "今天是我们毕业后第一次同学聚餐，你又是班长，不能不来啊！",
+          "pinyin": "Jīntiān shì wǒmen bìyè hòu dì-yī cì tóngxué jùcān, nǐ yòu shì bānzhǎng, bù néng bù lái a!",
+          "english": "Today is our first class reunion dinner after graduation, and you're the class monitor—you can't not come!"
+        },
+        {
+          "hanzi": "由于天气不好，飞机不能起飞，爸爸不得不改变计划，明天再去上海。",
+          "pinyin": "Yóuyú tiānqì bù hǎo, fēijī bù néng qǐfēi, bàba bùdébù gǎibiàn jìhuà, míngtiān zài qù Shànghǎi.",
+          "english": "Because of bad weather, the plane couldn't take off, so Dad had no choice but to change his plan and go to Shanghai tomorrow."
+        }
+      ]
+    },
+    {
+      "title_zh": "条件复句“无论……，都/也……”",
+      "title_en": "Conditional Complex Sentence “无论……，都/也……”",
+      "explanation": "条件复句“无论……，都/也……”表示在任何条件下，结果都不变。The conditional complex sentence “无论……，都/也……” indicates that the result remains unchanged under any circumstances.",
+      "examples": [
+        {
+          "hanzi": "杨同乐很关心父母，无论平时工作有多忙，他每个周末都会给父母打电话。",
+          "pinyin": "Yáng Tónglè hěn guānxīn fùmǔ, wúlùn píngshí gōngzuò yǒu duō máng, tā měi ge zhōumò dōu huì gěi fùmǔ dǎ diànhuà.",
+          "english": "Yang Tongle cares a lot about his parents; no matter how busy his work usually is, he calls them every weekend."
+        },
+        {
+          "hanzi": "只要你努力了，无论你考多少分，你在我们眼里都是最优秀的。",
+          "pinyin": "Zhǐyào nǐ nǔlì le, wúlùn nǐ kǎo duōshao fēn, nǐ zài wǒmen yǎnlǐ dōu shì zuì yōuxiù de.",
+          "english": "As long as you try your best, no matter what score you get, you are the most outstanding in our eyes."
+        },
+        {
+          "hanzi": "无论你遇到什么困难，我都会在你身边。",
+          "pinyin": "Wúlùn nǐ yùdào shénme kùnnan, wǒ dōu huì zài nǐ shēnbiān.",
+          "english": "No matter what difficulties you encounter, I will always be by your side."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“为了……而……”",
+      "title_en": "Fixed Pattern “为了……而……”",
+      "explanation": "固定格式“为了……而……”中的“为了……”表示目的或目标，“而……”是为达到目的或目标采取的行动。In the fixed pattern “为了……而……”, “为了……” expresses the purpose or goal, while “而……” introduces the action taken to achieve it.",
+      "examples": [
+        {
+          "hanzi": "父母总是担心她为了节约时间而不好好吃饭。",
+          "pinyin": "Fùmǔ zǒngshì dānxīn tā wèile jiéyuē shíjiān ér bù hǎohāo chīfàn.",
+          "english": "Her parents always worry that she doesn't eat properly in order to save time."
+        },
+        {
+          "hanzi": "我们都在为了生活幸福而努力工作着。",
+          "pinyin": "Wǒmen dōu zài wèile shēnghuó xìngfú ér nǔlì gōngzuòzhe.",
+          "english": "We are all working hard in order to live a happy life."
+        },
+        {
+          "hanzi": "他们为了保护环境而拒绝使用纸杯。",
+          "pinyin": "Tāmen wèile bǎohù huánjìng ér jùjué shǐyòng zhǐbēi.",
+          "english": "They refuse to use paper cups in order to protect the environment."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (top-left: close-up of a nose)",
+          "answer": "C 鼻子",
+          "filled_sentence": "C 鼻子 (bízi - nose)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (top-middle: rock climber on a cliff)",
+          "answer": "D 勇敢",
+          "filled_sentence": "D 勇敢 (yǒnggǎn - brave)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (top-right: girl taking off a sweater)",
+          "answer": "E 脱",
+          "filled_sentence": "E 脱 (tuō - take off)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (bottom-left: -15% discount tag)",
+          "answer": "A 打折",
+          "filled_sentence": "A 打折 (dǎzhé - give a discount)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (bottom-middle: brown sweater on a hanger)",
+          "answer": "B 毛衣",
+          "filled_sentence": "B 毛衣 (máoyī - sweater)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (bottom-right: girl crying)",
+          "answer": "F 伤心",
+          "filled_sentence": "F 伤心 (shāngxīn - sad)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐认为毛衣的颜色怎么样？（ ） A 很合适 B 不合适 C 正流行 D 太深了",
+          "answer": "B",
+          "filled_sentence": "杨同乐认为毛衣的颜色好像不怎么适合她。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "2",
+          "question": "商场年底有什么活动？（ ） A 买一送一 B 买二送一 C 全场七折 D 免费送货",
+          "answer": "C",
+          "filled_sentence": "商场年底有活动，全场打七折。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "售货员认为老人穿那件毛衣怎么样？",
+          "answer": "售货员认为老年人穿这种颜色的衣服正合适，颜色不深，质量还特别好。",
+          "filled_sentence": "售货员认为老年人穿这种颜色的衣服正合适，颜色不深，质量还特别好。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "杨同乐最后为什么愿意买那件毛衣了？",
+          "answer": "因为王一飞说老妈常穿这种颜色，应该会喜欢，而杨同乐觉得“老妈高兴比什么都强”。",
+          "filled_sentence": "因为王一飞说老妈常穿这种颜色，她应该会喜欢，杨同乐觉得老妈高兴比什么都强。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (不怎么)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：今天天气怎么样了？ B：挺不错的，______。",
+          "answer": "不怎么冷 / 不怎么热",
+          "filled_sentence": "B：挺不错的，不怎么冷。",
+          "note": "Sample answer using 不怎么."
+        },
+        {
+          "num": "2",
+          "question": "A：你看起来好像______。 B：是的，______。",
+          "answer": "不怎么高兴 / 不怎么舒服；我今天不怎么开心 / 我身体不怎么舒服",
+          "filled_sentence": "A：你看起来好像不怎么高兴。 B：是的，我今天心情不怎么好。",
+          "note": "Sample answer using 不怎么."
+        },
+        {
+          "num": "3",
+          "question": "A：你常去体育馆打球吗？ B：______。",
+          "answer": "我不怎么去体育馆打球",
+          "filled_sentence": "B：我不怎么去体育馆，平时都在家附近跑步。",
+          "note": "Sample answer using 不怎么."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "爷爷、奶奶下午去做什么了？（ ） A 打扫卫生 B 在家睡觉 C 接小明放学 D 参加老年班活动",
+          "answer": "D",
+          "filled_sentence": "下午老年班举办一期听力保护活动，爷爷、奶奶去参加活动了。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "王一雪批评小明，是因为他：（ ） A 总是迟到 B 不打扫房间 C 对奶奶发脾气 D 考试前不复习",
+          "answer": "C",
+          "filled_sentence": "王一雪批评小明，是因为他昨天因为脱、挂衣服这点儿小事对奶奶发脾气了。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小明因为什么对奶奶发了脾气？",
+          "answer": "他最近要考试，心里有点儿烦，昨天因为脱、挂衣服这点儿小事对奶奶发脾气了。",
+          "filled_sentence": "小明最近要考试，心里有点儿烦，昨天因为脱、挂衣服这点儿小事，就对奶奶发脾气了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "小明发脾气后，王一雪和小明都做了什么？",
+          "answer": "王一雪批评了小明；小明马上说放学回来就向奶奶道歉。",
+          "filled_sentence": "王一雪批评了小明，小明也知道自己错了，说放学回来就向奶奶道歉。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (双重否定)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：家里的东西太多了，______。 B：是啊，搬家是很不容易。",
+          "answer": "我们不得不找搬家公司 / 我们不能不整理一下",
+          "filled_sentence": "A：家里的东西太多了，我们不得不请人帮忙搬。",
+          "note": "Sample answer using double negation."
+        },
+        {
+          "num": "2",
+          "question": "A：这么重要的活动你不参加吗？ B：______，是实在没有时间。",
+          "answer": "我不是不想参加",
+          "filled_sentence": "B：我不是不想参加，是实在没有时间。",
+          "note": "Sample answer using 不是不."
+        },
+        {
+          "num": "3",
+          "question": "A：你们学校真大啊！楼与楼之间距离那么远。 B：是啊，为了能准时上课，______。",
+          "answer": "我不得不早点儿出发 / 我们不能不骑自行车",
+          "filled_sentence": "B：是啊，为了能准时上课，我不得不每天早点儿出门。",
+          "note": "Sample answer using 不得不/不能不."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐每个周末都会做什么？（ ） A 回上海 B 去北京出差 C 带父母旅游 D 给父母打电话",
+          "answer": "D",
+          "filled_sentence": "无论平时工作有多忙，杨同乐每个周末都会给父母打电话。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "刘明的母亲身体变差后，刘明和王一雪：（ ） A 不再工作了 B 请别人帮忙照顾 C 带父母回了老家 D 把父母接到了自己家",
+          "answer": "D",
+          "filled_sentence": "刘明的母亲身体不太好，他们很担心，就把父母接到了自己家里照顾。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐是怎么关心父母的？",
+          "answer": "无论平时工作有多忙，他每个周末都会给父母打电话；条件允许时，他会回上海看父母。",
+          "filled_sentence": "无论平时工作有多忙，杨同乐每个周末都会给父母打电话，条件允许时还会回上海看父母。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘明和王一雪为什么要把父母接到自己家里？",
+          "answer": "因为这两年刘明的母亲身体不太好，他们很担心，把父母接来照顾就能放心地去工作了。",
+          "filled_sentence": "因为这两年刘明的母亲身体不太好，他们很担心，而且把父母接来照顾后，他们也终于能放心地去工作了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (无论……，都/也……)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "她很爱读书，______，都要带上一本书。（待）",
+          "answer": "无论去哪儿待着 / 无论在哪里待着",
+          "filled_sentence": "她很爱读书，无论去哪儿待着，都要带上一本书。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "父亲无论多忙，周末______。（陪）",
+          "answer": "都会陪我们一起吃饭 / 也一定会陪我散步",
+          "filled_sentence": "父亲无论多忙，周末都会抽出时间陪陪家人。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______，我都相信我们能成功。（条件）",
+          "answer": "无论条件有多困难 / 无论条件怎么变化",
+          "filled_sentence": "无论条件有多艰苦，我都相信我们能成功。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "林静静下班回家后热的是：（ ） A 奶茶 B 鸡汤 C 包子 D 米饭",
+          "answer": "B",
+          "filled_sentence": "下班回家，林静静将父母从老家寄来的鸡汤热了热。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "父母给林静静寄了什么？（ ） A 好用的 B 好吃的 C 好玩的 D 好看的",
+          "answer": "B",
+          "filled_sentence": "父母每个月都给她寄各种好吃的。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "父亲为什么选择最快的快递？",
+          "answer": "为了让食物新鲜。",
+          "filled_sentence": "为了让食物新鲜，父亲选择了城里最快的快递。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "是什么让林静静能“笑着面对生活”？",
+          "answer": "父母鼓励她的话和来自老家熟悉的味道。",
+          "filled_sentence": "每当想到父母鼓励她的话，尝到来自老家熟悉的味道，她就觉得又能笑着面对生活了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (为了……而……)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我为了这次比赛______。",
+          "answer": "而每天认真准备 / 而坚持练习了很久",
+          "filled_sentence": "我为了这次比赛而每天坚持练习。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他______而努力学中文。",
+          "answer": "为了去中国留学 / 为了更好地了解中国文化",
+          "filled_sentence": "他为了以后能去中国工作而努力学中文。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______努力练习。",
+          "answer": "她为了参加钢琴比赛而",
+          "filled_sentence": "她为了在比赛中取得好成绩而努力练习。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (选词填空)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Part 1: A 自 B 无论 C 允许 D 冷静 E 值 F 鲜)",
+      "items": [
+        {
+          "num": "1",
+          "question": "这位护士工作认真，最大的优点是遇到任何事情都很______。",
+          "answer": "D 冷静",
+          "filled_sentence": "这位护士工作认真，最大的优点是遇到任何事情都很冷静。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "这家饭馆的汤味道特别______，每次来我都要点。",
+          "answer": "F 鲜",
+          "filled_sentence": "这家饭馆的汤味道特别鲜，每次来我都要点。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______你多大，在父母眼里，你一直都是那个需要被照顾的孩子。",
+          "answer": "B 无论",
+          "filled_sentence": "无论你多大，在父母眼里，你一直都是那个需要被照顾的孩子。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "看到母亲那么喜欢这件毛衣，我觉得花多少钱都______了。",
+          "answer": "E 值",
+          "filled_sentence": "看到母亲那么喜欢这件毛衣，我觉得花多少钱都值了。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "小徐______2006年就离开了老家，在上海读大学，毕业后又在那儿工作了。",
+          "answer": "A 自",
+          "filled_sentence": "小徐自2006年就离开了老家，在上海读大学，毕业后又在那儿工作了。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "我们换条路走吧，前面那个路口不______右转。",
+          "answer": "C 允许",
+          "filled_sentence": "我们换条路走吧，前面那个路口不允许右转。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (选词填空)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Part 2: A 估计 B 另外 C 待 D 烦 E 质量 F 脾气)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：我想买这条裤子送给妈妈。 B：颜色很适合她，______也不错，她应该会喜欢的。",
+          "answer": "E 质量",
+          "filled_sentence": "B：颜色很适合她，质量也不错，她应该会喜欢的。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你好像不太开心，没什么事吧？ B：昨天我的银行卡丢了，我现在心里很______。",
+          "answer": "D 烦",
+          "filled_sentence": "B：昨天我的银行卡丢了，我现在心里很烦。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：排队的人这么多，______得等很长时间。 B：他家的包子好吃又便宜，买的人当然多，咱们等等吧。",
+          "answer": "A 估计",
+          "filled_sentence": "A：排队的人这么多，估计得等很长时间。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：对不起，我刚刚不应该对你发______。 B：没关系，我知道你这几天心情不好。",
+          "answer": "F 脾气",
+          "filled_sentence": "A：对不起，我刚刚不应该对你发脾气。",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：请加一碗米饭，______再加一双筷子。 B：好的，马上就来。",
+          "answer": "B 另外",
+          "filled_sentence": "A：请加一碗米饭，另外再加一双筷子。",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：周末时我喜欢去公园散步，不喜欢在家______着。 B：周末我也喜欢出去活动活动。",
+          "answer": "C 待",
+          "filled_sentence": "A：周末时我喜欢去公园散步，不喜欢在家待着。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (完成短文)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. (A 忘记了今天是自己的生日 B 没想到送餐地址是自己家 C 外卖员的眼睛红了 D 要注意身体)",
+      "items": [
+        {
+          "num": "1",
+          "question": "中午，一个外卖员到奶茶店取（qǔ, fetch）餐，拿到后一看，______，",
+          "answer": "B 没想到送餐地址是自己家",
+          "filled_sentence": "拿到后一看，没想到送餐地址是自己家，",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "上面还写着：“爸爸，生日快乐！天气很热，______。”",
+          "answer": "D 要注意身体",
+          "filled_sentence": "上面还写着：“爸爸，生日快乐！天气很热，要注意身体。”",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "原来（yuánlái, as a matter of fact），外卖员忙着工作，______，但他的女儿没有忘。",
+          "answer": "A 忘记了今天是自己的生日",
+          "filled_sentence": "原来，外卖员忙着工作，忘记了今天是自己的生日，但他的女儿没有忘。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "看着这份生日礼物，______。他喝了奶茶，又继续努力工作。",
+          "answer": "C 外卖员的眼睛红了",
+          "filled_sentence": "看着这份生日礼物，外卖员的眼睛红了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (看图造句)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(1) 老家 (Picture of a traditional Chinese water-town street by a canal)",
+          "answer": "我的老家是一个风景很美的小城。",
+          "filled_sentence": "我的老家在江南，那里的风景特别美。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "(2) 烦 (Picture of a woman holding her head looking stressed/annoyed)",
+          "answer": "最近工作太多了，她心里有点儿烦。",
+          "filled_sentence": "最近事情太多，他感到很烦。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "(3) 商量 (Picture of two colleagues/family members discussing over a document)",
+          "answer": "他们正在认真地商量这件事怎么解决。",
+          "filled_sentence": "遇到问题时，他们总是坐下来一起商量。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “老妈”是口语中对母亲的一种亲切、亲昵的称呼。In spoken Chinese, “老妈” is an affectionate, endearing way to address your mom.",
+    "小语助力 Xiaoyu's Tip: 在中国家庭中，常常会按照孩子的辈分来称呼家庭成员，这样更亲切，也方便孩子理解家庭关系。In Chinese families, family members are often addressed from the child's generational perspective. This creates a sense of closeness and helps children understand family relationships more easily.",
+    "小语助力 Xiaoyu's Tip: “儿行千里母担忧”的意思是孩子长大后无论去哪里，父母都担心、牵挂着。The saying “儿行千里母担忧” means that no matter where grown children go, their parents will always worry about them and keep them in their thoughts.",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 中国人的家庭观念 The Chinese Concept of Family"
+  ]
+}

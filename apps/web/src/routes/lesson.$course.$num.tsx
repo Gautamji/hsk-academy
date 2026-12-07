@@ -11,7 +11,7 @@ export const Route = createFileRoute("/lesson/$course/$num")({
 function LessonPage() {
   const { course, num } = Route.useParams();
   const upperCourse = course.toUpperCase();
-  if (upperCourse !== "HSK1" && upperCourse !== "HSK2") {
+  if (upperCourse !== "HSK1" && upperCourse !== "HSK2" && upperCourse !== "HSK3" && upperCourse !== "HSK4") {
     throw notFound();
   }
   const lessonNum = Number(num);

@@ -1,0 +1,881 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 16,
+  "title_zh": "我听说有的熊猫出国了",
+  "title_en": "I heard that some pandas have gone abroad",
+  "objectives": [
+    {
+      "zh": "能听懂并描述动物的特征、习性和生活环境。",
+      "en": "Be able to understand and describe the characteristics, habits, and habitats of animals."
+    },
+    {
+      "zh": "能听懂并表达个人对动物的看法。",
+      "en": "Be able to understand and express personal opinions about animals."
+    },
+    {
+      "zh": "掌握比较句（11）的用法，能表达事物在数量或时间上的差异。",
+      "en": "Master the use of comparative sentences (11) to express differences in quantity or time."
+    },
+    {
+      "zh": "了解大熊猫的基本情况。",
+      "en": "Gain a basic understanding of giant pandas."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "脏",
+      "pinyin": "zāng",
+      "pos": "adj.",
+      "english": "dirty",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "可爱",
+      "pinyin": "kě'ài",
+      "pos": "adj.",
+      "english": "cute; lovely",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一会儿",
+      "pinyin": "yíhuìr",
+      "pos": "adv.",
+      "english": "now...now/then...",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "脚",
+      "pinyin": "jiǎo",
+      "pos": "n.",
+      "english": "foot",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "照顾",
+      "pinyin": "zhàogù",
+      "pos": "v.",
+      "english": "take care of; look after",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "v.",
+      "english": "seem; be like",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "认得",
+      "pinyin": "rènde",
+      "pos": "v.",
+      "english": "know; recognize",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "周末",
+      "pinyin": "zhōumò",
+      "pos": "n.",
+      "english": "weekend",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "动物园",
+      "pinyin": "dòngwùyuán",
+      "pos": "n.",
+      "english": "zoo",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "动物",
+      "pinyin": "dòngwù",
+      "pos": "n.",
+      "english": "animal",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大熊猫",
+      "pinyin": "dàxióngmāo",
+      "pos": "n.",
+      "english": "giant panda",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "pos": "adj.",
+      "english": "strange",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "pos": "adv.",
+      "english": "actually",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "竹子",
+      "pinyin": "zhúzi",
+      "pos": "n.",
+      "english": "bamboo",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "国宝",
+      "pinyin": "guóbǎo",
+      "pos": "n.",
+      "english": "national treasure",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "全",
+      "pinyin": "quán",
+      "pos": "adj.",
+      "english": "whole; entire",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "野生",
+      "pinyin": "yěshēng",
+      "pos": "adj.",
+      "english": "wild",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "关于",
+      "pinyin": "guānyú",
+      "pos": "prep.",
+      "english": "about",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "pos": "adj.",
+      "english": "full",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "pos": "v.",
+      "english": "open",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "嘴",
+      "pinyin": "zuǐ",
+      "pos": "n.",
+      "english": "mouth",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "身边",
+      "pinyin": "shēnbiān",
+      "pos": "n.",
+      "english": "one's side",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "半天",
+      "pinyin": "bàntiān",
+      "pos": "num.-m.",
+      "english": "quite a while",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "pos": "n.",
+      "english": "face",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大人",
+      "pinyin": "dàren",
+      "pos": "n.",
+      "english": "adult",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "喜爱",
+      "pinyin": "xǐ'ài",
+      "pos": "v.",
+      "english": "love; be fond of",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在一家宠物领养店，王一雪和孩子们在看动物。At a pet adoption center, Wang Yixue and the children were looking at the animals.",
+      "lines": [
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "这只小猫你们养了多久了？",
+          "pinyin": "Zhè zhī xiǎomāo nǐmen yǎng le duō jiǔ le?",
+          "english": "How long have you kept this kitten?"
+        },
+        {
+          "speaker": "服务员 (Attendant)",
+          "hanzi": "已经一年多了。第一天看见它的时候，它又脏又小。",
+          "pinyin": "Yǐjīng yì nián duō le. Dì-yī tiān kànjiàn tā de shíhou, tā yòu zāng yòu xiǎo.",
+          "english": "Over a year already. The first day we saw it, it was both dirty and tiny."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "现在它变得又干净又漂亮了。",
+          "pinyin": "Xiànzài tā biànde yòu gānjìng yòu piàoliang le.",
+          "english": "Now it has become both clean and pretty."
+        },
+        {
+          "speaker": "服务员 (Attendant)",
+          "hanzi": "是啊。它还特别可爱，一会儿在你脚边睡觉，一会儿在你身上爬。",
+          "pinyin": "Shì a. Tā hái tèbié kě'ài, yíhuìr zài nǐ jiǎobiān shuìjiào, yíhuìr zài nǐ shēnshang pá.",
+          "english": "Yes. It's also especially cute; one moment it sleeps by your feet, and the next moment it climbs on you."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "你们把它照顾得真好。",
+          "pinyin": "Nǐmen bǎ tā zhàogù de zhēn hǎo.",
+          "english": "You take such good care of it."
+        },
+        {
+          "speaker": "服务员 (Attendant)",
+          "hanzi": "它就好像我们的孩子，我们照顾它，它也认得我们了。",
+          "pinyin": "Tā jiù hǎoxiàng wǒmen de háizi, wǒmen zhàogù tā, tā yě rènde wǒmen le.",
+          "english": "It's just like our child; we take care of it, and it recognizes us too."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "妈妈，我们家也养一只小猫吧。",
+          "pinyin": "Māma, wǒmen jiā yě yǎng yì zhī xiǎomāo ba.",
+          "english": "Mom, let's also keep a kitten at our home."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "咱们没时间照顾，还是别养了，我周末带你们去北京动物园看动物吧。",
+          "pinyin": "Zánmen méi shíjiān zhàogù, háishi bié yǎng le, wǒ zhōumò dài nǐmen qù Běijīng Dòngwùyuán kàn dòngwù ba.",
+          "english": "We don't have time to take care of it, so better not keep one. I'll take you all to Beijing Zoo to see animals this weekend."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在动物园，王一雪和孩子们边走边聊。At the zoo, Wang Yixue and her children were chatting while walking.",
+      "lines": [
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "妈妈，大熊猫这个名字很奇怪，它们跟猫有什么关系？",
+          "pinyin": "Māma, dàxióngmāo zhège míngzi hěn qíguài, tāmen gēn māo yǒu shénme guānxi?",
+          "english": "Mom, the name 'giant panda' (big bear-cat) is very strange; what relationship do they have with cats?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "这个问题问得好，它们跟猫没什么关系，其实应该叫大猫熊。",
+          "pinyin": "Zhège wèntí wèn de hǎo, tāmen gēn māo méi shénme guānxi, qíshí yīnggāi jiào dàmāoxióng.",
+          "english": "That's a good question; they don't have much to do with cats, actually they should be called 'big cat-bear'."
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "大熊猫为什么只吃竹子不吃肉？",
+          "pinyin": "Dàxióngmāo wèishénme zhǐ chī zhúzi bù chī ròu?",
+          "english": "Why do giant pandas only eat bamboo and not meat?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "它们跟人一样，也可以吃肉，但是对肉不感兴趣。",
+          "pinyin": "Tāmen gēn rén yíyàng, yě kěyǐ chī ròu, dànshì duì ròu bù gǎn xìngqù.",
+          "english": "Just like humans, they can eat meat too, but they're not interested in meat."
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "大熊猫为什么是中国的国宝？",
+          "pinyin": "Dàxióngmāo wèishénme shì Zhōngguó de guóbǎo?",
+          "english": "Why is the giant panda China's national treasure?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "全世界只有中国有野生大熊猫，中国是大熊猫的家。",
+          "pinyin": "Quán shìjiè zhǐyǒu Zhōngguó yǒu yěshēng dàxióngmāo, Zhōngguó shì dàxióngmāo de jiā.",
+          "english": "In the whole world, only China has wild giant pandas; China is the home of giant pandas."
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "我听说有的熊猫出国了，他们去哪儿了？",
+          "pinyin": "Wǒ tīngshuō yǒude xióngmāo chū guó le, tāmen qù nǎr le?",
+          "english": "I heard that some pandas have gone abroad; where did they go?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "关于这个问题，我得慢慢给你讲。",
+          "pinyin": "Guānyú zhège wèntí, wǒ děi mànmàn gěi nǐ jiǎng.",
+          "english": "Regarding this question, I'll have to explain it to you slowly."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "弟弟，你真是“十万个为什么”。",
+          "pinyin": "Dìdi, nǐ zhēn shì “Shíwàn Gè Wèishénme”.",
+          "english": "Little brother, you really are 'One Hundred Thousand Whys'."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在熊猫馆，王一雪和孩子们在看大熊猫。At the Panda House, Wang Yixue and the children were watching the giant pandas.",
+      "lines": [
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "这只大熊猫一会儿爬上去，一会儿跳下来，可爱极了！",
+          "pinyin": "Zhè zhī dàxióngmāo yíhuìr pá shàngqù, yíhuìr tiào xiàlái, kě'ài jíle!",
+          "english": "This giant panda climbs up one moment and jumps down the next—it's extremely cute!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "它好像还没吃饱，站起来张着嘴找吃的呢。",
+          "pinyin": "Tā hǎoxiàng hái méi chībǎo, zhàn qǐlái zhāngzhe zuǐ zhǎo chīde ne.",
+          "english": "It seems it hasn't eaten its fill yet; it's standing up with its mouth open looking for food."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "它身边那只熊猫半天没动，是不是在睡觉呢？",
+          "pinyin": "Tā shēnbiān nà zhī xióngmāo bàntiān méi dòng, shì bu shì zài shuìjiào ne?",
+          "english": "That panda next to it hasn't moved for quite a while; is it sleeping?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我看不见它的脸，可能是吧。一般来说，熊猫每天要睡很多次觉。",
+          "pinyin": "Wǒ kàn bu jiàn tā de liǎn, kěnéng shì ba. Yìbān láishuō, xióngmāo měitiān yào shuì hěn duō cì jiào.",
+          "english": "I can't see its face, maybe so. Generally speaking, pandas sleep many times a day."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "对，除了睡觉以外，很多时间都在吃东西。",
+          "pinyin": "Duì, chúle shuìjiào yǐwài, hěn duō shíjiān dōu zài chī dōngxi.",
+          "english": "Right, besides sleeping, they spend a lot of time eating."
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "大熊猫的生活真舒服啊！",
+          "pinyin": "Dàxióngmāo de shēnghuó zhēn shūfu a!",
+          "english": "A giant panda's life is so comfortable!"
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "妈妈，您帮我和这两只大熊猫照一张照片吧。",
+          "pinyin": "Māma, nín bāng wǒ hé zhè liǎng zhī dàxióngmāo zhào yì zhāng zhàopiàn ba.",
+          "english": "Mom, please help me take a photo with these two giant pandas."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，王一雪在写日记。At home, Wang Yixue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "今天我带小雪和小明去动物园玩了。北京动物园是中国很有名的动物园，里面有非常多的动物，当然，大人和孩子最喜爱的还是大熊猫。每天有很多游客去熊猫馆，他们带着相机去给可爱的大熊猫拍照。动物园早上七点半开门，晚上七点关门，冬天比夏天游客少，所以也比平时早关门一个小时。如果第一次来北京旅游，跟家人一起去北京动物园是个不错的选择。",
+          "pinyin": "Jīntiān wǒ dài Xiǎoxuě hé Xiǎomíng qù dòngwùyuán wán le. Běijīng Dòngwùyuán shì Zhōngguó hěn yǒumíng de dòngwùyuán, lǐmiàn yǒu fēicháng duō de dòngwù, dāngrán, dàren hé háizi zuì xǐ'ài de háishi dàxióngmāo. Měitiān yǒu hěn duō yóukè qù xióngmāoguǎn, tāmen dàizhe xiàngjī qù gěi kě'ài de dàxióngmāo pāizhào. Dòngwùyuán zǎoshang qī diǎn bàn kāimén, wǎnshang qī diǎn guānmén, dōngtiān bǐ xiàtiān yóukè shǎo, suǒyǐ yě bǐ píngshí zǎo guānmén yí gè xiǎoshí. Rúguǒ dì-yī cì lái Běijīng lǚyóu, gēn jiārén yìqǐ qù Běijīng Dòngwùyuán shì gè búcuò de xuǎnzé.",
+          "english": "Today I took Xiaoxue and Xiaoming to the zoo. Beijing Zoo is a very famous zoo in China with a great many animals inside; of course, what adults and children love most is still the giant panda. Every day many tourists go to the Panda House, bringing cameras to take photos of the cute giant pandas. The zoo opens at 7:30 a.m. and closes at 7:00 p.m.; in winter there are fewer tourists than in summer, so it also closes one hour earlier than usual. If it's your first time traveling to Beijing, going to Beijing Zoo with your family is a great choice."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "point": "1. 并列复句“一会儿……，一会儿……” Coordinate Complex Sentence “一会儿……，一会儿……”",
+      "explanation": "并列复句“一会儿……，一会儿……”表示短时间内发生的不同动作，或者一种对立的情况。The coordinate complex sentence “一会儿……，一会儿……” indicates different actions occurring within a short period, or alternating states.",
+      "examples": [
+        {
+          "zh": "它一会儿在你脚边睡觉，一会儿在你身上爬。",
+          "en": "It sleeps by your feet one moment and climbs on you the next."
+        },
+        {
+          "zh": "他一会儿进来，一会儿出去，忙得很。",
+          "en": "He comes in and goes out repeatedly, very busy."
+        },
+        {
+          "zh": "最近天气变化很快，一会儿冷，一会儿热。",
+          "en": "The weather has been changing quickly lately—cold one moment, hot the next."
+        }
+      ]
+    },
+    {
+      "point": "2. 介词“关于” Preposition “关于”",
+      "explanation": "介词“关于”后面加名词，引出涉及的对象。The preposition “关于” is typically followed by a noun to introduce a topic or subject.",
+      "examples": [
+        {
+          "zh": "关于这个问题，我得慢慢给你讲。",
+          "en": "Regarding this question, I have to explain it to you slowly."
+        },
+        {
+          "zh": "关于他的要求，我们还要开会以后再决定。",
+          "en": "Regarding his request, we still need to hold a meeting before deciding."
+        },
+        {
+          "zh": "关于比赛的时间，我明天一定告诉大家。",
+          "en": "Regarding the time of the competition, I will definitely tell everyone tomorrow."
+        }
+      ]
+    },
+    {
+      "point": "3. 固定短语“一般来说” Set Phrase “一般来说”",
+      "explanation": "“一般来说”是一个固定短语，意思是大多数情况下是这样，常用于句子的开头。“一般来说” is a set phrase that means “generally speaking” or “in most cases”. It is often used at the beginning of a sentence.",
+      "examples": [
+        {
+          "zh": "一般来说，熊猫每天要睡很多次觉。",
+          "en": "Generally speaking, pandas sleep many times a day."
+        },
+        {
+          "zh": "一般来说，这种树每年开一次花。",
+          "en": "Generally speaking, this kind of tree blooms once a year."
+        },
+        {
+          "zh": "一般来说，学习外语需要多练习。",
+          "en": "Generally speaking, learning a foreign language requires lots of practice."
+        }
+      ]
+    },
+    {
+      "point": "4. 比较句（11）Comparative Sentences (11)",
+      "explanation": "用“比”表示的比较句中，谓语为一般动词时，前面可以用“多、少、早、晚”，表示两者在数量或时间上的差异。基本结构：A比B+多/少/早/晚+动词+数量短语。In comparative sentences using “比”, when the predicate is a general verb, “多”, “少”, “早”, or “晚” can be placed before the verb to indicate a difference in quantity or time between two things. Basic structure: A + 比 + B + 多/少/早/晚 + Verb + Numeral-Measure Word Phrase.",
+      "examples": [
+        {
+          "zh": "冬天比夏天早关门一个小时。",
+          "en": "In winter it closes one hour earlier than in summer."
+        },
+        {
+          "zh": "哥哥比弟弟多吃了三个饺子。",
+          "en": "Older brother ate three more dumplings than younger brother."
+        },
+        {
+          "zh": "我比他晚到了十分钟。",
+          "en": "I arrived ten minutes later than him."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "在图片上标注下列词语。Label the picture with the following words.",
+      "items": [
+        {
+          "num": "1 (top-left: panda's foot)",
+          "question": "A 脸  B 嘴  C 眼睛  D 耳朵  E 脚",
+          "answer": "E 脚",
+          "filled_sentence": "E 脚 (jiǎo)",
+          "note": ""
+        },
+        {
+          "num": "2 (bottom-left: panda's mouth)",
+          "question": "A 脸  B 嘴  C 眼睛  D 耳朵  E 脚",
+          "answer": "B 嘴",
+          "filled_sentence": "B 嘴 (zuǐ)",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right: panda's ear)",
+          "question": "A 脸  B 嘴  C 眼睛  D 耳朵  E 脚",
+          "answer": "D 耳朵",
+          "filled_sentence": "D 耳朵 (ěrduo)",
+          "note": ""
+        },
+        {
+          "num": "4 (middle-right: panda's face)",
+          "question": "A 脸  B 嘴  C 眼睛  D 耳朵  E 脚",
+          "answer": "A 脸",
+          "filled_sentence": "A 脸 (liǎn)",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle: panda's eye)",
+          "question": "A 脸  B 嘴  C 眼睛  D 耳朵  E 脚",
+          "answer": "C 眼睛",
+          "filled_sentence": "C 眼睛 (yǎnjing)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力及问答 Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "这只小猫养了多久了？ A 第一天养  B 养了一年多了  C 养了很多年了",
+          "answer": "B",
+          "filled_sentence": "B 养了一年多了",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "现在这只小猫是什么样的？ A 特别小  B 特别可爱  C 不太干净",
+          "answer": "B",
+          "filled_sentence": "B 特别可爱",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "服务员第一天看见这只小猫的时候，它是什么样的？",
+          "answer": "又脏又小。",
+          "filled_sentence": "第一天看见它的时候，它又脏又小。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "服务员为什么觉得小猫很可爱？",
+          "answer": "因为它一会儿在你脚边睡觉，一会儿在你身上爬。",
+          "filled_sentence": "因为它一会儿在你脚边睡觉，一会儿在你身上爬。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "服务员和小猫的关系怎么样？",
+          "answer": "关系很好，小猫就像他们的孩子，他们照顾它，它也认得他们了。",
+          "filled_sentence": "关系很好，他们照顾它，它也认得他们了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 练习 Grammar 1 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "她的想法总是变，______，一会儿说想学跳舞。",
+          "answer": "一会儿说想学画画",
+          "filled_sentence": "她的想法总是变，一会儿说想学唱歌，一会儿说想学跳舞。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "运动会上，他一会儿参加跑步比赛，______。",
+          "answer": "一会儿参加跳高比赛",
+          "filled_sentence": "运动会上，他一会儿参加跑步比赛，一会儿参加游泳比赛。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "这只猫很可爱，一会儿躺在沙发上睡觉，______。",
+          "answer": "一会儿跑来跑去玩球",
+          "filled_sentence": "这只猫很可爱，一会儿躺在沙发上睡觉，一会儿在房间里跑来跑去。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力及问答 Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "王一雪和孩子们在聊什么？ A 大熊猫  B 北京动物园  C 动物和人的不同",
+          "answer": "A",
+          "filled_sentence": "A 大熊猫",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "刘小雪为什么说弟弟是“十万个为什么”？ A 弟弟喜欢看书  B 弟弟喜欢听故事  C 弟弟喜欢问问题",
+          "answer": "C",
+          "filled_sentence": "C 弟弟喜欢问问题",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "大熊猫跟猫有关系吗？",
+          "answer": "没什么关系，其实应该叫大猫熊。",
+          "filled_sentence": "大熊猫跟猫没什么关系。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "大熊猫为什么只吃竹子不吃肉？",
+          "answer": "因为它们对肉不感兴趣。",
+          "filled_sentence": "因为它们对肉不感兴趣。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "大熊猫为什么是中国的国宝？",
+          "answer": "因为全世界只有中国有野生大熊猫，中国是大熊猫的家。",
+          "filled_sentence": "因为全世界只有中国有野生大熊猫，中国是大熊猫的家。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 练习 Grammar 2 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "______，我还有一些问题想问你。",
+          "answer": "关于明天的会议 / 关于这件事",
+          "filled_sentence": "关于这个问题，我还有一些问题想问你。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "经理要跟你谈一谈______的事情。",
+          "answer": "关于新工作 / 关于旅游",
+          "filled_sentence": "经理要跟你谈一谈关于下周出差的事情。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "你去找李老师吧，他可以告诉你一些______的方法。",
+          "answer": "关于学习中文",
+          "filled_sentence": "你去找李老师吧，他可以告诉你一些关于学习中文的方法。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力及问答 Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "一般来说，大熊猫每天做什么？ A 爬来爬去  B 跟人拍照  C 吃东西和睡觉",
+          "answer": "C",
+          "filled_sentence": "C 吃东西和睡觉",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "刘小雪让妈妈帮她做什么？ A 照一张照片  B 买一些吃的  C 找一只熊猫",
+          "answer": "A",
+          "filled_sentence": "A 照一张照片",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "刘小雪为什么觉得这只大熊猫可爱极了？",
+          "answer": "因为它一会儿爬上去，一会儿跳下来。",
+          "filled_sentence": "因为它一会儿爬上去，一会儿跳下来。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "王一雪为什么觉得它没吃饱？",
+          "answer": "因为它站起来张着嘴找吃的呢。",
+          "filled_sentence": "因为它站起来张着嘴找吃的呢。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "刘小明觉得大熊猫的生活怎么样？",
+          "answer": "真舒服。",
+          "filled_sentence": "刘小明觉得大熊猫的生活真舒服。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 练习 Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你喜欢早上锻炼还是晚上锻炼？ B：______，因为我早上起床起得很早。",
+          "answer": "一般来说，我喜欢早上锻炼",
+          "filled_sentence": "B：一般来说，我喜欢早上锻炼，因为我早上起床起得很早。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你觉得下班时坐地铁和坐出租车哪个更快？ B：______。",
+          "answer": "一般来说，坐地铁更快",
+          "filled_sentence": "B：一般来说，下班时坐地铁比坐出租车更快。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：周末你喜欢做什么？ B：______。",
+          "answer": "一般来说，我喜欢在家看书或去公园散步",
+          "filled_sentence": "B：一般来说，我喜欢在家休息，或者跟朋友一起去看电影。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 听力及问答 Text 4 Listening & Comprehension",
+      "prompt": "听两遍课文，选择正确答案。/ 朗读课文，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "游客最喜欢去北京动物园看什么动物？ A 牛  B 羊  C 大熊猫",
+          "answer": "C",
+          "filled_sentence": "C 大熊猫",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "北京动物园早上几点开门？ A 六点  B 七点  C 七点半",
+          "answer": "C",
+          "filled_sentence": "C 七点半",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "今天王一雪带孩子们去哪儿了？",
+          "answer": "去北京动物园玩了。",
+          "filled_sentence": "今天王一雪带孩子们去北京动物园玩了。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "很多游客去动物园做什么？",
+          "answer": "去熊猫馆，带着相机给可爱的大熊猫拍照。",
+          "filled_sentence": "很多游客去熊猫馆给可爱的大熊猫拍照。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "北京动物园夏天和冬天的关门时间有什么不同？",
+          "answer": "冬天比夏天早关门一个小时。",
+          "filled_sentence": "冬天比夏天早关门一个小时。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 练习 Grammar 4 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你今天怎么来得这么早？ B：我是坐地铁来的，所以______。",
+          "answer": "比平时早到了二十分钟",
+          "filled_sentence": "B：我是坐地铁来的，所以比平时早到了二十分钟。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：已经十一点了，你怎么还不睡？ B：明天不上课，我想______。",
+          "answer": "比平时晚睡一会儿",
+          "filled_sentence": "B：明天不上课，我想比平时晚睡一个小时。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：我们该还信用卡了。 B：对，这个月______。",
+          "answer": "比上个月多花了一千块钱",
+          "filled_sentence": "B：对，这个月我比上个月多花了不少钱。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 选词填空 Comprehensive Exercises - Fill in the blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小猫看到妈妈后马上______开嘴要吃的。（A 照顾  B 张  C 饱  D 奇怪  E 脏）",
+          "answer": "B",
+          "filled_sentence": "小猫看到妈妈后马上张开嘴要吃的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "这个电影介绍了怎么______离开爸爸妈妈的小动物。（A 照顾  B 张  C 饱  D 奇怪  E 脏）",
+          "answer": "A",
+          "filled_sentence": "这个电影介绍了怎么照顾离开爸爸妈妈的小动物。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "这只大熊猫没吃______，你看它还在找吃的东西呢。（A 照顾  B 张  C 饱  D 奇怪  E 脏）",
+          "answer": "C",
+          "filled_sentence": "这只大熊猫没吃饱，你看它还在找吃的东西呢。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这个饭馆的桌子这么______，碗也不干净，咱们换一家吧。（A 照顾  B 张  C 饱  D 奇怪  E 脏）",
+          "answer": "E",
+          "filled_sentence": "这个饭馆的桌子这么脏，碗也不干净，咱们换一家吧。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "这只鸟好像飞不起来，而且吃东西的时候看起来也很______。（A 照顾  B 张  C 饱  D 奇怪  E 脏）",
+          "answer": "D",
+          "filled_sentence": "这只鸟好像飞不起来，而且吃东西的时候看起来也很奇怪。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：小王，你在找什么？ B：我的手机不见了，我找了______也没找到。（A 认得  B 关于  C 其实  D 一般  E 半天）",
+          "answer": "E",
+          "filled_sentence": "B：我的手机不见了，我找了半天也没找到。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：你想借哪本书？ B：我忘了名字，是一本______动物的书。（A 认得  B 关于  C 其实  D 一般  E 半天）",
+          "answer": "B",
+          "filled_sentence": "B：我忘了名字，是一本关于动物的书。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：这只小猫在小区里好几天了，是不是找不到家了？ B：我______它，这是我邻居家的小猫。（A 认得  B 关于  C 其实  D 一般  E 半天）",
+          "answer": "A",
+          "filled_sentence": "B：我认得它，这是我邻居家的小猫。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：你周末带孩子做什么？ B：如果天气好，我______带孩子去公园里玩。（A 认得  B 关于  C 其实  D 一般  E 半天）",
+          "answer": "D",
+          "filled_sentence": "B：如果天气好，我一般带孩子去公园里玩。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：你怎么又去动物园了？ B：______我也不想去，但是妈妈希望我和弟弟一起去。（A 认得  B 关于  C 其实  D 一般  E 半天）",
+          "answer": "C",
+          "filled_sentence": "B：其实我也不想去，但是妈妈希望我和弟弟一起去。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 描述图片 Comprehensive Exercises - Describe the pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：已经晚上11点了，你比以前______。 B：我去动物医院帮忙______了。 A：你看起来很累。 B：今天新来了几只生病的小猫，一会儿______，______。我们都累得不得了。",
+          "answer": "晚回家两个小时 / 照顾小动物 / 叫 / 跑来跑去",
+          "filled_sentence": "A：已经晚上11点了，你比以前晚回家两个小时。 B：我去动物医院帮忙照顾小动物了。 A：你看起来很累。 B：今天新来了几只生病的小猫，一会儿哭，一会儿闹（一会儿跳上来，一会儿跳下去）。我们都累得不得了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你看，那只大熊猫______，好像在找吃的。 B：是啊，它身边的那只好像也______。 A：它们刚才已经吃了半天了，应该吃饱了吧？ B：______，它们一天要吃十几个小时呢。",
+          "answer": "张着嘴 / 没吃饱 / 一般来说，大熊猫吃得很多",
+          "filled_sentence": "A：你看，那只大熊猫张着嘴，好像在找吃的。 B：是啊，它身边的那只好像也没吃饱。 A：它们刚才已经吃了半天了，应该吃饱了吧？ B：一般来说，大熊猫吃得很多，它们一天要吃十几个小时呢。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：老师让我们写一个关于______，我还没想好写什么。 B：我也没想好。动物园里什么动物都有，咱们去看看吧。 A：都五点了，动物园是不是快关门了？ B：夏天比冬天______。咱们现在就去。",
+          "answer": "动物的作文（动物的故事） / 晚关门一个小时",
+          "filled_sentence": "A：老师让我们写一个关于动物的故事，我还没想好写什么。 B：我也没想好。动物园里什么动物都有，咱们去看看吧。 A：都五点了，动物园是不是快关门了？ B：夏天比冬天晚关门一个小时。咱们现在就去。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “十万个为什么”源于中国很受欢迎的少儿科普读物《十万个为什么》，常用来形容孩子充满好奇心，有时以开玩笑的口吻形容对方问题多。The term “One Hundred Thousand Whys” originates from a best-selling Chinese children's popular science book series of the same name. It is often used to describe curious children, and sometimes jokingly used to tease someone for asking too many questions.",
+    "小语助力 Xiaoyu's Tip: “又”表示又一次，后面的动词是重复的动作。“又” indicates “once again”, signifying that an action has been repeated.",
+    "小语的彩蛋 Xiaoyu's Bonus Content 16-1: 大熊猫的“明星”生活 The “Celebrity” Life of the Giant Panda"
+  ]
+}

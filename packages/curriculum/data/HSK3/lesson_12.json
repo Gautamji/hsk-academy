@@ -1,0 +1,927 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 12,
+  "title_zh": "这个季节天气变化很快",
+  "title_en": "The weather changes rapidly in this season",
+  "objectives": [
+    {
+      "zh": "能听懂并谈论天气变化。",
+      "en": "Be able to understand and talk about weather changes."
+    },
+    {
+      "zh": "能听懂并介绍某地的气候情况及自己对季节的喜好。",
+      "en": "Be able to understand and describe the climate of a place, and express personal preferences for different seasons."
+    },
+    {
+      "zh": "掌握“就”的用法，能强调数量少或例外情况。",
+      "en": "Master the use of “就” to emphasize small quantities or exceptions."
+    },
+    {
+      "zh": "了解北京的四季特点。",
+      "en": "Understand the characteristics of the four seasons in Beijing."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "街",
+      "pinyin": "jiē",
+      "pos": "n.",
+      "english": "street",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "开花",
+      "pinyin": "kāihuā",
+      "pos": "v.",
+      "english": "bloom",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "pos": "n.",
+      "english": "park",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "船",
+      "pinyin": "chuán",
+      "pos": "n.",
+      "english": "boat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "工作日",
+      "pinyin": "gōngzuòrì",
+      "pos": "n.",
+      "english": "weekday",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "地方",
+      "pinyin": "dìfang",
+      "pos": "n.",
+      "english": "place",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "pos": "n.",
+      "english": "a moment ago; just now",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "刮",
+      "pinyin": "guā",
+      "pos": "v.",
+      "english": "(of wind) blow",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "风",
+      "pinyin": "fēng",
+      "pos": "n.",
+      "english": "wind",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "新闻",
+      "pinyin": "xīnwén",
+      "pos": "n.",
+      "english": "news",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "伞",
+      "pinyin": "sǎn",
+      "pos": "n.",
+      "english": "umbrella",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "pos": "v.",
+      "english": "lend",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "pos": "m.",
+      "english": "for sth with a handle, or with its legs parted, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "雨衣",
+      "pinyin": "yǔyī",
+      "pos": "n.",
+      "english": "raincoat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "变",
+      "pinyin": "biàn",
+      "pos": "v.",
+      "english": "change",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "季节",
+      "pinyin": "jìjié",
+      "pos": "n.",
+      "english": "season",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "变化",
+      "pinyin": "biànhuà",
+      "pos": "v./n.",
+      "english": "change; variation",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "冬天",
+      "pinyin": "dōngtiān",
+      "pos": "n.",
+      "english": "winter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "常常",
+      "pinyin": "chángcháng",
+      "pos": "adv.",
+      "english": "often",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "关注",
+      "pinyin": "guānzhù",
+      "pos": "v.",
+      "english": "pay close attention",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "四季",
+      "pinyin": "sìjì",
+      "pos": "n.",
+      "english": "four seasons",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "春天",
+      "pinyin": "chūntiān",
+      "pos": "n.",
+      "english": "spring",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "夏天",
+      "pinyin": "xiàtiān",
+      "pos": "n.",
+      "english": "summer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "凉快",
+      "pinyin": "liángkuai",
+      "pos": "adj.",
+      "english": "comfortably cool",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "秋天",
+      "pinyin": "qiūtiān",
+      "pos": "n.",
+      "english": "autumn",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "叶子",
+      "pinyin": "yèzi",
+      "pos": "n.",
+      "english": "leaf",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "变成",
+      "pinyin": "biànchéng",
+      "pos": "v.",
+      "english": "become",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在街上，王一飞和白家月边走边聊。On the street, Wang Yifei and Bai Jiayue were chatting while walking.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "王老师，您看，这条街上的树都开花了。",
+          "pinyin": "Wáng lǎoshī, nín kàn, zhè tiáo jiē shàng de shù dōu kāihuā le.",
+          "english": "Teacher Wang, look, the trees on this street have all bloomed."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "上周我去公园坐船了，公园里的花也开了。",
+          "pinyin": "Shàng zhōu wǒ qù gōngyuán zuò chuán le, gōngyuán lǐ de huā yě kāi le.",
+          "english": "Last week I went to the park to take a boat ride, and the flowers in the park have bloomed too."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "天气这么好，下午我也想去公园坐船。",
+          "pinyin": "Tiānqì zhème hǎo, xiàwǔ wǒ yě xiǎng qù gōngyuán zuò chuán.",
+          "english": "The weather is so nice; I also want to go to the park for a boat ride this afternoon."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "去吧！今天是工作日，人应该不多。",
+          "pinyin": "Qù ba! Jīntiān shì gōngzuòrì, rén yīnggāi bù duō.",
+          "english": "Go ahead! Today is a weekday, so there shouldn't be many people."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "您有时间吗？我想跟您一起去。",
+          "pinyin": "Nín yǒu shíjiān ma? Wǒ xiǎng gēn nín yìqǐ qù.",
+          "english": "Do you have time? I'd like to go with you."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "我今天下午有课，不能去太远的地方。",
+          "pinyin": "Wǒ jīntiān xiàwǔ yǒu kè, bù néng qù tài yuǎn de dìfang.",
+          "english": "I have class this afternoon, so I can't go somewhere too far."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "那咱们换一天去？",
+          "pinyin": "Nà zánmen huàn yì tiān qù?",
+          "english": "Then shall we go another day?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "行。或者明天去，或者后天去，我给你打电话。",
+          "pinyin": "Xíng. Huòzhě míngtiān qù, huòzhě hòutiān qù, wǒ gěi nǐ dǎ diànhuà.",
+          "english": "Okay. Either we go tomorrow or the day after tomorrow; I'll call you."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在街上，王一飞和白家月一起散步。On the street, Wang Yifei and Bai Jiayue were taking a walk together.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "刚才还是大晴天呢，怎么突然就刮起风来了？",
+          "pinyin": "Gāngcái háishi dà qíngtiān ne, zěnme tūrán jiù guā qǐ fēng lái le?",
+          "english": "Just a moment ago it was bright and sunny; why did the wind suddenly start blowing?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "好像新闻里说今天有雨。",
+          "pinyin": "Hǎoxiàng xīnwén lǐ shuō jīntiān yǒu yǔ.",
+          "english": "It seems the news said there would be rain today."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "啊？我每天书包里都放着雨伞，就今天没带。",
+          "pinyin": "Á? Wǒ měitiān shūbāo lǐ dōu fàng zhe yǔsǎn, jiù jīntiān méi dài.",
+          "english": "Huh? I keep an umbrella in my schoolbag every day, and today is the only day I didn't bring it."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "我可以借给你，我车里有一把伞和一件雨衣。",
+          "pinyin": "Wǒ kěyǐ jiè gěi nǐ, wǒ chē lǐ yǒu yì bǎ sǎn hé yí jiàn yǔyī.",
+          "english": "I can lend you one; I have an umbrella and a raincoat in my car."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "谢谢，希望下午天气能变好。",
+          "pinyin": "Xièxie, xīwàng xiàwǔ tiānqì néng biàn hǎo.",
+          "english": "Thank you; I hope the weather gets better this afternoon."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "这个季节天气变化很快。",
+          "pinyin": "Zhège jìjié tiānqì biànhuà hěn kuài.",
+          "english": "The weather changes rapidly in this season."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "雨已经下起来了，咱们快点儿走吧。",
+          "pinyin": "Yǔ yǐjīng xià qǐlái le, zánmen kuài diǎnr zǒu ba.",
+          "english": "It has already started raining; let's walk a bit faster."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在教室里，王一飞和白家月躲雨。In the classroom, Wang Yifei and Bai Jiayue were taking shelter from the rain.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "您来这里已经一年多了，习惯了吧？",
+          "pinyin": "Nín lái zhèlǐ yǐjīng yì nián duō le, xíguàn le ba?",
+          "english": "You've been here for over a year now; you're used to it, right?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "别的早就习惯了，就是天气我还不太习惯。",
+          "pinyin": "Biéde zǎo jiù xíguàn le, jiùshì tiānqì wǒ hái bú tài xíguàn.",
+          "english": "I got used to everything else long ago; it's just the weather that I'm still not quite used to."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "为什么？您不喜欢这里的天气吗？",
+          "pinyin": "Wèishénme? Nín bù xǐhuan zhèlǐ de tiānqì ma?",
+          "english": "Why? Don't you like the weather here?"
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "我觉得冬天太冷了。",
+          "pinyin": "Wǒ juéde dōngtiān tài lěng le.",
+          "english": "I think winter is too cold."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "冬天虽然冷，但是下雪的时候特别漂亮。",
+          "pinyin": "Dōngtiān suīrán lěng, dànshì xiàxuě de shíhou tèbié piàoliang.",
+          "english": "Although winter is cold, it's especially pretty when it snows."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "我也喜欢雪。北京常常下雪，但听说今年就下了一次。",
+          "pinyin": "Wǒ yě xǐhuan xuě. Běijīng chángcháng xiàxuě, dàn tīngshuō jīnnián jiù xià le yí cì.",
+          "english": "I like snow too. It often snows in Beijing, but I heard it only snowed once this year."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我没关注过北京的天气，但是新闻里说过，今年冬天很多地方雪下得都少了。",
+          "pinyin": "Wǒ méi guānzhù guo Běijīng de tiānqì, dànshì xīnwén lǐ shuō guo, jīnnián dōngtiān hěn duō dìfang xuě xià de dōu shǎo le.",
+          "english": "I haven't paid attention to Beijing's weather, but the news said that in many places there was less snow this winter."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，王一飞在写日记。At home, Wang Yifei was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "我离开北京到这里工作一年多了。这一年多住下来，我还是更喜欢北京的四季。北京的春天最舒服，天气不冷不热。夏天白天很热，但是晚上比较凉快。秋天树上的叶子都变成了红色、黄色，非常漂亮。冬天不但冷，而且风很大，我最不喜欢冬天。每个人都有自己最喜欢的季节，你最喜欢哪个季节呢？",
+          "pinyin": "Wǒ líkāi Běijīng dào zhèlǐ gōngzuò yì nián duō le. Zhè yì nián duō zhù xiàlái, wǒ háishi gèng xǐhuan Běijīng de sìjì. Běijīng de chūntiān zuì shūfu, tiānqì bù lěng bú rè. Xiàtiān báitiān hěn rè, dànshì wǎnshang bǐjiào liángkuai. Qiūtiān shù shàng de yèzi dōu biànchéng le hóngsè, huángsè, fēicháng piàoliang. Dōngtiān búdàn lěng, érqiě fēng hěn dà, wǒ zuì bù xǐhuan dōngtiān. Měi gè rén dōu yǒu zìjǐ zuì xǐhuan de jìjié, nǐ zuì xǐhuan nǎge jìjié ne?",
+          "english": "I left Beijing to work here over a year ago. Having lived here for over a year, I still prefer Beijing's four seasons. Spring in Beijing is the most comfortable—the weather is neither cold nor hot. In summer it's very hot during the day, but relatively cool at night. In autumn the leaves on the trees all turn red and yellow, very beautiful. Winter is not only cold, but also very windy; I dislike winter the most. Everyone has their own favorite season—which season do you like best?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "选择复句“或者……，或者……”",
+      "title_en": "Alternative Complex Sentence “或者……，或者……”",
+      "explanation": "选择复句“或者……，或者……”表示在两个或多个可能的选项中选择一个，多用于口语。The alternative complex sentence “或者……，或者……” indicates a choice between two or more possibilities. It is commonly used in colloquial speech.",
+      "examples": [
+        {
+          "hanzi": "或者明天去，或者后天去，我给你打电话。",
+          "pinyin": "Huòzhě míngtiān qù, huòzhě hòutiān qù, wǒ gěi nǐ dǎ diànhuà.",
+          "english": "Either we go tomorrow or the day after tomorrow; I'll call you."
+        },
+        {
+          "hanzi": "我们或者今天去电影院看电影，或者明天在家看电影。",
+          "pinyin": "Wǒmen huòzhě jīntiān qù diànyǐngyuàn kàn diànyǐng, huòzhě míngtiān zài jiā kàn diànyǐng.",
+          "english": "We'll either go to the cinema to watch a movie today or watch a movie at home tomorrow."
+        },
+        {
+          "hanzi": "晚饭你自己选，或者吃中国菜，或者吃日本菜，或者吃泰国菜。",
+          "pinyin": "Wǎnfàn nǐ zìjǐ xuǎn, huòzhě chī Zhōngguó cài, huòzhě chī Rìběn cài, huòzhě chī Tàiguó cài.",
+          "english": "You choose dinner yourself: either eat Chinese food, or Japanese food, or Thai food."
+        }
+      ]
+    },
+    {
+      "title_zh": "趋向补语的引申用法（2）",
+      "title_en": "Extended Use of the Complement of Direction (2)",
+      "explanation": "趋向补语“起来”用在动词或形容词后，表示动作开始进行或进入一个新的状态。如果动词带宾语，宾语应该在“起”和“来”的中间。The complement of direction “起来” is used after a verb or an adjective to indicate the start of an action or the entry into a new state. If the verb takes an object, the object should be placed between “起” and “来”.",
+      "examples": [
+        {
+          "hanzi": "雨已经下起来了。",
+          "pinyin": "Yǔ yǐjīng xià qǐlái le.",
+          "english": "It has already started raining."
+        },
+        {
+          "hanzi": "最近天气热起来了。",
+          "pinyin": "Zuìjìn tiānqì rè qǐlái le.",
+          "english": "Recently the weather has started getting hot."
+        },
+        {
+          "hanzi": "怎么突然刮起风来了？",
+          "pinyin": "Zěnme tūrán guā qǐ fēng lái le?",
+          "english": "Why did the wind suddenly start blowing?"
+        }
+      ]
+    },
+    {
+      "title_zh": "范围副词“就”",
+      "title_en": "Adverb of Scope “就”",
+      "explanation": "范围副词“就”用在带有数量词的动词前面，表示说话人认为数量少、程度轻、时间短等意义。“就”用在名词或名词性主语前，表示例外情况。The adverb of scope “就” is used before a verb accompanied by a numeral-measure word to indicate small quantity, low degree, or short duration. “就” is placed before a noun or a nominal subject to indicate an exception.",
+      "examples": [
+        {
+          "hanzi": "北京常常下雪，但听说今年就下了一次。",
+          "pinyin": "Běijīng chángcháng xiàxuě, dàn tīngshuō jīnnián jiù xià le yí cì.",
+          "english": "It often snows in Beijing, but I heard it only snowed once this year."
+        },
+        {
+          "hanzi": "他昨天就看了十分钟书。",
+          "pinyin": "Tā zuótiān jiù kàn le shí fēnzhōng shū.",
+          "english": "He only read for ten minutes yesterday."
+        },
+        {
+          "hanzi": "我每天书包里都放着雨伞，就今天没带。",
+          "pinyin": "Wǒ měitiān shūbāo lǐ dōu fàng zhe yǔsǎn, jiù jīntiān méi dài.",
+          "english": "I keep an umbrella in my schoolbag every day; today is the only day I didn't bring it."
+        },
+        {
+          "hanzi": "你们点的菜都挺好吃的，就我点的这个菜不太好吃。",
+          "pinyin": "Nǐmen diǎn de cài dōu tǐng hǎochī de, jiù wǒ diǎn de zhège cài bú tài hǎochī.",
+          "english": "The dishes you ordered are all quite delicious; only this dish I ordered isn't very good."
+        }
+      ]
+    },
+    {
+      "title_zh": "趋向补语的引申用法（3）",
+      "title_en": "Extended Use of the Complement of Direction (3)",
+      "explanation": "趋向补语“下来”用在动词后，表示完成一个费时、费力、需要克服一定困难的动作行为。The complement of direction “下来” is used after a verb to indicate the completion of an action requiring considerable time, effort, or the overcoming of difficulties.",
+      "examples": [
+        {
+          "hanzi": "这一年多住下来，我还是更喜欢北京的四季。",
+          "pinyin": "Zhè yì nián duō zhù xiàlái, wǒ háishi gèng xǐhuan Běijīng de sìjì.",
+          "english": "Having lived here for over a year, I still prefer Beijing's four seasons."
+        },
+        {
+          "hanzi": "这半年练下来，他画画的水平提高了不少。",
+          "pinyin": "Zhè bàn nián liàn xiàlái, tā huàhuà de shuǐpíng tígāo le bùshǎo.",
+          "english": "After half a year of practicing, his painting skills have improved quite a bit."
+        },
+        {
+          "hanzi": "5000米的长跑比赛，没想到我跑下来了。",
+          "pinyin": "Wǔqiān mǐ de chángpǎo bǐsài, méi xiǎngdào wǒ pǎo xiàlái le.",
+          "english": "I didn't expect that I would finish running the 5000-meter long-distance race."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "A",
+          "question": "冬天 (dōngtiān)",
+          "answer": "Row 2, Picture 2 (snowy winter village)",
+          "filled_sentence": "A 冬天 — snowy winter scene",
+          "note": ""
+        },
+        {
+          "num": "B",
+          "question": "雨衣 (yǔyī)",
+          "answer": "Row 1, Picture 1 (person wearing a yellow raincoat in rain)",
+          "filled_sentence": "B 雨衣 — yellow raincoat",
+          "note": ""
+        },
+        {
+          "num": "C",
+          "question": "船 (chuán)",
+          "answer": "Row 1, Picture 2 (aerial view of boats on a river)",
+          "filled_sentence": "C 船 — boats on water",
+          "note": ""
+        },
+        {
+          "num": "D",
+          "question": "雨伞 (yǔsǎn)",
+          "answer": "Row 2, Picture 3 (hand holding an umbrella in the rain)",
+          "filled_sentence": "D 雨伞 — umbrella",
+          "note": ""
+        },
+        {
+          "num": "E",
+          "question": "公园 (gōngyuán)",
+          "answer": "Row 1, Picture 3 (park pavilion and green trees)",
+          "filled_sentence": "E 公园 — park",
+          "note": ""
+        },
+        {
+          "num": "F",
+          "question": "街 (jiē)",
+          "answer": "Row 2, Picture 1 (city street with crosswalk)",
+          "filled_sentence": "F 街 — city street",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "这条街的环境怎么样？ A 人很多 B 树很少 C 树都开花了",
+          "answer": "C",
+          "filled_sentence": "这条街上的树都开花了。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "(2)",
+          "question": "她们今天为什么不去公园？ A 今天天气不好 B 今天是工作日 C 王老师没时间",
+          "answer": "C",
+          "filled_sentence": "因为王老师今天下午有课，没时间。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "上周王一飞去公园做什么了？",
+          "answer": "她去公园坐船了。",
+          "filled_sentence": "上周王一飞去公园坐船了。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "白家月今天想做什么？",
+          "answer": "她下午想去公园坐船。",
+          "filled_sentence": "白家月今天下午想去公园坐船。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "她们可能什么时候去公园？",
+          "answer": "可能明天去，或者后天去。",
+          "filled_sentence": "她们可能明天或者后天去公园。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (Alternative Complex Sentence)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "明天天气不错，你打算做什么？ ________。",
+          "answer": "或者去公园坐船，或者去爬山",
+          "filled_sentence": "或者去公园坐船，或者去爬山。",
+          "note": "Sample answer using 或者……，或者……"
+        },
+        {
+          "num": "(2)",
+          "question": "你每天下课回家以后做什么？ ________。",
+          "answer": "或者看书，或者锻炼身体",
+          "filled_sentence": "或者看书，或者锻炼身体。",
+          "note": "Sample answer using 或者……，或者……"
+        },
+        {
+          "num": "(3)",
+          "question": "考完试你有什么打算？ ________。",
+          "answer": "或者去旅游，或者回家看父母",
+          "filled_sentence": "或者去旅游，或者回家看父母。",
+          "note": "Sample answer using 或者……，或者……"
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "新闻里说今天会是什么天气？ A 晴天 B 下雪 C 下雨",
+          "answer": "C",
+          "filled_sentence": "新闻里说今天有雨（下雨）。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "(2)",
+          "question": "这个季节的天气是什么样的？ A 变化很快 B 经常下雨 C 每天晴天",
+          "answer": "A",
+          "filled_sentence": "这个季节天气变化很快。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "白家月今天带雨伞了吗？",
+          "answer": "没有，就今天没带。",
+          "filled_sentence": "白家月今天没带雨伞。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "王一飞可以借给白家月什么？",
+          "answer": "一把伞或一件雨衣。",
+          "filled_sentence": "王一飞车里有一把伞和一件雨衣，可以借给她。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "她们现在要做什么？为什么？",
+          "answer": "她们要快点儿走，因为雨已经下起来了。",
+          "filled_sentence": "她们要快点儿走，因为雨已经下起来了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (Extended Use of Complement of Direction 2)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "看到那张照片，大家都________。",
+          "answer": "笑起来了",
+          "filled_sentence": "看到那张照片，大家都笑起来了。",
+          "note": "Sample answer using 起来."
+        },
+        {
+          "num": "(2)",
+          "question": "吃了药以后，他的身体________。",
+          "answer": "好起来了",
+          "filled_sentence": "吃了药以后，他的身体好起来了。",
+          "note": "Sample answer using 起来."
+        },
+        {
+          "num": "(3)",
+          "question": "他写完作业就________。",
+          "answer": "唱起歌来了 / 玩起游戏来了",
+          "filled_sentence": "他写完作业就唱起歌来了。",
+          "note": "Sample answer using 起来 with object."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "王一飞来这里多长时间了？ A 一年多了 B 两年多了 C 好多年了",
+          "answer": "A",
+          "filled_sentence": "王一飞来这里已经一年多了。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "(2)",
+          "question": "白家月是怎么知道今年很多地方都下雪少的？ A 看新闻 B 问王老师 C 听朋友说",
+          "answer": "A",
+          "filled_sentence": "白家月是在新闻里看到的。",
+          "note": "Based on Text 3: 新闻里说过。"
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "王一飞对什么还不太习惯？",
+          "answer": "对这里的天气还不太习惯。",
+          "filled_sentence": "王一飞对这里的天气还不太习惯。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "白家月为什么喜欢冬天？",
+          "answer": "因为下雪的时候特别漂亮。",
+          "filled_sentence": "白家月觉得冬天虽然冷，但是下雪的时候特别漂亮。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "新闻里说过什么？",
+          "answer": "新闻里说过，今年冬天很多地方雪下得都少了。",
+          "filled_sentence": "新闻里说过，今年冬天很多地方雪下得都少了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (Adverb of Scope 就)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "我昨天没睡好，________。",
+          "answer": "就睡了四个小时",
+          "filled_sentence": "我昨天没睡好，就睡了四个小时。",
+          "note": "Sample answer using 就 for small quantity/duration."
+        },
+        {
+          "num": "(2)",
+          "question": "这次考试大家都考得很好，________。",
+          "answer": "就我没考好",
+          "filled_sentence": "这次考试大家都考得很好，就我没考好。",
+          "note": "Sample answer using 就 for exception."
+        },
+        {
+          "num": "(3)",
+          "question": "我们班同学几乎都会打篮球，________。",
+          "answer": "就他不会",
+          "filled_sentence": "我们班同学几乎都会打篮球，就他不会。",
+          "note": "Sample answer using 就 for exception."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，选择正确答案。Listen to the text twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "王一飞喜欢哪个城市的四季？ A 北京 B 她工作的地方 C 没有冬天的城市",
+          "answer": "A",
+          "filled_sentence": "王一飞更喜欢北京的四季。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "(2)",
+          "question": "王一飞觉得北京哪个季节最舒服？ A 春天 B 夏天 C 秋天",
+          "answer": "A",
+          "filled_sentence": "北京的春天最舒服，天气不冷不热。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "朗读课文，读后回答问题。Read the text and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "北京的夏天是什么样的？",
+          "answer": "夏天白天很热，但是晚上比较凉快。",
+          "filled_sentence": "北京的夏天白天很热，但是晚上比较凉快。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "北京的秋天是什么样的？",
+          "answer": "秋天树上的叶子都变成了红色、黄色，非常漂亮。",
+          "filled_sentence": "北京的秋天树上的叶子都变成了红色、黄色，非常漂亮。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "王一飞为什么最不喜欢冬天？",
+          "answer": "因为北京的冬天不但冷，而且风很大。",
+          "filled_sentence": "因为冬天不但冷，而且风很大。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (Extended Use of Complement of Direction 3)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "谢谢你一直帮助我，才让我________。",
+          "answer": "坚持下来了",
+          "filled_sentence": "谢谢你一直帮助我，才让我坚持下来了。",
+          "note": "Sample answer using 下来."
+        },
+        {
+          "num": "(2)",
+          "question": "虽然外语很难学，可是我________。",
+          "answer": "学下来了 / 坚持下来了",
+          "filled_sentence": "虽然外语很难学，可是我学下来了。",
+          "note": "Sample answer using 下来."
+        },
+        {
+          "num": "(3)",
+          "question": "这本书对我来说很难，我用了一个月终于________。",
+          "answer": "读下来了 / 看下来了",
+          "filled_sentence": "这本书对我来说很难，我用了一个月终于读下来了。",
+          "note": "Sample answer using 下来."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises - 选词填空",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "突然________起风来了，可能会下雨。(A 刮 B 季节 C 把 D 借 E 地方)",
+          "answer": "A",
+          "filled_sentence": "突然刮起风来了，可能会下雨。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "我在昨天拍照的________等你，别走错了。(A 刮 B 季节 C 把 D 借 E 地方)",
+          "answer": "E",
+          "filled_sentence": "我在昨天拍照的地方等你，别走错了。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "这________雨伞不大不小，可以放在书包里。(A 刮 B 季节 C 把 D 借 E 地方)",
+          "answer": "C",
+          "filled_sentence": "这把雨伞不大不小，可以放在书包里。",
+          "note": ""
+        },
+        {
+          "num": "(4)",
+          "question": "我把这件雨衣________给你吧，我开车不需要穿。(A 刮 B 季节 C 把 D 借 E 地方)",
+          "answer": "D",
+          "filled_sentence": "我把这件雨衣借给你吧，我开车不需要穿。",
+          "note": ""
+        },
+        {
+          "num": "(5)",
+          "question": "这个________北京不冷不热，很多人都在这个时候来旅游。(A 刮 B 季节 C 把 D 借 E 地方)",
+          "answer": "B",
+          "filled_sentence": "这个季节北京不冷不热，很多人都在这个时候来旅游。",
+          "note": ""
+        },
+        {
+          "num": "(6)",
+          "question": "A: 这里的冬天________下雪吗？ B: 不是，每年就二月雪最多。(A 刚才 B 关注 C 变成 D 常常 E 变)",
+          "answer": "D",
+          "filled_sentence": "A: 这里的冬天常常下雪吗？",
+          "note": ""
+        },
+        {
+          "num": "(7)",
+          "question": "A: ________下大雨了，天气凉快了很多。 B: 没错，每天都能这么凉快就好了。(A 刚才 B 关注 C 变成 D 常常 E 变)",
+          "answer": "A",
+          "filled_sentence": "A: 刚才下大雨了，天气凉快了很多。",
+          "note": ""
+        },
+        {
+          "num": "(8)",
+          "question": "A: 这几天天气不好，我怕下午的飞机会晚点。 B: 放心吧，我一直在________天气，下午是晴天。(A 刚才 B 关注 C 变成 D 常常 E 变)",
+          "answer": "B",
+          "filled_sentence": "B: 放心吧，我一直在关注天气，下午是晴天。",
+          "note": ""
+        },
+        {
+          "num": "(9)",
+          "question": "A: 这里以前是一片草地（cǎodì, meadow），现在________了学校和医院。 B: 是啊，变化真大，都不认识了。(A 刚才 B 关注 C 变成 D 常常 E 变)",
+          "answer": "C",
+          "filled_sentence": "A: 这里以前是一片草地，现在变成了学校和医院。",
+          "note": ""
+        },
+        {
+          "num": "(10)",
+          "question": "A: 下了一晚上的雪，外面全都________白了。 B: 是的，太漂亮了！我是第一次见到这么大的雪，咱们出去看看吧。(A 刚才 B 关注 C 变成 D 常常 E 变)",
+          "answer": "E",
+          "filled_sentence": "A: 下了一晚上的雪，外面全都变白了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises - 看图描述",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 每次出门前我都会看一下天气，____忘了看。 B: 不用看也知道，现在____，可能要下雨。 A: 最近天气____。 B: 对，咱们还有很多时间，或者____，或者____去那里，对咱们来说都可以。",
+          "answer": "就今天 / 刮起风来了 / 变化很大（很快） / 明天 / 后天",
+          "filled_sentence": "A: 每次出门前我都会看一下天气，就今天忘了看。 B: 不用看也知道，现在刮起风来了，可能要下雨。 A: 最近天气变化很快。 B: 对，咱们还有很多时间，或者明天，或者后天去那里，对咱们来说都可以。",
+          "note": "Picture 1: palm trees blowing in strong wind."
+        },
+        {
+          "num": "2",
+          "question": "A: 今天早上还很热，刚才下完雨天气____多了。 B: 是啊，现在____，很舒服。 A: 下午可以出去拍照了吧？ B: 不一定，现在____，一会儿可能越刮越大。",
+          "answer": "凉快 / 不冷不热 / 刮起风来了",
+          "filled_sentence": "A: 今天早上还很热，刚才下完雨天气凉快多了。 B: 是啊，现在不冷不热，很舒服。 A: 下午可以出去拍照了吧？ B: 不一定，现在刮起风来了，一会儿可能越刮越大。",
+          "note": "Picture 2: rainy view through a window."
+        },
+        {
+          "num": "3",
+          "question": "A: ____说百花公园的花都开了，很多人都去拍照。 B: ____去过一次，看来我应该找机会去玩一玩。 B: 咱们今天下午就去吧？ A: 公园太大了，____要五个多小时，咱们还是周末（zhōumò, weekend）再去吧。",
+          "answer": "新闻里 / 我就 / 逛下来（走下来）",
+          "filled_sentence": "A: 新闻里说百花公园的花都开了，很多人都去拍照。 B: 我就去过一次，看来我应该找机会去玩一玩。 B: 咱们今天下午就去吧？ A: 公园太大了，走下来要五个多小时，咱们还是周末再去吧。",
+          "note": "Picture 3: flowers blooming in a park."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “不A不B”表示某个状态介于A和B之间，既不是A，也不是B，表达适中的程度。常用的有：不大不小、不多不少、不胖不瘦、不冷不热等。“不A不B” indicates a state between A and B (neither A nor B), expressing a moderate degree. Common examples are 不大不小, 不多不少, 不胖不瘦, 不冷不热, and so on.",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 中国四季的代表城市 Representative Cities of China's Four Seasons"
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "course": "HSK 2 Writing Book",
+  "lessons": [
+    {
+      "lesson_num": 1,
+      "title_zh": "她请我们吃了北京烤鸭",
+      "pinyin": "Tā qǐng wǒmen chīle Běijīng Kǎoyā",
+      "title_en": "She treated us to Peking Duck",
+      "characters": [
+        {
+          "char": "打",
+          "words": ["打电话"],
+          "sentence_zh": "请你给她打个电话。"
+        },
+        {
+          "char": "接",
+          "words": ["接人"],
+          "sentence_zh": "他让我去接一个人。"
+        },
+        {
+          "char": "冷",
+          "words": ["很冷"],
+          "sentence_zh": "北京现在很冷吧？"
+        },
+        {
+          "char": "次",
+          "words": ["这次"],
+          "sentence_zh": "我这次是一个人来的。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 2,
+      "title_zh": "还是打车去北大吧",
+      "pinyin": "Háishi dǎchē qù Běidà ba",
+      "title_en": "Let's take a taxi to Peking University instead",
+      "characters": [
+        {
+          "char": "间",
+          "words": ["二十间"],
+          "sentence_zh": "这儿有二十多间教室。"
+        },
+        {
+          "char": "问",
+          "words": ["问一下"],
+          "sentence_zh": "你还是问一下老师吧。"
+        },
+        {
+          "char": "过",
+          "words": ["过来"],
+          "sentence_zh": "你还是过来吧。"
+        },
+        {
+          "char": "远",
+          "words": ["不远"],
+          "sentence_zh": "不远，十多分钟就到了。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 3,
+      "title_zh": "我想去西安旅游",
+      "pinyin": "Wǒ xiǎng qù Xī'ān lǚyóu",
+      "title_en": "I want to visit Xi'an",
+      "characters": [
+        {
+          "char": "汉",
+          "words": ["汉字"],
+          "sentence_zh": "我每天都会写写汉字。"
+        },
+        {
+          "char": "洗",
+          "words": ["洗手"],
+          "sentence_zh": "饭前要洗洗手。"
+        },
+        {
+          "char": "家",
+          "words": ["在家"],
+          "sentence_zh": "你在家休息休息吧。"
+        },
+        {
+          "char": "完",
+          "words": ["做完"],
+          "sentence_zh": "我的工作做完了。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 4,
+      "title_zh": "你穿红色的很好看",
+      "pinyin": "Nǐ chuān hóngsè de hěn hǎokàn",
+      "title_en": "You look pretty good in red",
+      "characters": [
+        {
+          "char": "红",
+          "words": ["红色"],
+          "sentence_zh": "我没买过红色的。"
+        },
+        {
+          "char": "绿",
+          "words": ["绿色"],
+          "sentence_zh": "绿色的书包很好看。"
+        },
+        {
+          "char": "场",
+          "words": ["商场"],
+          "sentence_zh": "你去没去过那家商场？"
+        },
+        {
+          "char": "块",
+          "words": ["十块钱"],
+          "sentence_zh": "还是买那个十块钱的吧。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 5,
+      "title_zh": "第一次去中国朋友家",
+      "pinyin": "Dì-yī cì qù Zhōngguó péngyou jiā",
+      "title_en": "Visiting a Chinese friend's home for the first time",
+      "characters": [
+        {
+          "char": "茶",
+          "words": ["红茶"],
+          "sentence_zh": "红茶是朋友送来的。"
+        },
+        {
+          "char": "菜",
+          "words": ["中国菜"],
+          "sentence_zh": "我喜欢吃中国菜。"
+        },
+        {
+          "char": "店",
+          "words": ["酒店"],
+          "sentence_zh": "我们走回酒店吧。"
+        },
+        {
+          "char": "床",
+          "words": ["起床"],
+          "sentence_zh": "都八点了，起床吧。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 6,
+      "title_zh": "小雪，生日快乐！",
+      "pinyin": "Xiǎoxuě, shēngrì kuàilè!",
+      "title_en": "Happy birthday, Xiaoxue!",
+      "characters": [
+        {
+          "char": "笔",
+          "words": ["画笔"],
+          "sentence_zh": "桌子上有书、画笔什么的。"
+        },
+        {
+          "char": "第",
+          "words": ["第二"],
+          "sentence_zh": "你再好好地写一下第二个字。"
+        },
+        {
+          "char": "快",
+          "words": ["快乐"],
+          "sentence_zh": "我们每天都要快快乐乐的。"
+        },
+        {
+          "char": "忙",
+          "words": ["很忙"],
+          "sentence_zh": "他很忙，早早地去工作了。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 7,
+      "title_zh": "他篮球打得很好",
+      "pinyin": "Tā lánqiú dǎ de hěn hǎo",
+      "title_en": "He plays basketball very well",
+      "characters": [
+        {
+          "char": "跑",
+          "words": ["跑步"],
+          "sentence_zh": "他跑步跑得很快。"
+        },
+        {
+          "char": "踢",
+          "words": ["踢球"],
+          "sentence_zh": "他一到星期天就去踢球。"
+        },
+        {
+          "char": "往",
+          "words": ["往外"],
+          "sentence_zh": "你怎么一下课就往外跑？"
+        },
+        {
+          "char": "很",
+          "words": ["很好"],
+          "sentence_zh": "我写汉字写得很好。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 8,
+      "title_zh": "虽然你忘了，但是我记得",
+      "pinyin": "Suīrán nǐ wàng le, dànshì wǒ jìde",
+      "title_en": "Even though you forgot, I remembered",
+      "characters": [
+        {
+          "char": "饭",
+          "words": ["饭馆"],
+          "sentence_zh": "这家饭馆的菜很好吃。"
+        },
+        {
+          "char": "饺",
+          "words": ["饺子"],
+          "sentence_zh": "我觉得饺子比包子好吃。"
+        },
+        {
+          "char": "点",
+          "words": ["点菜"],
+          "sentence_zh": "我点了几个菜。"
+        },
+        {
+          "char": "热",
+          "words": ["很热"],
+          "sentence_zh": "房间里边很热，比外边还热。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 9,
+      "title_zh": "我去买杯奶茶",
+      "pinyin": "Wǒ qù mǎi bēi nǎichá",
+      "title_en": "I'm going to buy a cup of bubble tea",
+      "characters": [
+        {
+          "char": "校",
+          "words": ["学校"],
+          "sentence_zh": "我家离学校不远。"
+        },
+        {
+          "char": "样",
+          "words": ["这样"],
+          "sentence_zh": "我没穿过这样的衣服。"
+        },
+        {
+          "char": "吃",
+          "words": ["好吃"],
+          "sentence_zh": "我觉得饺子没有包子好吃。"
+        },
+        {
+          "char": "喝",
+          "words": ["好喝"],
+          "sentence_zh": "我觉得奶茶没有咖啡好喝。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 10,
+      "title_zh": "就要考试了",
+      "pinyin": "Jiù yào kǎoshì le",
+      "title_en": "The exam is coming",
+      "characters": [
+        {
+          "char": "词",
+          "words": ["生词"],
+          "sentence_zh": "要学习生词了，请打开书。"
+        },
+        {
+          "char": "试",
+          "words": ["考试"],
+          "sentence_zh": "我们快要考试了。"
+        },
+        {
+          "char": "昨",
+          "words": ["昨天"],
+          "sentence_zh": "昨天天气很好。"
+        },
+        {
+          "char": "明",
+          "words": ["明天"],
+          "sentence_zh": "你今天去还是明天去？"
+        }
+      ]
+    },
+    {
+      "lesson_num": 11,
+      "title_zh": "我最喜欢吃中国菜",
+      "pinyin": "Wǒ zuì xǐhuan chī Zhōngguó cài",
+      "title_en": "I like Chinese food the most",
+      "characters": [
+        {
+          "char": "他",
+          "words": ["他们"],
+          "sentence_zh": "他们穿着黑色的衣服。"
+        },
+        {
+          "char": "体",
+          "words": ["身体"],
+          "sentence_zh": "爷爷身体很好。"
+        },
+        {
+          "char": "病",
+          "words": ["生病"],
+          "sentence_zh": "你生病了，坐着吧。"
+        },
+        {
+          "char": "疼",
+          "words": ["头疼"],
+          "sentence_zh": "我头疼，不能动，一动就疼。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 12,
+      "title_zh": "这里比北京冷多了",
+      "pinyin": "Zhèlǐ bǐ Běijīng lěngduō le",
+      "title_en": "It's much colder here than in Beijing",
+      "characters": [
+        {
+          "char": "铁",
+          "words": ["地铁"],
+          "sentence_zh": "坐地铁比坐公交车快多了。"
+        },
+        {
+          "char": "钱",
+          "words": ["我的钱"],
+          "sentence_zh": "我的钱都花完了。"
+        },
+        {
+          "char": "阴",
+          "words": ["阴天"],
+          "sentence_zh": "今天是阴天，天气比昨天舒服得多。"
+        },
+        {
+          "char": "院",
+          "words": ["医院"],
+          "sentence_zh": "那家医院最近。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 13,
+      "title_zh": "我们爱上中文课",
+      "pinyin": "Wǒmen ài shàng Zhōngwén kè",
+      "title_en": "We love attending Chinese class",
+      "characters": [
+        {
+          "char": "都",
+          "words": ["都来了"],
+          "sentence_zh": "我们班同学都来了。"
+        },
+        {
+          "char": "那",
+          "words": ["那件"],
+          "sentence_zh": "这件衣服比那件好看一些。"
+        },
+        {
+          "char": "教",
+          "words": ["教中文", "教室"],
+          "sentence_zh": "王老师教我们中文。 / 这间教室比那间大一点儿。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 14,
+      "title_zh": "一个人过年多没意思啊",
+      "pinyin": "Yí gè rén guònián duō méi yìsi a",
+      "title_en": "It's boring to celebrate the Spring Festival alone",
+      "characters": [
+        {
+          "char": "眼",
+          "words": ["眼睛"],
+          "sentence_zh": "你看，那个女孩儿的眼睛多大啊！"
+        },
+        {
+          "char": "睡",
+          "words": ["睡觉"],
+          "sentence_zh": "她睡觉睡得很晚。"
+        },
+        {
+          "char": "站",
+          "words": ["站着", "火车站"],
+          "sentence_zh": "门口站着一个人。 / 火车站里有很多人。"
+        }
+      ]
+    },
+    {
+      "lesson_num": 15,
+      "title_zh": "我想再去一次中国",
+      "pinyin": "Wǒ xiǎng zài qù yí cì Zhōngguó",
+      "title_en": "I want to go to China again",
+      "characters": [
+        {
+          "char": "姐",
+          "words": ["姐姐"],
+          "sentence_zh": "姐姐昨天去了两次超市。"
+        },
+        {
+          "char": "姓",
+          "words": ["姓名"],
+          "sentence_zh": "请再说一下您的姓名。"
+        },
+        {
+          "char": "期",
+          "words": ["星期"],
+          "sentence_zh": "我在北京玩了一个星期。"
+        },
+        {
+          "char": "脑",
+          "words": ["电脑"],
+          "sentence_zh": "她左手拿着手机，右手拿着电脑。"
+        }
+      ]
+    }
+  ]
+}

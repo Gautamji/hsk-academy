@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { ALL_LESSONS, HSK1_LESSONS, HSK2_LESSONS, getLesson } from "@hsk/curriculum";
+import { ALL_LESSONS, HSK1_LESSONS, HSK2_LESSONS, HSK3_LESSONS, HSK4_LESSONS, getLesson } from "@hsk/curriculum";
 import {
   and,
   assessmentAttempts,
@@ -38,10 +38,19 @@ import { adminProcedure, protectedProcedure, publicProcedure, router, superAdmin
 export const appRouter = router({
   curriculum: router({
     list: publicProcedure
-      .input(z.object({ course: z.enum(["HSK1", "HSK2", "ALL"]).default("ALL") }).optional())
+      .input(z.object({ course: z.enum(["HSK1", "HSK2", "HSK3", "HSK4", "ALL"]).default("ALL") }).optional())
       .query(({ input }) => {
         const c = input?.course ?? "ALL";
-        const source = c === "HSK1" ? HSK1_LESSONS : c === "HSK2" ? HSK2_LESSONS : ALL_LESSONS;
+        const source =
+          c === "HSK1"
+            ? HSK1_LESSONS
+            : c === "HSK2"
+              ? HSK2_LESSONS
+              : c === "HSK3"
+                ? HSK3_LESSONS
+                : c === "HSK4"
+                  ? HSK4_LESSONS
+                  : ALL_LESSONS;
         return source.map((l) => ({
           course: l.course,
           lesson_num: l.lesson_num,
@@ -53,7 +62,7 @@ export const appRouter = router({
         }));
       }),
     byLesson: publicProcedure
-      .input(z.object({ course: z.enum(["HSK1", "HSK2"]), lessonNum: z.number().int().min(1).max(15) }))
+      .input(z.object({ course: z.enum(["HSK1", "HSK2", "HSK3", "HSK4"]), lessonNum: z.number().int().min(1).max(20) }))
       .query(({ input }) => {
         return getLesson(input.course, input.lessonNum) ?? null;
       }),
@@ -104,7 +113,7 @@ export const appRouter = router({
 
   classroom: router({
     createClass: teacherProcedure
-      .input(z.object({ name: z.string().min(2), courseLevel: z.enum(["HSK1", "HSK2", "BOTH"]).default("HSK1") }))
+      .input(z.object({ name: z.string().min(2), courseLevel: z.enum(["HSK1", "HSK2", "HSK3", "HSK4", "BOTH"]).default("HSK1") }))
       .mutation(async ({ ctx, input }) => {
         const id = crypto.randomUUID();
         const joinCode = `${input.courseLevel === "HSK2" ? "H2" : "H1"}-${Math.random().toString(36).substring(2, 6).toUpperCase()}`;
@@ -444,7 +453,7 @@ export const appRouter = router({
         z.object({
           classId: z.string(),
           title: z.string().min(2),
-          course: z.enum(["HSK1", "HSK2"]),
+          course: z.enum(["HSK1", "HSK2", "HSK3", "HSK4"]),
           lessonNum: z.number().int().min(1).max(15),
           skillType: z.enum(["full_lesson", "vocab", "grammar", "writing", "quiz", "video"]).default("full_lesson"),
           dueAtIso: z.string().optional(),
@@ -473,7 +482,7 @@ export const appRouter = router({
         z.object({
           studentEmail: z.string().email(),
           classId: z.string().optional(),
-          courseScope: z.enum(["HSK1", "HSK2", "ALL"]).default("ALL"),
+          courseScope: z.enum(["HSK1", "HSK2", "HSK3", "HSK4", "ALL"]).default("ALL"),
           note: z.string().optional(),
         })
       )
@@ -743,7 +752,7 @@ export const appRouter = router({
     saveLessonVideo: teacherProcedure
       .input(
         z.object({
-          course: z.enum(["HSK1", "HSK2"]),
+          course: z.enum(["HSK1", "HSK2", "HSK3", "HSK4"]),
           lessonNum: z.number().int().min(1).max(15),
           title: z.string().min(2),
           instructions: z.string().optional(),
@@ -768,7 +777,7 @@ export const appRouter = router({
       }),
 
     getLessonVideos: publicProcedure
-      .input(z.object({ course: z.enum(["HSK1", "HSK2"]), lessonNum: z.number().int().min(1).max(15) }))
+      .input(z.object({ course: z.enum(["HSK1", "HSK2", "HSK3", "HSK4"]), lessonNum: z.number().int().min(1).max(20) }))
       .query(async ({ ctx, input }) => {
         if (!ctx.db) return [];
         return ctx.db
@@ -1148,7 +1157,7 @@ export const appRouter = router({
     saveLessonStep: protectedProcedure
       .input(
         z.object({
-          course: z.enum(["HSK1", "HSK2"]),
+          course: z.enum(["HSK1", "HSK2", "HSK3", "HSK4"]),
           lessonNum: z.number().int().min(1).max(15),
           step: z.enum(["vocabDone", "dialogueDone", "grammarDone", "writingDone", "videoDone"]),
           quizScore: z.number().int().min(0).max(100).optional(),

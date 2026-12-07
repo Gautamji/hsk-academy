@@ -1,0 +1,818 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 14,
+  "title_zh": "这本书被别人借走了",
+  "title_en": "This book is checked out",
+  "objectives": [
+    {
+      "zh": "能听懂并介绍校园活动。",
+      "en": "Be able to understand and introduce campus activities."
+    },
+    {
+      "zh": "能听懂并表达对他人的鼓励。",
+      "en": "Be able to understand and express encouragement to others."
+    },
+    {
+      "zh": "掌握被动句（1）的用法，能表达被动意义。",
+      "en": "Master the use of passive sentences (1) to express the passive voice."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "词典",
+      "pinyin": "cídiǎn",
+      "pos": "n.",
+      "english": "dictionary",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "最好",
+      "pinyin": "zuìhǎo",
+      "pos": "adv.",
+      "english": "had better",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "pos": "m.",
+      "english": "commonly used to count class periods or sections of lessons",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "图书馆",
+      "pinyin": "túshūguǎn",
+      "pos": "n.",
+      "english": "library",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "pos": "prep.",
+      "english": "(used to indicate the passive voice) by",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "名人",
+      "pinyin": "míngrén",
+      "pos": "n.",
+      "english": "celebrity",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "故事",
+      "pinyin": "gùshi",
+      "pos": "n.",
+      "english": "story",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "pos": "conj.",
+      "english": "then",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "pos": "n.",
+      "english": "newspaper",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "忘记",
+      "pinyin": "wàngjì",
+      "pos": "v.",
+      "english": "forget",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "电子书",
+      "pinyin": "diànzǐshū",
+      "pos": "n.",
+      "english": "e-book",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "女生",
+      "pinyin": "nǚshēng",
+      "pos": "n.",
+      "english": "girl student",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "pos": "v.",
+      "english": "perform",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "节目",
+      "pinyin": "jiémù",
+      "pos": "n.",
+      "english": "program",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "怎么办",
+      "pinyin": "zěnme bàn",
+      "pos": "",
+      "english": "what to do",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "校长",
+      "pinyin": "xiàozhǎng",
+      "pos": "n.",
+      "english": "principal",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "面前",
+      "pinyin": "miànqián",
+      "pos": "n.",
+      "english": "presence",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "pos": "adv.",
+      "english": "somewhat; rather",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "pos": "v.",
+      "english": "believe",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "新年",
+      "pinyin": "xīnnián",
+      "pos": "n.",
+      "english": "New Year",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "班级",
+      "pinyin": "bānjí",
+      "pos": "n.",
+      "english": "classes and grades (in school)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "跳",
+      "pinyin": "tiào",
+      "pos": "v.",
+      "english": "jump",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "留学生",
+      "pinyin": "liúxuéshēng",
+      "pos": "n.",
+      "english": "international student; overseas student",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "最后",
+      "pinyin": "zuìhòu",
+      "pos": "n.",
+      "english": "the last; in the end",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一块儿",
+      "pinyin": "yíkuàir",
+      "pos": "adv./n.",
+      "english": "together; the same place",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "网站",
+      "pinyin": "wǎngzhàn",
+      "pos": "n.",
+      "english": "website",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "视频",
+      "pinyin": "shìpín",
+      "pos": "n.",
+      "english": "video",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在校园餐厅，李文和白家月在聊天儿。In the campus cafeteria, Li Wen and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我借的这本词典最好今天还，但是我没时间去。",
+          "pinyin": "Wǒ jiè de zhè běn cídiǎn zuìhǎo jīntiān huán, dànshì wǒ méi shíjiān qù.",
+          "english": "I'd better return this dictionary I borrowed today, but I don't have time to go."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "下午我只有两节课，可以帮你去图书馆还书。",
+          "pinyin": "Xiàwǔ wǒ zhǐyǒu liǎng jié kè, kěyǐ bāng nǐ qù túshūguǎn huán shū.",
+          "english": "I only have two classes this afternoon, so I can help you return the book to the library."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "那太谢谢了。你能再帮我借本书吗？",
+          "pinyin": "Nà tài xièxie le. Nǐ néng zài bāng wǒ jiè běn shū ma?",
+          "english": "Thank you so much. Could you also borrow a book for me?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "行，你告诉我书名。",
+          "pinyin": "Xíng, nǐ gàosu wǒ shūmíng.",
+          "english": "Sure, tell me the title of the book."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我把名字写在纸上吧。我去了好几次图书馆，这本书都被别人借走了。",
+          "pinyin": "Wǒ bǎ míngzi xiě zài zhǐ shang ba. Wǒ qù le hǎo jǐ cì túshūguǎn, zhè běn shū dōu bèi biérén jiè zǒu le.",
+          "english": "Let me write the name on a piece of paper. I went to the library several times, and this book was always checked out by someone else."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "《名人的故事》？我有这本书。明天我借给你吧。",
+          "pinyin": "“Míngrén de Gùshi”? Wǒ yǒu zhè běn shū. Míngtiān wǒ jiè gěi nǐ ba.",
+          "english": "“Stories of Celebrities”? I have this book. I'll lend it to you tomorrow."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在校园里，白家月和安妮在聊天儿。On campus, Bai Jiayue and Annie were chatting.",
+      "lines": [
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "今天下课早，你一会儿做什么？",
+          "pinyin": "Jīntiān xià kè zǎo, nǐ yíhuìr zuò shénme?",
+          "english": "Class ended early today. What are you going to do in a moment?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我今天忙得很，要先去图书馆借书，然后去游泳。",
+          "pinyin": "Wǒ jīntiān máng de hěn, yào xiān qù túshūguǎn jiè shū, ránhòu qù yóuyǒng.",
+          "english": "I'm very busy today. First I need to go to the library to borrow books, and then go swimming."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "咱们一起走吧，我想去图书馆看看中文报纸。",
+          "pinyin": "Zánmen yìqǐ zǒu ba, wǒ xiǎng qù túshūguǎn kànkan Zhōngwén bàozhǐ.",
+          "english": "Let's go together. I want to go to the library to read Chinese newspapers."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "等等，我的校园卡不见了，没有卡进不去图书馆。",
+          "pinyin": "Děngdeng, wǒ de xiàoyuánkǎ bújiàn le, méiyǒu kǎ jìn bu qù túshūguǎn.",
+          "english": "Wait a minute, my campus card is missing. Without the card I can't get into the library."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "你想想上一次用是什么时候？",
+          "pinyin": "Nǐ xiǎngxiang shàng yí cì yòng shì shénme shíhou?",
+          "english": "Think about when the last time you used it was?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我忘记了，可能被我放在家里了。",
+          "pinyin": "Wǒ wàngjì le, kěnéng bèi wǒ fàng zài jiā lǐ le.",
+          "english": "I forgot; maybe I left it at home."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "进不去图书馆也没关系，上网看看有没有电子书。",
+          "pinyin": "Jìn bu qù túshūguǎn yě méi guānxi, shàng wǎng kànkan yǒu méiyǒu diànzǐshū.",
+          "english": "It doesn't matter if you can't get into the library; go online and see if there are e-books."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "不行，我必须去，我还得帮李文还书呢。",
+          "pinyin": "Bù xíng, wǒ bìxū qù, wǒ hái děi bāng Lǐ Wén huán shū ne.",
+          "english": "No, I have to go. I still have to help Li Wen return a book."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在校园餐厅，李文和白家月边吃边聊。In the campus cafeteria, Li Wen and Bai Jiayue were chatting while eating.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "下周学校有晚会，你知道吗？",
+          "pinyin": "Xià zhōu xuéxiào yǒu wǎnhuì, nǐ zhīdào ma?",
+          "english": "The school is having an evening party next week, do you know?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "知道，我和几个女生要表演一个节目。你也参加吗？",
+          "pinyin": "Zhīdào, wǒ hé jǐ gè nǚshēng yào biǎoyǎn yí gè jiémù. Nǐ yě cānjiā ma?",
+          "english": "Yes, a few girls and I are going to perform a program. Are you participating too?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我想唱中文歌，但是还没找到人一起表演，不知道怎么办。",
+          "pinyin": "Wǒ xiǎng chàng Zhōngwén gē, dànshì hái méi zhǎodào rén yìqǐ biǎoyǎn, bù zhīdào zěnme bàn.",
+          "english": "I want to sing a Chinese song, but I haven't found anyone to perform with yet; I don't know what to do."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "找不到人，你就一个人唱吧。",
+          "pinyin": "Zhǎo bu dào rén, nǐ jiù yí gè rén chàng ba.",
+          "english": "If you can't find anyone, just sing by yourself."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "一想到要在校长、老师和那么多同学面前表演，我就有些紧张。",
+          "pinyin": "Yì xiǎngdào yào zài xiàozhǎng, lǎoshī hé nàme duō tóngxué miànqián biǎoyǎn, wǒ jiù yǒuxiē jǐnzhāng.",
+          "english": "As soon as I think about performing in front of the principal, teachers, and so many classmates, I get a little nervous."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "紧张什么啊，我们都喜欢听你唱歌，你要相信自己。",
+          "pinyin": "Jǐnzhāng shénme a, wǒmen dōu xǐhuan tīng nǐ chànggē, nǐ yào xiāngxìn zìjǐ.",
+          "english": "What's there to be nervous about? We all like listening to you sing; you need to believe in yourself."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，白家月在写日记。At home, Bai Jiayue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "昨天是我们学校的新年晚会，每个班级的同学都表演节目了。晚会是八点开始的，差不多十二点才结束。我一个晚上跟大家一起又唱又跳，开心极了，也累坏了。我最喜欢的节目是留学生们跳舞，最后老师和校长也被叫起来一块儿跳，特别有意思。过几天学校的网站上会有晚会的视频，我打算再看一遍。",
+          "pinyin": "Zuótiān shì wǒmen xuéxiào de Xīnnián wǎnhuì, měi gè bānjí de tóngxué dōu biǎoyǎn jiémù le. Wǎnhuì shì bā diǎn kāishǐ de, chàbuduō shí'èr diǎn cái jiéshù. Wǒ yí gè wǎnshang gēn dàjiā yìqǐ yòu chàng yòu tiào, kāixīn jíle, yě lèi huài le. Wǒ zuì xǐhuan de jiémù shì liúxuéshēngmen tiàowǔ, zuìhòu lǎoshī hé xiàozhǎng yě bèi jiào qǐlái yíkuàir tiào, tèbié yǒu yìsi. Guò jǐ tiān xuéxiào de wǎngzhàn shang huì yǒu wǎnhuì de shìpín, wǒ dǎsuàn zài kàn yí biàn.",
+          "english": "Yesterday was our school's New Year's party, and students from every class performed programs. The party started at eight o'clock and didn't end until almost twelve o'clock. All evening I sang and danced with everyone; I was extremely happy and also exhausted. My favorite program was the international students dancing; in the end, the teachers and the principal were also called up to dance together, which was especially fun. In a few days, there will be a video of the party on the school's website, and I plan to watch it again."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "point": "1. 被动句（1）Passive Sentences (1)",
+      "explanation": "汉语中用带“被”字的句子表达被动意义，突出主语受到了某个动作的影响，语气常带有被动、无奈、负面等色彩。副词和能愿动词放在“被”字前面，“被”字后面的宾语可以省略。基本结构：主语+被+宾语+动词+其他成分。In Chinese, sentences with “被” express the passive voice, emphasizing that the subject is affected by an action. These sentences often convey a sense of passivity, helplessness, or negativity. Adverbs and modal verbs are placed before “被”, and the object following “被” can be omitted. Basic structure: Subject + 被 + Object + Verb + Other Elements.",
+      "examples": [
+        {
+          "zh": "这本书被别人借走了。",
+          "en": "This book was borrowed by someone else."
+        },
+        {
+          "zh": "水果可能被弟弟吃了。",
+          "en": "The fruit might have been eaten by my younger brother."
+        },
+        {
+          "zh": "我们俩经常被叫错名字。",
+          "en": "The two of us are often called by the wrong names."
+        }
+      ]
+    },
+    {
+      "point": "2. 承接复句“先……，再/然后……” Successive Complex Sentence “先……，再/然后……”",
+      "explanation": "承接复句“先……，再/然后……”中，两个分句表示动作的先后顺序。In a successive complex sentence “先……，再/然后……”, the clauses indicate the chronological order of actions.",
+      "examples": [
+        {
+          "zh": "我要先去图书馆借书，然后去游泳。",
+          "en": "I will go to the library to borrow books first, and then go swimming."
+        },
+        {
+          "zh": "你先去买门票，再来这里找我。",
+          "en": "You go buy the entrance tickets first, then come find me here."
+        },
+        {
+          "zh": "你们先回房间休息一会儿，然后再出来吃晚饭。",
+          "en": "You all go back to your rooms to rest for a while first, and then come out to have dinner."
+        }
+      ]
+    },
+    {
+      "point": "3. 固定格式“×什么（啊）” Fixed Pattern “×什么（啊）”",
+      "explanation": "固定格式“×什么（啊）”通常用于否定对方的担忧、疑问或强调事实，带有反驳或安慰的语气。The fixed pattern “×什么（啊）” is often used to dismiss someone's concerns or doubts, or to emphasize a fact. It carries a tone of refutation or reassurance.",
+      "examples": [
+        {
+          "zh": "A：一想到要在校长、老师和那么多同学面前表演，我就有些紧张。 B：紧张什么啊，我们都喜欢听你唱歌，你要相信自己。",
+          "en": "A: Thinking about performing in front of the principal, teachers, and so many classmates makes me a little nervous. B: What's there to be nervous about? We all like listening to you sing; you must believe in yourself."
+        },
+        {
+          "zh": "A：我最近胖了很多，不想拍照了。 B：胖什么啊，你看起来不胖也不瘦。",
+          "en": "A: I've gained a lot of weight recently and don't want to take photos. B: What do you mean fat? You look neither fat nor thin."
+        },
+        {
+          "zh": "A：还有十分钟，快点儿走吧。 B：急什么啊，马上就到了。",
+          "en": "A: There's only ten minutes left, let's hurry up. B: What's the rush? We'll be there right away."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left: principal/graduation officials)",
+          "question": "A 词典  B 报纸  C 图书馆  D 电子书  E 班级  F 校长",
+          "answer": "F 校长",
+          "filled_sentence": "F 校长 (xiàozhǎng)",
+          "note": ""
+        },
+        {
+          "num": "2 (top-middle: open dictionary)",
+          "question": "A 词典  B 报纸  C 图书馆  D 电子书  E 班级  F 校长",
+          "answer": "A 词典",
+          "filled_sentence": "A 词典 (cídiǎn)",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right: large library)",
+          "question": "A 词典  B 报纸  C 图书馆  D 电子书  E 班级  F 校长",
+          "answer": "C 图书馆",
+          "filled_sentence": "C 图书馆 (túshūguǎn)",
+          "note": ""
+        },
+        {
+          "num": "4 (bottom-left: tablet reading e-book)",
+          "question": "A 词典  B 报纸  C 图书馆  D 电子书  E 班级  F 校长",
+          "answer": "D 电子书",
+          "filled_sentence": "D 电子书 (diànzǐshū)",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle: stack of newspapers)",
+          "question": "A 词典  B 报纸  C 图书馆  D 电子书  E 班级  F 校长",
+          "answer": "B 报纸",
+          "filled_sentence": "B 报纸 (bàozhǐ)",
+          "note": ""
+        },
+        {
+          "num": "6 (bottom-right: classroom)",
+          "question": "A 词典  B 报纸  C 图书馆  D 电子书  E 班级  F 校长",
+          "answer": "E 班级",
+          "filled_sentence": "E 班级 (bānjí)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力及问答 Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "白家月下午要帮李文做什么？ A 借词典  B 还词典  C 找一本书",
+          "answer": "B",
+          "filled_sentence": "B 还词典",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "白家月是怎么知道《名人的故事》这本书的？ A 她有一本  B 她听说过  C 她在图书馆借过",
+          "answer": "A",
+          "filled_sentence": "A 她有一本",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "李文请白家月帮他借什么书？",
+          "answer": "《名人的故事》。",
+          "filled_sentence": "李文请白家月帮他借《名人的故事》。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "李文为什么没借到这本书？",
+          "answer": "因为这本书都被别人借走了。",
+          "filled_sentence": "因为这本书都被别人借走了。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "李文把书名写在哪儿了？",
+          "answer": "写在纸上了。",
+          "filled_sentence": "李文把书名写在纸上了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 练习 Grammar 1 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你的自行车呢？ B：______。",
+          "answer": "我的自行车被朋友借走了",
+          "filled_sentence": "B：我的自行车被朋友借走了。",
+          "note": "Sample answer using 被."
+        },
+        {
+          "num": "2",
+          "question": "A：你怎么没带照相机？ B：______。",
+          "answer": "照相机被我忘在家里了 / 被弟弟拿走了",
+          "filled_sentence": "B：我的照相机被弟弟拿去用了。",
+          "note": "Sample answer using 被."
+        },
+        {
+          "num": "3",
+          "question": "A：我刚买的咖啡呢？ B：______。",
+          "answer": "可能被小明喝了",
+          "filled_sentence": "B：可能被小明喝了。",
+          "note": "Sample answer using 被."
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力及问答 Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "下课以后白家月要做什么？ A 去图书馆  B 找校园卡  C 跟陈天中去游泳",
+          "answer": "A",
+          "filled_sentence": "A 去图书馆",
+          "note": "She says 要先去图书馆借书，然后去游泳."
+        },
+        {
+          "num": "L2",
+          "question": "安妮觉得进不去图书馆可以怎么做？ A 找李文借书  B 上网借电子书  C 借朋友的校园卡",
+          "answer": "B",
+          "filled_sentence": "B 上网借电子书",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "下课以后安妮要做什么？",
+          "answer": "她想去图书馆看看中文报纸。",
+          "filled_sentence": "下课以后安妮想去图书馆看看中文报纸。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "白家月为什么不能进图书馆？",
+          "answer": "因为她的校园卡不见了，没有卡进不去图书馆。",
+          "filled_sentence": "因为白家月的校园卡不见了。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "白家月觉得校园卡可能在哪儿？",
+          "answer": "可能被她放在家里了。",
+          "filled_sentence": "白家月觉得校园卡可能被她放在家里了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 练习 Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：下课以后，你做什么？ B：______。",
+          "answer": "我先去吃饭，然后再去图书馆看书",
+          "filled_sentence": "B：我先去吃饭，然后去图书馆。",
+          "note": "Sample answer using 先……，再/然后……."
+        },
+        {
+          "num": "2",
+          "question": "A：考完试了，你有什么打算？ B：______。",
+          "answer": "我先回家休息几天，然后再去旅游",
+          "filled_sentence": "B：我先回家休息几天，然后再去旅游。",
+          "note": "Sample answer using 先……，再/然后……."
+        },
+        {
+          "num": "3",
+          "question": "A：听说你妈妈要来北京，你打算带她去哪儿玩？ B：______。",
+          "answer": "我们先去爬长城，然后再去吃北京菜",
+          "filled_sentence": "B：我打算先带她去故宫看看，然后再去吃北京菜。",
+          "note": "Sample answer using 先……，再/然后……."
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力及问答 Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "李文和白家月在说什么？ A 学校的晚会  B 学唱中文歌  C 参加唱歌比赛",
+          "answer": "A",
+          "filled_sentence": "A 学校的晚会",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "李文想怎么表演节目？ A 自己跳舞  B 一个人唱歌  C 找人一起表演",
+          "answer": "C",
+          "filled_sentence": "C 找人一起表演",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "白家月要在晚会上做什么？",
+          "answer": "她和几个女生要表演一个节目。",
+          "filled_sentence": "白家月和几个女生要表演一个节目。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "李文为什么紧张？",
+          "answer": "因为一想到要在校长、老师和那么多同学面前表演，他就有些紧张。",
+          "filled_sentence": "因为要在校长、老师和那么多同学面前表演，所以他有些紧张。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "听说李文有点儿紧张，白家月是怎么说的？",
+          "answer": "她说：“紧张什么啊，我们都喜欢听你唱歌，你要相信自己。”",
+          "filled_sentence": "白家月说：“紧张什么啊，我们都喜欢听你唱歌，你要相信自己。”",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 练习 Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这个地方太远了，走过去要很久。 B：______，走路十几分钟就到了。",
+          "answer": "远什么啊",
+          "filled_sentence": "B：远什么啊，走路十几分钟就到了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：这家饭馆的菜挺贵的，咱们换一家吧。 B：______，今天你生日，想吃什么就吃什么。",
+          "answer": "贵什么啊 / 换什么啊",
+          "filled_sentence": "B：贵什么啊，今天你生日，想吃什么就吃什么。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：明天就要考试了，我好紧张。 B：______，我们都相信你。",
+          "answer": "紧张什么啊",
+          "filled_sentence": "B：紧张什么啊，我们都相信你。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 听力及问答 Text 4 Listening & Comprehension",
+      "prompt": "听两遍课文，选择正确答案。/ 朗读课文，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "昨天的晚会谁表演节目了？ A 校长  B 一些老师  C 每个班级的同学",
+          "answer": "C",
+          "filled_sentence": "C 每个班级的同学",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "白家月为什么累坏了？ A 又唱又跳  B 给同学们拍照  C 表演了很多节目",
+          "answer": "A",
+          "filled_sentence": "A 又唱又跳",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "晚会是什么时候开始的？什么时候结束的？",
+          "answer": "晚会是八点开始的，差不多十二点才结束。",
+          "filled_sentence": "晚会是八点开始的，差不多十二点才结束。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "白家月最喜欢哪个节目？为什么？",
+          "answer": "她最喜欢留学生们跳舞，因为最后老师和校长也被叫起来一块儿跳，特别有意思。",
+          "filled_sentence": "她最喜欢的节目是留学生们跳舞，因为最后老师和校长也被叫起来一块儿跳，特别有意思。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "过几天白家月打算做什么？",
+          "answer": "她打算在学校网站上再看一遍晚会的视频。",
+          "filled_sentence": "过几天白家月打算在学校网站上再看一遍晚会的视频。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 选词填空 Comprehensive Exercises - Fill in the blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你今天看起来______难过，遇到什么问题了？（A 故事  B 最好  C 有些  D 一块儿  E 表演）",
+          "answer": "C",
+          "filled_sentence": "你今天看起来有些难过，遇到什么问题了？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "图书馆的这本书我已经看完了，我很喜欢这个______。（A 故事  B 最好  C 有些  D 一块儿  E 表演）",
+          "answer": "A",
+          "filled_sentence": "图书馆的这本书我已经看完了，我很喜欢这个故事。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "她读不懂中文报纸，你______把那个新闻给她讲一下。（A 故事  B 最好  C 有些  D 一块儿  E 表演）",
+          "answer": "B",
+          "filled_sentence": "她读不懂中文报纸，你最好把那个新闻给她讲一下。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "网站上已经可以看到晚会的视频了，咱们______看吧。（A 故事  B 最好  C 有些  D 一块儿  E 表演）",
+          "answer": "D",
+          "filled_sentence": "网站上已经可以看到晚会的视频了，咱们一块儿看吧。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "她学过______，可以跟你们一起准备这个节目。（A 故事  B 最好  C 有些  D 一块儿  E 表演）",
+          "answer": "E",
+          "filled_sentence": "她学过表演，可以跟你们一起准备这个节目。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：你要______自己，这次一定能比上次更好！ B：谢谢你，我会努力的。（A 最后  B 面前  C 相信  D 留学生  E 忘记）",
+          "answer": "C",
+          "filled_sentence": "A：你要相信自己，这次一定能比上次更好！",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：我刚才想说什么？突然就______了。 B：你再想想，我们刚才在说运动会的事情。（A 最后  B 面前  C 相信  D 留学生  E 忘记）",
+          "answer": "E",
+          "filled_sentence": "A：我刚才想说什么？突然就忘记了。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你们学校的______多吗？ B：越来越多，今年有三千多人。（A 最后  B 面前  C 相信  D 留学生  E 忘记）",
+          "answer": "D",
+          "filled_sentence": "A：你们学校的留学生多吗？",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：你唱歌唱得那么好听，为什么没参加昨天的晚会？ B：我不喜欢在很多人______表演。（A 最后  B 面前  C 相信  D 留学生  E 忘记）",
+          "answer": "B",
+          "filled_sentence": "B：我不喜欢在很多人面前表演。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：这次考试你考得怎么样？ B：我已经很努力了，希望______的成绩能好一些！（A 最后  B 面前  C 相信  D 留学生  E 忘记）",
+          "answer": "A",
+          "filled_sentence": "B：我已经很努力了，希望最后的成绩能好一些！",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 描述图片 Comprehensive Exercises - Describe the pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：明天的晚会你______什么节目？ B：我想唱歌，但是一想到______我就紧张。 A：______！你要相信自己，大家一定会喜欢的！ B：好吧，那我再练习一下。",
+          "answer": "表演 / 在那么多人面前表演 / 紧张什么啊",
+          "filled_sentence": "A：明天的晚会你表演什么节目？ B：我想唱歌，但是一想到在那么多人面前表演我就紧张。 A：紧张什么啊！你要相信自己，大家一定会喜欢的！ B：好吧，那我再练习一下。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：上次从图书馆借的书你还了吗？ B：还没有，那本书被______，他说今天晚上还给我。 A：明天是最后一天，你一定要带去图书馆。 B：好的，我回家先______，______。",
+          "answer": "朋友借走了 / 把书放进包里 / 然后明天带去图书馆",
+          "filled_sentence": "A：上次从图书馆借的书你还了吗？ B：还没有，那本书被朋友借走了，他说今天晚上还给我。 A：明天是最后一天，你一定要带去图书馆。 B：好的，我回家先找找书，然后明天带去图书馆还。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：昨天妈妈讲的故事你听完了吗？后来怎么样了？ B：我没听完，你听到哪里了？ A：我听到他们去找苹果，______我就睡觉了。 B：苹果被______，但是后面的故事我______。",
+          "answer": "然后 / 他们找到了（被小动物吃掉了） / 也忘记了",
+          "filled_sentence": "A：昨天妈妈讲的故事你听完了吗？后来怎么样了？ B：我没听完，你听到哪里了？ A：我听到他们去找苹果，然后我就睡觉了。 B：苹果被他们找到了，但是后面的故事我也忘记了。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": []
+}

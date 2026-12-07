@@ -1,0 +1,1057 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 17,
+  "title_zh": "运动让我更健康",
+  "title_en": "Exercise makes me healthier",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流健身方式、锻炼习惯等内容。",
+      "en": "Be able to understand and discuss fitness routines, exercise habits, and other related topics."
+    },
+    {
+      "zh": "能够口头或书面表达自己的健身经历和喜爱的运动。",
+      "en": "Be able to share your own fitness experiences and favorite sports orally or in writing."
+    },
+    {
+      "zh": "了解乒乓球在中国的发展和影响。",
+      "en": "Understand the development and impact of table tennis in China."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "路过",
+      "pinyin": "lùguò",
+      "pos": "v.",
+      "english": "pass by",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "趟",
+      "pinyin": "tàng",
+      "pos": "m.",
+      "english": "for a round trip",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "健身房",
+      "pinyin": "jiànshēnfáng",
+      "pos": "n.",
+      "english": "gym",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "健身",
+      "pinyin": "jiànshēn",
+      "pos": "v.",
+      "english": "keep fit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "体重",
+      "pinyin": "tǐzhòng",
+      "pos": "n.",
+      "english": "(body) weight",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "会员",
+      "pinyin": "huìyuán",
+      "pos": "n.",
+      "english": "member",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "饼干",
+      "pinyin": "bǐnggān",
+      "pos": "n.",
+      "english": "biscuit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "酸奶",
+      "pinyin": "suānnǎi",
+      "pos": "n.",
+      "english": "yogurt",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "果汁",
+      "pinyin": "guǒzhī",
+      "pos": "n.",
+      "english": "fruit juice",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "教练",
+      "pinyin": "jiàoliàn",
+      "pos": "n.",
+      "english": "coach",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "动作",
+      "pinyin": "dòngzuò",
+      "pos": "n.",
+      "english": "movement",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "科学",
+      "pinyin": "kēxué",
+      "pos": "adj./n.",
+      "english": "scientific; science",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "受伤",
+      "pinyin": "shòushāng",
+      "pos": "v.",
+      "english": "be injured",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "操场",
+      "pinyin": "cāochǎng",
+      "pos": "n.",
+      "english": "playground",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "其中",
+      "pinyin": "qízhōng",
+      "pos": "n.",
+      "english": "among them",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "之",
+      "pinyin": "zhī",
+      "pos": "part.",
+      "english": "used between an attribute and the word it modifies",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "火",
+      "pinyin": "huǒ",
+      "pos": "adj./n.",
+      "english": "popular; fire",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好处",
+      "pinyin": "hǎochù",
+      "pos": "n.",
+      "english": "benefit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "设备",
+      "pinyin": "shèbèi",
+      "pos": "n.",
+      "english": "equipment",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "全身",
+      "pinyin": "quánshēn",
+      "pos": "n.",
+      "english": "whole body",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "准确",
+      "pinyin": "zhǔnquè",
+      "pos": "adj.",
+      "english": "accurate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "仅仅",
+      "pinyin": "jǐnjǐn",
+      "pos": "adv.",
+      "english": "only",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "表扬",
+      "pinyin": "biǎoyáng",
+      "pos": "v.",
+      "english": "praise",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "进步",
+      "pinyin": "jìnbù",
+      "pos": "v./adj.",
+      "english": "progress; progressive",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "鼓励",
+      "pinyin": "gǔlì",
+      "pos": "v.",
+      "english": "encourage",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "帅",
+      "pinyin": "shuài",
+      "pos": "adj.",
+      "english": "handsome",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "乒乓球",
+      "pinyin": "pīngpāngqiú",
+      "pos": "n.",
+      "english": "table tennis",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "队",
+      "pinyin": "duì",
+      "pos": "n.",
+      "english": "team",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "项",
+      "pinyin": "xiàng",
+      "pos": "m.",
+      "english": "item",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "赢得",
+      "pinyin": "yíngdé",
+      "pos": "v.",
+      "english": "win",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "叫作",
+      "pinyin": "jiàozuò",
+      "pos": "v.",
+      "english": "be called",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "梦",
+      "pinyin": "mèng",
+      "pos": "n./v.",
+      "english": "dream",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不断",
+      "pinyin": "búduàn",
+      "pos": "adv./v.",
+      "english": "unceasingly; not stop",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "队员",
+      "pinyin": "duìyuán",
+      "pos": "n.",
+      "english": "team member",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "训练",
+      "pinyin": "xùnliàn",
+      "pos": "v.",
+      "english": "train",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "球队",
+      "pinyin": "qiúduì",
+      "pos": "n.",
+      "english": "(ball game) team",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "球迷",
+      "pinyin": "qiúmí",
+      "pos": "n.",
+      "english": "(ball game) fan",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "梦想",
+      "pinyin": "mèngxiǎng",
+      "pos": "n./v.",
+      "english": "dream; dream of",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大赛",
+      "pinyin": "dàsài",
+      "pos": "n.",
+      "english": "important event",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "赢",
+      "pinyin": "yíng",
+      "pos": "v.",
+      "english": "win",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "连",
+      "pinyin": "lián",
+      "pos": "prep.",
+      "english": "even",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在公司，王一雪准备下班，跟杨同乐打了个招呼。At the company, Wang Yixue was getting ready to leave for the day and went over to say goodbye to Yang Tongle.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "下班了！同乐，我今天正好要路过你们家那边，用不用我开车送你？",
+          "pinyin": "Xiàbān le! Tónglè, wǒ jīntiān zhènghǎo yào lùguò nǐmen jiā nàbiān, yòng bu yòng wǒ kāichē sòng nǐ?",
+          "english": "Off work! Tongle, I happen to be passing by your neighborhood today—do you need me to drive you home?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "谢谢一雪姐，不过您走您的吧，我一会儿还要去一趟健身房。",
+          "pinyin": "Xièxie Yīxuě jiě, búguò nín zǒu nín de ba, wǒ yíhuìr hái yào qù yí tàng jiànshēnfáng.",
+          "english": "Thanks, Yixue, but you go ahead without me—I still need to make a trip to the gym in a bit."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "去健身房？你什么时候开始健身的？",
+          "pinyin": "Qù jiànshēnfáng? Nǐ shénme shíhou kāishǐ jiànshēn de?",
+          "english": "Going to the gym? When did you start working out?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "我上个星期发现单位旁边新开了一家健身房。我最近体重增加了不少，正好想运动一下，就进去看了看。",
+          "pinyin": "Wǒ shàng ge xīngqī fāxiàn dānwèi pángbiān xīn kāi le yì jiā jiànshēnfáng. Wǒ zuìjìn tǐzhòng zēngjiā le bùshǎo, zhènghǎo xiǎng yùndòng yíxià, jiù jìnqù kàn le kan.",
+          "english": "Last week I noticed a new gym opened next to our workplace. I've gained quite a bit of weight lately and was just thinking about exercising, so I went in to take a look."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "感觉怎么样？",
+          "pinyin": "Gǎnjué zěnmeyàng?",
+          "english": "How did it feel?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "挺不错的。当时正好有打折活动，我就办了一张会员卡。",
+          "pinyin": "Tǐng búcuò de. Dāngshí zhènghǎo yǒu dǎzhé huódòng, wǒ jiù bàn le yì zhāng huìyuánkǎ.",
+          "english": "Pretty good. There happened to be a discount promotion at the time, so I got a membership card."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在公司，王一雪和杨同乐下班后在聊天儿。At the company, Wang Yixue and Yang Tongle were chatting after work.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "同乐，你晚上不吃饭就去健身，不会饿吗？",
+          "pinyin": "Tónglè, nǐ wǎnshang bù chīfàn jiù qù jiànshēn, bú huì è ma?",
+          "english": "Tongle, going to work out in the evening without eating dinner—won't you be hungry?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "我带了饼干、酸奶和果汁，一会儿吃完了再去。",
+          "pinyin": "Wǒ dài le bǐnggān, suānnǎi hé guǒzhī, yíhuìr chīwán le zài qù.",
+          "english": "I brought biscuits, yogurt, and fruit juice; I'll eat them in a bit and then go."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "那你为什么不在家附近找健身房？吃完晚饭，休息一下再去，不是更好吗？",
+          "pinyin": "Nà nǐ wèishénme bú zài jiā fùjìn zhǎo jiànshēnfáng? Chīwán wǎnfàn, xiūxi yíxià zài qù, bú shì gèng hǎo ma?",
+          "english": "Then why don't you find a gym near your home? Eating dinner, resting a bit, and then going—wouldn't that be better?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "离我家最近的健身房也要坐两站公交车，一来一回得半个小时，太浪费时间了。",
+          "pinyin": "Lí wǒ jiā zuì jìn de jiànshēnfáng yě yào zuò liǎng zhàn gōngjiāochē, yì lái yì huí děi bàn ge xiǎoshí, tài làngfèi shíjiān le.",
+          "english": "Even the gym closest to my home requires a two-stop bus ride; round trip takes half an hour—it's too much of a waste of time."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "确实。那这家健身房的教练怎么样？",
+          "pinyin": "Quèshí. Nà zhè jiā jiànshēnfáng de jiàoliàn zěnmeyàng?",
+          "english": "Indeed. So how are the coaches at this gym?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "教练很热情，也非常专业，动作讲得很清楚。",
+          "pinyin": "Jiàoliàn hěn rèqíng, yě fēicháng zhuānyè, dòngzuò jiǎng de hěn qīngchu.",
+          "english": "The coaches are very enthusiastic and also very professional; they explain the movements very clearly."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "听你这么一说，我也想试试了。我现在都是在家看着视频练，动作不一定标准。",
+          "pinyin": "Tīng nǐ zhème yì shuō, wǒ yě xiǎng shìshi le. Wǒ xiànzài dōu shì zài jiā kànzhe shìpín liàn, dòngzuò bù yídìng biāozhǔn.",
+          "english": "Hearing you say that, I want to try it too. Right now I always practice at home watching videos, so my movements aren't necessarily standard."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "好啊，那您也来吧。锻炼要科学，否则容易受伤。",
+          "pinyin": "Hǎo a, nà nín yě lái ba. Duànliàn yào kēxué, fǒuzé róngyì shòushāng.",
+          "english": "Great, then come join too! Exercise needs to be scientific, otherwise it's easy to get injured."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "杨同乐的健身情况 Yang Tongle's Fitness Experience",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "有人爱在操场跑步，有人喜欢通过打球锻炼身体，还有一部分人愿意去健身房健身，杨同乐就是其中之一。",
+          "pinyin": "Yǒurén ài zài cāochǎng pǎobù, yǒurén xǐhuan tōngguò dǎqiú duànliàn shēntǐ, hái yǒu yí bùfen rén yuànyì qù jiànshēnfáng jiànshēn, Yáng Tónglè jiù shì qízhōng zhī yī.",
+          "english": "Some people love running on the track/playground, some like exercising by playing ball games, and some prefer going to the gym to work out—Yang Tongle is one of them."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "杨同乐认为健身房火起来是因为它有很多好处——环境好、设备全，可以锻炼全身。另外，健身房里一般还有专业教练，能帮助大家把动作做准确，练习的效果也更好。",
+          "pinyin": "Yáng Tónglè rènwéi jiànshēnfáng huǒ qǐlái shì yīnwèi tā yǒu hěn duō hǎochù——huánjìng hǎo, shèbèi quán, kěyǐ duànliàn quánshēn. Lìngwài, jiànshēnfáng lǐ yìbān hái yǒu zhuānyè jiàoliàn, néng bāngzhù dàjiā bǎ dòngzuò zuò zhǔnquè, liànxí de xiàoguǒ yě gèng hǎo.",
+          "english": "Yang Tongle believes gyms have become popular because they have many benefits—a good environment, complete equipment, and the ability to train the whole body. In addition, gyms generally have professional coaches who can help everyone perform movements accurately, making the training results even better."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "仅仅经过一个月左右的锻炼，杨同乐就感觉自己的身体比以前更健康了。教练也表扬他取得了很大的进步，并鼓励他坚持下去，还说随着身体越来越好，人看起来也会更帅。",
+          "pinyin": "Jǐnjǐn jīngguò yí ge yuè zuǒyòu de duànliàn, Yáng Tónglè jiù gǎnjué zìjǐ de shēntǐ bǐ yǐqián gèng jiànkāng le. Jiàoliàn yě biǎoyáng tā qǔdé le hěn dà de jìnbù, bìng gǔlì tā jiānchí xiàqù, hái shuō suízhe shēntǐ yuèláiyuè hǎo, rén kàn qǐlái yě huì gèng shuài.",
+          "english": "After only about a month of working out, Yang Tongle felt that his body was healthier than before. The coach also praised him for making great progress and encouraged him to keep going, adding that as his body gets better and better, he will also look more handsome."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "中国的“国球” China's “National Ball”",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "中国乒乓球队非常有名，常在各项比赛中赢得第一名，被叫作“梦之队”。为了不断提高自己的水平，队员们每天都要进行严格的训练。正因为这样，球队才能在比赛中取得更好的成绩，获得更多球迷的喜爱。许多年轻的乒乓球运动员都有一个梦想，那就是进入国家队，参加世界大赛，为球队赢下比赛。",
+          "pinyin": "Zhōngguó pīngpāngqiúduì fēicháng yǒumíng, cháng zài gè xiàng bǐsài zhōng yíngdé dì-yī míng, bèi jiàozuò “Mèng zhī duì”. Wèile búduàn tígāo zìjǐ de shuǐpíng, duìyuánmen měitiān dōu yào jìnxíng yángé de xùnliàn. Zhèng yīnwèi zhèyàng, qiúduì cái néng zài bǐsài zhōng qǔdé gèng hǎo de chéngjì, huòdé gèng duō qiúmí de xǐ'ài. Xǔduō niánqīng de pīngpāngqiú yùndòngyuán dōu yǒu yí ge mèngxiǎng, nà jiù shì jìnrù guójiāduì, cānjiā shìjiè dàsài, wèi qiúduì yíngxià bǐsài.",
+          "english": "The Chinese table tennis team is very famous, often winning first place in various competitions, and is called the \"Dream Team.\" In order to continuously improve their level, the team members must undergo strict training every day. Precisely because of this, the team can achieve better results in competitions and win the love of more fans. Many young table tennis players have a dream, which is to enter the national team, participate in major world competitions, and win matches for the team."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "在中国，除了专业运动员，喜欢打乒乓球的普通人也特别多。连一些年龄比较大的老人都坚持打球，年轻人更是把它作为一种日常锻炼的方式。可以说，乒乓球是中国人生活中最常见的运动之一。",
+          "pinyin": "Zài Zhōngguó, chúle zhuānyè yùndòngyuán, xǐhuan dǎ pīngpāngqiú de pǔtōngrén yě tèbié duō. Lián yìxiē niánlíng bǐjiào dà de lǎorén dōu jiānchí dǎqiú, niánqīngrén gèng shì bǎ tā zuòwéi yì zhǒng rìcháng duànliàn de fāngshì. Kěyǐ shuō, pīngpāngqiú shì Zhōngguórén shēnghuó zhōng zuì chángjiàn de yùndòng zhī yī.",
+          "english": "In China, besides professional athletes, there are also especially many ordinary people who like playing table tennis. Even some relatively elderly people keep playing it, and young people even more so treat it as a daily form of exercise. It can be said that table tennis is one of the most common sports in Chinese people's lives."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“你×你的吧”",
+      "title_en": "Fixed Pattern “你×你的吧”",
+      "explanation": "固定格式“你×你的吧”表示各做各的事情，不需要一起做某事，常用于礼貌地拒绝。The fixed pattern “你×你的吧” indicates doing things separately rather than together. It is commonly used to politely decline an offer or invitation.",
+      "examples": [
+        {
+          "hanzi": "您走您的吧，我一会儿还要去一趟健身房。",
+          "pinyin": "Nín zǒu nín de ba, wǒ yíhuìr hái yào qù yí tàng jiànshēnfáng.",
+          "english": "You go ahead without me; I still have to make a trip to the gym in a bit."
+        },
+        {
+          "hanzi": "你忙你的吧，我自己就能完成。",
+          "pinyin": "Nǐ máng nǐ de ba, wǒ zìjǐ jiù néng wánchéng.",
+          "english": "Go ahead with your work; I can finish this myself."
+        },
+        {
+          "hanzi": "你们玩你们的吧，我今天想在家休息。",
+          "pinyin": "Nǐmen wán nǐmen de ba, wǒ jīntiān xiǎng zài jiā xiūxi.",
+          "english": "You guys go ahead and have fun; I want to rest at home today."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定短语“一A一B”",
+      "title_en": "Set Phrase “一A一B”",
+      "explanation": "固定短语“一A一B”表示对称或两个方面的情况，A和B为单字词。The set phrase “一A一B” describes parallel elements or two different aspects of a situation. A and B are single-character words.",
+      "examples": [
+        {
+          "hanzi": "一来一回得半个小时，太浪费时间了。",
+          "pinyin": "Yì lái yì huí děi bàn ge xiǎoshí, tài làngfèi shíjiān le.",
+          "english": "Going there and back takes half an hour; it's too much of a waste of time."
+        },
+        {
+          "hanzi": "她说话的声音不大，但是一字一句说得很清楚。",
+          "pinyin": "Tā shuōhuà de shēngyīn bú dà, dànshì yí zì yí jù shuō de hěn qīngchu.",
+          "english": "Her speaking voice isn't loud, but she speaks every word and sentence very clearly."
+        },
+        {
+          "hanzi": "记者（jìzhě, journalist）和运动员一问一答，谈到了很多比赛中的事情。",
+          "pinyin": "Jìzhě hé yùndòngyuán yí wèn yì dá, tándào le hěn duō bǐsài zhōng de shìqing.",
+          "english": "The journalist and the athlete had a Q&A, talking about many things during the competition."
+        }
+      ]
+    },
+    {
+      "title_zh": "兼语句“主语+表扬/批评+宾语1+动词+宾语2”",
+      "title_en": "Pivotal Sentence “Subject+表扬/批评+Object 1+Verb+Object 2”",
+      "explanation": "兼语句“主语+表扬/批评+宾语1+动词+宾语2”表示对某人所做的事情进行评价。The pivotal sentence “Subject+表扬/批评+Object 1+Verb+Object 2” is used to evaluate what someone has done.",
+      "examples": [
+        {
+          "hanzi": "教练也表扬他取得了很大的进步。",
+          "pinyin": "Jiàoliàn yě biǎoyáng tā qǔdé le hěn dà de jìnbù.",
+          "english": "The coach also praised him for making great progress."
+        },
+        {
+          "hanzi": "老师表扬白家月坚持每天学习中文。",
+          "pinyin": "Lǎoshī biǎoyáng Bái Jiāyuè jiānchí měitiān xuéxí Zhōngwén.",
+          "english": "The teacher praised Bai Jiayue for persisting in studying Chinese every day."
+        },
+        {
+          "hanzi": "经理批评他没有按时完成工作。",
+          "pinyin": "Jīnglǐ pīpíng tā méiyǒu ànshí wánchéng gōngzuò.",
+          "english": "The manager criticized him for not completing his work on time."
+        }
+      ]
+    },
+    {
+      "title_zh": "递进复句“连……也/都……，……更……”",
+      "title_en": "Progressive Complex Sentence “连……也/都……，……更……”",
+      "explanation": "递进复句“连……也/都……，……更……”表示通过强调一个极端的例子来说明一种情况。The progressive complex sentence “连……也/都……，……更……” illustrates a situation by emphasizing an extreme example.",
+      "examples": [
+        {
+          "hanzi": "连一些年龄比较大的老人都坚持打球，年轻人更是把它作为一种日常锻炼的方式。",
+          "pinyin": "Lián yìxiē niánlíng bǐjiào dà de lǎorén dōu jiānchí dǎqiú, niánqīngrén gèng shì bǎ tā zuòwéi yì zhǒng rìcháng duànliàn de fāngshì.",
+          "english": "Even some relatively elderly people persist in playing ball, and young people even more so treat it as a daily form of exercise."
+        },
+        {
+          "hanzi": "我有时候连老师说的话也听不懂，听广播就更难了。",
+          "pinyin": "Wǒ yǒu shíhou lián lǎoshī shuō de huà yě tīngbudǒng, tīng guǎngbō jiù gèng nán le.",
+          "english": "Sometimes I can't even understand what the teacher says, so listening to the radio is even harder."
+        },
+        {
+          "hanzi": "今天早上他连脸都没来得及洗，更没有时间准备早饭了。",
+          "pinyin": "Jīntiān zǎoshang tā lián liǎn dōu méi láidejí xǐ, gèng méiyǒu shíjiān zhǔnbèi zǎofàn le.",
+          "english": "This morning he didn't even have time to wash his face, let alone prepare breakfast."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (orange juice being poured into a glass)",
+          "answer": "C 果汁",
+          "filled_sentence": "C 果汁 (guǒzhī)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (a coach in a gym)",
+          "answer": "D 教练",
+          "filled_sentence": "D 教练 (jiàoliàn)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (a bowl of yogurt)",
+          "answer": "A 酸奶",
+          "filled_sentence": "A 酸奶 (suānnǎi)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (sports ground / running track)",
+          "answer": "E 操场",
+          "filled_sentence": "E 操场 (cāochǎng)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (gym with treadmills)",
+          "answer": "F 健身房",
+          "filled_sentence": "F 健身房 (jiànshēnfáng)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (chocolate chip biscuits/cookies)",
+          "answer": "B 饼干",
+          "filled_sentence": "B 饼干 (bǐnggān)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你去过健身房吗？你喜欢去健身房锻炼身体吗？",
+          "answer": "我去过健身房，我觉得去健身房锻炼身体很有效，因为那里设备很全。",
+          "filled_sentence": "我去过健身房，我觉得去健身房锻炼身体很有效，因为那里设备很全。",
+          "note": "Sample speaking answer."
+        },
+        {
+          "num": "2",
+          "question": "你喜欢看什么体育比赛？你有喜欢的运动员或球队吗？",
+          "answer": "我喜欢看乒乓球比赛，我最喜欢中国乒乓球队。",
+          "filled_sentence": "我喜欢看乒乓球比赛，我最喜欢中国乒乓球队。",
+          "note": "Sample speaking answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐一会儿要做什么？（ ） A 加班  B 去健身  C 办会员卡  D 开车送王一雪回家",
+          "answer": "B",
+          "filled_sentence": "杨同乐一会儿要去健身。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "2",
+          "question": "关于那家健身房，下列哪项正确？（ ） A 是新开的  B 非常便宜  C 离单位比较远  D 总有打折活动",
+          "answer": "A",
+          "filled_sentence": "那家健身房是单位旁边新开的。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions & Retelling",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐为什么想健身？",
+          "answer": "因为他最近体重增加了不少，正好想运动一下。",
+          "filled_sentence": "因为他最近体重增加了不少，正好想运动一下。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "杨同乐为什么办了会员卡？",
+          "answer": "因为那家健身房挺不错的，当时正好有打折活动。",
+          "filled_sentence": "因为那家健身房挺不错的，当时正好有打折活动。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (Grammar 1 Practice)",
+      "prompt": "完成对话。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你几点回来？我等你一起吃饭吧。 B：________。",
+          "answer": "你吃你的吧，我今晚要加班 / 你先吃你的吧，我回来晚",
+          "filled_sentence": "B：你吃你的吧，我今晚回来得比较晚。",
+          "note": "Sample answer using 你×你的吧."
+        },
+        {
+          "num": "2",
+          "question": "A：我有点儿累了，不想继续看这个电影了。 B：好，________。",
+          "answer": "那你休息你的吧，我自己看完",
+          "filled_sentence": "B：好，那你休息你的吧，我自己接着看。",
+          "note": "Sample answer using 你×你的吧."
+        },
+        {
+          "num": "3",
+          "question": "A：你________，我去接个电话。 B：好，我写完告诉你。",
+          "answer": "写你的吧",
+          "filled_sentence": "A：你写你的吧，我去接个电话。",
+          "note": "Sample answer using 你×你的吧."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐为什么不去家附近的健身房？（ ） A 太贵了  B 没有教练  C 环境不好  D 要花不少时间",
+          "answer": "D",
+          "filled_sentence": "因为离家最近的健身房一来一回得半个小时，要花不少时间。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "公司附近那家健身房的教练怎么样？（ ） A 很专业  B 力气大  C 讲得不清楚  D 动作不标准",
+          "answer": "A",
+          "filled_sentence": "公司附近那家健身房的教练很热情，也非常专业。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐去健身房前要做什么？",
+          "answer": "他要先把带的饼干、酸奶和果汁吃完再去。",
+          "filled_sentence": "他要先把带的饼干、酸奶和果汁吃完再去。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪为什么也想去健身房锻炼？",
+          "answer": "因为她现在都是在家看着视频练，动作不一定标准，而且听杨同乐说教练很专业，锻炼要科学，否则容易受伤。",
+          "filled_sentence": "因为她现在都是在家看着视频练，动作不一定标准，而且锻炼要科学，否则容易受伤。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (Grammar 2 Practice)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你怎么没去医院看病？ B：只是点儿小问题，而且________，所以就没去。",
+          "answer": "一来一回很麻烦 / 一来二去就好了",
+          "filled_sentence": "B：只是点儿小问题，而且一来一回太麻烦了，所以就没去。",
+          "note": "Sample answer using 一A一B."
+        },
+        {
+          "num": "2",
+          "question": "A：这两个房间怎么安排？ B：________，你们两个人住大的，我自己住小的。",
+          "answer": "一大一小",
+          "filled_sentence": "B：一大一小，你们两个人住大的，我自己住小的。",
+          "note": "Sample answer using 一A一B."
+        },
+        {
+          "num": "3",
+          "question": "A：您看这条裤子，怎么左腿和右腿________？ B：实在抱歉，我现在就给您换一条。",
+          "answer": "一长一短 / 一肥一瘦",
+          "filled_sentence": "A：您看这条裤子，怎么左腿和右腿一长一短？",
+          "note": "Sample answer using 一A一B."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐喜欢用什么方式锻炼？（ ） A 打球  B 游泳  C 去操场跑步  D 去健身房健身",
+          "answer": "D",
+          "filled_sentence": "杨同乐喜欢去健身房健身。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "关于杨同乐，下列哪项正确？（ ） A 身体更健康了  B 觉得课程简单  C 不喜欢他的教练  D 不想坚持健身了",
+          "answer": "A",
+          "filled_sentence": "经过一个月的锻炼，杨同乐感觉自己的身体更健康了。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "健身房为什么会火起来？",
+          "answer": "因为它有很多好处——环境好、设备全，可以锻炼全身，而且一般还有专业教练帮助大家把动作做准确，练习的效果也更好。",
+          "filled_sentence": "因为它有很多好处——环境好、设备全，可以锻炼全身，而且一般还有专业教练帮助大家把动作做准确。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "教练为什么表扬杨同乐？",
+          "answer": "因为杨同乐取得了很大的进步。",
+          "filled_sentence": "因为杨同乐取得了很大的进步。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (Grammar 3 Practice)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "经理表扬他________。（细心）",
+          "answer": "工作非常细心 / 做事很细心",
+          "filled_sentence": "经理表扬他工作非常细心。",
+          "note": "Sample answer using 主语+表扬/批评+宾语1+动词+宾语2."
+        },
+        {
+          "num": "2",
+          "question": "今天老师表扬我________。（成绩）",
+          "answer": "取得了好成绩 / 成绩进步很大",
+          "filled_sentence": "今天老师表扬我取得了好成绩。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "妈妈总是批评我________。（房间）",
+          "answer": "不收拾房间 / 把房间弄得很乱",
+          "filled_sentence": "妈妈总是批评我不收拾房间。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "中国乒乓球队为什么被叫作“梦之队”？（ ） A 队员很多  B 队员很年轻  C 经常赢得比赛  D 训练时间很长",
+          "answer": "C",
+          "filled_sentence": "因为中国乒乓球队常在各项比赛中赢得第一名，所以被叫作“梦之队”。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "关于乒乓球在中国的情况，下列哪项正确？（ ） A 老人最喜欢打乒乓球  B 只有运动员打乒乓球  C 年轻人不喜欢打乒乓球  D 乒乓球是最常见的运动之一",
+          "answer": "D",
+          "filled_sentence": "乒乓球是中国人生活中最常见的运动之一。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "乒乓球队为什么每天都要进行严格的训练？",
+          "answer": "为了不断提高自己的水平，在比赛中取得更好的成绩，获得更多球迷的喜爱。",
+          "filled_sentence": "为了不断提高自己的水平。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "许多年轻的乒乓球运动员有什么梦想？",
+          "answer": "进入国家队，参加世界大赛，为球队赢下比赛。",
+          "filled_sentence": "进入国家队，参加世界大赛，为球队赢下比赛。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (Grammar 4 Practice)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "受伤以后，他连走路都困难，________。",
+          "answer": "更不用说跑步了 / 更别提参加比赛了",
+          "filled_sentence": "受伤以后，他连走路都困难，更不用说跑步了。",
+          "note": "Sample answer using 连……也/都……，……更……."
+        },
+        {
+          "num": "2",
+          "question": "他连这么难的事情都能解决，________。",
+          "answer": "这点儿小问题就更容易解决了",
+          "filled_sentence": "他连这么难的事情都能解决，这点儿小问题就更容易解决了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "他________，硕士研究生课程就更难了。",
+          "answer": "连本科的课程都听不懂",
+          "filled_sentence": "他连本科的课程都听不懂，硕士研究生课程就更难了。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (Comprehensive Exercises - Fill in the blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 趟  B 科学  C 路过  D 会员  E 酸奶  F 健身)",
+      "items": [
+        {
+          "num": "1",
+          "question": "随着________的发展，人们的生活方式发生了很大的变化。",
+          "answer": "B 科学",
+          "filled_sentence": "随着科学的发展，人们的生活方式发生了很大的变化。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "昨天我在回家的路上________了一家新开的咖啡店。",
+          "answer": "C 路过",
+          "filled_sentence": "昨天我在回家的路上路过了一家新开的咖啡店。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我吃完晚饭后都会去________，已经坚持两年多了。",
+          "answer": "F 健身",
+          "filled_sentence": "我吃完晚饭后都会去健身，已经坚持两年多了。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "她早上一般都会喝杯________，觉得这样对身体有好处。",
+          "answer": "E 酸奶",
+          "filled_sentence": "她早上一般都会喝杯酸奶，觉得这样对身体有好处。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "明天我要去一________上海，咱们下周再约时间见面吧。",
+          "answer": "A 趟",
+          "filled_sentence": "明天我要去一趟上海，咱们下周再约时间见面吧。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "楼下新开了一家超市，正在做活动，办________还送小礼物。",
+          "answer": "D 会员",
+          "filled_sentence": "楼下新开了一家超市，正在做活动，办会员还送小礼物。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (Comprehensive Exercises - Fill in the blanks)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (A 队  B 赢  C 准确  D 梦想  E 其中  F 不断)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：昨天的比赛结果怎么样？ B：三比二，我们球队最后________了。",
+          "answer": "B 赢",
+          "filled_sentence": "B：三比二，我们球队最后赢了。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你儿子以后想做什么工作？ B：他的________是当一名医生。",
+          "answer": "D 梦想",
+          "filled_sentence": "B：他的梦想是当一名医生。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：您看我这个句子写得对吗？ B：不太________，你再检查一下吧。",
+          "answer": "C 准确",
+          "filled_sentence": "B：不太准确，你再检查一下吧。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：你最近工作怎么样？ B：公司给我们的任务________增加，我们越来越忙了。",
+          "answer": "F 不断",
+          "filled_sentence": "B：公司给我们的任务不断增加，我们越来越忙了。",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：他们班参加羽毛球比赛的人多吗？ B：挺多的，________还有几个水平很高的。",
+          "answer": "E 其中",
+          "filled_sentence": "B：挺多的，其中还有几个水平很高的。",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：听说你进入了学校的乒乓球________？ B：没错，我很喜欢打乒乓球，而且打得很好。",
+          "answer": "A 队",
+          "filled_sentence": "A：听说你进入了学校的乒乓球队？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (Complete the passage)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. (A 只要方法科学  B 体重也一直增加  C 他决定去健身房锻炼  D 虽然他刚开始做得还不太标准)",
+      "items": [
+        {
+          "num": "1",
+          "question": "小张以前不太爱运动，下班以后常常在家看电视或玩手机，很少锻炼身体。时间长了，他感觉自己的身体越来越差，________，工作的时候还容易觉得累。",
+          "answer": "B",
+          "filled_sentence": "时间长了，他感觉自己的身体越来越差，体重也一直增加，工作的时候还容易觉得累。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "后来在朋友的建议下，________。教练先教了他一些最简单的动作。",
+          "answer": "C",
+          "filled_sentence": "后来在朋友的建议下，他决定去健身房锻炼。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "________，但他慢慢练、慢慢改，最后还是坚持了下来。",
+          "answer": "D",
+          "filled_sentence": "虽然他刚开始做得还不太标准，但他慢慢练、慢慢改，最后还是坚持了下来。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "现在，小张已经养成了运动的习惯。他觉得，________，并且坚持锻炼，就一定能取得不错的效果。",
+          "answer": "A",
+          "filled_sentence": "他觉得，只要方法科学，并且坚持锻炼，就一定能取得不错的效果。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (Make sentences from pictures)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "赢得 (picture of mother and daughter happily holding a trophy)",
+          "answer": "她在比赛中赢得了第一名。",
+          "filled_sentence": "她在比赛中赢得了第一名。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "受伤 (picture of a child with an injured ankle being treated)",
+          "answer": "她运动的时候不小心受伤了。",
+          "filled_sentence": "她运动的时候不小心受伤了。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "球迷 (picture of excited sports fans cheering)",
+          "answer": "球迷们都在为自己喜欢的球队加油。",
+          "filled_sentence": "球迷们都在为自己喜欢的球队加油。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 (Task-Based Activities)",
+      "prompt": "调查 Survey & 写作 Writing",
+      "items": [
+        {
+          "num": "1",
+          "question": "调查：请在班级中做一个调查，了解同学们的运动情况，包括是否有锻炼的习惯、锻炼的方式、选择这种方式的原因、每周锻炼的次数以及每次多长时间等等。",
+          "answer": "姓名 / 是否有锻炼的习惯 / 锻炼方式 / 原因 / 每周锻炼的次数和时长",
+          "filled_sentence": "调查同学们是否有锻炼的习惯、锻炼方式、原因及每周次数和时长。",
+          "note": "Class survey activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：学校运动会就要到了，老师希望了解同学们的运动情况。请你根据上面调查的内容，写一份调查报告，不少于140字。",
+          "answer": "为了迎接即将到来的学校运动会，我对班里同学们的运动情况进行了一次调查。调查发现，大部分同学都有锻炼的习惯。其中，一部分同学喜欢在操场跑步或打乒乓球，因为这些运动很方便；还有一部分同学选择去健身房锻炼，他们认为那里设备全、有专业教练，效果更好。大多数同学每周锻炼两到三次，每次半小时到一小时。大家普遍认为坚持运动能让自己更健康、更有精力。",
+          "filled_sentence": "为了迎接即将到来的学校运动会，我对班里同学们的运动情况进行了一次调查……",
+          "note": "Sample survey report (approx. 170 Chinese characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content: 从公园到手机：中国人的健身日常 From Parks to Apps: Everyday Fitness in China"
+  ]
+}

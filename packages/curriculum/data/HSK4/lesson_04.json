@@ -1,0 +1,985 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 4,
+  "title_zh": "很高兴能帮到你",
+  "title_en": "I'm glad I could help you",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流日常生活中寻求或提供帮助的话题。",
+      "en": "Be able to understand and discuss topics related to seeking or offering help in daily life."
+    },
+    {
+      "zh": "能够口头或书面表达不同出行方式及其优缺点。",
+      "en": "Be able to describe different ways of commuting and their advantages and disadvantages orally or in writing."
+    },
+    {
+      "zh": "了解中国城市中的便民服务。",
+      "en": "Understand convenience services in Chinese cities."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "啊",
+      "pinyin": "ā",
+      "pos": "int.",
+      "english": "ah; oh",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "停",
+      "pinyin": "tíng",
+      "pos": "v.",
+      "english": "stop; park (a car)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "交",
+      "pinyin": "jiāo",
+      "pos": "v.",
+      "english": "hand over",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "费",
+      "pinyin": "fèi",
+      "pos": "n./v.",
+      "english": "charges; fee; cost; expend",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "信号",
+      "pinyin": "xìnhào",
+      "pos": "n.",
+      "english": "signal",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感谢",
+      "pinyin": "gǎnxiè",
+      "pos": "v.",
+      "english": "thank",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "pos": "v.",
+      "english": "contact",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāngshì",
+      "pos": "n.",
+      "english": "way",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "客气",
+      "pinyin": "kèqi",
+      "pos": "v./adj.",
+      "english": "be polite/courteous; polite; courteous",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "剩",
+      "pinyin": "shèng",
+      "pos": "v.",
+      "english": "be left over",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "提",
+      "pinyin": "tí",
+      "pos": "v.",
+      "english": "carry (in one's hand with the arm hanging down)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "袋子",
+      "pinyin": "dàizi",
+      "pos": "n.",
+      "english": "bag",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "重",
+      "pinyin": "zhòng",
+      "pos": "adj./n.",
+      "english": "heavy; weight",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "算",
+      "pinyin": "suàn",
+      "pos": "v.",
+      "english": "count/regard as",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "再说",
+      "pinyin": "zàishuō",
+      "pos": "conj.",
+      "english": "what's more",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "之间",
+      "pinyin": "zhījiān",
+      "pos": "n.",
+      "english": "between",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "互相",
+      "pinyin": "hùxiāng",
+      "pos": "adv.",
+      "english": "mutually",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "辛苦",
+      "pinyin": "xīnkǔ",
+      "pos": "v./adj.",
+      "english": "go to great trouble; hard",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出行",
+      "pinyin": "chūxíng",
+      "pos": "v.",
+      "english": "commute; set out on a journey",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "距离",
+      "pinyin": "jùlí",
+      "pos": "n./v.",
+      "english": "distance; be away from",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "往往",
+      "pinyin": "wǎngwǎng",
+      "pos": "adv.",
+      "english": "often",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "既",
+      "pinyin": "jì",
+      "pos": "adv.",
+      "english": "as well as",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "电动车",
+      "pinyin": "diàndòngchē",
+      "pos": "n.",
+      "english": "e-bike",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "速度",
+      "pinyin": "sùdù",
+      "pos": "n.",
+      "english": "speed",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "充电",
+      "pinyin": "chōngdiàn",
+      "pos": "v.",
+      "english": "charge (a battery)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "流行",
+      "pinyin": "liúxíng",
+      "pos": "v.",
+      "english": "be popular",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "省",
+      "pinyin": "shěng",
+      "pos": "v.",
+      "english": "save",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "力气",
+      "pinyin": "lìqi",
+      "pos": "n.",
+      "english": "physical strength",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "乘客",
+      "pinyin": "chéngkè",
+      "pos": "n.",
+      "english": "passenger",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "购买",
+      "pinyin": "gòumǎi",
+      "pos": "v.",
+      "english": "buy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "食物",
+      "pinyin": "shíwù",
+      "pos": "n.",
+      "english": "food",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "免费",
+      "pinyin": "miǎnfèi",
+      "pos": "v.",
+      "english": "be free of charge",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "早餐",
+      "pinyin": "zǎocān",
+      "pos": "n.",
+      "english": "breakfast",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "来得及",
+      "pinyin": "láidejí",
+      "pos": "v.",
+      "english": "have enough time to do sth",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "鲜花",
+      "pinyin": "xiānhuā",
+      "pos": "n.",
+      "english": "fresh flower",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "顺便",
+      "pinyin": "shùnbiàn",
+      "pos": "adv.",
+      "english": "in passing; at one's own convenience",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "心情",
+      "pinyin": "xīnqíng",
+      "pos": "n.",
+      "english": "mood",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "更加",
+      "pinyin": "gèngjiā",
+      "pos": "adv.",
+      "english": "more",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "愉快",
+      "pinyin": "yúkuài",
+      "pos": "adj.",
+      "english": "joyful",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在地铁站，陈天中准备买票进站。At the subway station, Chen Tianzhong was about to buy a ticket and enter the station.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "啊，我的手机停机了！怎么办啊？",
+          "pinyin": "Ā, wǒ de shǒujī tíngjī le! Zěnme bàn a?",
+          "english": "Ah, my phone service got suspended! What should I do?"
+        },
+        {
+          "speaker": "路人 (Passerby)",
+          "hanzi": "你好，你看上去很着急，需要帮忙吗？",
+          "pinyin": "Nǐ hǎo, nǐ kànshàngqù hěn zháojí, xūyào bāngmáng ma?",
+          "english": "Hello, you look very anxious—do you need help?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我忘了交电话费，手机停机了。我没带现金，手机没有信号，上不了网，买不了地铁票了。",
+          "pinyin": "Wǒ wàng le jiāo diànhuàfèi, shǒujī tíngjī le. Wǒ méi dài xiànjīn, shǒujī méiyǒu xìnhào, shàngbuliǎo wǎng, mǎibuliǎo dìtiěpiào le.",
+          "english": "I forgot to pay my phone bill, so my phone service was suspended. I didn't bring cash, my phone has no signal, I can't get online, and I can't buy a subway ticket."
+        },
+        {
+          "speaker": "路人 (Passerby)",
+          "hanzi": "你要去哪儿？我帮你买张票。",
+          "pinyin": "Nǐ yào qù nǎr? Wǒ bāng nǐ mǎi zhāng piào.",
+          "english": "Where are you going? I'll buy a ticket for you."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "太感谢你了，我要去北京大学站。对了，能不能告诉我你的联系方式？我想把钱还给你。",
+          "pinyin": "Tài gǎnxiè nǐ le, wǒ yào qù Běijīng Dàxué zhàn. Duìle, néng bu néng gàosu wǒ nǐ de liánxì fāngshì? Wǒ xiǎng bǎ qián huán gěi nǐ.",
+          "english": "Thank you so much! I'm going to Peking University Station. By the way, could you tell me your contact info? I want to pay you back."
+        },
+        {
+          "speaker": "路人 (Passerby)",
+          "hanzi": "别客气，很高兴能帮到你。",
+          "pinyin": "Bié kèqi, hěn gāoxìng néng bāngdào nǐ.",
+          "english": "You're welcome, I'm glad I could help you."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在楼下，白家月遇到了住在同一层的邻居。Downstairs, Bai Jiayue met a neighbor who lived on the same floor.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "阿姨，您怎么站在这儿不上楼？",
+          "pinyin": "Āyí, nín zěnme zhàn zài zhèr bú shànglóu?",
+          "english": "Auntie, why are you standing here and not going upstairs?"
+        },
+        {
+          "speaker": "邻居 (Neighbor)",
+          "hanzi": "我开车去超市买了不少东西，刚拿过来了一些。我先休息一会儿，再去车里拿剩下的。",
+          "pinyin": "Wǒ kāichē qù chāoshì mǎi le bùshǎo dōngxi, gāng ná guòlái le yìxiē. Wǒ xiān xiūxi yìhuìr, zài qù chē lǐ ná shèngxià de.",
+          "english": "I drove to the supermarket and bought quite a lot of things, and just brought some over. I'm going to rest a bit first, then go get the rest from the car."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我正好要上楼，我帮您提上去吧。",
+          "pinyin": "Wǒ zhènghǎo yào shànglóu, wǒ bāng nín tí shàngqù ba.",
+          "english": "I happen to be going upstairs too—let me carry them up for you."
+        },
+        {
+          "speaker": "邻居 (Neighbor)",
+          "hanzi": "不用不用，这几个袋子太重了，我自己拿吧。",
+          "pinyin": "Búyòng búyòng, zhè jǐ gè dàizi tài zhòng le, wǒ zìjǐ ná ba.",
+          "english": "No need, no need, these bags are too heavy—I'll carry them myself."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "没事，我提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。",
+          "pinyin": "Méishì, wǒ tízhe zhèxiē dōngxi jiù suàn duànliàn shēntǐ le, zàishuō línjū zhījiān jiùshì yào hùxiāng bāngzhù a.",
+          "english": "It's fine, carrying these things counts as working out for me, and besides, neighbors are supposed to help each other out."
+        },
+        {
+          "speaker": "邻居 (Neighbor)",
+          "hanzi": "谢谢家月！那就辛苦你了。",
+          "pinyin": "Xièxie Jiāyuè! Nà jiù xīnkǔ nǐ le.",
+          "english": "Thank you, Jiayue! Sorry for the trouble."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "短距离出行的新选择 A New Option for Short Commutes",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "在城市里，人们出行的方式越来越多。短距离出行时，骑自行车往往是人们常见的选择。白家月就很喜欢骑车去学校，她觉得这样既方便，又能锻炼身体，还能保护环境。",
+          "pinyin": "Zài chéngshì lǐ, rénmen chūxíng de fāngshì yuèláiyuè duō. Duǎn jùlí chūxíng shí, qí zìxíngchē wǎngwǎng shì rénmen chángjiàn de xuǎnzé. Bái Jiāyuè jiù hěn xǐhuan qíchē qù xuéxiào, tā juéde zhèyàng jì fāngbiàn, yòu néng duànliàn shēntǐ, hái néng bǎohù huánjìng.",
+          "english": "In cities, people have more and more ways to commute. For short-distance trips, riding a bicycle is often a common choice. Bai Jiayue really likes riding a bike to school; she feels it is not only convenient, but also good exercise and good for protecting the environment."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "除了骑自行车，人们还会选择骑电动车。电动车速度快，价格不高，充电也很方便，所以越来越流行。陈天中平时也骑自行车，不过为了省力气，他最近打算买一辆电动车。",
+          "pinyin": "Chúle qí zìxíngchē, rénmen hái huì xuǎnzé qí diàndòngchē. Diàndòngchē sùdù kuài, jiàgé bù gāo, chōngdiàn yě hěn fāngbiàn, suǒyǐ yuèláiyuè liúxíng. Chén Tiānzhōng píngshí yě qí zìxíngchē, búguò wèile shěng lìqi, tā zuìjìn dǎsuàn mǎi yí liàng diàndòngchē.",
+          "english": "Besides riding bicycles, people also choose to ride e-bikes. E-bikes are fast, inexpensive, and easy to charge, so they are becoming more and more popular. Chen Tianzhong usually rides a bicycle too, though to save energy, he's recently planning to buy an e-bike."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "地铁站里的贴心服务 Thoughtful Services at Subway Stations",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "在中国，乘客可以在不少地铁站里直接扫码购买食物和饮料，有的地铁站还提供免费借雨伞、发雨衣等服务。",
+          "pinyin": "Zài Zhōngguó, chéngkè kěyǐ zài bùshǎo dìtiězhàn lǐ zhíjiē sǎomǎ gòumǎi shíwù hé yǐnliào, yǒude dìtiězhàn hái tígōng miǎnfèi jiè yǔsǎn, fā yǔyī děng fúwù.",
+          "english": "In China, passengers can scan QR codes directly in many subway stations to buy food and drinks, and some subway stations also offer services like free umbrella rentals and raincoats."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "有些地铁站附近公司比较多，工作日站里还有早餐车，没来得及吃早饭的人在这里就能买到热包子和牛奶等，省了不少时间。有的地铁站里甚至还有鲜花店，乘客下班时可以顺便买花送给家人。",
+          "pinyin": "Yǒuxiē dìtiězhàn fùjìn gōngsī bǐjiào duō, gōngzuòrì zhàn lǐ hái yǒu zǎocānchē, méi láidejí chī zǎofàn de rén zài zhèlǐ jiù néng mǎidào rè bāozi hé niúnǎi děng, shěng le bùshǎo shíjiān. Yǒude dìtiězhàn lǐ shènzhì hái yǒu xiānhuādiàn, chéngkè xiàbān shí kěyǐ shùnbiàn mǎi huā sònggěi jiārén.",
+          "english": "Some subway stations have many companies nearby, and on workdays there are breakfast carts inside the stations—people who didn't have time to eat breakfast can buy hot steamed buns, milk, etc. right there, saving a lot of time. Some subway stations even have flower shops, so passengers can conveniently buy flowers for their family on their way home from work."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "这些小小的服务，不仅方便了人们的出行，也让大家的兴心情变得更加愉快。",
+          "pinyin": "Zhèxiē xiǎoxiǎo de fúwù, bùjǐn fāngbiàn le rénmen de chūxíng, yě ràng dàjiā de xīnqíng biànde gèngjiā yúkuài.",
+          "english": "These small services not only make people's commutes more convenient, but also put everyone in a happier mood."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "可能补语“动词+得/不+了”",
+      "title_en": "Complement of Potentiality “Verb+得/不+了”",
+      "explanation": "“得了”“不了”放在动词后面或插入离合词中间，构成可能补语，表示动作或结果是否可能完成或实现。“得了” or “不了” can be placed after a verb, or inserted into a separable word, to form a complement of potentiality that indicates whether an action can be completed or a result can be achieved.",
+      "examples": [
+        {
+          "hanzi": "手机没有信号，上不了网，买不了地铁票了。",
+          "pinyin": "Shǒujī méiyǒu xìnhào, shàngbuliǎo wǎng, mǎibuliǎo dìtiěpiào le.",
+          "english": "My phone has no signal, I can't get online, and I can't buy a subway ticket."
+        },
+        {
+          "hanzi": "她刚才给我发信息，说她今天来不了了。",
+          "pinyin": "Tā gāngcái gěi wǒ fā xìnxī, shuō tā jīntiān láibuliǎo le.",
+          "english": "She just messaged me saying she can't come today."
+        },
+        {
+          "hanzi": "明天的足球比赛，你们班男生参加得了吗？",
+          "pinyin": "Míngtiān de zúqiú bǐsài, nǐmen bān nánshēng cānjiādeliǎo ma?",
+          "english": "Will the boys in your class be able to participate in tomorrow's soccer match?"
+        }
+      ]
+    },
+    {
+      "title_zh": "连词“再说”",
+      "title_en": "Conjunction “再说”",
+      "explanation": "连词“再说”用于说明一个理由或情况后，再补充一个理由或情况。The conjunction “再说” is used to add another reason or situation after one reason or situation has already been given.",
+      "examples": [
+        {
+          "hanzi": "我提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。",
+          "pinyin": "Wǒ tízhe zhèxiē dōngxi jiù suàn duànliàn shēntǐ le, zàishuō línjū zhījiān jiùshì yào hùxiāng bāngzhù a.",
+          "english": "Carrying these things counts as exercise for me, and besides, neighbors are supposed to help each other."
+        },
+        {
+          "hanzi": "今天太晚了，别去超市了，再说外面还在下雨呢。",
+          "pinyin": "Jīntiān tài wǎn le, bié qù chāoshì le, zàishuō wàimiàn hái zài xiàyǔ ne.",
+          "english": "It's too late today, don't go to the supermarket—besides, it's still raining outside."
+        },
+        {
+          "hanzi": "你就跟我们一起参加活动吧。你今天正好有时间，再说人多也更热闹。",
+          "pinyin": "Nǐ jiù gēn wǒmen yìqǐ cānjiā huódòng ba. Nǐ jīntiān zhènghǎo yǒu shíjiān, zàishuō rén duō yě gèng rènao.",
+          "english": "Just join the activity with us. You happen to have time today, and besides, the more people the livelier."
+        }
+      ]
+    },
+    {
+      "title_zh": "并列复句“既……，又/也……”",
+      "title_en": "Coordinate Complex Sentence “既……，又/也……”",
+      "explanation": "“既……，又/也……”用于连接形容词、动词或短语，表示同时具有几种性质或存在几种情况。“既……，又/也……” is used to connect adjectives, verbs, or phrases, indicating that several qualities or situations exist at the same time.",
+      "examples": [
+        {
+          "hanzi": "她觉得这样既方便，又能锻炼身体，还能保护环境。",
+          "pinyin": "Tā juéde zhèyàng jì fāngbiàn, yòu néng duànliàn shēntǐ, hái néng bǎohù huánjìng.",
+          "english": "She feels this is convenient, good exercise, and also protects the environment."
+        },
+        {
+          "hanzi": "这家饭馆的菜既好吃，又便宜。",
+          "pinyin": "Zhè jiā fànguǎn de cài jì hǎochī, yòu piányi.",
+          "english": "The food at this restaurant is both delicious and cheap."
+        },
+        {
+          "hanzi": "我很喜欢这门课程，既能提高中文水平，也能学到历史知识。",
+          "pinyin": "Wǒ hěn xǐhuan zhè mén kèchéng, jì néng tígāo Zhōngwén shuǐpíng, yě néng xuédào lìshǐ zhīshi.",
+          "english": "I really like this course; it can both improve my Chinese level and teach me historical knowledge."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定短语“来得及/来不及”",
+      "title_en": "Set Phrases “来得及/来不及”",
+      "explanation": "“来得及”表示还有时间，能够顾上或赶上；“来不及”表示因时间仓促，无法顾上或赶上。“来得及” means there is still time to do something or make it; “来不及” means there is not enough time, making it impossible to do so.",
+      "examples": [
+        {
+          "hanzi": "没来得及吃早饭的人在这里就能买到热包子和牛奶等。",
+          "pinyin": "Méi láidejí chī zǎofàn de rén zài zhèlǐ jiù néng mǎidào rè bāozi hé niúnǎi děng.",
+          "english": "People who didn't have time to eat breakfast can buy hot steamed buns and milk right here."
+        },
+        {
+          "hanzi": "你现在才告诉我，我来不及通知大家了。",
+          "pinyin": "Nǐ xiànzài cái gàosu wǒ, wǒ láibují tōngzhī dàjiā le.",
+          "english": "You're only telling me now—I don't have time to notify everyone."
+        },
+        {
+          "hanzi": "中午12点的飞机，咱们9点出发来得及吗？",
+          "pinyin": "Zhōngwǔ shí'èr diǎn de fēijī, zánmen jiǔ diǎn chūfā láidejí ma?",
+          "english": "For a 12 noon flight, will we make it if we leave at 9?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left)",
+          "question": "Picture of an e-bike/scooter",
+          "answer": "F 电动车 (diàndòngchē)",
+          "filled_sentence": "F 电动车",
+          "note": ""
+        },
+        {
+          "num": "2 (top-middle)",
+          "question": "Picture of passengers on a subway",
+          "answer": "D 乘客 (chéngkè)",
+          "filled_sentence": "D 乘客",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right)",
+          "question": "Picture of a tote bag",
+          "answer": "A 袋子 (dàizi)",
+          "filled_sentence": "A 袋子",
+          "note": ""
+        },
+        {
+          "num": "4 (bottom-left)",
+          "question": "Picture of hands holding fresh flowers",
+          "answer": "E 鲜花 (xiānhuā)",
+          "filled_sentence": "E 鲜花",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle)",
+          "question": "Picture of a woman making a heart gesture",
+          "answer": "B 感谢 (gǎnxiè)",
+          "filled_sentence": "B 感谢",
+          "note": ""
+        },
+        {
+          "num": "6 (bottom-right)",
+          "question": "Picture of breakfast (steamed buns and porridge)",
+          "answer": "C 早餐 (zǎocān)",
+          "filled_sentence": "C 早餐",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你帮助过别人吗？你是怎么提供帮助的？",
+          "answer": "我帮助过别人。有一次在地铁站，一位同学忘了带钱手机又停机了，我帮他买了一张地铁票。",
+          "filled_sentence": "我帮过同学买地铁票，或者帮邻居提重东西上楼。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "你最常用的出行方式是什么？为什么？",
+          "answer": "我最常用的出行方式是骑自行车和坐地铁，因为既方便又快，还能锻炼身体。",
+          "filled_sentence": "我最常用骑自行车和坐地铁，因为既方便又快。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening, Questions & Retell",
+      "prompt": "听对话，选择正确答案；回答问题及复述课文。",
+      "items": [
+        {
+          "num": "1",
+          "question": "陈天中的手机怎么了？ A 丢了 B 坏了 C 停机了 D 忘带了",
+          "answer": "C 停机了",
+          "filled_sentence": "陈天中忘了交电话费，手机停机了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "陈天中要去哪儿？ A 饭馆 B 机场 C 手机店 D 北京大学站",
+          "answer": "D 北京大学站",
+          "filled_sentence": "陈天中要去北京大学站。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "陈天中为什么很着急？",
+          "answer": "因为他忘了交电话费，手机停机了，没带现金，手机没有信号，上不了网，买不了地铁票了。",
+          "filled_sentence": "因为手机停机了、没信号、没带现金，买不了地铁票了。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "陈天中为什么想要那个人的联系方式？",
+          "answer": "因为他想把买票的钱还给那个人。",
+          "filled_sentence": "因为他想把钱还给那个人。",
+          "note": ""
+        },
+        {
+          "num": "5 (Retell)",
+          "question": "陈天中发现他的手机______，因为没有信号，______，自己也没带______，所以______地铁票了。这时，一个人看他很着急，就帮他______。陈天中很______，想要______，想把钱______。那个人说______，很高兴能帮到陈天中。",
+          "answer": "停机了；上不了网；现金；买不了；买了一张地铁票；感谢他；他的联系方式；还给他；别客气",
+          "filled_sentence": "陈天中发现他的手机停机了，因为没有信号，上不了网，自己也没带现金，所以买不了地铁票了。这时，一个人看他很着急，就帮他买了一张地铁票。陈天中很感谢他，想要他的联系方式，想把钱还给他。那个人说别客气，很高兴能帮到陈天中。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习",
+      "prompt": "完成对话。Complete the dialogues (using Verb+得/不+了).",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：咱们点的菜多不多？ B：______。",
+          "answer": "有点儿多，咱们两个人可能吃不了",
+          "filled_sentence": "B：有点儿多，咱们两个人可能吃不了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "A：老师，我病了，______。 B：好的，那你在家好好休息。",
+          "answer": "今天去不了学校上课了",
+          "filled_sentence": "A：老师，我病了，今天去不了学校上课了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A：我突然有点儿事，______。 B：好，你需要什么就告诉我，我帮你买。",
+          "answer": "去不了超市了",
+          "filled_sentence": "A：我突然有点儿事，去不了超市了。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Questions",
+      "prompt": "听对话，选择正确答案及回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月现在要做什么？ A 上楼 B 去超市 C 去邻居家 D 去锻炼身体",
+          "answer": "A 上楼",
+          "filled_sentence": "白家月正好要上楼。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月要帮邻居做什么？ A 开车 B 买东西 C 去车里拿东西 D 把东西提上楼",
+          "answer": "D 把东西提上楼",
+          "filled_sentence": "白家月帮邻居把东西提上楼。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "邻居为什么不上楼？",
+          "answer": "因为她买了重东西，刚拿过来一些，想先休息一会儿再去车里拿剩下的。",
+          "filled_sentence": "因为袋子太重，她想先休息一会儿再拿剩下的。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "白家月为什么帮邻居提东西？",
+          "answer": "因为她正好要上楼，提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助。",
+          "filled_sentence": "因为她正好上楼，提东西算锻炼身体，而且邻居之间要互相帮助。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习",
+      "prompt": "完成对话。Complete the dialogues (using 再说).",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你今天还出门吗？ B：______。",
+          "answer": "不出门了，我有点儿累，再说外面还在下雪呢",
+          "filled_sentence": "B：不出门了，我有点儿累，再说外面还在下雪呢。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "A：咱们要在这个小区租房子吗？ B：______。",
+          "answer": "好啊，这里房租合适，再说离地铁站也很近",
+          "filled_sentence": "B：好啊，这里房租合适，再说离地铁站也很近。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A：你觉得这条裤子怎么样？买不买？ B：______。",
+          "answer": "别买了，颜色不太合适，再说价格也太贵了",
+          "filled_sentence": "B：别买了，颜色不太合适，再说价格也太贵了。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening, Questions & Retell",
+      "prompt": "听课文，选择正确答案；回答问题及复述课文。",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月怎么去学校？ A 走路 B 坐地铁 C 骑自行车 D 骑电动车",
+          "answer": "C 骑自行车",
+          "filled_sentence": "白家月很喜欢骑自行车去学校。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "最近陈天中打算买什么？ A 手机 B 自行车 C 电动车 D 运动鞋",
+          "answer": "C 电动车",
+          "filled_sentence": "为了省力气，陈天中最近打算买一辆电动车。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "白家月为什么喜欢骑车？",
+          "answer": "她觉得这样既方便，又能锻炼身体，还能保护环境。",
+          "filled_sentence": "她觉得这样既方便，又能锻炼身体，还能保护环境。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "电动车为什么越来越流行？",
+          "answer": "因为电动车速度快，价格不高，充电也很方便。",
+          "filled_sentence": "因为电动车速度快，价格不高，充电也很方便。",
+          "note": ""
+        },
+        {
+          "num": "5 (Retell)",
+          "question": "在城市里，人们出行的方式______。______出行时，骑自行车往往是______。白家月就______，她觉得这样既______，又______，还______。除了______，人们还会选择______。电动车______，价格______，______也很方便，所以______。陈天中平时______，不过为了______，他最近______。",
+          "answer": "越来越多；短距离；人们常见的选择；很喜欢骑车去学校；方便；能锻炼身体；能保护环境；骑自行车；骑电动车；速度快；不高；充电；越来越流行；也骑自行车；省力气；打算买一辆电动车",
+          "filled_sentence": "在城市里，人们出行的方式越来越多。短距离出行时，骑自行车往往是人们常见的选择。白家月就很喜欢骑车去学校，她觉得这样既方便，又能锻炼身体，还能保护环境。除了骑自行车，人们还会选择骑电动车。电动车速度快，价格不高，充电也很方便，所以越来越流行。陈天中平时也骑自行车，不过为了省力气，他最近打算买一辆电动车。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习",
+      "prompt": "完成句子。Complete the sentences (using 既……，又/也……).",
+      "items": [
+        {
+          "num": "1",
+          "question": "我想买一辆电动车，因为______。（力气、速度）",
+          "answer": "电动车既省力气，速度又快",
+          "filled_sentence": "我想买一辆电动车，因为电动车既省力气，速度又快。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我常来这个公园跑步，这里______。（安静、漂亮）",
+          "answer": "既安静，又漂亮",
+          "filled_sentence": "我常来这个公园跑步，这里既安静，又漂亮。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我喜欢住在学校里面，______。（方便、安全）",
+          "answer": "既方便，又安全",
+          "filled_sentence": "我喜欢住在学校里面，既方便，又安全。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading & Questions",
+      "prompt": "快速阅读短文，选择正确答案及回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "根据课文，什么样的地铁站里最可能有早餐车？ A 很大的 B 附近公司多的 C 在学校旁边的 D 坐车乘客多的",
+          "answer": "B 附近公司多的",
+          "filled_sentence": "有些地铁站附近公司比较多，工作日站里还有早餐车。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "根据课文，人们在地铁站里最可能买到： A 包子 B 雨衣 C 雨伞 D 地图",
+          "answer": "A 包子",
+          "filled_sentence": "没来得及吃早饭的人在这里就能买到热包子和牛奶等。",
+          "note": "Raincoats and umbrellas are borrowed/distributed for free, not bought."
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "在中国，不少地铁站都提供什么服务？",
+          "answer": "乘客可以直接扫码购买食物和饮料，有的地铁站还提供免费借雨伞、发雨衣、早餐车以及鲜花店等服务。",
+          "filled_sentence": "提供扫码购买食物饮料、免费借雨伞、发雨衣、早餐车和鲜花店等服务。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "地铁站里的服务有什么作用？",
+          "answer": "不仅方便了人们的出行，也让各自的心情变得更加愉快。",
+          "filled_sentence": "不仅方便了人们的出行，也让大家的兴心情变得更加愉快。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 4 练习",
+      "prompt": "完成句子。Complete the sentences (using 来得及/来不及).",
+      "items": [
+        {
+          "num": "1",
+          "question": "别着急，还有15分钟，咱们______。",
+          "answer": "肯定来得及",
+          "filled_sentence": "别着急，还有15分钟，咱们肯定来得及。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "时间太晚了，你______，就住在我们这儿吧。",
+          "answer": "来不及回去了",
+          "filled_sentence": "时间太晚了，你来不及回去了，就住在我们这儿吧。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "你自己去吃午饭吧，我还要准备下午的会议材料，______。",
+          "answer": "来不及去吃了",
+          "filled_sentence": "你自己去吃午饭吧，我还要准备下午的会议材料，来不及去吃了。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "还______不少菜，我们带回家吃吧。（A 停 B 算 C 剩 D 联系 E 之间）",
+          "answer": "C 剩",
+          "filled_sentence": "还剩不少菜，我们带回家吃吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "外面的雨______了，咱们出去走走吧。",
+          "answer": "A 停",
+          "filled_sentence": "外面的雨停了，咱们出去走走吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "同学______应该互相帮助、互相学习。",
+          "answer": "E 之间",
+          "filled_sentence": "同学之间应该互相帮助、互相学习。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "今天我再准备一下材料，明天跟您______。",
+          "answer": "D 联系",
+          "filled_sentence": "今天我再准备一下材料，明天跟您联系。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "奶奶说她每天打扫房间，就______做运动了。",
+          "answer": "B 算",
+          "filled_sentence": "奶奶说她每天打扫房间，就算做运动了。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：你要去超市吗？能不能______帮我买个面包？ B：没问题。（A 更加 B 距离 C 顺便 D 流行 E 力气）",
+          "answer": "C 顺便",
+          "filled_sentence": "A：你要去超市吗？能不能顺便帮我买个面包？",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：听说你最近一直坚持锻炼。 B：是的，我希望自己的身体______健康。",
+          "answer": "A 更加",
+          "filled_sentence": "B：是的，我希望自己的身体更加健康。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：我发现街上很多人都穿绿色的衣服。 B：是啊，看来今年比较______绿色。",
+          "answer": "D 流行",
+          "filled_sentence": "B：是啊，看来今年比较流行绿色。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：咱们先休息休息吧，我一点儿______也没有了。 B：好，你先坐一会儿，我去给你买瓶饮料。",
+          "answer": "E 力气",
+          "filled_sentence": "A：咱们先休息休息吧，我一点儿力气也没有了。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：你每天走路上下班吗？ B：对，我家到公司的______不算远，走路大概半个小时。",
+          "answer": "B 距离",
+          "filled_sentence": "B：对，我家到公司的距离不算远，走路大概半个小时。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 2",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小王今天早上起晚了，______。",
+          "answer": "D 没来得及吃早饭就去上班了",
+          "filled_sentence": "小王今天早上起晚了，没来得及吃早饭就去上班了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "小王选好早餐后，突然发现手机没电了，______。",
+          "answer": "A 扫不了码",
+          "filled_sentence": "小王选好早餐后，突然发现手机没电了，扫不了码。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "小王把事情告诉了她，她就给小王买了一份早餐。______，一直向她说“谢谢”。",
+          "answer": "C 小王非常感谢她",
+          "filled_sentence": "小王非常感谢她，一直向她说“谢谢”。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "小王因为这件事，______。",
+          "answer": "B 一天的心情都非常愉快",
+          "filled_sentence": "小王因为这件事，一天的心情都非常愉快。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 3",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "重 (picture of two people lifting a heavy cardboard box)",
+          "answer": "这个箱子太重了，我一个人搬不动。",
+          "filled_sentence": "这个箱子太重了，我一个人搬不动。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "心情 (picture of a person listening to music happily outdoors)",
+          "answer": "听着音乐，她的心情非常愉快。",
+          "filled_sentence": "听着音乐，她的心情非常愉快。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "提 (picture of a woman carrying two shopping bags)",
+          "answer": "她手里提着两个大袋子。",
+          "filled_sentence": "她手里提着两个大袋子。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “停机”的意思是“电信部门对用户停止电信服务”。“停机” means that the telecom operator suspends a user's service.",
+    "小语助力 Xiaoyu's Tip: “路人”的意思是“走在路上或街上的陌生人”。“路人” means “a stranger walking on the road or street”.",
+    "任务活动 Task-Based Activities (调查 Survey): 请在班级中做一个调查，了解同学们的居住情况和日常出行方式，包括住在校内还是校外，怎么来学校，以及选择出行方式的原因，等等。",
+    "任务活动 Task-Based Activities (写作 Writing): 学校微信公众号正以“绿色出行”为主题征稿。为了让更多同学了解大家的居住情况和日常出行方式，建议大家尽量“绿色出行”，请你根据上面调查的内容，写一篇短文给公众号投稿，不少于120字。",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 中国城市中的便民服务 Convenience Services in Chinese Cities"
+  ]
+}

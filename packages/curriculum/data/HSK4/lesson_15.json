@@ -1,0 +1,986 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 15,
+  "title_zh": "我去应聘了",
+  "title_en": "I went for a job interview",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流应聘、面试、实习等信息。",
+      "en": "Be able to understand and discuss information regarding job applications, interviews, and internships."
+    },
+    {
+      "zh": "能够口头或书面表达求职经历。",
+      "en": "Be able to describe job-hunting experiences orally or in writing."
+    },
+    {
+      "zh": "了解中国大学生的实习情况及意义。",
+      "en": "Understand the current state and significance of internships for Chinese college students."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "期中",
+      "pinyin": "qīzhōng",
+      "pos": "n.",
+      "english": "midterm",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "医药",
+      "pinyin": "yīyào",
+      "pos": "n.",
+      "english": "medicine",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "应聘",
+      "pinyin": "yìngpìn",
+      "pos": "v.",
+      "english": "apply for an advertised post",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "招聘",
+      "pinyin": "zhāopìn",
+      "pos": "v.",
+      "english": "invite applications for a job",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "实习",
+      "pinyin": "shíxí",
+      "pos": "v.",
+      "english": "serve as an intern",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "考虑",
+      "pinyin": "kǎolǜ",
+      "pos": "v.",
+      "english": "consider",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "单位",
+      "pinyin": "dānwèi",
+      "pos": "n.",
+      "english": "workplace; organization",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "毕业生",
+      "pinyin": "bìyèshēng",
+      "pos": "n.",
+      "english": "graduate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "经历",
+      "pinyin": "jīnglì",
+      "pos": "n./v.",
+      "english": "experience; undergo",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "消息",
+      "pinyin": "xiāoxi",
+      "pos": "n.",
+      "english": "news",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "报名",
+      "pinyin": "bàomíng",
+      "pos": "v.",
+      "english": "sign up",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "填写",
+      "pinyin": "tiánxiě",
+      "pos": "v.",
+      "english": "fill in",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "笔试",
+      "pinyin": "bǐshì",
+      "pos": "v.",
+      "english": "written examination",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "面试",
+      "pinyin": "miànshì",
+      "pos": "v.",
+      "english": "interview",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "答",
+      "pinyin": "dá",
+      "pos": "v.",
+      "english": "answer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "由",
+      "pinyin": "yóu",
+      "pos": "prep.",
+      "english": "by",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "pos": "n.",
+      "english": "department",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "pos": "n.",
+      "english": "person in charge",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不论",
+      "pinyin": "búlùn",
+      "pos": "conj.",
+      "english": "regardless of",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "肯定",
+      "pinyin": "kěndìng",
+      "pos": "adv./adj.",
+      "english": "certainly; sure",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "短信",
+      "pinyin": "duǎnxìn",
+      "pos": "n.",
+      "english": "text message",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "激动",
+      "pinyin": "jīdòng",
+      "pos": "adj./v.",
+      "english": "excited; excite",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "扔",
+      "pinyin": "rēng",
+      "pos": "v.",
+      "english": "throw",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "理发",
+      "pinyin": "lǐfà",
+      "pos": "v.",
+      "english": "get a haircut",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "镜子",
+      "pinyin": "jìngzi",
+      "pos": "n.",
+      "english": "mirror",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "自我",
+      "pinyin": "zìwǒ",
+      "pos": "pron.",
+      "english": "oneself",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "能够",
+      "pinyin": "nénggòu",
+      "pos": "v.",
+      "english": "can",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "运用",
+      "pinyin": "yùnyòng",
+      "pos": "v.",
+      "english": "utilize",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "工厂",
+      "pinyin": "gōngchǎng",
+      "pos": "n.",
+      "english": "factory",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "规定",
+      "pinyin": "guīdìng",
+      "pos": "n./v.",
+      "english": "stipulation; prescribe",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "课堂",
+      "pinyin": "kètáng",
+      "pos": "n.",
+      "english": "classroom",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "完全",
+      "pinyin": "wánquán",
+      "pos": "adv./adj.",
+      "english": "completely; complete",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "例如",
+      "pinyin": "lìrú",
+      "pos": "v.",
+      "english": "take for example",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不如",
+      "pinyin": "bùrú",
+      "pos": "v.",
+      "english": "had better; not be equal to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "细节",
+      "pinyin": "xìjié",
+      "pos": "n.",
+      "english": "detail",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "答案",
+      "pinyin": "dá'àn",
+      "pos": "n.",
+      "english": "answer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "职业",
+      "pinyin": "zhíyè",
+      "pos": "n.",
+      "english": "occupation",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "李文来到陈天中的学校，跟他边走边聊。Li Wen went to Chen Tianzhong's campus and chatted with him as they walked.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "李文，期中考试后就再也没见过你了，你这段时间在忙什么呢？",
+          "pinyin": "Lǐ Wén, qīzhōng kǎoshì hòu jiù zài yě méi jiànguo nǐ le, nǐ zhè duàn shíjiān zài máng shénme ne?",
+          "english": "Li Wen, I haven't seen you since the midterm exams—what have you been busy with lately?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我最近去一家医药公司应聘了，他们正在招聘实习生。",
+          "pinyin": "Wǒ zuìjìn qù yì jiā yīyào gōngsī yìngpìn le, tāmen zhèngzài zhāopìn shíxíshēng.",
+          "english": "I recently went to apply at a pharmaceutical company; they are recruiting interns."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "你这么早就考虑实习了？",
+          "pinyin": "Nǐ zhème zǎo jiù kǎolǜ shíxí le?",
+          "english": "You're already considering an internship this early?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "现在很多单位在招聘毕业生时，都很重视有没有实习经历，所以我想提前去锻炼一下，积累一些经验。",
+          "pinyin": "Xiànzài hěn duō dānwèi zài zhāopìn bìyèshēng shí, dōu hěn zhòngshì yǒu méiyǒu shíxí jīnglì, suǒyǐ wǒ xiǎng tíqián qù duànliàn yíxià, jīlěi yìxiē jīngyàn.",
+          "english": "Nowadays, many organizations place great importance on whether graduates have internship experience when hiring, so I want to go get some training in advance and accumulate some experience."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "那现在有结果了吗？",
+          "pinyin": "Nà xiànzài yǒu jiéguǒ le ma?",
+          "english": "So do you have the results yet?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我还在等消息，希望能有好结果。",
+          "pinyin": "Wǒ hái zài děng xiāoxi, xīwàng néng yǒu hǎo jiéguǒ.",
+          "english": "I'm still waiting for news—I hope there will be a good result."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在校园，陈天中和李文边走边聊。On campus, Chen Tianzhong and Li Wen chatted as they walked.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "李文，你是怎么应聘的？",
+          "pinyin": "Lǐ Wén, nǐ shì zěnme yìngpìn de?",
+          "english": "Li Wen, how did you apply for the job?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我先在网上报名，填写个人信息，然后等公司通知我去参加笔试。",
+          "pinyin": "Wǒ xiān zài wǎngshàng bàomíng, tiánxiě gèrén xìnxī, ránhòu děng gōngsī tōngzhī wǒ qù cānjiā bǐshì.",
+          "english": "First I signed up online and filled in my personal information, and then I waited for the company to notify me to take the written exam."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "笔试都考些什么？",
+          "pinyin": "Bǐshì dōu kǎo xiē shénme?",
+          "english": "What did the written exam test?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "主要是一些专业知识。考完没多久，他们就让我去面试了。",
+          "pinyin": "Zhǔyào shì yìxiē zhuānyè zhīshi. Kǎowán méi duōjiǔ, tāmen jiù ràng wǒ qù miànshì le.",
+          "english": "Mainly some professional knowledge. Not long after the exam, they asked me to go for an interview."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "看来你笔试答得不错，那你面试得怎么样？",
+          "pinyin": "Kànlai nǐ bǐshì dá de búcuò, nà nǐ miànshì de zěnmeyàng?",
+          "english": "Looks like you did well on the written exam—so how did your interview go?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "那天是由部门负责人来面试的，我有点儿紧张。他让我介绍了自己的学习经历、兴趣爱好和对工作的想法。",
+          "pinyin": "Nà tiān shì yóu bùmén fùzérén lái miànshì de, wǒ yǒudiǎnr jǐnzhāng. Tā ràng wǒ jièshào le zìjǐ de xuéxí jīnglì, xìngqù àihào hé duì gōngzuò de xiǎngfǎ.",
+          "english": "That day the interview was conducted by the department head, so I was a little nervous. He asked me to introduce my academic background, hobbies and interests, and my thoughts on the job."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "听起来挺正式的。",
+          "pinyin": "Tīngqǐlái tǐng zhèngshì de.",
+          "english": "Sounds quite formal."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "是啊，我觉得这次经历很有用。不论结果怎么样，对我以后找工作肯定有帮助。",
+          "pinyin": "Shì a, wǒ juéde zhè cì jīnglì hěn yǒuyòng. Búlùn jiéguǒ zěnmeyàng, duì wǒ yǐhòu zhǎo gōngzuò kěndìng yǒu bāngzhù.",
+          "english": "Yes, I think this experience was very useful. Regardless of the outcome, it will definitely help me when looking for a job in the future."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在家里，李文收到了公司发来的短信。At home, Li Wen received a text message from the company.",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "一天下午，李文突然收到一条短信，说他通过了面试，让他下周一到公司实习。李文看到信息后，激动得把手机扔到床上，在屋子里跳了起来。之后的几天，李文忙着做各种准备。为了给大家留个好印象，他去理发店把头发理了理，又去商店买了一身正式的衣服，还打算在镜子前把自我介绍练一练。",
+          "pinyin": "Yì tiān xiàwǔ, Lǐ Wén tūrán shōudào yì tiáo duǎnxìn, shuō tā tōngguò le miànshì, ràng tā xià zhōuyī dào gōngsī shíxí. Lǐ Wén kàndào xìnxī hòu, jīdòng de bǎ shǒujī rēngdào chuángshàng, zài wūzilǐ tiàole qǐlái. Zhīhòu de jǐ tiān, Lǐ Wén mángzhe zuò gèzhǒng zhǔnbèi. Wèile gěi dàjiā liú ge hǎo yìnxiàng, tā qù lǐfàdiàn bǎ tóufa lǐle lǐ, yòu qù shāngdiàn mǎi le yì shēn zhèngshì de yīfu, hái dǎsuàn zài jìngzi qián bǎ zìwǒ jièshào liànyiliàn.",
+          "english": "One afternoon, Li Wen suddenly received a text message saying he had passed the interview and asking him to come to the company next Monday for his internship. After seeing the message, Li Wen was so excited that he tossed his phone onto the bed and jumped up in his room. Over the next few days, Li Wen was busy making all kinds of preparations. To leave a good impression on everyone, he went to the barbershop to get a haircut, bought a formal outfit at the store, and also planned to practice his self-introduction in front of the mirror."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "在他看来，这次实习是一个新的开始。他希望不仅能够运用专业知识完成任务，还能够积累更多经验，为将来找工作打下基础。",
+          "pinyin": "Zài tā kànlái, zhè cì shíxí shì yí ge xīn de kāishǐ. Tā xīwàng bùjǐn nénggòu yùnyòng zhuānyè zhīshi wánchéng rènwu, hái nénggòu jīlěi gèng duō jīngyàn, wèi jiānglái zhǎo gōngzuò dǎxià jīchǔ.",
+          "english": "In his view, this internship is a new beginning. He hopes not only to apply his professional knowledge to complete tasks, but also to accumulate more experience and lay a foundation for finding a job in the future."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "实习的收获 The Benefits of an Internship",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "在中国，很多大学生在毕业前都会去实习。实习的地方有公司、工厂，也有学校和医院。学生们通过实习，可以积累工作经验，熟悉工作内容和单位的管理规定，提前了解并适应社会。",
+          "pinyin": "Zài Zhōngguó, hěn duō dàxuéshēng zài bìyè qián dōu huì qù shíxí. Shíxí de dìfang yǒu gōngsī, gōngchǎng, yě yǒu xuéxiào hé yīyuàn. Xuéshengmen tōngguò shíxí, kěyǐ jīlěi gōngzuò jīngyàn, shúxi gōngzuò nèiróng hé dānwèi de guǎnlǐ guīdìng, tíqián liǎojiě bìng shìyìng shèhuì.",
+          "english": "In China, many college students do internships before graduating. Internship venues include companies and factories, as well as schools and hospitals. Through internships, students can accumulate work experience, become familiar with job duties and organizational management regulations, and understand and adapt to society in advance."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "在实习中，学生常常会发现，课堂上学到的知识和实际工作并不完全一样。例如：有些事情，在课本上学不如自己做一遍，因为只有在做的时候，才会发现有很多细节需要注意；还有一些问题，在书上找不到答案，只能通过日常工作慢慢理解。在这样的过程中，学生能够对学到的知识有更好的认识，也更清楚自己的职业发展方向。",
+          "pinyin": "Zài shíxí zhōng, xuésheng chángcháng huì fāxiàn, kètáng shàng xuédào de zhīshi hé shíjì gōngzuò bìng bù wánquán yíyàng. Lìrú: yǒuxiē shìqing, zài kèběn shàng xué bùrú zìjǐ zuò yí biàn, yīnwèi zhǐyǒu zài zuò de shíhou, cái huì fāxiàn yǒu hěn duō xìjié xūyào zhùyì; hái yǒu yìxiē wèntí, zài shū shàng zhǎobudào dá'àn, zhǐ néng tōngguò rìcháng gōngzuò mànmàn lǐjiě. Zài zhèyàng de guòchéng zhōng, xuésheng nénggòu duì xuédào de zhīshi yǒu gèng hǎo de rènshi, yě gèng qīngchu zìjǐ de zhíyè fāzhǎn fāngxiàng.",
+          "english": "During internships, students often discover that the knowledge learned in the classroom is not completely the same as actual work. For example, for some things, learning from a textbook is not as good as doing it yourself once, because only when doing it do you discover many details that require attention; and for some problems, you cannot find answers in books and can only gradually understand them through daily work. In this process, students can gain a better understanding of what they have learned and become clearer about their career development direction."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“再也不/没……”",
+      "title_en": "Fixed Pattern “再也不/没……”",
+      "explanation": "固定格式“再也不”表示将来不会再发生某事，“再也没”表示从过去到现在一直没有再发生某事。The fixed pattern “再也不” indicates that something will never happen again in the future, while “再也没” indicates that something has not happened again ever since then.",
+      "examples": [
+        {
+          "hanzi": "期中考试后就再也没见过你了。",
+          "pinyin": "Qīzhōng kǎoshì hòu jiù zài yě méi jiànguo nǐ le.",
+          "english": "I haven't seen you again since the midterm exams."
+        },
+        {
+          "hanzi": "对不起，我以后再也不迟到了。",
+          "pinyin": "Duìbuqǐ, wǒ yǐhòu zài yě bù chídào le.",
+          "english": "I'm sorry, I will never be late again from now on."
+        },
+        {
+          "hanzi": "我出国以后就再也没给他打过电话。",
+          "pinyin": "Wǒ chūguó yǐhòu jiù zài yě méi gěi tā dǎguo diànhuà.",
+          "english": "Ever since I went abroad, I haven't called him again."
+        }
+      ]
+    },
+    {
+      "title_zh": "介词“由”",
+      "title_en": "Preposition “由”",
+      "explanation": "本课的介词“由”用于引出动作的执行者。The preposition “由” in this lesson is used to introduce the performer of an action.",
+      "examples": [
+        {
+          "hanzi": "那天是由部门负责人来面试的，我有点儿紧张。",
+          "pinyin": "Nà tiān shì yóu bùmén fùzérén lái miànshì de, wǒ yǒudiǎnr jǐnzhāng.",
+          "english": "That day the interview was conducted by the department head, so I was a bit nervous."
+        },
+        {
+          "hanzi": "这个问题究竟由谁来负责解决？",
+          "pinyin": "Zhège wèntí jiūjìng yóu shéi lái fùzé jiějué?",
+          "english": "Who is actually responsible for solving this problem?"
+        },
+        {
+          "hanzi": "这次活动是由他们公司来安排的。",
+          "pinyin": "Zhè cì huódòng shì yóu tāmen gōngsī lái ānpái de.",
+          "english": "This event is arranged by their company."
+        }
+      ]
+    },
+    {
+      "title_zh": "“把”字句“主语+把+宾语+动词（+一/了）+动词”",
+      "title_en": "“把” Sentence “Subject+把+Object+Verb (+一/了)+Verb”",
+      "explanation": "本“把”字句中，动词可以重叠成“VV”“V一V”或“V了V”的形式，表示动作进行的时间较短、程度较轻。In this “把” sentence, verbs can be reduplicated into forms such as “VV”, “V一V”, or “V了V”, indicating that the action lasts for a relatively short duration and is performed with a mild degree of intensity.",
+      "examples": [
+        {
+          "hanzi": "他去理发店把头发理了理。",
+          "pinyin": "Tā qù lǐfàdiàn bǎ tóufa lǐle lǐ.",
+          "english": "He went to the barbershop to get a quick haircut."
+        },
+        {
+          "hanzi": "你先把作业检查检查，然后再交给老师。",
+          "pinyin": "Nǐ xiān bǎ zuòyè jiǎnchá jiǎnchá, ránhòu zài jiāogěi lǎoshī.",
+          "english": "Check over your homework first, and then hand it in to the teacher."
+        },
+        {
+          "hanzi": "上课前，我把今天要学习的内容看了看。",
+          "pinyin": "Shàngkè qián, wǒ bǎ jīntiān yào xuéxí de nèiróng kànle kàn.",
+          "english": "Before class, I looked over the content we were going to study today."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句“A不如B（+形容词）”",
+      "title_en": "Comparison Sentence “A不如B (+Adjective)”",
+      "explanation": "比较句“A不如B（+形容词）”表示A没有B好。如果句中有形容词，则表示A在某一方面的程度比B低。The comparative structure “A不如B (+Adjective)” means that A is not as good as B. If there is an adjective in the sentence, it indicates that A possesses a lower degree of that specific quality than B.",
+      "examples": [
+        {
+          "hanzi": "有些事情，在课本上学不如自己做一遍。",
+          "pinyin": "Yǒuxiē shìqing, zài kèběn shàng xué bùrú zìjǐ zuò yí biàn.",
+          "english": "For some things, learning from a textbook is not as good as doing it yourself once."
+        },
+        {
+          "hanzi": "这家店不如那家店环境好。",
+          "pinyin": "Zhè jiā diàn bùrú nà jiā diàn huánjìng hǎo.",
+          "english": "This shop's environment is not as good as that shop's."
+        },
+        {
+          "hanzi": "我觉得坐公交不如坐地铁方便。",
+          "pinyin": "Wǒ juéde zuò gōngjiāo bùrú zuò dìtiě fāngbiàn.",
+          "english": "I think taking the bus is not as convenient as taking the subway."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (top-left: man getting a haircut)",
+          "answer": "C 理发",
+          "filled_sentence": "C 理发 (lǐfà - get a haircut)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (top-middle: factory building)",
+          "answer": "A 工厂",
+          "filled_sentence": "A 工厂 (gōngchǎng - factory)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (top-right: holding a phone with text message bubbles)",
+          "answer": "E 短信",
+          "filled_sentence": "E 短信 (duǎnxìn - text message)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (bottom-left: hand holding a mirror)",
+          "answer": "B 镜子",
+          "filled_sentence": "B 镜子 (jìngzi - mirror)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (bottom-middle: job interview)",
+          "answer": "D 面试",
+          "filled_sentence": "D 面试 (miànshì - interview)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (bottom-right: graduates tossing caps)",
+          "answer": "F 毕业生",
+          "filled_sentence": "F 毕业生 (bìyèshēng - graduate)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文最近在忙什么？（ ） A 去公司应聘 B 在公司实习 C 准备期中考试 D 为毕业做准备",
+          "answer": "A",
+          "filled_sentence": "李文最近去一家医药公司应聘了。",
+          "note": "Based on Text 1."
+        },
+        {
+          "num": "2",
+          "question": "很多单位招聘毕业生时，比较重视什么？（ ） A 身体情况 B 学习成绩 C 实习经历 D 毕业的学校",
+          "answer": "C",
+          "filled_sentence": "现在很多单位在招聘毕业生时，都很重视有没有实习经历。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文为什么现在就想去实习？",
+          "answer": "因为现在很多单位在招聘毕业生时都很重视有没有实习经历，所以他想提前去锻炼一下，积累一些经验。",
+          "filled_sentence": "因为很多单位重视实习经历，李文想提前去锻炼一下，积累一些经验。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文应聘成功了吗？",
+          "answer": "还不知道，他还在等消息。",
+          "filled_sentence": "目前还不知道，李文还在等消息，希望能有好结果。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (再也不/没……)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你和小王还有联系吗？ B：毕业以后，______。",
+          "answer": "我们就再也没联系过了 / 我就再也没见过他",
+          "filled_sentence": "B：毕业以后，我们就再也没联系过。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你以后千万要注意保护好眼睛。 B：知道了，我以后______。",
+          "answer": "再也不在床上看手机了 / 再也不长时间看电脑了",
+          "filled_sentence": "B：知道了，我以后再也不躺着看手机了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：你还常去太阳公园散步吗？ B：搬家以后离公园太远了，______。",
+          "answer": "我就再也没去过",
+          "filled_sentence": "B：搬家以后离公园太远了，我就再也没去过了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文应聘时，第一步做的是什么？（ ） A 参加笔试 B 参加面试 C 在网上报名 D 给负责人打电话",
+          "answer": "C",
+          "filled_sentence": "李文先在网上报名，填写个人信息。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "公司的笔试主要考什么？（ ） A 外语水平 B 专业知识 C 兴趣爱好 D 对工作的想法",
+          "answer": "B",
+          "filled_sentence": "笔试主要考一些专业知识。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文面试的内容是什么？",
+          "answer": "部门负责人让他介绍了自己的学习经历、兴趣爱好和对工作的想法。",
+          "filled_sentence": "面试时部门负责人让他介绍了自己的学习经历、兴趣爱好和对工作的想法。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文觉得这次应聘经历怎么样？",
+          "answer": "他觉得这次经历很有用，不论结果怎么样，对他以后找工作肯定有帮助。",
+          "filled_sentence": "他觉得这次经历很有用，不论结果怎么样，对他以后找工作肯定有帮助。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (由)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这个工作是谁完成的？ B：______。",
+          "answer": "是由小王和李文一起完成的",
+          "filled_sentence": "B：这个工作是由我们部门的小王完成的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：这些节目是谁准备的？ B：______。",
+          "answer": "是由学生们自己准备的",
+          "filled_sentence": "B：这些节目是由一年级的同学们准备的。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：这期交流活动是谁举办的？ B：______。",
+          "answer": "是由我们学校举办的",
+          "filled_sentence": "B：这期交流活动是由我们学院举办的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文收到的短信内容是什么？（ ） A 他通过面试了 B 他周末得加班 C 他明天要开始工作 D 他下周工作任务多",
+          "answer": "A",
+          "filled_sentence": "李文收到短信，说他通过了面试，让他下周一到公司实习。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "李文做了什么准备？（ ） A 搬到了公司附近 B 买了一个新手机 C 买了一身新衣服 D 去商场买礼物了",
+          "answer": "C",
+          "filled_sentence": "他去理发店把头发理了理，又去商店买了一身正式的衣服。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文看到信息后做什么了？",
+          "answer": "他激动得把手机扔到床上，在屋子里跳了起来。",
+          "filled_sentence": "李文看到信息后，激动得把手机扔到床上，在屋子里跳了起来。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文是怎么看这次实习的？",
+          "answer": "在他看来，这次实习是一个新的开始。他希望不仅能够运用专业知识完成任务，还能够积累更多经验，为将来找工作打下基础。",
+          "filled_sentence": "他认为这次实习是一个新的开始，希望能运用专业知识完成任务并积累经验，为将来找工作打下基础。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (把字句 + 动词重叠)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我______，也说出了自己的看法。（想）",
+          "answer": "把这件事想了想",
+          "filled_sentence": "我把这个问题想了想，也说出了自己的看法。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "看到办公室有点儿脏，他打算______。（扫）",
+          "answer": "把地扫一扫 / 把办公室扫扫",
+          "filled_sentence": "看到办公室有点儿脏，他打算把地扫一扫。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我建议你每次先______，然后再开始写作业。（复习）",
+          "answer": "把生词复习复习 / 把今天学的内容复习复习",
+          "filled_sentence": "我建议你每次先把课文复习复习，然后再开始写作业。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "根据课文，为什么很多大学生要去实习？（ ） A 想认识新朋友 B 便于了解社会 C 想减轻经济压力 D 为了达到毕业要求",
+          "answer": "B",
+          "filled_sentence": "学生们通过实习，可以积累工作经验，提前了解并适应社会。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "在实习中，学生们会有什么发现？（ ） A 工作比学习更简单 B 书上的知识没有用 C 学习时要注意细节 D 有的问题要慢慢理解",
+          "answer": "D",
+          "filled_sentence": "还有一些问题，在书上找不到答案，只能通过日常工作慢慢理解。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "通过实习，学生可以学到什么？",
+          "answer": "可以积累工作经验，熟悉工作内容和单位的管理规定，提前了解并适应社会，还能对学到的知识有更好的认识，更清楚自己的职业发展方向。",
+          "filled_sentence": "学生可以积累工作经验，熟悉工作内容和管理规定，提前适应社会，并明确职业发展方向。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "为什么说有些事情需要自己做一遍？",
+          "answer": "因为只有在做的时候，才会发现有很多细节需要注意。",
+          "filled_sentence": "因为只有在自己做的时候，才会发现有很多细节需要注意。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (A不如B)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你多走走吧，坐车______。",
+          "answer": "不如走路健康 / 不如走路锻炼身体",
+          "filled_sentence": "你多走走吧，坐车不如走路健康。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "不知道怎么解决问题时，自己想______。",
+          "answer": "不如和朋友商量商量 / 不如请教一下老师",
+          "filled_sentence": "不知道怎么解决问题时，自己想不如问问有经验的人。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我更愿意在家做饭，因为在外面吃饭______。",
+          "answer": "不如在家做饭卫生 / 不如自己做饭健康",
+          "filled_sentence": "我更愿意在家做饭，因为在外面吃饭不如在家做饭健康。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (选词填空)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Part 1: A 考虑 B 笔试 C 不论 D 消息 E 肯定 F 负责人)",
+      "items": [
+        {
+          "num": "1",
+          "question": "你这么努力，这次考试______能通过。",
+          "answer": "E 肯定",
+          "filled_sentence": "你这么努力，这次考试肯定能通过。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "您有什么问题，可以直接跟______联系。",
+          "answer": "F 负责人",
+          "filled_sentence": "您有什么问题，可以直接跟负责人联系。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______你同不同意，我都会按照计划去做。",
+          "answer": "C 不论",
+          "filled_sentence": "不论你同不同意，我都会按照计划去做。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这件事比较重要，我需要再认真______一下。",
+          "answer": "A 考虑",
+          "filled_sentence": "这件事比较重要，我需要再认真考虑一下。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "我们要先进行______，了解一下大家的专业能力。",
+          "answer": "B 笔试",
+          "filled_sentence": "我们要先进行笔试，了解一下大家的专业能力。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "我已经等了好几天了，还是没有收到他的______。",
+          "answer": "D 消息",
+          "filled_sentence": "我已经等了好几天了，还是没有收到他的消息。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (选词填空)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Part 2: A 能够 B 理发 C 答案 D 工厂 E 激动 F 职业)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：你知道这道题的______吗？ B：知道，我已经写在纸上了。",
+          "answer": "C 答案",
+          "filled_sentence": "A：你知道这道题的答案吗？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：听说你获得奖学金了？ B：是的，我______得昨天晚上都没睡好。",
+          "answer": "E 激动",
+          "filled_sentence": "B：是的，我激动得昨天晚上都没睡好。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：你现在中文说得怎么样了？ B：我已经______和中国朋友进行简单交流了。",
+          "answer": "A 能够",
+          "filled_sentence": "B：我已经能够和中国朋友进行简单交流了。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：下午我去______，你想跟我一起去吗？ B：好啊，我最近头发有点儿长了，正好下午有时间。",
+          "answer": "B 理发",
+          "filled_sentence": "A：下午我去理发，你想跟我一起去吗？",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：你对自己的______发展有什么打算？ B：我希望先去大公司工作，积累一些经验，然后自己开一家公司。",
+          "answer": "F 职业",
+          "filled_sentence": "A：你对自己的职业发展有什么打算？",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：听说你哥哥换工作了，他现在在哪儿工作？ B：他现在在一家______工作，主要负责检查产品的质量。",
+          "answer": "D 工厂",
+          "filled_sentence": "B：他现在在一家工厂工作，主要负责检查产品的质量。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (完成短文)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. (A 面试结束后 B 练习介绍自己的学习经历 C 不仅让他了解了应聘的过程 D 他在网上看到了几条招聘信息)",
+      "items": [
+        {
+          "num": "1",
+          "question": "王明是一名大三学生，最近正在找实习机会。______，选了一家自己感兴趣的单位报名。",
+          "answer": "D 他在网上看到了几条招聘信息",
+          "filled_sentence": "他在网上看到了几条招聘信息，选了一家自己感兴趣的单位报名。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "为了顺利通过面试，他提前准备了很多内容，比如了解公司的情况，______。",
+          "answer": "B 练习介绍自己的学习经历",
+          "filled_sentence": "他提前准备了很多内容，比如了解公司的情况，练习介绍自己的学习经历。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "面试那天，他刚开始有点儿紧张，不过慢慢放松了一些。______，他觉得自己的表现没有那么好。",
+          "answer": "A 面试结束后",
+          "filled_sentence": "面试结束后，他觉得自己的表现没有那么好。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "虽然最后没有通过面试，但是他认为这次应聘的经历很有用，______，也让他在交流方面更有信心（xìnxīn, confidence）了。",
+          "answer": "C 不仅让他了解了应聘的过程",
+          "filled_sentence": "不仅让他了解了应聘的过程，也让他在交流方面更有信心了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (看图造句)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(1) 扔 (Picture of someone throwing a plastic bottle into a recycling bin)",
+          "answer": "请把垃圾扔进垃圾桶里。",
+          "filled_sentence": "请不要随便扔垃圾，要分类放进垃圾桶。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "(2) 答案 (Picture of a young girl thinking while looking at her notebook)",
+          "answer": "她正在认真思考这道题的答案。",
+          "filled_sentence": "她想了半天，终于想出了这道题的答案。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "(3) 激动 (Picture of a young man cheering excitedly while looking at his phone)",
+          "answer": "收到好消息后，他激动得跳了起来。",
+          "filled_sentence": "看到手机上的好消息，他激动极了。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语讲堂 Xiaoyu's Classroom: 固定格式“再也不/没……”；介词“由”；“把”字句“主语+把+宾语+动词（+一/了）+动词”；比较句“A不如B（+形容词）”。",
+    "任务活动 Task-Based Activities (Role-Play): 两人一组，一人扮演面试官，一人扮演应聘者，模拟面试的过程。",
+    "写作 Writing: 你的一个朋友要去一家国际公司应聘。请根据上面表演的内容，给他/她写一份应聘建议清单，不少于140字。",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 走出校园之前：中国大学生如何找工作 Before Graduation: How Chinese University Students Find Their First Jobs"
+  ]
+}

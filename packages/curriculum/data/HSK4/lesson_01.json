@@ -1,0 +1,1001 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 1,
+  "title_zh": "我们来中国学习了",
+  "title_en": "We have come to China to study",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流办理入学手续和申请奖学金的信息。",
+      "en": "Be able to understand and discuss information about enrollment procedures and scholarship applications."
+    },
+    {
+      "zh": "能够口头或书面表达专业选择理由及未来职业发展方向。",
+      "en": "Be able to express the reasons for choosing a major and describe future career development plans orally or in writing."
+    },
+    {
+      "zh": "了解外国学生在中国大学的学习和生活情况。",
+      "en": "Understand the study and life of international students at Chinese universities."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "签证",
+      "pinyin": "qiānzhèng",
+      "pos": "n.",
+      "english": "visa",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "入学",
+      "pinyin": "rùxué",
+      "pos": "v.",
+      "english": "enter a school/college",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "通知",
+      "pinyin": "tōngzhī",
+      "pos": "v./n.",
+      "english": "notify (sb of sth); notice",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "证件",
+      "pinyin": "zhèngjiàn",
+      "pos": "n.",
+      "english": "papers",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "材料",
+      "pinyin": "cáiliào",
+      "pos": "n.",
+      "english": "reference material; material",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "证",
+      "pinyin": "zhèng",
+      "pos": "n.",
+      "english": "certificate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "任何",
+      "pinyin": "rènhé",
+      "pos": "pron.",
+      "english": "any",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "食堂",
+      "pinyin": "shítáng",
+      "pos": "n.",
+      "english": "dining hall",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "座",
+      "pinyin": "zuò",
+      "pos": "m.",
+      "english": "for mountains, buildings, and other similar immovable objects",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "申请",
+      "pinyin": "shēnqǐng",
+      "pos": "v.",
+      "english": "apply for",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "奖学金",
+      "pinyin": "jiǎngxuéjīn",
+      "pos": "n.",
+      "english": "scholarship",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "表现",
+      "pinyin": "biǎoxiàn",
+      "pos": "v.",
+      "english": "perform; behave",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "获得",
+      "pinyin": "huòdé",
+      "pos": "v.",
+      "english": "win; obtain",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "pos": "conj.",
+      "english": "if; suppose",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "减轻",
+      "pinyin": "jiǎnqīng",
+      "pos": "v.",
+      "english": "ease; lighten",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "经济",
+      "pinyin": "jīngjì",
+      "pos": "n.",
+      "english": "financial condition; economy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "压力",
+      "pinyin": "yālì",
+      "pos": "n.",
+      "english": "pressure",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "加油",
+      "pinyin": "jiāyóu",
+      "pos": "v.",
+      "english": "cheer; step up efforts",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "随着",
+      "pinyin": "suízhe",
+      "pos": "prep.",
+      "english": "along with",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "课程",
+      "pinyin": "kèchéng",
+      "pos": "n.",
+      "english": "course",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "专业",
+      "pinyin": "zhuānyè",
+      "pos": "n./adj.",
+      "english": "major; professional",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "本科",
+      "pinyin": "běnkē",
+      "pos": "n.",
+      "english": "undergraduate course",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "硕士",
+      "pinyin": "shuòshì",
+      "pos": "n.",
+      "english": "master",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "研究生",
+      "pinyin": "yánjiūshēng",
+      "pos": "n.",
+      "english": "postgraduate; graduate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "博士",
+      "pinyin": "bóshì",
+      "pos": "n.",
+      "english": "doctor",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "研究",
+      "pinyin": "yánjiū",
+      "pos": "v.",
+      "english": "study; research",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "活动",
+      "pinyin": "huódòng",
+      "pos": "n./v.",
+      "english": "activity; move about",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "通过",
+      "pinyin": "tōngguò",
+      "pos": "prep./v.",
+      "english": "through; pass",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "交流",
+      "pinyin": "jiāoliú",
+      "pos": "v.",
+      "english": "exchange",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "适应",
+      "pinyin": "shìyìng",
+      "pos": "v.",
+      "english": "adapt to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "将来",
+      "pinyin": "jiānglái",
+      "pos": "n.",
+      "english": "future",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "国际",
+      "pinyin": "guójì",
+      "pos": "adj./n.",
+      "english": "international; world",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "pos": "v.",
+      "english": "work as",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "教育",
+      "pinyin": "jiàoyù",
+      "pos": "n./v.",
+      "english": "education; educate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "成为",
+      "pinyin": "chéngwéi",
+      "pos": "v.",
+      "english": "become",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "教师",
+      "pinyin": "jiàoshī",
+      "pos": "n.",
+      "english": "teacher",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "贸易",
+      "pinyin": "màoyì",
+      "pos": "n.",
+      "english": "trade",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "方面",
+      "pinyin": "fāngmiàn",
+      "pos": "n.",
+      "english": "aspect; respect",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "知识",
+      "pinyin": "zhīshi",
+      "pos": "n.",
+      "english": "knowledge",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "另",
+      "pinyin": "lìng",
+      "pos": "pron.",
+      "english": "another; other",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在学院办公室，白家月和陈天中在办理入学手续。At the college office, Bai Jiayue and Chen Tianzhong were going through the enrollment procedures.",
+      "lines": [
+        {
+          "speaker": "老师 (Teacher)",
+          "hanzi": "你们好，欢迎来到中国留学！请把护照、签证和入学通知书给我。",
+          "pinyin": "Nǐmen hǎo, huānyíng láidào Zhōngguó liúxué! Qǐng bǎ hùzhào, qiānzhèng hé rùxué tōngzhīshū gěi wǒ.",
+          "english": "Hello, welcome to study in China! Please give me your passports, visas, and admission notices."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "好的。这是我们的证件和材料。",
+          "pinyin": "Hǎo de. Zhè shì wǒmen de zhèngjiàn hé cáiliào.",
+          "english": "Okay. Here are our papers and materials."
+        },
+        {
+          "speaker": "旁白 (Stage Direction)",
+          "hanzi": "（几分钟后。）",
+          "pinyin": "(Jǐ fēnzhōng hòu.)",
+          "english": "(A few minutes later.)"
+        },
+        {
+          "speaker": "老师 (Teacher)",
+          "hanzi": "办好了，这是你们的学生证，下周一开始上课。先试听两周，然后在网上选课。",
+          "pinyin": "Bànhǎo le, zhè shì nǐmen de xuéshengzhèng, xià zhōuyī kāishǐ shàngkè. Xiān shìtīng liǎng zhōu, ránhòu zài wǎngshang xuǎnkè.",
+          "english": "All done! Here are your student ID cards. Classes start next Monday. You can audit classes for two weeks first, and then select your courses online."
+        },
+        {
+          "speaker": "白家月、陈天中 (Bai Jiayue & Chen Tianzhong)",
+          "hanzi": "谢谢老师。",
+          "pinyin": "Xièxie lǎoshī.",
+          "english": "Thank you, teacher."
+        },
+        {
+          "speaker": "老师 (Teacher)",
+          "hanzi": "不客气，你们以后有任何问题都可以来找我。",
+          "pinyin": "Bú kèqi, nǐmen yǐhòu yǒu rènhé wèntí dōu kěyǐ lái zhǎo wǒ.",
+          "english": "You're welcome. If you have any questions in the future, you can come to me anytime."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在大学校园，白家月和陈天中边逛边聊。On the university campus, Bai Jiayue and Chen Tianzhong were strolling and chatting.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "你看，咱们的校园真大！有图书馆、体育馆、超市，还有好几个食堂。",
+          "pinyin": "Nǐ kàn, zánmen de xiàoyuán zhēn dà! Yǒu túshūguǎn, tǐyùguǎn, chāoshì, hái yǒu hǎojǐ gè shítáng.",
+          "english": "Look, our campus is really huge! There's a library, a gym, a supermarket, and several dining halls."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "是啊，我觉得学校就像一座小城市，什么都有，方便极了。",
+          "pinyin": "Shì a, wǒ juéde xuéxiào jiù xiàng yí zuò xiǎo chéngshì, shénme dōu yǒu, fāngbiàn jíle.",
+          "english": "Yes, I feel like the school is just like a small city—it has everything and is super convenient."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "刚才老师说，咱们可以申请奖学金，你了解过吗？",
+          "pinyin": "Gāngcái lǎoshī shuō, zánmen kěyǐ shēnqǐng jiǎngxuéjīn, nǐ liǎojiěguo ma?",
+          "english": "Just now the teacher said we can apply for a scholarship. Have you heard about it?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我听说过一点儿，好像成绩好、表现好的学生都有机会获得奖学金。",
+          "pinyin": "Wǒ tīngshuōguo yìdiǎnr, hǎoxiàng chéngjì hǎo, biǎoxiàn hǎo de xuésheng dōu yǒu jīhuì huòdé jiǎngxuéjīn.",
+          "english": "I've heard a little about it. It seems students with good grades and good performance all have a chance to win a scholarship."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "那太好了，要是申请到奖学金，就能减轻不少经济压力。",
+          "pinyin": "Nà tài hǎo le, yàoshi shēnqǐngdào jiǎngxuéjīn, jiù néng jiǎnqīng bùshǎo jīngjì yālì.",
+          "english": "That's great! If I can get a scholarship, it will ease a lot of financial pressure."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "没错，我们一起加油吧！",
+          "pinyin": "Méicuò, wǒmen yìqǐ jiāyóu ba!",
+          "english": "That's right, let's work hard together!"
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "外国学生在中国大学的学习和生活 The Study and Life of International Students at Chinese Universities",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "随着中国的发展，越来越多的外国学生来到中国的大学学习。他们可以先上一年的中文课程，然后根据自己的兴趣和需要选择专业。除了读本科课程，他们还可以申请读硕士研究生或者博士研究生。",
+          "pinyin": "Suízhe Zhōngguó de fāzhǎn, yuèláiyuè duō de wàiguó xuésheng láidào Zhōngguó de dàxué xuéxí. Tāmen kěyǐ xiān shàng yì nián de Zhōngwén kèchéng, ránhòu gēnjù zìjǐ de xìngqù hé xūyào xuǎnzé zhuānyè. Chúle dú běnkē kèchéng, tāmen hái kěyǐ shēnqǐng dú shuòshì yánjiūshēng huòzhě bóshì yánjiūshēng.",
+          "english": "Along with China's development, more and more international students are coming to study at Chinese universities. They can first take a one-year Chinese language course, and then choose a major based on their own interests and needs. In addition to undergraduate courses, they can also apply for master's or doctoral programs."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "在大学里，外国学生可以和中国学生一起学习、做研究、参加校园活动。通过这些交流，外国学生能更快地适应中国的大学生活。",
+          "pinyin": "Zài dàxué lǐ, wàiguó xuésheng kěyǐ hé Zhōngguó xuésheng yìqǐ xuéxí, zuò yánjiū, cānjiā xiàoyuán huódòng. Tōngguò zhèxiē jiāoliú, wàiguó xuésheng néng gèng kuài de shìyìng Zhōngguó de dàxué shēnghuó.",
+          "english": "At university, international students can study, do research, and participate in campus activities together with Chinese students. Through these exchanges, international students can adapt to Chinese university life more quickly."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "专业选择与职业发展 Major Selection and Career Development",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "很多外国学生来中国学习以前，就已经想好了自己的发展方向。有人对经济感兴趣，希望将来在国际公司工作；有人喜欢学医，打算回国后当一名医生；还有人对教育有热情，想要成为一名教师。",
+          "pinyin": "Hěn duō wàiguó xuésheng lái Zhōngguó xuéxí yǐqián, jiù yǐjīng xiǎnghǎo le zìjǐ de fāzhǎn fāngxiàng. Yǒu rén duì jīngjì gǎn xìngqù, xīwàng jiānglái zài guójì gōngsī gōngzuò; yǒu rén xǐhuan xué yī, dǎsuàn huíguó hòu dāng yì míng yīshēng; hái yǒu rén duì jiàoyù yǒu rèqíng, xiǎngyào chéngwéi yì míng jiàoshī.",
+          "english": "Before coming to China to study, many international students have already figured out their career direction. Some are interested in economics and hope to work at an international company in the future; some like studying medicine and plan to become a doctor after returning to their home country; and others are passionate about education and want to become a teacher."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "陈天中想选择跟经济有关的专业，希望通过学习，了解更多国际贸易方面的知识。安妮以后想做一名中文老师，所以要选择国际中文教育专业。对他们来说，来到中国留学，一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+          "pinyin": "Chén Tiānzhōng xiǎng xuǎnzé gēn jīngjì yǒuguān de zhuānyè, xīwàng tōngguò xuéxí, liǎojiě gèng duō guójì màoyì fāngmiàn de zhīshi. Ānnī yǐhòu xiǎng zuò yì míng Zhōngwén lǎoshī, suǒyǐ yào xuǎnzé guójì Zhōngwén jiàoyù zhuānyè. Duì tāmen láishuō, láidào Zhōngguó liúxué, yì fāngmiàn shì wèile xuéxí yǔyán hé zhīshi, lìng yì fāngmiàn yě shì wèi jiānglái de gōngzuò hé shēnghuó zuò zhǔnbèi.",
+          "english": "Chen Tianzhong wants to choose a major related to economics, hoping to learn more about international trade through his studies. Annie wants to be a Chinese teacher in the future, so she will choose the International Chinese Language Education major. For them, coming to study in China is on the one hand to learn the language and knowledge, and on the other hand to prepare for their future work and life."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "指示代词“任何”",
+      "title_en": "Demonstrative Pronoun “任何”",
+      "explanation": "指示代词“任何”表示“无论什么”的意思，修饰名词时一般不带“的”，后面常有“都”或“也”与之搭配。The demonstrative pronoun “任何” means “whatever; any”. When modifying nouns, it generally does not take “的”, and is often followed by “都” or “也”.",
+      "examples": [
+        {
+          "hanzi": "你们以后有任何问题都可以来找我。",
+          "pinyin": "Nǐmen yǐhòu yǒu rènhé wèntí dōu kěyǐ lái zhǎo wǒ.",
+          "english": "If you have any questions in the future, you can come to me."
+        },
+        {
+          "hanzi": "明天我们8点出发，任何人都不能迟到。",
+          "pinyin": "Míngtiān wǒmen bā diǎn chūfā, rènhé rén dōu bù néng chídào.",
+          "english": "We set off at 8 o'clock tomorrow; no one can be late."
+        },
+        {
+          "hanzi": "学校有任何通知，我都会第一时间告诉你。",
+          "pinyin": "Xuéxiào yǒu rènhé tōngzhī, wǒ dōu huì dì-yī shíjiān gàosu nǐ.",
+          "english": "Whenever the school has any notice, I will tell you right away."
+        }
+      ]
+    },
+    {
+      "title_zh": "假设复句“要是……，就……”",
+      "title_en": "Hypothetical Complex Sentence “要是……，就……”",
+      "explanation": "前一分句提出假设，后一分句表示假设实现后产生的结果。The first clause proposes a hypothetical condition, while the second clause indicates the resulting outcome if the condition is fulfilled.",
+      "examples": [
+        {
+          "hanzi": "要是申请到奖学金，就能减轻不少经济压力。",
+          "pinyin": "Yàoshi shēnqǐngdào jiǎngxuéjīn, jiù néng jiǎnqīng bùshǎo jīngjì yālì.",
+          "english": "If I get the scholarship, it will ease a lot of financial pressure."
+        },
+        {
+          "hanzi": "你要是明天有时间，就跟我一起去爬山吧。",
+          "pinyin": "Nǐ yàoshi míngtiān yǒu shíjiān, jiù gēn wǒ yìqǐ qù páshān ba.",
+          "english": "If you have time tomorrow, go mountain climbing with me."
+        },
+        {
+          "hanzi": "要是她不愿意参加比赛，我们就再问问别人。",
+          "pinyin": "Yàoshi tā bú yuànyì cānjiā bǐsài, wǒmen jiù zài wènwen biérén.",
+          "english": "If she doesn't want to join the competition, we'll ask someone else."
+        }
+      ]
+    },
+    {
+      "title_zh": "介词“随着”",
+      "title_en": "Preposition “随着”",
+      "explanation": "介词“随着”后面一般是表示变化的词语或小句，表示一件事是另一件事发生的条件。The preposition “随着” is generally followed by phrases or clauses indicating change, expressing that one event serves as the condition for another to happen.",
+      "examples": [
+        {
+          "hanzi": "随着中国的发展，越来越多的外国学生来到中国的大学学习。",
+          "pinyin": "Suízhe Zhōngguó de fāzhǎn, yuèláiyuè duō de wàiguó xuésheng láidào Zhōngguó de dàxué xuéxí.",
+          "english": "Along with China's development, more and more international students are coming to study at Chinese universities."
+        },
+        {
+          "hanzi": "随着中文水平的提高，我现在能看懂中文报纸了。",
+          "pinyin": "Suízhe Zhōngwén shuǐpíng de tígāo, wǒ xiànzài néng kàndǒng Zhōngwén bàozhǐ le.",
+          "english": "As my Chinese proficiency improves, I can now read Chinese newspapers."
+        },
+        {
+          "hanzi": "随着小区的环境越来越好，来这里买房子的人也变多了。",
+          "pinyin": "Suízhe xiǎoqū de huánjìng yuèláiyuè hǎo, lái zhèlǐ mǎi fángzi de rén yě biàn duō le.",
+          "english": "As the neighborhood environment gets better and better, more people are coming here to buy apartments."
+        }
+      ]
+    },
+    {
+      "title_zh": "并列复句“一方面……，另一方面……”",
+      "title_en": "Coordinate Complex Sentence “一方面……，另一方面……”",
+      "explanation": "并列复句“一方面……，另一方面……”一般用于说明同时存在的两个方面的原因、情况等。The coordinate complex sentence “一方面……，另一方面……” is generally used to explain two simultaneous aspects, such as reasons and situations.",
+      "examples": [
+        {
+          "hanzi": "来到中国留学，一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+          "pinyin": "Láidào Zhōngguó liúxué, yì fāngmiàn shì wèile xuéxí yǔyán hé zhīshi, lìng yì fāngmiàn yě shì wèi jiānglái de gōngzuò hé shēnghuó zuò zhǔnbèi.",
+          "english": "Coming to study in China is on the one hand to learn language and knowledge, and on the other hand to prepare for future work and life."
+        },
+        {
+          "hanzi": "他经常在网上买东西，一方面因为便宜，另一方面因为方便。",
+          "pinyin": "Tā jīngcháng zài wǎngshang mǎi dōngxi, yì fāngmiàn yīnwèi piányi, lìng yì fāngmiàn yīnwèi fāngbiàn.",
+          "english": "He often shops online, partly because it's cheap and partly because it's convenient."
+        },
+        {
+          "hanzi": "多做运动一方面能让身体更健康，另一方面也能减轻压力。",
+          "pinyin": "Duō zuò yùndòng yì fāngmiàn néng ràng shēntǐ gèng jiànkāng, lìng yì fāngmiàn yě néng jiǎnqīng yālì.",
+          "english": "Doing more exercise can make your body healthier on the one hand, and reduce stress on the other."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left)",
+          "question": "Picture of a teacher in front of a blackboard",
+          "answer": "E 教师 (jiàoshī)",
+          "filled_sentence": "E 教师",
+          "note": ""
+        },
+        {
+          "num": "2 (top-middle)",
+          "question": "Picture of a cafeteria food counter",
+          "answer": "C 食堂 (shítáng)",
+          "filled_sentence": "C 食堂",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right)",
+          "question": "Picture of people cheering",
+          "answer": "F 加油 (jiāyóu)",
+          "filled_sentence": "F 加油",
+          "note": ""
+        },
+        {
+          "num": "4 (bottom-left)",
+          "question": "Picture of a stack of papers/documents",
+          "answer": "D 材料 (cáiliào)",
+          "filled_sentence": "D 材料",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle)",
+          "question": "Picture of a woman holding an ID card",
+          "answer": "A 证件 (zhèngjiàn)",
+          "filled_sentence": "A 证件",
+          "note": ""
+        },
+        {
+          "num": "6 (bottom-right)",
+          "question": "Picture of a graduate in academic regalia",
+          "answer": "B 博士 (bóshì)",
+          "filled_sentence": "B 博士",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "到中国留学，需要准备什么证件和材料？",
+          "answer": "需要准备护照、签证、入学通知书和照片等证件和材料。",
+          "filled_sentence": "到中国留学，需要准备护照、签证、入学通知书等证件和材料。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "你打算学习什么专业？为什么？",
+          "answer": "我打算学习国际中文教育专业，因为我对中文很感兴趣，以后想当一名中文老师。",
+          "filled_sentence": "我打算学习国际中文教育专业，因为我以后想当一名中文老师。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "老师给白家月什么了？ A 护照 B 签证 C 学生证 D 入学通知书",
+          "answer": "C 学生证",
+          "filled_sentence": "老师给白家月学生证了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他们什么时候开始上课？ A 今天 B 明天 C 下周一 D 两周后",
+          "answer": "C 下周一",
+          "filled_sentence": "他们下周一开始上课。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions & Retell",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们要给老师什么证件和材料？",
+          "answer": "护照、签证和入学通知书。",
+          "filled_sentence": "他们要给老师护照、签证和入学通知书。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他们在哪儿选课？",
+          "answer": "在网上选课。",
+          "filled_sentence": "他们在网上选课。",
+          "note": ""
+        },
+        {
+          "num": "3 (Retell)",
+          "question": "白家月和陈天中来中国______。他们把______给老师，老师给他们办了______。老师告诉他们，下周一______，先______，然后______。以后如果有______，都可以______。",
+          "answer": "留学；护照、签证和入学通知书；学生证；开始上课；试听两周；在网上选课；任何问题；来找老师",
+          "filled_sentence": "白家月和陈天中来中国留学。他们把护照、签证和入学通知书给老师，老师给他们办了学生证。老师告诉他们，下周一开始上课，先试听两周，然后在网上选课。以后如果有任何问题，都可以来找老师。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习",
+      "prompt": "完成对话。Complete the dialogues (using 任何).",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：听说王老师特别热情？ B：______。",
+          "answer": "是啊，任何学生去问她问题，她都会认真回答",
+          "filled_sentence": "B：是啊，任何学生去问她问题，她都会认真回答。",
+          "note": "Sample answer using 任何."
+        },
+        {
+          "num": "2",
+          "question": "A：外国学生能参加学校运动会吗？ B：______。",
+          "answer": "当然能，学校里的任何活动，外国学生都可以参加",
+          "filled_sentence": "B：当然能，学校里的任何活动，外国学生都可以参加。",
+          "note": "Sample answer using 任何."
+        },
+        {
+          "num": "3",
+          "question": "A：明天的会议，不会有变化了吧？ B：______。",
+          "answer": "如果有任何变化，我会第一时间通知你",
+          "filled_sentence": "B：如果有任何变化，我会第一时间通知你。",
+          "note": "Sample answer using 任何."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月觉得学校怎么样？ A 不太大 B 很安静 C 非常不方便 D 像座小城市",
+          "answer": "D 像座小城市",
+          "filled_sentence": "白家月觉得学校像座小城市。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "陈天中为什么想申请奖学金？ A 想提高成绩 B 想让家人高兴 C 为了减轻经济压力 D 为了认识表现好的同学",
+          "answer": "C 为了减轻经济压力",
+          "filled_sentence": "陈天中想申请奖学金是为了减轻经济压力。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他们的校园里有什么？",
+          "answer": "有图书馆、体育馆、超市，还有好几个食堂。",
+          "filled_sentence": "他们的校园里有图书馆、体育馆、超市，还有好几个食堂。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "什么样的学生有机会获得奖学金？",
+          "answer": "成绩好、表现好的学生。",
+          "filled_sentence": "成绩好、表现好的学生有机会获得奖学金。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习",
+      "prompt": "完成对话。Complete the dialogues (using 要是……，就……).",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你不开心的时候会做什么？ B：我要是不开心，______。",
+          "answer": "就去听听音乐或者跑跑步",
+          "filled_sentence": "B：我要是不开心，就去听听音乐或者跑跑步。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "A：______，咱们就去看电影。 B：好啊，没问题。",
+          "answer": "要是明天天气不错 / 要是你周末有空",
+          "filled_sentence": "A：要是你周末有空，咱们就去看电影。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A：谢谢你帮助了我。要是______，______。 B：不客气。",
+          "answer": "没有你的帮助，我就不能按时完成作业",
+          "filled_sentence": "A：谢谢你帮助了我。要是没有你的帮助，我就不能按时完成作业。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "外国学生可以根据什么选择专业？ A 中文水平 B 自己的兴趣 C 学校的要求 D 家人的需要",
+          "answer": "B 自己的兴趣",
+          "filled_sentence": "外国学生可以根据自己的兴趣选择专业。",
+          "note": "Text says 根据自己的兴趣和需要选择专业."
+        },
+        {
+          "num": "2",
+          "question": "外国学生怎么能更快地适应中国的大学生活？ A 多上中文课程 B 多去图书馆学习 C 多研究中国文化 D 多跟中国学生交流",
+          "answer": "D 多跟中国学生交流",
+          "filled_sentence": "外国学生多跟中国学生交流能更快地适应中国的大学生活。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions & Retell",
+      "prompt": "根据课文内容回答问题及复述课文。",
+      "items": [
+        {
+          "num": "1",
+          "question": "为什么很多外国学生来中国学习？",
+          "answer": "随着中国的发展，越来越多的外国学生来到中国的大学学习。",
+          "filled_sentence": "随着中国的发展，越来越多的外国学生来到中国的大学学习。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "除了学习，外国学生还可以和中国学生一起做什么？",
+          "answer": "一起做研究、参加校园活动。",
+          "filled_sentence": "除了学习，外国学生还可以和中国学生一起做研究、参加校园活动。",
+          "note": ""
+        },
+        {
+          "num": "3 (Retell)",
+          "question": "随着______，越来越多的外国学生______。他们可以先______，然后根据自己的兴趣和需要______。除了读______，他们还可以申请读______。在大学里，他们可以和中国学生一起______。通过这些交流，外国学生能______。",
+          "answer": "中国的发展；来到中国的大学学习；上一年的中文课程；选择专业；本科课程；硕士研究生或者博士研究生；学习、做研究、参加校园活动；更快地适应中国的大学生活",
+          "filled_sentence": "随着中国的发展，越来越多的外国学生来到中国的大学学习。他们可以先上一年的中文课程，然后根据自己的兴趣和需要选择专业。除了读本科课程，他们还可以申请读硕士研究生或者博士研究生。在大学里，他们可以和中国学生一起学习、做研究、参加校园活动。通过这些交流，外国学生能更快地适应中国的大学生活。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习",
+      "prompt": "完成句子。Complete the sentences (using 随着).",
+      "items": [
+        {
+          "num": "1",
+          "question": "随着______，人们越来越关注身体健康。（提高）",
+          "answer": "生活水平的提高",
+          "filled_sentence": "随着生活水平的提高，人们越来越关注身体健康。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "随着来中国留学的人越来越多，______。（交流）",
+          "answer": "中外文化的交流也越来越多了",
+          "filled_sentence": "随着来中国留学的人越来越多，中外文化的交流也越来越多了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "随着______，人们都换上了凉快的衣服。（天气）",
+          "answer": "天气越来越热",
+          "filled_sentence": "随着天气越来越热，人们都换上了凉快的衣服。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading & Questions",
+      "prompt": "快速阅读短文，选择正确答案及回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "很多外国学生来中国学习以前，做了什么准备？ A 学会了中文 B 找好了工作 C 想好了发展方向 D 认识了很多中国朋友",
+          "answer": "C 想好了发展方向",
+          "filled_sentence": "很多外国学生来中国学习以前，就已经想好了自己的发展方向。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "安妮以后想做什么？ A 当医生 B 成为老师 C 自己开公司 D 做国际贸易",
+          "answer": "B 成为老师",
+          "filled_sentence": "安妮以后想做一名中文老师。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "陈天中想选择什么专业？为什么？",
+          "answer": "他想选择跟经济有关的专业，因为希望通过学习，了解更多国际贸易方面的知识。",
+          "filled_sentence": "他想选择跟经济有关的专业，希望了解更多国际贸易方面的知识。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "陈天中和安妮来到中国留学是为了什么？",
+          "answer": "一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+          "filled_sentence": "一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 4 练习",
+      "prompt": "完成句子。Complete the sentences (using 一方面……，另一方面……).",
+      "items": [
+        {
+          "num": "1",
+          "question": "我很喜欢旅游，因为______，______。",
+          "answer": "一方面可以放松心情，另一方面还可以了解各地的文化",
+          "filled_sentence": "我很喜欢旅游，因为一方面可以放松心情，另一方面还可以了解各地的文化。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "要想学好中文，______，______。",
+          "answer": "一方面要认真上课，另一方面要多跟中国朋友交流",
+          "filled_sentence": "要想学好中文，一方面要认真上课，另一方面要多跟中国朋友交流。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "我每天骑自行车上下班，______，______。",
+          "answer": "一方面很方便，另一方面还能锻炼身体",
+          "filled_sentence": "我每天骑自行车上下班，一方面很方便，另一方面还能锻炼身体。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "她______了三年的奖学金，高兴极了。（A 入学 B 签证 C 获得 D 专业 E 食堂）",
+          "answer": "C 获得",
+          "filled_sentence": "她获得了三年的奖学金，高兴极了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我是2024年______的，学的是国际经济专业。",
+          "answer": "A 入学",
+          "filled_sentence": "我是2024年入学的，学的是国际经济专业。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我打算考研究生，提高自己的______水平。",
+          "answer": "D 专业",
+          "filled_sentence": "我打算考研究生，提高自己的专业水平。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "咱们晚上别去______吃饭了，我请你出去吃饭吧。",
+          "answer": "E 食堂",
+          "filled_sentence": "咱们晚上别去食堂吃饭了，我请你出去吃饭吧。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "王经理今天下午去办______了，您明天再来找他吧。",
+          "answer": "B 签证",
+          "filled_sentence": "王经理今天下午去办签证了，您明天再来找他吧。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：你______想做什么工作？ B：我想在国际公司工作，有更多的发展机会。（A 加油 B 研究 C 活动 D 任何 E 将来）",
+          "answer": "E 将来",
+          "filled_sentence": "A：你将来想做什么工作？",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：你为什么选择这门课程？ B：因为我想认真______中国的历史和文化。",
+          "answer": "B 研究",
+          "filled_sentence": "B：因为我想认真研究中国的历史和文化。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：今天下午公司有______，我晚点儿回家。 B：好。大概几点结束？需要我去接你吗？",
+          "answer": "C 活动",
+          "filled_sentence": "A：今天下午公司有活动，我晚点儿回家。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：你们要去哪儿？ B：我们要去给参加比赛的同学______，你去吗？",
+          "answer": "A 加油",
+          "filled_sentence": "B：我们要去给参加比赛的同学加油，你去吗？",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：你们这次旅游怎么样？ B：虽然天气不太好，但是和朋友在一起，做______事情都很有意思。",
+          "answer": "D 任何",
+          "filled_sentence": "B：虽然天气不太好，但是和朋友在一起，做任何事情都很有意思。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 2",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李雪还有一年就本科毕业了，______。",
+          "answer": "C 她决定参加硕士研究生考试",
+          "filled_sentence": "李雪还有一年就本科毕业了，她决定参加硕士研究生考试。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "为了准备考试，______，还读了一些新的专业书，希望更多地了解这方面的知识。",
+          "answer": "B 她除了复习大学学过的课程",
+          "filled_sentence": "为了准备考试，她除了复习大学学过的课程，还读了一些新的专业书，希望更多地了解这方面的知识。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "有时候她学习的时间很长，______，但是她还是坚持每天学习。",
+          "answer": "A 也会觉得有一些压力",
+          "filled_sentence": "有时候她学习的时间很长，也会觉得有一些压力，但是她还是坚持每天学习。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "随着考试的时间越来越近，李雪也更努力地复习，______，在新的学校里继续学习更多知识。",
+          "answer": "D 希望拿到研究生的入学通知书",
+          "filled_sentence": "随着考试的时间越来越近，李雪也更努力地复习，希望拿到研究生的入学通知书，在新的学校里继续学习更多知识。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 3",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "申请 (picture of someone writing an application)",
+          "answer": "我正在申请学校的奖学金。",
+          "filled_sentence": "我正在申请学校的奖学金。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "通知 (picture of a student reading a notice board)",
+          "answer": "他正在看学校刚发的通知。",
+          "filled_sentence": "他正在看学校刚发的通知。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "压力 (picture of a person stressed in front of a laptop and papers)",
+          "answer": "最近工作很多，他觉得压力很大。",
+          "filled_sentence": "最近工作很多，他觉得压力很大。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "任务活动 Task-Based Activities (角色扮演 Role-Play): 你的好朋友计划明年也来中国留学，但他/她对留学手续以及在中国的学习和生活还有很多不了解的地方。今天你们视频通话时，请你根据自己的经历向他/她介绍相关信息并给出建议。",
+    "任务活动 Task-Based Activities (写作 Writing): 学校即将举办“留学中国”宣讲会。为了让学生更好地了解他们在中国大学的学习和生活，请根据上面谈论的内容，写一段介绍，不少于120字。"
+  ]
+}

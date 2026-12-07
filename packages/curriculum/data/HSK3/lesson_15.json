@@ -1,0 +1,868 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 15,
+  "title_zh": "我是半个南京人",
+  "title_en": "I am basically half a Nanjing local",
+  "objectives": [
+    {
+      "zh": "能听懂并描述某地的位置和环境信息。",
+      "en": "Be able to understand and describe the location and environment of a place."
+    },
+    {
+      "zh": "能听懂并介绍某地的自然景观或历史文化。",
+      "en": "Be able to understand and introduce the natural scenery, history, or culture of a place."
+    },
+    {
+      "zh": "掌握“在……看来”短语，能表达个人或某个群体的观点。",
+      "en": "Master the use of the phrase “在……看来” to express personal or group viewpoints."
+    },
+    {
+      "zh": "了解南京和黄河的基本情况。",
+      "en": "Learn about Nanjing and the Yellow River."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "蓝",
+      "pinyin": "lán",
+      "pos": "adj.",
+      "english": "blue",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "段",
+      "pinyin": "duàn",
+      "pos": "m.",
+      "english": "used to indicate a period or section of sth that is continuous, such as time or distance",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "附近",
+      "pinyin": "fùjìn",
+      "pos": "n.",
+      "english": "nearby",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "马路",
+      "pinyin": "mǎlù",
+      "pos": "n.",
+      "english": "road",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "平时",
+      "pinyin": "píngshí",
+      "pos": "n.",
+      "english": "usually; normal times",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "放学",
+      "pinyin": "fàngxué",
+      "pos": "v.",
+      "english": "(of school) let out",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "游戏",
+      "pinyin": "yóuxì",
+      "pos": "n.",
+      "english": "game",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "老人",
+      "pinyin": "lǎorén",
+      "pos": "n.",
+      "english": "elderly people",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "根据",
+      "pinyin": "gēnjù",
+      "pos": "prep./v.",
+      "english": "according to; depend on",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "pos": "v.",
+      "english": "understand; know",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "可是",
+      "pinyin": "kěshì",
+      "pos": "conj.",
+      "english": "but; yet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "以上",
+      "pinyin": "yǐshàng",
+      "pos": "n.",
+      "english": "more than; over",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有名",
+      "pinyin": "yǒumíng",
+      "pos": "adj.",
+      "english": "famous; well-known",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "景点",
+      "pinyin": "jǐngdiǎn",
+      "pos": "n.",
+      "english": "scenic spot",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "游客",
+      "pinyin": "yóukè",
+      "pos": "n.",
+      "english": "tourist",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "外地",
+      "pinyin": "wàidì",
+      "pos": "n.",
+      "english": "other place",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "聊",
+      "pinyin": "liáo",
+      "pos": "v.",
+      "english": "chat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "河",
+      "pinyin": "hé",
+      "pos": "n.",
+      "english": "river",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "关系",
+      "pinyin": "guānxi",
+      "pos": "n.",
+      "english": "relationship",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "养",
+      "pinyin": "yǎng",
+      "pos": "v.",
+      "english": "raise; keep",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "西北",
+      "pinyin": "xīběi",
+      "pos": "n.",
+      "english": "northwest",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "经过",
+      "pinyin": "jīngguò",
+      "pos": "v./n.",
+      "english": "pass by; process",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "草地",
+      "pinyin": "cǎodì",
+      "pos": "n.",
+      "english": "meadow",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "遇见",
+      "pinyin": "yùjiàn",
+      "pos": "v.",
+      "english": "meet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "南京",
+      "pinyin": "Nánjīng",
+      "pos": "",
+      "english": "Nanjing",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "黄河",
+      "pinyin": "Huáng Hé",
+      "pos": "",
+      "english": "the Yellow River",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在办公室里，王一雪和杨同乐在聊天儿。In the office, Wang Yixue and Yang Tongle were chatting.",
+      "lines": [
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "您搬到蓝天小区一段时间了，觉得怎么样？",
+          "pinyin": "Nín bān dào Lántiān Xiǎoqū yí duàn shíjiān le, juéde zěnmeyàng?",
+          "english": "You've moved to Lantian Residential Community for a while now; how do you like it?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "小区环境挺好的，附近买东西也很方便，过马路就是超市。",
+          "pinyin": "Xiǎoqū huánjìng tǐng hǎo de, fùjìn mǎi dōngxi yě hěn fāngbiàn, guò mǎlù jiùshì chāoshì.",
+          "english": "The community's environment is quite nice, and shopping nearby is very convenient; right across the road is a supermarket."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "平时孩子们在哪儿玩？",
+          "pinyin": "Píngshí háizimen zài nǎr wán?",
+          "english": "Where do the children usually play?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "小区里有很多树，孩子们放学后就在树下做游戏。你想买房子吗？",
+          "pinyin": "Xiǎoqū lǐ yǒu hěn duō shù, háizimen fàngxué hòu jiù zài shù xià zuò yóuxì. Nǐ xiǎng mǎi fángzi ma?",
+          "english": "There are many trees in the community; the children play games under the trees after school. Are you thinking of buying an apartment?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "是。我想买一个大房子，让我爸妈过来跟我一起住。",
+          "pinyin": "Shì. Wǒ xiǎng mǎi yí gè dà fángzi, ràng wǒ bàmā guòlái gēn wǒ yìqǐ zhù.",
+          "english": "Yes. I want to buy a big apartment so my parents can come live with me."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "蓝天小区的老人挺多的，这几年小区根据他们的需要，有了很多变化。",
+          "pinyin": "Lántiān Xiǎoqū de lǎorén tǐng duō de, zhè jǐ nián xiǎoqū gēnjù tāmen de xūyào, yǒu le hěn duō biànhuà.",
+          "english": "There are quite a few elderly people in Lantian Community; in recent years, the community has made many changes according to their needs."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "真不错！过几天我去蓝天小区看看。",
+          "pinyin": "Zhēn búcuò! Guò jǐ tiān wǒ qù Lántiān Xiǎoqū kànkan.",
+          "english": "That's really great! In a few days I'll go take a look at Lantian Community."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在办公室里，王一雪和杨同乐在聊天儿。In the office, Wang Yixue and Yang Tongle were chatting.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "假期我想去南京旅游，但是我不太了解那里。",
+          "pinyin": "Jiàqī wǒ xiǎng qù Nánjīng lǚyóu, dànshì wǒ bú tài liǎojiě nàlǐ.",
+          "english": "I want to travel to Nanjing during the holiday, but I don't know much about it."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "我虽然不是南京人，可是我是在南京上的大学，可以说是半个南京人。",
+          "pinyin": "Wǒ suīrán bú shì Nánjīngrén, kěshì wǒ shì zài Nánjīng shàng de dàxué, kěyǐ shuō shì bàn gè Nánjīngrén.",
+          "english": "Although I'm not from Nanjing, I went to university in Nanjing, so you could say I'm half a Nanjing local."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "太好了！你快给我介绍一下南京吧。",
+          "pinyin": "Tài hǎo le! Nǐ kuài gěi wǒ jièshào yíxià Nánjīng ba.",
+          "english": "That's great! Tell me about Nanjing right away."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "南京有两千年以上的历史，有老城、老街，还有很多有名的景点，每年去旅游的游客特别多。",
+          "pinyin": "Nánjīng yǒu liǎng qiān nián yǐshàng de lìshǐ, yǒu lǎochéng, lǎojiē, hái yǒu hěn duō yǒumíng de jǐngdiǎn, měinián qù lǚyóu de yóukè tèbié duō.",
+          "english": "Nanjing has over two thousand years of history, with an old city, old streets, and many famous scenic spots; there are especially many tourists visiting every year."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "除了这些以外，你再告诉我一些外地人不知道的地方。",
+          "pinyin": "Chúle zhèxiē yǐwài, nǐ zài gàosu wǒ yìxiē wàidìrén bù zhīdào de dìfang.",
+          "english": "Besides these, tell me some places that people from out of town don't know about."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "那太多了，我得一点儿一点儿给您讲。",
+          "pinyin": "Nà tài duō le, wǒ děi yìdiǎnr yìdiǎnr gěi nín jiǎng.",
+          "english": "There are so many; I'll have to tell you bit by bit."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "行，下班后我请你吃晚饭，咱们边吃边聊。",
+          "pinyin": "Xíng, xiàbān hòu wǒ qǐng nǐ chī wǎnfàn, zánmen biān chī biān liáo.",
+          "english": "Deal, after work I'll treat you to dinner, and we can chat while eating."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在家里，王一雪和刘小明在聊天儿。At home, Wang Yixue and Liu Xiaoming were chatting.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "小明，中国有一条大河，它的名字跟颜色有关系，你知道是什么河吗？",
+          "pinyin": "Xiǎomíng, Zhōngguó yǒu yì tiáo dà hé, tā de míngzi gēn yánsè yǒu guānxi, nǐ zhīdào shì shénme hé ma?",
+          "english": "Xiaoming, there is a big river in China whose name is related to a color. Do you know what river it is?"
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "我知道，是黄河！",
+          "pinyin": "Wǒ zhīdào, shì Huáng Hé!",
+          "english": "I know, it's the Yellow River!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "你说对了。我再问问你，你知道它为什么叫黄河吗？",
+          "pinyin": "Nǐ shuō duì le. Wǒ zài wènwen nǐ, nǐ zhīdào tā wèishénme jiào Huáng Hé ma?",
+          "english": "You're right. Let me ask you again: do you know why it's called the Yellow River?"
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "因为河水看起来是黄色的，所以叫这个名字。黄河是中国最长的河吗？",
+          "pinyin": "Yīnwèi héshuǐ kàn qǐlái shì huángsè de, suǒyǐ jiào zhège míngzi. Huáng Hé shì Zhōngguó zuì cháng de hé ma?",
+          "english": "Because the river water looks yellow, that's why it's called that. Is the Yellow River the longest river in China?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "不是。黄河虽然不是最长的河，可是在历史上很重要。",
+          "pinyin": "Bú shì. Huáng Hé suīrán bú shì zuì cháng de hé, kěshì zài lìshǐ shang hěn zhòngyào.",
+          "english": "No. Although the Yellow River isn't the longest river, it is very important in history."
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "这个我知道。很久以前，很多中国人都住在黄河边上。",
+          "pinyin": "Zhège wǒ zhīdào. Hěn jiǔ yǐqián, hěn duō Zhōngguórén dōu zhù zài Huáng Hé biān shang.",
+          "english": "I know that. A long time ago, many Chinese people lived along the Yellow River."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "对。在我们中国人看来，黄河像妈妈一样，养了我们几千年。",
+          "pinyin": "Duì. Zài wǒmen Zhōngguórén kànlái, Huáng Hé xiàng māma yíyàng, yǎng le wǒmen jǐ qiān nián.",
+          "english": "Yes. In the eyes of us Chinese people, the Yellow River is like a mother, having nurtured us for thousands of years."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，王一雪在写日记。At home, Wang Yixue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我小时候住在北京的西北边，有一条非常有名的河经过那里。我家就住在河边。那里有高高的大树和绿绿的草地。春天，河边的花都开了，看起来特别漂亮。还记得小时候，一到夏天我就去河里游泳。长大以后，遇到什么不开心的事情，我就去河边的树下坐着，听听鸟叫，看看河水，跟遇见的朋友聊聊天儿，难过的事情不一会儿就忘了。那是我最喜欢的地方。",
+          "pinyin": "Wǒ xiǎoshíhou zhù zài Běijīng de xīběibiān, yǒu yì tiáo fēicháng yǒumíng de hé jīngguò nàlǐ. Wǒ jiā jiù zhù zài hébiān. Nàlǐ yǒu gāogāo de dàshù hé lǜlǜ de cǎodì. Chūntiān, hébiān de huā dōu kāi le, kàn qǐlái tèbié piàoliang. Hái jìde xiǎoshíhou, yí dào xiàtiān wǒ jiù qù hé lǐ yóuyǒng. Zhǎngdà yǐhòu, yùdào shénme bù kāixīn de shìqing, wǒ jiù qù hébiān de shù xià zuòzhe, tīngting niǎo jiào, kànkan héshuǐ, gēn yùjiàn de péngyou liáoliaotiānr, nánguò de shìqing bùyìhuìr jiù wàng le. Nà shì wǒ zuì xǐhuan de dìfang.",
+          "english": "When I was little, I lived in the northwest part of Beijing, and a very famous river passed by there. My home was right by the river. There were tall trees and green meadows. In spring, the flowers by the river all bloomed, looking especially beautiful. I still remember when I was young, as soon as summer came I would go swimming in the river. After growing up, whenever I encountered something unhappy, I would go sit under the trees by the river, listen to the birds singing, watch the river water, and chat with friends I met; the sad things were forgotten in a little while. That is my favorite place."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "point": "1. 介词“根据” Preposition “根据”",
+      "explanation": "介词“根据”在句子中引出事情的依据或理由。The preposition “根据” is used to introduce the basis or reason for an action in a sentence.",
+      "examples": [
+        {
+          "zh": "这几年小区根据他们的需要，有了很多变化。",
+          "en": "In recent years, the community has undergone many changes based on their needs."
+        },
+        {
+          "zh": "根据要求，我们必须参加明天的会议。",
+          "en": "According to the requirements, we must attend tomorrow's meeting."
+        },
+        {
+          "zh": "老师根据每个学生的兴趣，选择了不一样的书。",
+          "en": "The teacher chose different books based on each student's interests."
+        }
+      ]
+    },
+    {
+      "point": "2. 数量重叠“数词+量词+数词+量词” Reduplication of Numeral-Measure Word Phrases “Numeral+Measure Word+Numeral+Measure Word”",
+      "explanation": "数量短语可以重叠，重叠后可作状语，一般表示动作的方式，有形象化的作用。基本结构：数词+量词+数词+量词+（地）+动词。Numeral-measure word phrases can be reduplicated and used as adverbials. The reduplication usually indicates the manner of an action and adds a vivid, descriptive effect. Basic structure: Numeral + Measure Word + Numeral + Measure Word + (地) + Verb.",
+      "examples": [
+        {
+          "zh": "我得一点儿一点儿给您讲。",
+          "en": "I have to explain it to you bit by bit."
+        },
+        {
+          "zh": "学生们的汉语水平一天一天地提高了。",
+          "en": "The students' Chinese proficiency has improved day by day."
+        },
+        {
+          "zh": "他们两个两个地走进去了。",
+          "en": "They walked in two by two."
+        }
+      ]
+    },
+    {
+      "point": "3. 固定短语“在……看来” Set Phrase “在……看来”",
+      "explanation": "固定短语“在……看来”表示个人或某个群体的观点。The set phrase “在……看来” is used to express the viewpoint of an individual or a group.",
+      "examples": [
+        {
+          "zh": "在我们中国人看来，黄河像妈妈一样，养了我们几千年。",
+          "en": "In the eyes of us Chinese people, the Yellow River is like a mother, having nurtured us for thousands of years."
+        },
+        {
+          "zh": "在同事们看来，她工作非常认真。",
+          "en": "In her colleagues' view, she works very seriously."
+        },
+        {
+          "zh": "在我看来，每天读书是一种很好的习惯。",
+          "en": "In my opinion, reading every day is a very good habit."
+        }
+      ]
+    },
+    {
+      "point": "4. 固定短语“不一会儿” Set Phrase “不一会儿”",
+      "explanation": "固定短语“不一会儿”表示很短的时间，在句中作状语，多用于口语。The set phrase “不一会儿” means “in a short while”. It functions as an adverbial in sentences and is commonly used in colloquial speech.",
+      "examples": [
+        {
+          "zh": "难过的事情不一会儿就忘了。",
+          "en": "Sad things are forgotten in no time."
+        },
+        {
+          "zh": "不一会儿，张校长就来了。",
+          "en": "In a short while, Principal Zhang arrived."
+        },
+        {
+          "zh": "两个小时看起来长，但是不一会儿就过去了。",
+          "en": "Two hours seems long, but it passes in no time."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left: children playing outdoors)",
+          "question": "A 河  B 老人  C 草地  D 蓝天  E 马路  F 游戏",
+          "answer": "F 游戏",
+          "filled_sentence": "F 游戏 (yóuxì)",
+          "note": ""
+        },
+        {
+          "num": "2 (top-middle: city road)",
+          "question": "A 河  B 老人  C 草地  D 蓝天  E 马路  F 游戏",
+          "answer": "E 马路",
+          "filled_sentence": "E 马路 (mǎlù)",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right: elderly people)",
+          "question": "A 河  B 老人  C 草地  D 蓝天  E 马路  F 游戏",
+          "answer": "B 老人",
+          "filled_sentence": "B 老人 (lǎorén)",
+          "note": ""
+        },
+        {
+          "num": "4 (bottom-left: river)",
+          "question": "A 河  B 老人  C 草地  D 蓝天  E 马路  F 游戏",
+          "answer": "A 河",
+          "filled_sentence": "A 河 (hé)",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle: blue sky)",
+          "question": "A 河  B 老人  C 草地  D 蓝天  E 马路  F 游戏",
+          "answer": "D 蓝天",
+          "filled_sentence": "D 蓝天 (lán tiān)",
+          "note": ""
+        },
+        {
+          "num": "6 (bottom-right: green grass/meadow)",
+          "question": "A 河  B 老人  C 草地  D 蓝天  E 马路  F 游戏",
+          "answer": "C 草地",
+          "filled_sentence": "C 草地 (cǎodì)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力及问答 Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "杨同乐和王一雪在说什么？ A 小区里的老人  B 小区里的孩子  C 蓝天小区怎么样",
+          "answer": "C",
+          "filled_sentence": "C 蓝天小区怎么样",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "杨同乐为什么对蓝天小区感兴趣？ A 他想搬家  B 他想买房子  C 他想跟王一雪做邻居",
+          "answer": "B",
+          "filled_sentence": "B 他想买房子",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "蓝天小区附近买东西方便吗？",
+          "answer": "很方便，过马路就是超市。",
+          "filled_sentence": "很方便，过马路就是超市。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "蓝天小区的孩子们放学后都在哪里玩？",
+          "answer": "在小区里的树下做游戏。",
+          "filled_sentence": "他们放学后就在小区里的树下做游戏。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "蓝天小区为老人做什么了？",
+          "answer": "这几年小区根据老人们的需要，有了很多变化。",
+          "filled_sentence": "这几年小区根据他们的需要，有了很多变化。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 练习 Grammar 1 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我们会______决定买什么时候的机票。",
+          "answer": "根据工作安排 / 根据你的时间",
+          "filled_sentence": "我们会根据你的时间决定买什么时候的机票。",
+          "note": "Sample answer using 根据."
+        },
+        {
+          "num": "2",
+          "question": "你应该______选择合适的衣服。",
+          "answer": "根据天气情况 / 根据自己的爱好",
+          "filled_sentence": "你应该根据天气情况选择合适的衣服。",
+          "note": "Sample answer using 根据."
+        },
+        {
+          "num": "3",
+          "question": "老师会______，给每个学生不同的作业。",
+          "answer": "根据每个学生的水平",
+          "filled_sentence": "老师会根据每个学生的水平，给每个学生不同的作业。",
+          "note": "Sample answer using 根据."
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力及问答 Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "王一雪和杨同乐在聊什么？ A 在南京旅游  B 下班后吃什么  C 杨同乐的大学",
+          "answer": "A",
+          "filled_sentence": "A 在南京旅游",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "南京是一个什么样的城市？ A 有很多游客去旅游  B 有一千年以上的历史  C 有很多南京人不知道的景点",
+          "answer": "A",
+          "filled_sentence": "A 有很多游客去旅游",
+          "note": "Note: Text says 南京有两千年以上的历史, and 每年去旅游的游客特别多, so A is exact."
+        },
+        {
+          "num": "Q1",
+          "question": "王一雪了解南京吗？",
+          "answer": "不太了解。",
+          "filled_sentence": "王一雪不太了解南京。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "杨同乐为什么了解南京？",
+          "answer": "因为他是在南京上的大学。",
+          "filled_sentence": "因为杨同乐是在南京上的大学。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "王一雪为什么请杨同乐吃晚饭？",
+          "answer": "想跟他边吃边聊南京的情况。",
+          "filled_sentence": "因为她想让杨同乐给她讲南京外地人不知道的地方，想边吃边聊。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 练习 Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你女儿喜欢看外语书吗？ B：喜欢，虽然有点儿难，她______，已经看完十多本了。（本）",
+          "answer": "一本一本地看",
+          "filled_sentence": "B：喜欢，虽然有点儿难，她一本一本地看，已经看完十多本了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你现在能选好用哪张照片吗？ B：别着急，我要______。（张）",
+          "answer": "一张一张地看 / 一张一张地选",
+          "filled_sentence": "B：别着急，我要一张一张地看。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：这么多的练习题，什么时候能做完啊？ B：______，慢慢就做完了。（个）",
+          "answer": "一个一个地做",
+          "filled_sentence": "B：一个一个地做，慢慢就做完了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力及问答 Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "王一雪和刘小明在聊什么？ A 最长的河  B 黄河的历史  C 学校的作业",
+          "answer": "B",
+          "filled_sentence": "B 黄河的历史",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "刘小明对黄河了解多少？ A 一点儿都不了解  B 了解一些  C 什么都知道",
+          "answer": "B",
+          "filled_sentence": "B 了解一些",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "黄河的名字为什么跟“黄”这个颜色有关系？",
+          "answer": "因为河水看起来是黄色的。",
+          "filled_sentence": "因为河水看起来是黄色的，所以叫黄河。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "黄河是中国最长的河吗？",
+          "answer": "不是。",
+          "filled_sentence": "不是，黄河虽然不是最长的河，可是在历史上很重要。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "在中国人看来，黄河像什么一样？为什么？",
+          "answer": "像妈妈一样，因为黄河养了中国人几千年。",
+          "filled_sentence": "在中国人看来，黄河像妈妈一样，因为黄河养了中国人几千年。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 练习 Grammar 3 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "______，时间比钱更重要。",
+          "answer": "在我看来",
+          "filled_sentence": "在我看来，时间比钱更重要。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "______，每天运动对身体很好。",
+          "answer": "在医生看来 / 在我看来",
+          "filled_sentence": "在大家看来，每天运动对身体很好。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______，这个城市的环境非常好。",
+          "answer": "在游客们看来 / 在我看来",
+          "filled_sentence": "在很多外地人看来，这个城市的环境非常好。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 听力及问答 Text 4 Listening & Comprehension",
+      "prompt": "听两遍课文，选择正确答案。/ 朗读课文，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "王一雪小时候住的地方是什么样的？ A 她家住在河边  B 她家在北京的南边  C 离她家很远的地方有一条河",
+          "answer": "A",
+          "filled_sentence": "A 她家住在河边",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "遇到不开心的事情，王一雪怎么办？ A 去河里游泳  B 去河边坐着  C 一个人在家",
+          "answer": "B",
+          "filled_sentence": "B 去河边坐着",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "王一雪小时候住的地方环境怎么样？",
+          "answer": "她家住在河边，那里有高高的大树和绿绿的草地，春天河边的花都开了，特别漂亮。",
+          "filled_sentence": "那里有高高的大树和绿绿的草地，春天河边的花都开了，特别漂亮。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "小时候，王一雪一到夏天就做什么？",
+          "answer": "去河里游泳。",
+          "filled_sentence": "一到夏天她就去河里游泳。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "长大以后，王一雪会去河边做什么？",
+          "answer": "遇到不开心的事情，她会去河边的树下坐着，听听鸟叫，看看河水，跟遇见的朋友聊聊天儿。",
+          "filled_sentence": "去河边的树下坐着，听听鸟叫，看看河水，跟遇见的朋友聊聊天儿。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 练习 Grammar 4 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我只想看半个小时电视，可是______一个小时就过去了。",
+          "answer": "不一会儿",
+          "filled_sentence": "我只想看半个小时电视，可是不一会儿一个小时就过去了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他们在门口站着，出租车______。",
+          "answer": "不一会儿就来了",
+          "filled_sentence": "他们在门口站着，出租车不一会儿就来了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我们坐在会议室里，______。",
+          "answer": "不一会儿经理就进来了",
+          "filled_sentence": "我们坐在会议室里，不一会儿大家都到了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 选词填空 Comprehensive Exercises - Fill in the blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我爷爷喜欢______花，他家有很多漂亮的花。（A 段  B 养  C 外地  D 遇见  E 有名）",
+          "answer": "B",
+          "filled_sentence": "我爷爷喜欢养花，他家有很多漂亮的花。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "昨天我在公园______了一位老朋友，聊了很久。（A 段  B 养  C 外地  D 遇见  E 有名）",
+          "answer": "D",
+          "filled_sentence": "昨天我在公园遇见了一位老朋友，聊了很久。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他是从______来的，还不太习惯这里的天气。（A 段  B 养  C 外地  D 遇见  E 有名）",
+          "answer": "C",
+          "filled_sentence": "他是从外地来的，还不太习惯这里的天气。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这家饭馆在我们城市很______，很多人都来这里吃饭。（A 段  B 养  C 外地  D 遇见  E 有名）",
+          "answer": "E",
+          "filled_sentence": "这家饭馆在我们城市很有名，很多人都来这里吃饭。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "这本书我已经看了一______时间了，越看越觉得有意思。（A 段  B 养  C 外地  D 遇见  E 有名）",
+          "answer": "A",
+          "filled_sentence": "这本书我已经看了一段时间了，越看越觉得有意思。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：这家饭馆很有名，咱们去尝尝吧！ B：今天是假期，人一定很多，______人少的时候再去吧。（A 了解  B 经过  C 可是  D 根据  E 平时）",
+          "answer": "E",
+          "filled_sentence": "B：今天是假期，人一定很多，平时人少的时候再去吧。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：公园有两个门，咱们进哪个门？ B：进东门吧，进去以后会______一条很漂亮的小河。（A 了解  B 经过  C 可是  D 根据  E 平时）",
+          "answer": "B",
+          "filled_sentence": "B：进东门吧，进去以后会经过一条很漂亮的小河。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：我早就想去南京旅游了，______一直没时间去。 B：有机会咱们一起去吧。（A 了解  B 经过  C 可是  D 根据  E 平时）",
+          "answer": "C",
+          "filled_sentence": "A：我早就想去南京旅游了，可是一直没时间去。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：我选什么课好呢？ B：你可以______自己的兴趣来选择。（A 了解  B 经过  C 可是  D 根据  E 平时）",
+          "answer": "D",
+          "filled_sentence": "B：你可以根据自己的兴趣来选择。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：你对这座城市______多少？ B：我只知道这里有很多好吃的，别的还不太清楚。（A 了解  B 经过  C 可是  D 根据  E 平时）",
+          "answer": "A",
+          "filled_sentence": "A：你对这座城市了解多少？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 描述图片 Comprehensive Exercises - Describe the pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你平时______吗？ B：喜欢，我已经去过______了。 A：给我讲讲你遇到的有意思的事吧。 B：没问题，我______给你讲。",
+          "answer": "喜欢旅游 / 很多有名的景点 / 一点儿一点儿",
+          "filled_sentence": "A：你平时喜欢旅游吗？ B：喜欢，我已经去过很多城市了。 A：给我讲讲你遇到的有意思的事吧。 B：没问题，我一点儿一点儿给你讲。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你根据什么______？ B：如果能让我学到东西，我就会想玩一玩。 A：那你玩游戏的时候，有没有______一些有意思的人？ B：当然有！在______，人们一起玩的时候最容易（róngyì, easy）变成朋友。",
+          "answer": "选择游戏 / 遇见 / 我看来",
+          "filled_sentence": "A：你根据什么选择游戏？ B：如果能让我学到东西，我就会想玩一玩。 A：那你玩游戏的时候，有没有遇见一些有意思的人？ B：当然有！在我看来，人们一起玩的时候最容易变成朋友。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：你住在蓝天小区吗？这个小区很有名。 B：是的，这几年小区______我们的需要有了很多变化。 A：小区附近买东西方便吗？ B：很方便，______就是超市。",
+          "answer": "根据 / 过马路",
+          "filled_sentence": "A：你住在蓝天小区吗？这个小区很有名。 B：是的，这几年小区根据我们的需要有了很多变化。 A：小区附近买东西方便吗？ B：很方便，过马路就是超市。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content 15-1: 长江与黄河 The Yangtze River and the Yellow River"
+  ]
+}

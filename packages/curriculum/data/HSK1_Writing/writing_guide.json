@@ -1,0 +1,485 @@
+{
+  "course": "HSK 1 Writing Book",
+  "lessons": [
+    {
+      "lesson_num": 8,
+      "title_zh": "我爸爸也在医院工作",
+      "pinyin": "Wǒ bàba yě zài yīyuàn gōngzuò",
+      "title_en": "My father also works at a hospital",
+      "strokes": [
+        {
+          "shape": "一",
+          "name_zh": "横",
+          "name_py": "héng",
+          "direction_note": "Left to right (→)"
+        },
+        {
+          "shape": "丨",
+          "name_zh": "竖",
+          "name_py": "shù",
+          "direction_note": "Top to bottom (↓)"
+        }
+      ],
+      "stroke_order_rules": [
+        {
+          "rule_zh": "先横后竖",
+          "rule_en": "Horizontal preceding vertical",
+          "example_char": "十"
+        }
+      ],
+      "characters": [
+        {
+          "char": "二",
+          "words": ["二十"],
+          "sentence_zh": null
+        },
+        {
+          "char": "工",
+          "words": ["工作"],
+          "sentence_zh": null
+        }
+      ]
+    },
+    {
+      "lesson_num": 9,
+      "title_zh": "我明天上午在学校学习",
+      "pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí",
+      "title_en": "I'll be studying at school tomorrow morning",
+      "strokes": [
+        {
+          "shape": "丿",
+          "name_zh": "撇",
+          "name_py": "piě",
+          "direction_note": "Top-right to bottom-left (↙)"
+        },
+        {
+          "shape": "㇏",
+          "name_zh": "捺",
+          "name_py": "nà",
+          "direction_note": "Top-left to bottom-right (↘)"
+        },
+        {
+          "shape": "丶",
+          "name_zh": "点",
+          "name_py": "diǎn",
+          "direction_note": "Top-left to bottom-right dot (↘)"
+        },
+        {
+          "shape": "㇀",
+          "name_zh": "提",
+          "name_py": "tí",
+          "direction_note": "Bottom-left to top-right (↗)"
+        }
+      ],
+      "stroke_order_rules": [
+        {
+          "rule_zh": "先撇后捺",
+          "rule_en": "Left-falling stroke preceding right-falling stroke",
+          "example_char": "人"
+        },
+        {
+          "rule_zh": "从上到下",
+          "rule_en": "From top to bottom",
+          "example_char": "文"
+        }
+      ],
+      "characters": [
+        {
+          "char": "个",
+          "words": ["那个"],
+          "sentence_zh": null
+        },
+        {
+          "char": "今",
+          "words": ["今天"],
+          "sentence_zh": null
+        },
+        {
+          "char": "认",
+          "words": ["认识"],
+          "sentence_zh": null
+        },
+        {
+          "char": "打",
+          "words": ["打电话"],
+          "sentence_zh": null
+        }
+      ]
+    },
+    {
+      "lesson_num": 10,
+      "title_zh": "这儿的苹果真便宜！",
+      "pinyin": "Zhèr de píngguǒ zhēn piányi!",
+      "title_en": "The apples here are really affordable!",
+      "strokes": [
+        {
+          "shape": "㇕",
+          "name_zh": "横折",
+          "name_py": "héng zhé",
+          "direction_note": "Left to right, then turn down (→↓)"
+        },
+        {
+          "shape": "㇇",
+          "name_zh": "横撇",
+          "name_py": "héng piě",
+          "direction_note": "Left to right, then turn down-left (→↙)"
+        },
+        {
+          "shape": "㇗",
+          "name_zh": "竖折",
+          "name_py": "shù zhé",
+          "direction_note": "Top to bottom, then turn right (↓→)"
+        },
+        {
+          "shape": "㇙",
+          "name_zh": "竖提",
+          "name_py": "shù tí",
+          "direction_note": "Top to bottom, then flick up-right (↓↗)"
+        }
+      ],
+      "stroke_order_rules": [
+        {
+          "rule_zh": "从左到右",
+          "rule_en": "From left to right",
+          "example_char": "的"
+        },
+        {
+          "rule_zh": "先外后里",
+          "rule_en": "Outside before inside",
+          "example_char": "月"
+        }
+      ],
+      "characters": [
+        {
+          "char": "日",
+          "words": ["星期日"],
+          "sentence_zh": null
+        },
+        {
+          "char": "友",
+          "words": ["朋友"],
+          "sentence_zh": null
+        },
+        {
+          "char": "医",
+          "words": ["医生"],
+          "sentence_zh": null
+        },
+        {
+          "char": "以",
+          "words": ["可以"],
+          "sentence_zh": null
+        }
+      ]
+    },
+    {
+      "lesson_num": 11,
+      "title_zh": "我读大学呢",
+      "pinyin": "Wǒ dú dàxué ne",
+      "title_en": "I'm studying at university",
+      "strokes": [
+        {
+          "shape": "乛",
+          "name_zh": "横钩",
+          "name_py": "héng gōu",
+          "direction_note": "Left to right, then hook down-left (→↙)"
+        },
+        {
+          "shape": "亅",
+          "name_zh": "竖钩",
+          "name_py": "shù gōu",
+          "direction_note": "Top to bottom, then hook up-left (↓↖)"
+        },
+        {
+          "shape": "㇂",
+          "name_zh": "斜钩",
+          "name_py": "xié gōu",
+          "direction_note": "Slant down-right, then hook up (↘↑)"
+        },
+        {
+          "shape": "㇁",
+          "name_zh": "弯钩",
+          "name_py": "wān gōu",
+          "direction_note": "Curve down, then hook up-left (↓↖)"
+        },
+        {
+          "shape": "㇃",
+          "name_zh": "卧钩",
+          "name_py": "wò gōu",
+          "direction_note": "Curve right-down flatly, then hook up-left (↘↖)"
+        }
+      ],
+      "stroke_order_rules": [
+        {
+          "rule_zh": "先外后里，再封口",
+          "rule_en": "Outside before inside, then close the frame",
+          "example_char": "日"
+        }
+      ],
+      "characters": [
+        {
+          "char": "买",
+          "words": ["买卖"],
+          "sentence_zh": null
+        },
+        {
+          "char": "小",
+          "words": ["小学"],
+          "sentence_zh": null
+        },
+        {
+          "char": "飞",
+          "words": ["飞机"],
+          "sentence_zh": null
+        },
+        {
+          "char": "狗",
+          "words": ["小狗"],
+          "sentence_zh": null
+        },
+        {
+          "char": "怎",
+          "words": ["怎么样"],
+          "sentence_zh": null
+        },
+        {
+          "char": "国",
+          "words": ["中国"],
+          "sentence_zh": null
+        }
+      ]
+    },
+    {
+      "lesson_num": 12,
+      "title_zh": "昨天下雪了",
+      "pinyin": "Zuótiān xià xuě le",
+      "title_en": "It snowed yesterday",
+      "strokes": [
+        {
+          "shape": "𠃌",
+          "name_zh": "横折钩",
+          "name_py": "héng zhé gōu",
+          "direction_note": "Left to right, turn down, then hook up-left (→↓↖)"
+        },
+        {
+          "shape": "乚",
+          "name_zh": "竖弯钩",
+          "name_py": "shù wān gōu",
+          "direction_note": "Top to bottom, curve right, then hook up (↓→↑)"
+        },
+        {
+          "shape": "乙",
+          "name_zh": "横折弯钩",
+          "name_py": "héng zhé wān gōu",
+          "direction_note": "Left to right, turn down-left, curve right, then hook up (→↙→↑)"
+        },
+        {
+          "shape": "㇉",
+          "name_zh": "竖折折钩",
+          "name_py": "shù zhé zhé gōu",
+          "direction_note": "Down-left, turn right, turn down-left, then hook up-left (↙→↓↖)"
+        }
+      ],
+      "stroke_order_rules": [
+        {
+          "rule_zh": "先中间后两边",
+          "rule_en": "Middle first, then two sides",
+          "example_char": "水"
+        }
+      ],
+      "characters": [
+        {
+          "char": "书",
+          "words": ["读书"],
+          "sentence_zh": null
+        },
+        {
+          "char": "几",
+          "words": ["几岁"],
+          "sentence_zh": null
+        },
+        {
+          "char": "吃",
+          "words": ["吃饭"],
+          "sentence_zh": null
+        },
+        {
+          "char": "妈",
+          "words": ["妈妈"],
+          "sentence_zh": null
+        },
+        {
+          "char": "少",
+          "words": ["多少"],
+          "sentence_zh": null
+        }
+      ]
+    },
+    {
+      "lesson_num": 13,
+      "title_zh": "请给我一杯茶",
+      "pinyin": "Qǐng gěi wǒ yì bēi chá",
+      "title_en": "I'll have a cup of tea, please",
+      "compound_structures": [
+        {
+          "structure_zh": "左右结构",
+          "structure_en": "Left-Right Structure",
+          "example_char": "和"
+        },
+        {
+          "structure_zh": "左中右结构",
+          "structure_en": "Left-Middle-Right Structure",
+          "example_char": "做"
+        }
+      ],
+      "characters": [
+        {
+          "char": "儿",
+          "words": ["女儿"],
+          "sentence_zh": null
+        },
+        {
+          "char": "弟",
+          "words": ["弟弟"],
+          "sentence_zh": null
+        },
+        {
+          "char": "汉",
+          "words": ["汉语"],
+          "sentence_zh": null
+        },
+        {
+          "char": "谢",
+          "words": ["谢谢"],
+          "sentence_zh": null
+        }
+      ]
+    },
+    {
+      "lesson_num": 14,
+      "title_zh": "我看了一个电影",
+      "pinyin": "Wǒ kànle yí gè diànyǐng",
+      "title_en": "I watched a movie",
+      "compound_structures": [
+        {
+          "structure_zh": "上下结构",
+          "structure_en": "Top-Bottom Structure",
+          "example_char": "分"
+        },
+        {
+          "structure_zh": "上中下结构",
+          "structure_en": "Top-Middle-Bottom Structure",
+          "example_char": "爱"
+        },
+        {
+          "structure_zh": "半包围结构",
+          "structure_en": "Semi-Enclosed Structure",
+          "example_char": "同"
+        },
+        {
+          "structure_zh": "全包围结构",
+          "structure_en": "Fully Enclosed Structure",
+          "example_char": "国"
+        }
+      ],
+      "characters": [
+        {
+          "char": "苹",
+          "words": ["苹果"],
+          "sentence_zh": null
+        },
+        {
+          "char": "爱",
+          "words": ["爱读书"],
+          "sentence_zh": null
+        },
+        {
+          "char": "病",
+          "words": ["看病"],
+          "sentence_zh": null
+        },
+        {
+          "char": "回",
+          "words": ["回家"],
+          "sentence_zh": null
+        }
+      ]
+    },
+    {
+      "lesson_num": 15,
+      "title_zh": "大兴机场见！",
+      "pinyin": "Dàxīng Jīchǎng jiàn!",
+      "title_en": "See you at Daxing Airport!",
+      "radicals": [
+        {
+          "radical": "口",
+          "name_zh": "口字旁",
+          "name_py": "kǒuzìpáng",
+          "example_char": "喝"
+        },
+        {
+          "radical": "亻",
+          "name_zh": "单人旁",
+          "name_py": "dānrénpáng",
+          "example_char": "你"
+        },
+        {
+          "radical": "讠",
+          "name_zh": "言字旁",
+          "name_py": "yánzìpáng",
+          "example_char": "认"
+        },
+        {
+          "radical": "日",
+          "name_zh": "日字旁",
+          "name_py": "rìzìpáng",
+          "example_char": "明"
+        },
+        {
+          "radical": "木",
+          "name_zh": "木字旁",
+          "name_py": "mùzìpáng",
+          "example_char": "杯"
+        },
+        {
+          "radical": "女",
+          "name_zh": "女字旁",
+          "name_py": "nǚzìpáng",
+          "example_char": "姐"
+        }
+      ],
+      "characters": [
+        {
+          "char": "喝",
+          "words": ["喝茶"],
+          "sentence_zh": null
+        },
+        {
+          "char": "你",
+          "words": ["你们"],
+          "sentence_zh": null
+        },
+        {
+          "char": "认",
+          "words": ["认识"],
+          "sentence_zh": null
+        },
+        {
+          "char": "明",
+          "words": ["明天"],
+          "sentence_zh": null
+        },
+        {
+          "char": "杯",
+          "words": ["杯子"],
+          "sentence_zh": null
+        },
+        {
+          "char": "姐",
+          "words": ["姐姐"],
+          "sentence_zh": null
+        }
+      ]
+    }
+  ]
+}

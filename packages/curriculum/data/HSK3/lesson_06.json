@@ -1,0 +1,907 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 6,
+  "title_zh": "高铁上还可以点外卖",
+  "title_en": "You can even order takeout on a high-speed train",
+  "objectives": [
+    {
+      "zh": "能听懂并介绍交通方式的特点和出行体验。",
+      "en": "Be able to understand and introduce the characteristics of means of transportation and travel experiences."
+    },
+    {
+      "zh": "能听懂并使用“如果”表达假设的情况和结果。",
+      "en": "Be able to understand and use “如果” to express hypothetical situations and their results."
+    },
+    {
+      "zh": "掌握“越来越”短语，能描述事物的变化趋势。",
+      "en": "Master the use of the phrase “越来越” to describe changing trends."
+    },
+    {
+      "zh": "了解中国的现代交通方式——高铁。",
+      "en": "Understand China's modern means of transportation—high-speed rail."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "该",
+      "pinyin": "gāi",
+      "pos": "mod.",
+      "english": "should",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "打算",
+      "pinyin": "dǎsuàn",
+      "pos": "v./n.",
+      "english": "plan; intention",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "高铁",
+      "pinyin": "gāotiě",
+      "pos": "n.",
+      "english": "high-speed train",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "pos": "v./adj.",
+      "english": "be all right; capable",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "路口",
+      "pinyin": "lùkǒu",
+      "pos": "n.",
+      "english": "intersection; crossing",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "pos": "v./adj.",
+      "english": "take care; careful",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "迟到",
+      "pinyin": "chídào",
+      "pos": "v.",
+      "english": "be late",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "红绿灯",
+      "pinyin": "hóng-lǜdēng",
+      "pos": "n.",
+      "english": "traffic lights",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "后来",
+      "pinyin": "hòulái",
+      "pos": "n.",
+      "english": "afterward; later",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "急",
+      "pinyin": "jí",
+      "pos": "adj./v.",
+      "english": "urgent; be anxious",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "pos": "conj.",
+      "english": "if",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "pos": "n.",
+      "english": "earlier times",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "耳机",
+      "pinyin": "ěrjī",
+      "pos": "n.",
+      "english": "earphone; headphone",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "充电宝",
+      "pinyin": "chōngdiànbǎo",
+      "pos": "n.",
+      "english": "power bank",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "常用",
+      "pinyin": "chángyòng",
+      "pos": "",
+      "english": "commonly used",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "越",
+      "pinyin": "yuè",
+      "pos": "adv.",
+      "english": "the more... the more...",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "分开",
+      "pinyin": "fēnkāi",
+      "pos": "v.",
+      "english": "separate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎnchá",
+      "pos": "v.",
+      "english": "check (up); inspect",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "刷",
+      "pinyin": "shuā",
+      "pos": "v.",
+      "english": "scan",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "检票",
+      "pinyin": "jiǎnpiào",
+      "pos": "v.",
+      "english": "check/inspect tickets",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "电梯",
+      "pinyin": "diàntī",
+      "pos": "n.",
+      "english": "elevator; escalator",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "放假",
+      "pinyin": "fàngjià",
+      "pos": "v.",
+      "english": "have a vacation",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "沙发",
+      "pinyin": "shāfā",
+      "pos": "n.",
+      "english": "sofa",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "pos": "adj.",
+      "english": "quiet",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "pos": "v.",
+      "english": "choose",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "必须",
+      "pinyin": "bìxū",
+      "pos": "adv.",
+      "english": "have to; must",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "北京南站",
+      "pinyin": "Běijīng Nán Zhàn",
+      "pos": "",
+      "english": "Beijing South Railway Station",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在咖啡厅里，李文和白家月在聊天儿。In the café, Li Wen and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "家月，咱们该买去上海的票了。你打算怎么去上海？",
+          "pinyin": "Jiāyuè, zánmen gāi mǎi qù Shànghǎi de piào le. Nǐ dǎsuàn zěnme qù Shànghǎi?",
+          "english": "Jiayue, it's time for us to buy tickets to Shanghai. How do you plan to go to Shanghai?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我还没坐过高铁，咱们坐高铁去，怎么样？",
+          "pinyin": "Wǒ hái méi zuò guo gāotiě, zánmen zuò gāotiě qù, zěnmeyàng?",
+          "english": "I haven't taken a high-speed train yet; how about we take the high-speed train?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "没问题，从北京到上海的高铁很多，非常方便。",
+          "pinyin": "Méi wèntí, cóng Běijīng dào Shànghǎi de gāotiě hěn duō, fēicháng fāngbiàn.",
+          "english": "No problem, there are many high-speed trains from Beijing to Shanghai; it's very convenient."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "行！怎么买高铁票？",
+          "pinyin": "Xíng! Zěnme mǎi gāotiě piào?",
+          "english": "Great! How do we buy high-speed train tickets?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "用手机App就能买。给我你的护照，我帮你买。",
+          "pinyin": "Yòng shǒujī App jiù néng mǎi. Gěi wǒ nǐ de hùzhào, wǒ bāng nǐ mǎi.",
+          "english": "You can buy them using a mobile app. Give me your passport, and I'll buy yours for you."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "早就听说过高铁，终于可以坐上了。",
+          "pinyin": "Zǎo jiù tīngshuō guo gāotiě, zhōngyú kěyǐ zuò shàng le.",
+          "english": "I've heard about high-speed trains for a long time, and I can finally ride one."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "高铁又快又舒服，你一定会喜欢的。",
+          "pinyin": "Gāotiě yòu kuài yòu shūfu, nǐ yídìng huì xǐhuan de.",
+          "english": "High-speed trains are both fast and comfortable; you'll definitely like it."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在车上，刘明开车送白家月和李文去高铁站。In the car, Liu Ming was driving Bai Jiayue and Li Wen to the high-speed train station.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "过了前面的路口就到高铁站了。",
+          "pinyin": "Guò le qiánmiàn de lùkǒu jiù dào gāotiězhàn le.",
+          "english": "Once we pass the intersection ahead, we'll arrive at the high-speed train station."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我看见了。马上就到了，这条路车很多，您小心点儿。",
+          "pinyin": "Wǒ kànjiàn le. Mǎshàng jiù dào le, zhè tiáo lù chē hěn duō, nín xiǎoxīn diǎnr.",
+          "english": "I see it. We're almost there; there are a lot of cars on this road, please be careful."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "好，你们还有一个小时，应该不会迟到的。",
+          "pinyin": "Hǎo, nǐmen hái yǒu yí ge xiǎoshí, yīnggāi bú huì chídào de.",
+          "english": "Okay, you still have an hour, so you shouldn't be late."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我发现这条路车多，红绿灯也多。",
+          "pinyin": "Wǒ fāxiàn zhè tiáo lù chē duō, hóng-lǜdēng yě duō.",
+          "english": "I noticed there are many cars on this road, and many traffic lights too."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "是啊，这条路我走过一次，后来再也不走了。",
+          "pinyin": "Shì a, zhè tiáo lù wǒ zǒu guo yí cì, hòulái zài yě bù zǒu le.",
+          "english": "Yes, I took this road once, and afterward I never took it again."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "那您今天为什么走了这条路？",
+          "pinyin": "Nà nín jīntiān wèishénme zǒu le zhè tiáo lù?",
+          "english": "Then why did you take this road today?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "我一急就走错了。如果没走错，二十分钟以前就到了。",
+          "pinyin": "Wǒ yì jí jiù zǒu cuò le. Rúguǒ méi zǒu cuò, èrshí fēnzhōng yǐqián jiù dào le.",
+          "english": "As soon as I got anxious, I took the wrong turn. If I hadn't taken the wrong turn, we would have arrived twenty minutes ago."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在高铁站，李文和白家月排队安检、检票。At the high-speed train station, Li Wen and Bai Jiayue were waiting in line for security check and ticket inspection.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "李文，我的耳机没电了，你有充电宝吗？",
+          "pinyin": "Lǐ Wén, wǒ de ěrjī méi diàn le, nǐ yǒu chōngdiànbǎo ma?",
+          "english": "Li Wen, my earphones are out of battery; do you have a power bank?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "有，这些常用的东西我都放在包里了，我给你拿。",
+          "pinyin": "Yǒu, zhèxiē chángyòng de dōngxi wǒ dōu fàng zài bāo lǐ le, wǒ gěi nǐ ná.",
+          "english": "Yes, I put all these commonly used things in my bag; I'll get it for you."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "前面的人越来越多。",
+          "pinyin": "Qiánmiàn de rén yuè lái yuè duō.",
+          "english": "There are more and more people ahead."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "对，马上就进高铁站了。咱们一起走，别分开。",
+          "pinyin": "Duì, mǎshàng jiù jìn gāotiězhàn le. Zánmen yìqǐ zǒu, bié fēnkāi.",
+          "english": "Yes, we're about to enter the high-speed train station. Let's walk together and not get separated."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "好，你检查一下，高铁票都拿好了吗？",
+          "pinyin": "Hǎo, nǐ jiǎnchá yíxià, gāotiě piào dōu ná hǎo le ma?",
+          "english": "Okay, check if we have all our high-speed train tickets ready?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "不用拿票，刷护照就能检票进站。",
+          "pinyin": "Búyòng ná piào, shuā hùzhào jiù néng jiǎnpiào jìnzhàn.",
+          "english": "No need to take paper tickets; we can just scan our passports to pass ticket inspection and enter the station."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "去哪里检票？",
+          "pinyin": "Qù nǎlǐ jiǎnpiào?",
+          "english": "Where do we go for ticket inspection?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "检票口在二层，我们一会儿坐电梯上去。",
+          "pinyin": "Jiǎnpiàokǒu zài èr céng, wǒmen yíhuìr zuò diàntī shàngqù.",
+          "english": "The ticket gate is on the second floor; we'll take the escalator/elevator up in a moment."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，白家月给安妮打电话介绍自己的旅行。At home, Bai Jiayue was calling Annie to tell her about her trip.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这次放假，我去了北京，还去了上海。我是从北京南站坐高铁去的上海。我觉得坐在高铁上跟坐在家里的沙发上一样，又安静又舒服。坐累了就站一会儿，饿了就点外卖。对，你没听错，高铁上可以点外卖，只需要选择好车站和想吃的东西，到站时不用下车，服务员就会给你拿过来。现在喜欢坐高铁的人越来越多。我爸妈来中国旅游的时候，必须带他们也坐一次高铁。",
+          "pinyin": "Zhè cì fàngjià, wǒ qù le Běijīng, hái qù le Shànghǎi. Wǒ shì cóng Běijīng Nán Zhàn zuò gāotiě qù de Shànghǎi. Wǒ juéde zuò zài gāotiě shàng gēn zuò zài jiālǐ de shāfā shàng yíyàng, yòu ānjìng yòu shūfu. Zuò lèi le jiù zhàn yíhuìr, è le jiù diǎn wàimài. Duì, nǐ méi tīng cuò, gāotiě shàng kěyǐ diǎn wàimài, zhǐ xūyào xuǎnzé hǎo chēzhàn hé xiǎng chī de dōngxi, dào zhàn shí búyòng xià chē, fúwùyuán jiù huì gěi nǐ ná guòlái. Xiànzài xǐhuan zuò gāotiě de rén yuè lái yuè duō. Wǒ bàmā lái Zhōngguó lǚyóu de shíhou, bìxū dài tāmen yě zuò yí cì gāotiě.",
+          "english": "This vacation, I went to Beijing and also went to Shanghai. I took the high-speed train from Beijing South Railway Station to Shanghai. I feel that sitting on the high-speed train is just like sitting on the sofa at home—both quiet and comfortable. When you get tired of sitting, you stand for a bit; when you get hungry, you order takeout. Yes, you heard right—you can order takeout on a high-speed train! You just need to select the station and what you want to eat; when the train arrives at the station, you don't need to get off, and the attendant will bring it to you. Nowadays, more and more people like taking the high-speed train. When my parents come to China to travel, I must take them on a high-speed train ride too."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“该……了”",
+      "title_en": "Fixed Pattern “该……了”",
+      "explanation": "固定格式“该……了”表示到了需要做某事的时候，多在口语中使用。The fixed pattern “该……了” indicates that it is time to do something, and it is often used in colloquial speech.",
+      "examples": [
+        {
+          "zh": "咱们该买去上海的票了。",
+          "pinyin": "Zánmen gāi mǎi qù Shànghǎi de piào le.",
+          "en": "It's time for us to buy tickets to Shanghai."
+        },
+        {
+          "zh": "八点了，该上课了。",
+          "pinyin": "Bā diǎn le, gāi shàngkè le.",
+          "en": "It's eight o'clock; it's time for class."
+        },
+        {
+          "zh": "已经很晚了，我该睡觉了。",
+          "pinyin": "Yǐjīng hěn wǎn le, wǒ gāi shuìjiào le.",
+          "en": "It's already very late; I should go to sleep."
+        }
+      ]
+    },
+    {
+      "title_zh": "假设复句“如果……，就……”",
+      "title_en": "Hypothetical Complex Sentence “如果……，就……”",
+      "explanation": "假设复句“如果……，就……”中，“如果”后面的分句是一个假设，“就”后面的分句是在这种假设情况下产生的结果。注意，第二个分句的主语要放在“就”的前面。In the hypothetical complex sentence “如果……，就……”, the clause following “如果” is a hypothesis, while the clause following “就” is the result under that condition. Note that the subject of the second clause is placed before “就”.",
+      "examples": [
+        {
+          "zh": "如果没走错，二十分钟以前就到了。",
+          "pinyin": "Rúguǒ méi zǒu cuò, èrshí fēnzhōng yǐqián jiù dào le.",
+          "en": "If I hadn't taken the wrong turn, we would have arrived twenty minutes ago."
+        },
+        {
+          "zh": "如果你需要帮忙，就给我打电话。",
+          "pinyin": "Rúguǒ nǐ xūyào bāngmáng, jiù gěi wǒ dǎ diànhuà.",
+          "en": "If you need help, give me a call."
+        },
+        {
+          "zh": "如果有时间，我就去上海玩几天。",
+          "pinyin": "Rúguǒ yǒu shíjiān, wǒ jiù qù Shànghǎi wán jǐ tiān.",
+          "en": "If I have time, I'll go to Shanghai to have fun for a few days."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定短语“越来越”",
+      "title_en": "Set Phrase “越来越”",
+      "explanation": "固定短语“越来越”的后面加上形容词或心理动词，表示随着时间的推移而在程度上发生变化。形容词或心理动词前都不能再加程度副词。The set phrase “越来越” is followed by an adjective or a psychological verb, indicating a change in degree over time. No adverb of degree can be added before the adjective or psychological verb.",
+      "examples": [
+        {
+          "zh": "前面的人越来越多。",
+          "pinyin": "Qiánmiàn de rén yuè lái yuè duō.",
+          "en": "There are more and more people ahead."
+        },
+        {
+          "zh": "我越来越喜欢这里的生活（shēnghuó, life）了。",
+          "pinyin": "Wǒ yuè lái yuè xǐhuan zhèlǐ de shēnghuó le.",
+          "en": "I like life here more and more."
+        },
+        {
+          "zh": "她越来越高，也越来越漂亮了。",
+          "pinyin": "Tā yuè lái yuè gāo, yě yuè lái yuè piàoliang le.",
+          "en": "She is getting taller and taller, and prettier and prettier."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "Picture 1 (top-left: gray sofa in living room)",
+          "question": "Match picture 1 with A 高铁 / B 检票 / C 耳机 / D 路口 / E 红绿灯 / F 沙发",
+          "answer": "F",
+          "filled_sentence": "F 沙发 (shāfā)",
+          "note": "Shows a sofa."
+        },
+        {
+          "num": "Picture 2 (top-middle: ticket gates at train/subway station)",
+          "question": "Match picture 2 with A 高铁 / B 检票 / C 耳机 / D 路口 / E 红绿灯 / F 沙发",
+          "answer": "B",
+          "filled_sentence": "B 检票 (jiǎnpiào)",
+          "note": "Shows ticket inspection gates."
+        },
+        {
+          "num": "Picture 3 (top-right: white over-ear headphones)",
+          "question": "Match picture 3 with A 高铁 / B 检票 / C 耳机 / D 路口 / E 红绿灯 / F 沙发",
+          "answer": "C",
+          "filled_sentence": "C 耳机 (ěrjī)",
+          "note": "Shows headphones."
+        },
+        {
+          "num": "Picture 4 (bottom-left: traffic lights against blue sky)",
+          "question": "Match picture 4 with A 高铁 / B 检票 / C 耳机 / D 路口 / E 红绿灯 / F 沙发",
+          "answer": "E",
+          "filled_sentence": "E 红绿灯 (hóng-lǜdēng)",
+          "note": "Shows traffic lights."
+        },
+        {
+          "num": "Picture 5 (bottom-middle: aerial view of road intersection)",
+          "question": "Match picture 5 with A 高铁 / B 检票 / C 耳机 / D 路口 / E 红绿灯 / F 沙发",
+          "answer": "D",
+          "filled_sentence": "D 路口 (lùkǒu)",
+          "note": "Shows an intersection."
+        },
+        {
+          "num": "Picture 6 (bottom-right: high-speed train passing mountains)",
+          "question": "Match picture 6 with A 高铁 / B 检票 / C 耳机 / D 路口 / E 红绿灯 / F 沙发",
+          "answer": "A",
+          "filled_sentence": "A 高铁 (gāotiě)",
+          "note": "Shows a high-speed train."
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况对话。Work in pairs and have a dialogue based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你坐过哪些交通工具？Which means of transportation have you taken?",
+          "answer": "我坐过飞机、火车、高铁、地铁和公共汽车。",
+          "filled_sentence": "我坐过高铁、飞机和地铁。",
+          "note": "Oral pair-work prompt; sample response provided."
+        },
+        {
+          "num": "2",
+          "question": "你最喜欢哪种交通工具？为什么？Which means of transportation do you like most, and why?",
+          "answer": "我最喜欢高铁，因为高铁又快又舒服，而且很安静。",
+          "filled_sentence": "我最喜欢坐高铁，因为非常方便，还可以点外卖。",
+          "note": "Oral pair-work prompt; sample response provided."
+        }
+      ]
+    },
+    {
+      "section": "课文 1 听力练习 Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文和白家月打算怎么去上海？（ ） A 开车  B 坐飞机  C 坐高铁",
+          "answer": "C",
+          "filled_sentence": "C 坐高铁",
+          "note": "Bai Jiayue suggests: 咱们坐高铁去，怎么样？"
+        },
+        {
+          "num": "2",
+          "question": "李文觉得高铁怎么样？（ ） A 高铁票很贵  B 又快又舒服  C 买票不方便",
+          "answer": "B",
+          "filled_sentence": "B 又快又舒服",
+          "note": "Li Wen says: 高铁又快又舒服，你一定会喜欢的。"
+        }
+      ]
+    },
+    {
+      "section": "课文 1 问答 Text 1 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文和白家月打算去哪个城市？",
+          "answer": "上海。",
+          "filled_sentence": "他们打算去上海。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月为什么想坐高铁？",
+          "answer": "因为她还没坐过高铁，早就听说过高铁。",
+          "filled_sentence": "因为她早就听说过高铁，还没坐过。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他们打算怎么买高铁票？",
+          "answer": "用手机App买，李文用白家月的护照帮她买。",
+          "filled_sentence": "李文打算用手机App帮白家月买。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习 Grammar 1 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "天已经黑了，________________。",
+          "answer": "我们该回家了",
+          "filled_sentence": "天已经黑了，我们该回家了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "电影就要开始了，________________。",
+          "answer": "我们该进去了",
+          "filled_sentence": "电影就要开始了，我们该进去了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他下个星期过生日，________________。",
+          "answer": "我该给他买礼物了",
+          "filled_sentence": "他下个星期过生日，我该给他买礼物了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文 2 听力练习 Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文和白家月现在在哪儿？（ ） A 在高铁站  B 在出租车上  C 在刘明的车上",
+          "answer": "C",
+          "filled_sentence": "C 在刘明的车上",
+          "note": "Setting: 在车上，刘明开车送白家月和李文去高铁站。"
+        },
+        {
+          "num": "2",
+          "question": "如果没走错，他们什么时候到？（ ） A 马上就到了  B 二十分钟以前就到了  C 一个小时以前就到了",
+          "answer": "B",
+          "filled_sentence": "B 二十分钟以前就到了",
+          "note": "Liu Ming says: 如果没走错，二十分钟以前就到了。"
+        }
+      ]
+    },
+    {
+      "section": "课文 2 问答 Text 2 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明为什么说“应该不会迟到”？",
+          "answer": "因为他们马上就到了，而且还有一个小时。",
+          "filled_sentence": "因为他们马上就到了，而且还有一小时才开车。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月觉得这条路有什么问题？",
+          "answer": "这条路车多，红绿灯也多。",
+          "filled_sentence": "白家月觉得这条路车多，红绿灯也多。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "刘明为什么今天走了这条路？",
+          "answer": "因为他一急就走错了。",
+          "filled_sentence": "因为刘明一急就走错了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习 Grammar 2 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "如果明天下雨，________________。",
+          "answer": "我们就不去爬山了",
+          "filled_sentence": "如果明天下雨，我们就不去爬山了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "如果我觉得太累了，________________。",
+          "answer": "我就回家休息",
+          "filled_sentence": "如果我觉得太累了，我就回家休息。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "________________，就跟朋友一起去旅游。",
+          "answer": "如果我有时间",
+          "filled_sentence": "如果我有时间，就跟朋友一起去旅游。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文 3 听力练习 Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "常用的东西李文放在哪里？（ ） A 手里  B 包里  C 行李箱里",
+          "answer": "B",
+          "filled_sentence": "B 包里",
+          "note": "Li Wen says: 这些常用的东西我都放在包里了。"
+        },
+        {
+          "num": "2",
+          "question": "他们在哪里检票进站？（ ） A 车站门口  B 一层门口  C 二层检票口",
+          "answer": "C",
+          "filled_sentence": "C 二层检票口",
+          "note": "Li Wen says: 检票口在二层。"
+        }
+      ]
+    },
+    {
+      "section": "课文 3 问答 Text 3 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月为什么要用充电宝？",
+          "answer": "因为她的耳机没电了。",
+          "filled_sentence": "因为白家月的耳机没电了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他们怎么检票进站？",
+          "answer": "不用拿票，刷护照就能检票进站。",
+          "filled_sentence": "他们刷护照检票进站。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他们怎么去检票口？",
+          "answer": "坐电梯去二层。",
+          "filled_sentence": "他们坐电梯去二层的检票口。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习 Grammar 3 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "这些年的天气________________。",
+          "answer": "越来越热了 / 越来越冷了",
+          "filled_sentence": "这些年的天气越来越热了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他每天都运动，现在________________。",
+          "answer": "越来越瘦了 / 越来越健康了",
+          "filled_sentence": "他每天都运动，现在越来越瘦了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "孩子还没有到家，妈妈________________。",
+          "answer": "越来越着急了",
+          "filled_sentence": "孩子还没有到家，妈妈越来越着急了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文 4 听力练习 Text 4 Listening",
+      "prompt": "听两遍课文，选择正确答案。Listen to the text twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月觉得坐高铁怎么样？（ ） A 高铁站很远  B 高铁上很舒服  C 高铁上人很多",
+          "answer": "B",
+          "filled_sentence": "B 高铁上很舒服",
+          "note": "Text 4 says: 又安静又舒服。"
+        },
+        {
+          "num": "2",
+          "question": "喜欢坐高铁的人多不多？（ ） A 不太多  B 有点儿多  C 越来越多",
+          "answer": "C",
+          "filled_sentence": "C 越来越多",
+          "note": "Text 4 says: 现在喜欢坐高铁的人越来越多。"
+        }
+      ]
+    },
+    {
+      "section": "课文 4 问答 Text 4 Questions",
+      "prompt": "朗读课文，读后回答问题。Read the text and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月是怎么去上海的？",
+          "answer": "从北京南站坐高铁去的上海。",
+          "filled_sentence": "白家月是从北京南站坐高铁去上海的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "高铁上怎么点外卖？",
+          "answer": "只需要选择好车站和想吃的东西，到站时不用下车，服务员就会给你拿过来。",
+          "filled_sentence": "选择好车站和想吃的东西，到站时服务员就会拿过来。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "白家月想带谁坐高铁？",
+          "answer": "想带她爸妈坐高铁。",
+          "filled_sentence": "白家月想带她爸爸妈妈坐一次高铁。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：选词填空 Comprehensive Exercises: Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我没带钱，可以______信用卡吗？（A 该  B 刷  C 急  D 后来  E 以前）",
+          "answer": "B",
+          "filled_sentence": "我没带钱，可以刷信用卡吗？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "不用太早，星期五______买票就可以。（A 该  B 刷  C 急  D 后来  E 以前）",
+          "answer": "E",
+          "filled_sentence": "不用太早，星期五以前买票就可以。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "飞机马上就要起飞了，你的手机______关机（guānjī, turn off）了。（A 该  B 刷  C 急  D 后来  E 以前）",
+          "answer": "A",
+          "filled_sentence": "飞机马上就要起飞了，你的手机该关机了。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "前面的路口人很多，你开慢一点儿，别______。（A 该  B 刷  C 急  D 后来  E 以前）",
+          "answer": "C",
+          "filled_sentence": "前面的路口人很多，你开慢一点儿，别急。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "她开始的时候说要来，______打电话说不来了。（A 该  B 刷  C 急  D 后来  E 以前）",
+          "answer": "D",
+          "filled_sentence": "她开始的时候说要来，后来打电话说不来了。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：你一个人开车，路上要______。 B：好的，谢谢。（A 选择  B 检查  C 小心  D 必须  E 打算）",
+          "answer": "C",
+          "filled_sentence": "A：你一个人开车，路上要小心。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：马上就要出门了，你再______一下，护照什么的都带了吧？ B：都带了，放在包里了。（A 选择  B 检查  C 小心  D 必须  E 打算）",
+          "answer": "B",
+          "filled_sentence": "A：马上就要出门了，你再检查一下，护照什么的都带了吧？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：明天晚上六点的火车，你几点出门？ B：我______四点半出门，晚一点儿也没关系。（A 选择  B 检查  C 小心  D 必须  E 打算）",
+          "answer": "E",
+          "filled_sentence": "B：我打算四点半出门，晚一点儿也没关系。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：坐高铁四个多小时，坐飞机两个小时，你想坐什么？ B：高铁站比机场近多了，我还是想______高铁。（A 选择  B 检查  C 小心  D 必须  E 打算）",
+          "answer": "A",
+          "filled_sentence": "B：高铁站比机场近多了，我还是想选择高铁。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：我能坐在你旁边吗？ B：不行，咱们的票是分开的，你______坐在前面。（A 选择  B 检查  C 小心  D 必须  E 打算）",
+          "answer": "D",
+          "filled_sentence": "B：不行，咱们的票是分开的，你必须坐在前面。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：看图描述 Comprehensive Exercises: Picture Description",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：现在路上的车______，我觉得咱们可能会______。 B：别急，现在八点半，还早呢。 A：但是车站的人可能很多，我们需要______。 B：我知道，______就到了。",
+          "answer": "越来越多 / 迟到 / 早点儿到（早点儿去检票） / 过了前面的路口",
+          "filled_sentence": "A：现在路上的车越来越多，我觉得咱们可能会迟到。 A：但是车站的人可能很多，我们需要早点儿去检票。 B：我知道，过了前面的路口就到了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你再______，必须带在身上的是护照和手机。 B：都在这个小包里。高铁上不______的东西我放在行李箱里了。 A：______，咱们就走吧。 B：行，我已经准备好了。",
+          "answer": "检查一下 / 常用 / 如果都准备好了",
+          "filled_sentence": "A：你再检查一下，必须带在身上的是护照和手机。 B：都在这个小包里。高铁上不常用的东西我放在行李箱里了。 A：如果都准备好了，咱们就走吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：还有半个多小时，你______。 B：真不想跟你们______。 A：______，就给我们打电话。 B：好的。谢谢你们送我，咱们下次见。",
+          "answer": "该去检票了（该进站了） / 分开 / 如果到了上海",
+          "filled_sentence": "A：还有半个多小时，你该去检票了。 B：真不想跟你们分开。 A：如果到了上海，就给我们打电话。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 Classroom Activity: Group Work",
+      "prompt": "四人一组，围绕以下几个方面，介绍自己乘坐交通工具出行的经历。回答时，使用本课所学的词语和语言点。Work in groups of four. Share your travel experiences taking different means of transportation.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(1) 你是怎么买票的？ (2) 你是怎么去车站或者机场的？ (3) 怎么检票进站？不能带什么东西？ (4) 如果你不能和朋友坐在一起，你们会怎么办（zěnme bàn, what to do）？ (5) 如果你的朋友第一次坐高铁或者飞机，你想告诉他/她什么？",
+          "answer": "我是用手机App买票的，然后坐地铁去北京南站。进站的时候刷护照检票就行了。如果不能坐在一起，可以下车以后再见面。如果朋友第一次坐高铁，我会告诉他高铁上又安静又舒服，还可以点外卖。",
+          "filled_sentence": "Sample response covering all 5 prompts using Lesson 6 vocabulary and grammar.",
+          "note": "Oral group activity."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “上”在这里不是表示方向，而是表示实现了某个目标或愿望。“上” in this context does not indicate direction, but signifies the realization of a certain goal or desire.",
+    "小语的彩蛋 Xiaoyu's Bonus Content 6-1: 12306是什么？ What Is 12306?",
+    "学习小结 Learning Summary (Lessons 4-6): Self-assessment checklist for vocabulary and 10 grammar points from Lessons 4-6."
+  ]
+}

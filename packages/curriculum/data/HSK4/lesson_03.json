@@ -1,0 +1,998 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 3,
+  "title_zh": "手机扫一下",
+  "title_en": "Just scan with your phone",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流下载App、网购、手机支付等话题。",
+      "en": "Be able to understand and discuss topics such as downloading apps, shopping online, and making mobile payments."
+    },
+    {
+      "zh": "能够口头或书面表达手机的各种用处。",
+      "en": "Be able to describe various uses of mobile phones orally or in writing."
+    },
+    {
+      "zh": "了解网络时代保护个人信息的做法。",
+      "en": "Understand the practices for protecting personal information in the digital age."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "十字路口",
+      "pinyin": "shízì lùkǒu",
+      "pos": "",
+      "english": "crossroads",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "直接",
+      "pinyin": "zhíjiē",
+      "pos": "adj.",
+      "english": "direct",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "转",
+      "pinyin": "zhuǎn",
+      "pos": "v.",
+      "english": "turn; change",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "正好",
+      "pinyin": "zhènghǎo",
+      "pos": "adv./adj.",
+      "english": "coincidentally; just in time; just right/enough",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "熟悉",
+      "pinyin": "shúxi",
+      "pos": "v.",
+      "english": "be familiar with; know well",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "pos": "adj.",
+      "english": "straight",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "目的地",
+      "pinyin": "mùdìdì",
+      "pos": "n.",
+      "english": "destination",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下载",
+      "pinyin": "xiàzǎi",
+      "pos": "v.",
+      "english": "download",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "进行",
+      "pinyin": "jìnxíng",
+      "pos": "v.",
+      "english": "carry out; conduct",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "pos": "v.",
+      "english": "pay",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "软件",
+      "pinyin": "ruǎnjiàn",
+      "pos": "n.",
+      "english": "software",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不仅",
+      "pinyin": "bùjǐn",
+      "pos": "conj.",
+      "english": "not only...(but also...)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "扫码",
+      "pinyin": "sǎomǎ",
+      "pos": "v.",
+      "english": "scan the QR code",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "结账",
+      "pinyin": "jiézhàng",
+      "pos": "v.",
+      "english": "settle one's bill",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "购物",
+      "pinyin": "gòuwù",
+      "pos": "v.",
+      "english": "do/go shopping",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "订",
+      "pinyin": "dìng",
+      "pos": "v.",
+      "english": "order; book",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "快递",
+      "pinyin": "kuàidì",
+      "pos": "n.",
+      "english": "express",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "微信",
+      "pinyin": "Wēixìn",
+      "pos": "",
+      "english": "WeChat",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "支付宝",
+      "pinyin": "Zhīfùbǎo",
+      "pos": "",
+      "english": "Alipay",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "现金",
+      "pinyin": "xiànjīn",
+      "pos": "n.",
+      "english": "cash",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "网购",
+      "pinyin": "wǎnggòu",
+      "pos": "v.",
+      "english": "shop online",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "寄",
+      "pinyin": "jì",
+      "pos": "v.",
+      "english": "send",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "pos": "part.",
+      "english": "etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "货",
+      "pinyin": "huò",
+      "pos": "n.",
+      "english": "goods",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "甚至",
+      "pinyin": "shènzhì",
+      "pos": "conj.",
+      "english": "even",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "改变",
+      "pinyin": "gǎibiàn",
+      "pos": "v.",
+      "english": "change",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "手指",
+      "pinyin": "shǒuzhǐ",
+      "pos": "n.",
+      "english": "finger",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "乱",
+      "pinyin": "luàn",
+      "pos": "adv./adj.",
+      "english": "indiscriminately; messy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "管",
+      "pinyin": "guǎn",
+      "pos": "v.",
+      "english": "control",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "提供",
+      "pinyin": "tígōng",
+      "pos": "v.",
+      "english": "provide",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "身份证",
+      "pinyin": "shēnfènzhèng",
+      "pos": "n.",
+      "english": "ID card",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "pos": "n.",
+      "english": "individual (person)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "能否",
+      "pinyin": "néngfǒu",
+      "pos": "v.",
+      "english": "whether",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "保护",
+      "pinyin": "bǎohù",
+      "pos": "v.",
+      "english": "protect",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "于是",
+      "pinyin": "yúshì",
+      "pos": "conj.",
+      "english": "so",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "密码",
+      "pinyin": "mìmǎ",
+      "pos": "n.",
+      "english": "password",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "随便",
+      "pinyin": "suíbiàn",
+      "pos": "adj./v./conj.",
+      "english": "careless; do as one pleases; no matter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "技术",
+      "pinyin": "jìshù",
+      "pos": "n.",
+      "english": "technology",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "法律",
+      "pinyin": "fǎlǜ",
+      "pos": "n.",
+      "english": "law",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "手段",
+      "pinyin": "shǒuduàn",
+      "pos": "n.",
+      "english": "means",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "保证",
+      "pinyin": "bǎozhèng",
+      "pos": "v./n.",
+      "english": "ensure; assurance",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "网络",
+      "pinyin": "wǎngluò",
+      "pos": "n.",
+      "english": "network",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "一天，陈天中从学校出来迷路了，就向一位同学问路。One day, after leaving school, Chen Tianzhong got lost and asked a fellow student for directions.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "请问，花园小区怎么走？",
+          "pinyin": "Qǐngwèn, Huāyuán Xiǎoqū zěnme zǒu?",
+          "english": "Excuse me, how do I get to Huayuan Residential Compound?"
+        },
+        {
+          "speaker": "同学 (Fellow Student)",
+          "hanzi": "你往前走，到十字路口不要过马路，直接右转就到小区门口了。正好我也去那边，一起走吧。",
+          "pinyin": "Nǐ wǎng qián zǒu, dào shízì lùkǒu bú yào guò mǎlù, zhíjiē yòu zhuǎn jiù dào xiǎoqū ménkǒu le. Zhènghǎo wǒ yě qù nàbiān, yìqǐ zǒu ba.",
+          "english": "Go straight ahead; at the crossroads don't cross the street, just turn right directly and you'll reach the compound gate. I happen to be heading that way too, let's walk together."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "好的。我刚来中国，不熟悉路。北京真是太大了。",
+          "pinyin": "Hǎo de. Wǒ gāng lái Zhōngguó, bù shúxi lù. Běijīng zhēnshi tài dà le.",
+          "english": "Okay. I just came to China and I'm not familiar with the roads. Beijing is really so huge."
+        },
+        {
+          "speaker": "同学 (Fellow Student)",
+          "hanzi": "北京大是大，不过这边的路基本上都是正南正北、正东正西的，很好找。你也可以用手机地图，很容易就能找到目的地。",
+          "pinyin": "Běijīng dà shì dà, búguò zhèbiān de lù jīběnshàng dōu shì zhèngnán zhèngběi, zhèngdōng zhèngxī de, hěn hǎo zhǎo. Nǐ yě kěyǐ yòng shǒujī dìtú, hěn róngyì jiù néng zhǎodào mùdìdì.",
+          "english": "Beijing is indeed big, but the roads here are basically due north-south and due east-west, so they're easy to find. You can also use a mobile map app—you'll easily find your destination."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "嗯，不过很多中文地名我还不认识。",
+          "pinyin": "Ǹg, búguò hěn duō Zhōngwén dìmíng wǒ hái bú rènshi.",
+          "english": "Mhm, though I still don't recognize many Chinese place names."
+        },
+        {
+          "speaker": "同学 (Fellow Student)",
+          "hanzi": "没关系，你很快就会熟悉的。",
+          "pinyin": "Méi guānxi, nǐ hěn kuài jiù huì shúxi de.",
+          "english": "No worries, you'll get familiar with them very soon."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "中午下课后，白家月和陈天中在学校食堂相遇，两人边吃饭边聊天儿。After class at noon, Bai Jiayue and Chen Tianzhong met in the school canteen and chatted while eating.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "前两天和李文喝咖啡时，他帮我下载了微信和支付宝，教我认识里边的汉字，还教我用手机进行支付。",
+          "pinyin": "Qián liǎng tiān hé Lǐ Wén hē kāfēi shí, tā bāng wǒ xiàzǎi le Wēixìn hé Zhīfùbǎo, jiāo wǒ rènshi lǐbian de Hànzì, hái jiāo wǒ yòng shǒujī jìnxíng zhīfù.",
+          "english": "A couple of days ago when I had coffee with Li Wen, he helped me download WeChat and Alipay, taught me the Chinese characters in them, and showed me how to pay with my phone."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "他也教了我怎么用这两个软件。",
+          "pinyin": "Tā yě jiāo le wǒ zěnme yòng zhè liǎng gè ruǎnjiàn.",
+          "english": "He taught me how to use these two apps too."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "现在我不仅会扫码结账，还会用手机在网上购物了。昨天我就在网上订了一台电脑，今天下午一点送到。",
+          "pinyin": "Xiànzài wǒ bùjǐn huì sǎomǎ jiézhàng, hái huì yòng shǒujī zài wǎngshang gòuwù le. Zuótiān wǒ jiù zài wǎngshang dìng le yì tái diànnǎo, jīntiān xiàwǔ yì diǎn sòngdào.",
+          "english": "Now not only can I scan QR codes to pay bills, I can also shop online with my phone. Yesterday I ordered a computer online, and it'll be delivered at 1 p.m. today."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "学会了这些，我们在中国生活真是方便了不少。",
+          "pinyin": "Xuéhuì le zhèxiē, wǒmen zài Zhōngguó shēnghuó zhēnshi fāngbiàn le bùshǎo.",
+          "english": "Having learned these things, our life in China has become so much more convenient."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "对。快递员要到了，我得马上回去！家月，明天见！",
+          "pinyin": "Duì. Kuàidìyuán yào dào le, wǒ děi mǎshàng huíqù! Jiāyuè, míngtiān jiàn!",
+          "english": "Right. The courier is about to arrive, I have to go back right away! Jiayue, see you tomorrow!"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "好的，天中，再见。",
+          "pinyin": "Hǎo de, Tiānzhōng, zàijiàn.",
+          "english": "Okay, Tianzhong, bye."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "生活新体验 New Life Experiences",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "白家月和陈天中刚到北京时就发现，中国人在饭馆或超市结账时，几乎都用手机支付，只有他们用现金结账。",
+          "pinyin": "Bái Jiāyuè hé Chén Tiānzhōng gāng dào Běijīng shí jiù fāxiàn, Zhōngguórén zài fànguǎn huò chāoshì jiézhàng shí, jīhū dōu yòng shǒujī zhīfù, zhǐyǒu tāmen yòng xiànjīn jiézhàng.",
+          "english": "When Bai Jiayue and Chen Tianzhong first arrived in Beijing, they noticed that when Chinese people pay at restaurants or supermarkets, almost everyone uses mobile payment, and only they were paying with cash."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "在李文的帮助下，白家月和陈天中也学会了用手机支付、网购、寄快递等等。在中国网购，不仅选择多、价格不高，而且送货很快，很多留学生甚至改变了自己的购物习惯。不过，由于网购太方便了，动动手指就能买到想要的东西，他们也开始担心自己在网购时会乱花钱。怎么才能管住自己不乱花钱呢？",
+          "pinyin": "Zài Lǐ Wén de bāngzhù xià, Bái Jiāyuè hé Chén Tiānzhōng yě xuéhuì le yòng shǒujī zhīfù, wǎnggòu, jì kuàidì děngděng. Zài Zhōngguó wǎnggòu, bùjǐn xuǎnzé duō, jiàgé bù gāo, érqiě sònghuò hěn kuài, hěn duō liúxuéshēng shènzhì gǎibiàn le zìjǐ de gòuwù xíguàn. Búguò, yóuyú wǎnggòu tài fāngbiàn le, dòngdong shǒuzhǐ jiù néng mǎidào xiǎngyào de dōngxi, tāmen yě kāishǐ dānxīn zìjǐ zài wǎnggòu shí huì luàn huāqián. Zěnme cái néng guǎnzhù zìjǐ bú luàn huāqián ne?",
+          "english": "With Li Wen's help, Bai Jiayue and Chen Tianzhong also learned to use mobile payment, shop online, send express packages, and so on. Shopping online in China not only offers many choices and reasonable prices, but also fast delivery—many international students have even changed their shopping habits. However, because online shopping is so convenient that you can buy whatever you want with a tap of your finger, they also began to worry about spending money recklessly when shopping online. How can one control oneself from overspending?"
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "用手机时如何保护个人信息 How to Protect Personal Information When Using Mobile Phones",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "网上购物或者订票时，我们经常需要提供姓名、手机号、身份证号等个人信息。在提供这些信息时，我们也会担心：我的个人信息能否得到保护？于是，有人在网上说出了自己的担心，很快就有人给出了一些建议。比如，别把密码随便告诉别人，不在网上发自己的车票、机票信息……",
+          "pinyin": "Wǎngshang gòuwù huòzhě dìngpiào shí, wǒmen jīngcháng xūyào tígōng xìngmíng, shǒujīhào, shēnfènzhènghào děng gèrén xìnxī. Zài tígōng zhèxiē xìnxī shí, wǒmen yě huì dānxīn: wǒ de gèrén xìnxī néngfǒu dédào bǎohù? Yúshì, yǒu rén zài wǎngshang shuōchū le zìjǐ de dānxīn, hěn kuài jiù yǒu rén gěichū le yìxiē jiànyì. Bǐrú, bié bǎ mìmǎ suíbiàn gàosu biérén, bú zài wǎngshang fā zìjǐ de chēpiào, jīpiào xìnxī......",
+          "english": "When shopping online or booking tickets, we often need to provide personal information such as our name, phone number, and ID number. When providing this information, we may also worry: can my personal information be protected? So some people voiced their concerns online, and soon others offered advice. For example, don't casually tell others your passwords, don't post your train or flight ticket information online..."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "现在，很多国家也通过技术、法律等手段来保证个人信息安全。比如中国的网络安全法、个人信息保护法等就很好地保护了人们的个人信息。",
+          "pinyin": "Xiànzài, hěn duō guójiā yě tōngguò jìshù, fǎlǜ děng shǒuduàn lái bǎozhèng gèrén xìnxī ānquán. Bǐrú Zhōngguó de Wǎngluò Ānquán Fǎ, Gèrén Xìnxī Bǎohù Fǎ děng jiù hěn hǎo de bǎohù le rénmen de gèrén xìnxī.",
+          "english": "Nowadays, many countries also ensure personal information security through technological, legal, and other means. For example, China's Cybersecurity Law and Personal Information Protection Law have effectively protected people's personal information."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "转折复句“……×是×，就是/不过……”",
+      "title_en": "Adversative Complex Sentence “……×是×，就是/不过……”",
+      "explanation": "该复句里的“×是×”是固定格式，表示肯定某种情况或属性，后边用“就是、不过”等词语表示转折或补充说明，指出前一小句的内容有局限性。“×是×” in this complex sentence is a fixed pattern indicating affirmation of a certain situation or attribute, followed by words like “就是” or “不过” to show a turn in meaning or supplementary explanation, pointing out the limitations of the first clause.",
+      "examples": [
+        {
+          "hanzi": "北京大是大，不过这边的路基本上都是正南正北、正东正西的，很好找。",
+          "pinyin": "Běijīng dà shì dà, búguò zhèbiān de lù jīběnshàng dōu shì zhèngnán zhèngběi, zhèngdōng zhèngxī de, hěn hǎo zhǎo.",
+          "english": "Beijing is indeed big, though the roads here are basically due north-south and east-west, very easy to find."
+        },
+        {
+          "hanzi": "这个房子便宜是便宜，就是离我的公司太远了。",
+          "pinyin": "Zhège fángzi piányi shì piányi, jiùshì lí wǒ de gōngsī tài yuǎn le.",
+          "english": "This apartment is cheap, alright, it's just too far from my company."
+        },
+        {
+          "hanzi": "我们想是想了，就是没想出更好的办法。",
+          "pinyin": "Wǒmen xiǎng shì xiǎng le, jiùshì méi xiǎngchū gèng hǎo de bànfǎ.",
+          "english": "We did think about it, we just haven't come up with a better solution."
+        }
+      ]
+    },
+    {
+      "title_zh": "递进复句“不仅/不光……，还/而且……”",
+      "title_en": "Progressive Complex Sentence “不仅/不光……，还/而且……”",
+      "explanation": "“不仅/不光……，还/而且……”表示递进关系。后一分句是前一分句的延伸或补充，表示语意更进一步。本课学习的是由一个主语构成的复句，结构为：主语+不仅/不光……，还/而且……。“不仅/不光……，还/而且……” indicates a progressive relationship. The second clause serves as an extension or supplement to the first, showing a further development in meaning. This lesson focuses on shared-subject sentences: Subject + 不仅/不光……，还/而且…….",
+      "examples": [
+        {
+          "hanzi": "现在我不仅会扫码结账，还会用手机在网上购物了。",
+          "pinyin": "Xiànzài wǒ bùjǐn huì sǎomǎ jiézhàng, hái huì yòng shǒujī zài wǎngshang gòuwù le.",
+          "english": "Now not only can I scan QR codes to pay, I can also shop online with my phone."
+        },
+        {
+          "hanzi": "王老师不光教我们说中文，而且带我们了解中国文化。",
+          "pinyin": "Wáng lǎoshī bùguāng jiāo wǒmen shuō Zhōngwén, érqiě dài wǒmen liǎojiě Zhōngguó wénhuà.",
+          "english": "Ms. Wang not only teaches us to speak Chinese, but also introduces us to Chinese culture."
+        },
+        {
+          "hanzi": "现在很多书店不仅卖书，还卖咖啡和奶茶。",
+          "pinyin": "Xiànzài hěn duō shūdiàn bùjǐn mài shū, hái mài kāfēi hé nǎichá.",
+          "english": "Nowadays many bookstores not only sell books, but also sell coffee and milk tea."
+        }
+      ]
+    },
+    {
+      "title_zh": "连词“甚至”",
+      "title_en": "Conjunction “甚至”",
+      "explanation": "连词“甚至”强调某种情况更突出，超出常规预期。The conjunction “甚至” emphasizes that a certain situation is more prominent and exceeds normal expectations.",
+      "examples": [
+        {
+          "hanzi": "在中国网购，不仅选择多、价格不高，而且送货很快，很多留学生甚至改变了自己的购物习惯。",
+          "pinyin": "Zài Zhōngguó wǎnggòu, bùjǐn xuǎnzé duō, jiàgé bù gāo, érqiě sònghuò hěn kuài, hěn duō liúxuéshēng shènzhì gǎibiàn le zìjǐ de gòuwù xíguàn.",
+          "english": "Shopping online in China not only offers many choices and low prices, but also fast delivery—many international students have even changed their shopping habits."
+        },
+        {
+          "hanzi": "高铁速度真快，甚至还没看清楚，它就已经开过去了。",
+          "pinyin": "Gāotiě sùdù zhēn kuài, shènzhì hái méi kàn qīngchu, tā jiù yǐjīng kāi guòqù le.",
+          "english": "The high-speed train is so fast; before you can even see it clearly, it has already passed by."
+        },
+        {
+          "hanzi": "这个小区真不错，有小花园、球场，甚至还有一个超市。",
+          "pinyin": "Zhège xiǎoqū zhēn búcuò, yǒu xiǎo huāyuán, qiúchǎng, shènzhì hái yǒu yí gè chāoshì.",
+          "english": "This compound is really nice—it has a small garden, a sports court, and even a supermarket."
+        }
+      ]
+    },
+    {
+      "title_zh": "承接复句“……，于是……”",
+      "title_en": "Successive Complex Sentence “……，于是……”",
+      "explanation": "两个分句按顺序描述连续动作或事件，“于是”用在后一分句的开头。两个分句之间存在先后关系，逻辑上有承接关系。Two clauses describe consecutive actions or events, with “于是” used at the beginning of the second clause. There is a sequential relationship between the two clauses, showing logical continuity.",
+      "examples": [
+        {
+          "hanzi": "在提供这些信息时，我们也会担心：我的个人信息能否得到保护？于是，有人在网上说出了自己的担心。",
+          "pinyin": "Zài tígōng zhèxiē xìnxī shí, wǒmen yě huì dānxīn: wǒ de gèrén xìnxī néngfǒu dédào bǎohù? Yúshì, yǒu rén zài wǎngshang shuōchū le zìjǐ de dānxīn.",
+          "english": "When providing this information, we also worry whether our personal info can be protected. So some people voiced their concerns online."
+        },
+        {
+          "hanzi": "她从小就想当医生，于是上大学时就选择了学医。",
+          "pinyin": "Tā cóngxiǎo jiù xiǎng dāng yīshēng, yúshì shàng dàxué shí jiù xuǎnzé le xué yī.",
+          "english": "She wanted to be a doctor since childhood, so she chose to study medicine in university."
+        },
+        {
+          "hanzi": "最近总感冒，于是他决定病好后就开始锻炼身体。",
+          "pinyin": "Zuìjìn zǒng gǎnmào, yúshì tā juédìng bìng hǎo hòu jiù kāishǐ duànliàn shēntǐ.",
+          "english": "He's been catching colds often lately, so he decided to start exercising after recovering."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left)",
+          "question": "Hands forming a roof protecting a family",
+          "answer": "F 保护 (bǎohù)",
+          "filled_sentence": "F 保护",
+          "note": ""
+        },
+        {
+          "num": "2 (top-middle)",
+          "question": "Scanning a phone at a payment terminal",
+          "answer": "B 扫码支付 (sǎomǎ zhīfù)",
+          "filled_sentence": "B 扫码支付",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right)",
+          "question": "Person holding a phone shopping online",
+          "answer": "C 网购 (wǎnggòu)",
+          "filled_sentence": "C 网购",
+          "note": ""
+        },
+        {
+          "num": "4 (bottom-left)",
+          "question": "Delivery workers carrying a box",
+          "answer": "D 快递员 (kuàidìyuán)",
+          "filled_sentence": "D 快递员",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle)",
+          "question": "Parents disciplining/controlling a child",
+          "answer": "E 管 (guǎn)",
+          "filled_sentence": "E 管",
+          "note": ""
+        },
+        {
+          "num": "6 (bottom-right)",
+          "question": "Gavel and scales of justice",
+          "answer": "A 法律 (fǎlǜ)",
+          "filled_sentence": "A 法律",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你在网上购物吗？如果你网购，说说你是怎么进行网购的；如果你不网购，为什么？",
+          "answer": "我在网上购物。我先在购物App上查找想要的商品，看价格和评价，然后下单并用手机支付。",
+          "filled_sentence": "我在网上购物，先在App上选商品，再用手机支付。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "用手机时，你会怎样保护自己的信息？",
+          "answer": "我不会把密码随便告诉别人，也不在网上发自己的身份证号、车票或机票信息。",
+          "filled_sentence": "我不随便告诉别人密码，也不在网上发个人证件和票务信息。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening, Questions & Retell",
+      "prompt": "听对话，选择正确答案；回答问题及复述课文。",
+      "items": [
+        {
+          "num": "1",
+          "question": "陈天中到十字路口后，应该怎么走？ A 向前走 B 向右转 C 向左转 D 向南走",
+          "answer": "B 向右转",
+          "filled_sentence": "到十字路口不要过马路，直接右转就到小区门口了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "为了找到目的地，同学建议陈天中： A 坐地铁 B 买张地图 C 用手机地图 D 问出租车司机",
+          "answer": "C 用手机地图",
+          "filled_sentence": "同学建议陈天中用手机地图。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "陈天中为什么找不到花园小区了？",
+          "answer": "因为他刚来中国，不熟悉路，而且北京太大了。",
+          "filled_sentence": "因为他刚来中国，不熟悉路。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "陈天中为什么没用手机地图？",
+          "answer": "因为很多中文地名他还不认识。",
+          "filled_sentence": "因为很多中文地名他还不认识。",
+          "note": ""
+        },
+        {
+          "num": "5 (Retell)",
+          "question": "陈天中从学校出来，不知道怎么去______，就向一位同学问路。同学告诉他，先往前走，到十字路口______，直接右转就到______。正好同学______，就和他______。陈天中说______，还______。同学告诉他，北京的路基本上都是______，很好找。他也可以用______，很容易就能______。不过，很多______陈天中还______。同学说，他很快就会______。",
+          "answer": "花园小区；不要过马路；小区门口了；也去那边；一起走；他刚来中国，不熟悉路；觉得北京太大了；正南正北、正东正西的；手机地图；找到目的地；中文地名；不认识；熟悉的",
+          "filled_sentence": "陈天中从学校出来，不知道怎么去花园小区，就向一位同学问路。同学告诉他，先往前走，到十字路口不要过马路，直接右转就到小区门口了。正好同学也去那边，就和他一起走。陈天中说他刚来中国，不熟悉路，还觉得北京太大了。同学告诉他，北京的路基本上都是正南正北、正东正西的，很好找。他也可以用手机地图，很容易就能找到目的地。不过，很多中文地名陈天中还不认识。同学说，他很快就会熟悉的。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习",
+      "prompt": "完成对话。Complete the dialogues (using ×是×，就是/不过……).",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你们那里凉快了吧？ B：______，不过夏天还没结束，过几天又会热起来了。",
+          "answer": "凉快是凉快",
+          "filled_sentence": "B：凉快是凉快，不过夏天还没结束，过几天又会热起来了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：网购真是太方便了！ B：方便是方便，______。",
+          "answer": "就是容易乱花钱 / 不过有时候买的东西不合适",
+          "filled_sentence": "B：方便是方便，就是容易乱花钱。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A：你们的作业写完了吗？ B：______，______。",
+          "answer": "写完是写完了，就是有几道题不太确定",
+          "filled_sentence": "B：写完是写完了，就是有几道题不太确定。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Questions",
+      "prompt": "听对话，选择正确答案及回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文帮陈天中下载了什么软件？ A 快递软件 B 网购软件 C 中国银行软件 D 微信和支付宝",
+          "answer": "D 微信和支付宝",
+          "filled_sentence": "李文帮陈天中下载了微信和支付宝。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "陈天中为什么着急回去？ A 要上课了 B 李文找他 C 快递员快到了 D 网购的手机到了",
+          "answer": "C 快递员快到了",
+          "filled_sentence": "因为快递员快到了，陈天中得马上回去。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "前几天李文帮陈天中做什么了？",
+          "answer": "帮他下载了微信和支付宝，教他认识里边的汉字，还教他用手机进行支付。",
+          "filled_sentence": "帮他下载了微信和支付宝，教他认识汉字，还教他用手机支付。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "陈天中现在会用手机做什么了？",
+          "answer": "不仅会扫码结账，还会用手机在网上购物了。",
+          "filled_sentence": "不仅会扫码结账，还会用手机在网上购物了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习",
+      "prompt": "完成对话。Complete the dialogues (using 不仅/不光……，还/而且……).",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：她中文怎么说得这么好了？ B：她不仅每天认真听课，______。",
+          "answer": "而且经常跟中国朋友聊天练习",
+          "filled_sentence": "B：她不仅每天认真听课，而且经常跟中国朋友聊天练习。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "A：你妹妹一年前就开始学唱中文歌，现在已经会唱了吧？ B：她______，而且唱得很好。",
+          "answer": "不仅会唱很多首中文歌",
+          "filled_sentence": "B：她不仅会唱很多首中文歌，而且唱得很好。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A：你们都去看了这个电影，觉得怎么样？ B：______，______。",
+          "answer": "这个电影不仅故事很有意思，而且音乐也很好听",
+          "filled_sentence": "B：这个电影不仅故事很有意思，而且音乐也很好听。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening, Questions & Retell",
+      "prompt": "听课文，选择正确答案；回答问题及复述课文。",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月和陈天中发现中国人在饭馆吃饭有什么习惯？ A 用现金结账 B 用手机支付 C 喜欢用筷子 D 吃完饭再结账",
+          "answer": "B 用手机支付",
+          "filled_sentence": "中国人在饭馆或超市结账时，几乎都用手机支付。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "根据课文，留学生网购时会担心什么？ A 乱花钱 B 价格高 C 送货太慢 D 银行卡会丢",
+          "answer": "A 乱花钱",
+          "filled_sentence": "他们也开始担心自己在网购时会乱花钱。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "白家月和陈天中学会用手机做什么了？",
+          "answer": "学会了用手机支付、网购、寄快递等等。",
+          "filled_sentence": "他们学会了用手机支付、网购、寄快递等等。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "留学生为什么也喜欢网购？",
+          "answer": "因为在中国网购，不仅选择多、价格不高，而且送货很快。",
+          "filled_sentence": "因为在中国网购，不仅选择多、价格不高，而且送货很快。",
+          "note": ""
+        },
+        {
+          "num": "5 (Retell)",
+          "question": "白家月和陈天中______就发现，中国人在______结账时，几乎都______，只有他们______。后来，在______下，他们也都学会了______、网购、寄快递等等。在中国网购，不仅______、价格不高，而且______，很多留学生甚至改变了______。不过，由于网购______，动动手指就能______，他们也开始担心自己在网购时______。怎么才能______？",
+          "answer": "刚到北京时；饭馆或超市；用手机支付；用现金结账；李文的帮助；用手机支付；选择多；送货很快；自己的购物习惯；太方便了；买到想要的东西；会乱花钱；管住自己不乱花钱呢",
+          "filled_sentence": "白家月和陈天中刚到北京时就发现，中国人在饭馆或超市结账时，几乎都用手机支付，只有他们用现金结账。后来，在李文的帮助下，他们也都学会了用手机支付、网购、寄快递等等。在中国网购，不仅选择多、价格不高，而且送货很快，很多留学生甚至改变了自己的购物习惯。不过，由于网购太方便了，动动手指就能买到想要的东西，他们也开始担心自己在网购时会乱花钱。怎么才能管住自己不乱花钱呢？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习",
+      "prompt": "完成句子。Complete the sentences (using 甚至).",
+      "items": [
+        {
+          "num": "1",
+          "question": "______，______上午寄出下午就收到了。（快递）",
+          "answer": "现在快递真快，甚至",
+          "filled_sentence": "现在快递真快，甚至上午寄出下午就收到了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "这家咖啡店很有名，______。（名人）",
+          "answer": "甚至很多名人都常来这里喝咖啡",
+          "filled_sentence": "这家咖啡店很有名，甚至很多名人都常来这里喝咖啡。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "他太了解我了，______，他就知道我想做什么。（说话）",
+          "answer": "甚至我不用说话",
+          "filled_sentence": "他太了解我了，甚至我不用说话，他就知道我想做什么。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading & Questions",
+      "prompt": "快速阅读短文，选择正确答案及回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "网上购物或者订票时，经常需要提供哪些信息？ A 身份证号 B 个人姓名 C 手机号码 D 以上都需要",
+          "answer": "D 以上都需要",
+          "filled_sentence": "网上购物或者订票时，我们经常需要提供姓名、手机号、身份证号等个人信息。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "下列哪项不是课文中的建议？ A 不发自己的车票信息 B 不随便告诉别人密码 C 不在咖啡馆收发邮件 D 不发自己的机票信息",
+          "answer": "C 不在咖啡馆收发邮件",
+          "filled_sentence": "课文中的建议是别把密码随便告诉别人，不在网上发自己的车票、机票信息，没有提到不在咖啡馆收发邮件。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "人们为什么会担心个人信息安全问题？",
+          "answer": "因为在网上购物或订票时经常需要提供姓名、手机号、身份证号等个人信息，人们担心这些信息能否得到保护。",
+          "filled_sentence": "因为需要提供姓名、手机号、身份证号等个人信息，担心它们能否得到保护。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "国家会通过什么手段来保证个人信息安全？",
+          "answer": "通过技术、法律等手段来保证个人信息安全。",
+          "filled_sentence": "很多国家通过技术、法律等手段来保证个人信息安全。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 4 练习",
+      "prompt": "完成句子。Complete the sentences (using 于是).",
+      "items": [
+        {
+          "num": "1",
+          "question": "弟弟找到了一个新工作，但离家远，______。",
+          "answer": "于是他在公司附近租了一套房子",
+          "filled_sentence": "弟弟找到了一个新工作，但离家远，于是他在公司附近租了一套房子。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "我昨天一天都在看书，很累，______。",
+          "answer": "于是晚上九点就上床睡觉了",
+          "filled_sentence": "我昨天一天都在看书，很累，于是晚上九点就上床睡觉了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "大家都不说话，______。",
+          "answer": "于是我先开口问了一个问题",
+          "filled_sentence": "大家都不说话，于是我先开口问了一个问题。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "丽丽去快递站拿快递时，又______了一个快递。（A 结账 B 于是 C 转 D 寄 E 正好）",
+          "answer": "D 寄",
+          "filled_sentence": "丽丽去快递站拿快递时，又寄了一个快递。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "从这儿走到十字路口，再向左______，就是超市了。",
+          "answer": "C 转",
+          "filled_sentence": "从这儿走到十字路口，再向左转，就是超市了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "在十字路口等了半个小时，他们也没来，______我就一个人去图书馆了。",
+          "answer": "B 于是",
+          "filled_sentence": "在十字路口等了半个小时，他们也没来，于是我就一个人去图书馆了。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "在商场购物的时候，我喜欢用信用卡______。",
+          "answer": "A 结账",
+          "filled_sentence": "在商场购物的时候，我喜欢用信用卡结账。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "我们到电影院的时候，电影______开始了。",
+          "answer": "E 正好",
+          "filled_sentence": "我们到电影院的时候，电影正好开始了。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：我用______结账可以吗？ B：当然，这些一共125块。（A 保证 B 现金 C 购物 D 提供 E 技术）",
+          "answer": "B 现金",
+          "filled_sentence": "A：我用现金结账可以吗？",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：这个工作要求对网络______很了解，你可以吗？ B：没问题，我做这方面的工作已经有五年了。",
+          "answer": "E 技术",
+          "filled_sentence": "A：这个工作要求对网络技术很了解，你可以吗？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你们能______这些货下午就送到吗？ B：您放心，我们有“闪送”服务，下午两点前就能送到。",
+          "answer": "A 保证",
+          "filled_sentence": "A：你们能保证这些货下午就送到吗？",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：这个商场特别漂亮，在这里______很舒服。 B：是啊，周末过来走走、看看，累了还可以坐下来喝喝咖啡或者茶。",
+          "answer": "C 购物",
+          "filled_sentence": "A：这个商场特别漂亮，在这里购物很舒服。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：您好，办入住需要您______身份证和手机号后四位。 B：好的，这是我的身份证，手机号后四位是5063。",
+          "answer": "D 提供",
+          "filled_sentence": "A：您好，办入住需要您提供身份证和手机号后四位。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 2",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage.",
+      "items": [
+        {
+          "num": "1",
+          "question": "______，还不会用中国人常用的手机App，她很着急。",
+          "answer": "D 爱丽刚来北京留学时",
+          "filled_sentence": "爱丽刚来北京留学时，还不会用中国人常用的手机App，她很着急。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "她的中国朋友知道后，______，教她怎么用，她很快就学会用手机支付和网购了。",
+          "answer": "A 马上给她提供帮助",
+          "filled_sentence": "她的中国朋友知道后，马上给她提供帮助，教她怎么用，她很快就学会用手机支付和网购了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______，不到40分钟，外卖员就把饭送来了，______。",
+          "answer": "C 第一次点外卖时",
+          "filled_sentence": "第一次点外卖时，不到40分钟，外卖员就把饭送来了。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "不到40分钟，外卖员就把饭送来了，______。",
+          "answer": "B 爱丽觉得太方便了",
+          "filled_sentence": "不到40分钟，外卖员就把饭送来了，爱丽觉得太方便了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 3",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "结账 (picture of customer scanning phone to pay)",
+          "answer": "在商店买完东西，他用手机扫码结账。",
+          "filled_sentence": "在商店买完东西，他用手机扫码结账。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "密码 (picture of person entering password on phone)",
+          "answer": "她正在手机上输入密码。",
+          "filled_sentence": "她正在手机上输入密码。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "身份证 (picture of person scanning ID card at machine)",
+          "answer": "办理手续时，她用身份证在机器上查看信息。",
+          "filled_sentence": "办理手续时，她用身份证在机器上查看信息。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “等”也可以叠用，即“等等”。“等” can also be reduplicated as “等等”.",
+    "任务活动 Task-Based Activities (小组辩论 Group Debate): 以“手机带来的好处多还是问题多”为题，分正方组和反方组进行辩论，一位同学主持辩论，并公布辩论结果。",
+    "任务活动 Task-Based Activities (写作 Writing): 生活中手机有很多用处。比如，在中国，可以用手机扫码支付，还可以点外卖、网购等。请写一篇短文，介绍一下你会用手机做什么，不少于120字。"
+  ]
+}

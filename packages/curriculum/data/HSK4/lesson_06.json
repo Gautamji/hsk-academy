@@ -1,0 +1,1040 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 6,
+  "title_zh": "我陪你去看病",
+  "title_en": "I will go with you to see the doctor",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流身体状况和治疗方案等信息。",
+      "en": "Be able to understand and exchange information regarding health conditions and treatment plans."
+    },
+    {
+      "zh": "能够口头或书面表达就医过程。",
+      "en": "Be able to describe the process of seeing a doctor orally or in writing."
+    },
+    {
+      "zh": "了解在中国看病的基本流程。",
+      "en": "Understand the basic procedures for seeing a doctor in China."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "咳嗽",
+      "pinyin": "késou",
+      "pos": "v.",
+      "english": "cough",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "咳",
+      "pinyin": "ké",
+      "pos": "v.",
+      "english": "cough",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "pos": "adj.",
+      "english": "severe",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "严重",
+      "pinyin": "yánzhòng",
+      "pos": "adj.",
+      "english": "serious",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "赶快",
+      "pinyin": "gǎnkuài",
+      "pos": "adv.",
+      "english": "without delay; immediately",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "pos": "v.",
+      "english": "accompany",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "翻译",
+      "pinyin": "fānyì",
+      "pos": "v./n.",
+      "english": "interpret; translate; / interpreter; translator",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "护士",
+      "pinyin": "hùshi",
+      "pos": "n.",
+      "english": "nurse",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "表",
+      "pinyin": "biǎo",
+      "pos": "n.",
+      "english": "form; table",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "性别",
+      "pinyin": "xìngbié",
+      "pos": "n.",
+      "english": "sex; gender",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "国籍",
+      "pinyin": "guójí",
+      "pos": "n.",
+      "english": "nationality",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "家庭",
+      "pinyin": "jiātíng",
+      "pos": "n.",
+      "english": "family",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "地址",
+      "pinyin": "dìzhǐ",
+      "pos": "n.",
+      "english": "address",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "挂号",
+      "pinyin": "guàhào",
+      "pos": "v.",
+      "english": "register (especially at a hospital)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "排队",
+      "pinyin": "páiduì",
+      "pos": "v.",
+      "english": "line up",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大厅",
+      "pinyin": "dàtīng",
+      "pos": "n.",
+      "english": "(main) hall",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "偶尔",
+      "pinyin": "ǒu'ěr",
+      "pos": "adv./adj.",
+      "english": "occasionally; occasional",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "身",
+      "pinyin": "shēn",
+      "pos": "n./m.",
+      "english": "body; (of clothes) suit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "结果",
+      "pinyin": "jiéguǒ",
+      "pos": "n./conj.",
+      "english": "result; as a result",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "性",
+      "pinyin": "xìng",
+      "pos": "suf.",
+      "english": "used to designate a specified quality, property, scope, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "体温",
+      "pinyin": "tǐwēn",
+      "pos": "n.",
+      "english": "(body) temperature",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "降",
+      "pinyin": "jiàng",
+      "pos": "v.",
+      "english": "fall; drop",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "光",
+      "pinyin": "guāng",
+      "pos": "adv.",
+      "english": "only; merely",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "打针",
+      "pinyin": "dǎzhēn",
+      "pos": "v.",
+      "english": "give/get an injection",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有效",
+      "pinyin": "yǒuxiào",
+      "pos": "v.",
+      "english": "be effective",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "按时",
+      "pinyin": "ànshí",
+      "pos": "adv.",
+      "english": "on time",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "汗",
+      "pinyin": "hàn",
+      "pos": "n.",
+      "english": "sweat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "醒",
+      "pinyin": "xǐng",
+      "pos": "v.",
+      "english": "wake up",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感觉",
+      "pinyin": "gǎnjué",
+      "pos": "v./n.",
+      "english": "feel; feeling",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "低",
+      "pinyin": "dī",
+      "pos": "adj.",
+      "english": "low; below average",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "难受",
+      "pinyin": "nánshòu",
+      "pos": "adj.",
+      "english": "uncomfortable",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "通",
+      "pinyin": "tōng",
+      "pos": "v.",
+      "english": "know; understand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "过程",
+      "pinyin": "guòchéng",
+      "pos": "n.",
+      "english": "process",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "部",
+      "pinyin": "bù",
+      "pos": "n.",
+      "english": "department or division",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "收费",
+      "pinyin": "shōufèi",
+      "pos": "v.",
+      "english": "charge",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "情况",
+      "pinyin": "qíngkuàng",
+      "pos": "n.",
+      "english": "condition; situation",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "pos": "v.",
+      "english": "so as to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "治疗",
+      "pinyin": "zhìliáo",
+      "pos": "v.",
+      "english": "treat; cure",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "步",
+      "pinyin": "bù",
+      "pos": "n.",
+      "english": "step",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，白家月躺在床上给李文打电话。At home, Bai Jiayue was lying in bed, on the phone with Li Wen.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "喂，李文，我身体不舒服。",
+          "pinyin": "Wéi, Lǐ Wén, wǒ shēntǐ bù shūfu.",
+          "english": "Hello, Li Wen, I'm not feeling well."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "你怎么了？听你的声音，好像感冒了。",
+          "pinyin": "Nǐ zěnme le? Tīng nǐ de shēngyīn, hǎoxiàng gǎnmào le.",
+          "english": "What's wrong with you? From the sound of your voice, it seems like you have a cold."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "对，我还发烧，一直咳嗽，咳得很厉害。",
+          "pinyin": "Duì, wǒ hái fāshāo, yìzhí késou, ké de hěn lìhai.",
+          "english": "Yes, I also have a fever and keep coughing—I'm coughing really badly."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "那挺严重的，最好赶快去医院检查一下。",
+          "pinyin": "Nà tǐng yánzhòng de, zuìhǎo gǎnkuài qù yīyuàn jiǎnchá yíxià.",
+          "english": "That's quite serious. You'd better go to the hospital for a checkup right away."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我也这么想，不过我来中国后还没去过医院，不知道怎么在中国的医院看病。",
+          "pinyin": "Wǒ yě zhème xiǎng, búguò wǒ lái Zhōngguó hòu hái méi qùguo yīyuàn, bù zhīdào zěnme zài Zhōngguó de yīyuàn kànbìng.",
+          "english": "I think so too, but I haven't been to a hospital since coming to China, so I don't know how to see a doctor at a Chinese hospital."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "没关系，我陪你一起去，还能帮你翻译。你在家等一下，我现在就去接你。",
+          "pinyin": "Méi guānxi, wǒ péi nǐ yìqǐ qù, hái néng bāng nǐ fānyì. Nǐ zài jiā děng yíxià, wǒ xiànzài jiù qù jiē nǐ.",
+          "english": "No problem, I'll go with you and can also help you translate. Wait at home for a bit; I'm coming to pick you up right now."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "太好了！有你陪着，我就放心多了。",
+          "pinyin": "Tài hǎo le! Yǒu nǐ péizhe, wǒ jiù fàngxīn duō le.",
+          "english": "That's great! With you accompanying me, I feel much more at ease."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在医院大厅，李文帮白家月办理看病手续。In the hospital lobby, Li Wen was helping Bai Jiayue register to see a doctor.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "护士，您好，我的这位外国朋友生病了，第一次来这里看病，需要怎么做？",
+          "pinyin": "Hùshi, nín hǎo, wǒ de zhè wèi wàiguó péngyou shēngbìng le, dì-yī cì lái zhèlǐ kànbìng, xūyào zěnme zuò?",
+          "english": "Hello, nurse. My foreign friend here is sick and it's her first time seeing a doctor here. What do we need to do?"
+        },
+        {
+          "speaker": "护士 (Nurse)",
+          "hanzi": "请在这张表上写上病人的姓名、性别、国籍、年龄、电话号码和家庭地址。",
+          "pinyin": "Qǐng zài zhè zhāng biǎo shàng xiěshàng bìngrén de xìngmíng, xìngbié, guójí, niánlíng, diànhuà hàomǎ hé jiātíng dìzhǐ.",
+          "english": "Please write the patient's name, gender, nationality, age, phone number, and home address on this form."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我写好了，您看看，这样可以吗？",
+          "pinyin": "Wǒ xiěhǎo le, nín kànkan, zhèyàng kěyǐ ma?",
+          "english": "I've finished filling it out. Please take a look—is this okay?"
+        },
+        {
+          "speaker": "护士 (Nurse)",
+          "hanzi": "没问题，您拿着病人的护照去挂号吧。",
+          "pinyin": "Méi wèntí, nín názhe bìngrén de hùzhào qù guàhào ba.",
+          "english": "No problem. Take the patient's passport and go register."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "家月，我去排队挂号，你先在大厅休息，别着急。",
+          "pinyin": "Jiāyuè, wǒ qù páiduì guàhào, nǐ xiān zài dàtīng xiūxi, bié zháojí.",
+          "english": "Jiayue, I'll go wait in line to register. You rest in the lobby first, don't worry."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "好的，真是太谢谢你了！",
+          "pinyin": "Hǎo de, zhēn shì tài xièxie nǐ le!",
+          "english": "Okay, thank you so much!"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "你跟我有什么好客气的。",
+          "pinyin": "Nǐ gēn wǒ yǒu shénme hǎo kèqi de.",
+          "english": "There's no need to be so polite with me."
+        }
+      ]
+    },
+    {
+      "section": "Text 3: 一次看病的经历 A Visit to the Doctor",
+      "setting": "Narrative passage about Bai Jiayue's visit to the doctor.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "下午白家月去看病了，她告诉医生，自己平时身体不错，偶尔才会生一次病。这次她病得很厉害，头也一直疼，身上一点儿力气都没有。医生给她做了检查，检查结果出来后，发现她得了比较严重的流行性感冒。",
+          "pinyin": "Xiàwǔ Bái Jiāyuè qù kànbìng le, tā gàosu yīshēng, zìjǐ píngshí shēntǐ búcuò, ǒu'ěr cái huì shēng yí cì bìng. Zhè cì tā bìng de hěn lìhai, tóu yě yìzhí téng, shēnshang yìdiǎnr lìqi dōu méiyǒu. Yīshēng gěi tā zuò le jiǎnchá, jiǎnchá jiéguǒ chūlái hòu, fāxiàn tā dé le bǐjiào yánzhòng de liúxíngxìng gǎnmào.",
+          "english": "In the afternoon, Bai Jiayue went to see the doctor. She told the doctor that she is usually in good health and only gets sick occasionally. This time she was very ill—her head kept hurting, and she had no strength at all. The doctor examined her, and after the test results came out, found that she had a rather serious case of influenza."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "医生告诉她，现在需要把体温降下来，光吃药恐怕不够，打针会更有效。医生还让她回家以后按时吃药，多喝水，多休息。",
+          "pinyin": "Yīshēng gàosu tā, xiànzài xūyào bǎ tǐwēn jiàng xiàlái, guāng chīyào kǒngpà bú gòu, dǎzhēn huì gèng yǒuxiào. Yīshēng hái ràng tā huíjiā yǐhòu ànshí chīyào, duō hē shuǐ, duō xiūxi.",
+          "english": "The doctor told her that her body temperature needed to be brought down now, and just taking medicine probably wouldn't be enough—an injection would be more effective. The doctor also told her to take her medicine on time, drink plenty of water, and get plenty of rest after going home."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "晚上，白家月睡觉时出了一身汗。第二天醒来时，她感觉头不那么疼了，体温也低了一些，身体不那么难受了。",
+          "pinyin": "Wǎnshang, Bái Jiāyuè shuìjiào shí chū le yì shēn hàn. Dì-èr tiān xǐnglái shí, tā gǎnjué tóu bú nàme téng le, tǐwēn yě dī le yìxiē, shēntǐ bú nàme nánshòu le.",
+          "english": "At night, Bai Jiayue sweated all over while sleeping. When she woke up the next day, she felt her head didn't hurt as much, her temperature had gone down a bit, and she didn't feel so uncomfortable."
+        }
+      ]
+    },
+    {
+      "section": "Text 4: 怎么在中国看病 How to See a Doctor in China",
+      "setting": "Informative passage explaining how to see a doctor in China.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "外国人第一次在中国看病，可能会担心语言不通，或者觉得看病的过程和自己的国家不同。其实，这些问题都有办法解决。",
+          "pinyin": "Wàiguórén dì-yī cì zài Zhōngguó kànbìng, kěnéng huì dānxīn yǔyán bù tōng, huòzhě juéde kànbìng de guòchéng hé zìjǐ de guójiā bù tóng. Qíshí, zhèxiē wèntí dōu yǒu bànfǎ jiějué.",
+          "english": "When foreigners see a doctor in China for the first time, they may worry about the language barrier or feel that the process of seeing a doctor is different from their own country. Actually, there are ways to solve all of these problems."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "有的医院有国际部，那里的医生一般会说英文，交流比较方便，但是国际部的收费比较高。如果没有特别需要，可以选择普通部，用简单的中文和医生交流。",
+          "pinyin": "Yǒu de yīyuàn yǒu guójìbù, nàlǐ de yīshēng yìbān huì shuō Yīngwén, jiāoliú bǐjiào fāngbiàn, dànshì guójìbù de shōufèi bǐjiào gāo. Rúguǒ méiyǒu tèbié xūyào, kěyǐ xuǎnzé pǔtōngbù, yòng jiǎndān de Zhōngwén hé yīshēng jiāoliú.",
+          "english": "Some hospitals have an international department, where the doctors generally speak English, making communication more convenient, but the fees in the international department are relatively high. If there is no special need, you can choose the general department and communicate with the doctor in simple Chinese."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "在中国看病要先挂号，然后再去找医生。医生会问病人的情况，有时还会做一些检查，好给出合适的治疗方法。只要按照医生说的一步一步来，一般都可以顺利得到治疗。",
+          "pinyin": "Zài Zhōngguó kànbìng yào xiān guàhào, ránhòu zài qù zhǎo yīshēng. Yīshēng huì wèn bìngrén de qíngkuàng, yǒushí hái huì zuò yìxiē jiǎnchá, hǎo gěichū héshì de zhìliáo fāngfǎ. Zhǐyào ànzhào yīshēng shuō de yí bù yí bù lái, yìbān dōu kěyǐ shùnlì dédào zhìliáo.",
+          "english": "To see a doctor in China, you must register first and then go see the doctor. The doctor will ask about the patient's condition and sometimes run some tests in order to provide an appropriate treatment plan. As long as you follow the doctor's instructions step by step, you can generally receive treatment smoothly."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "形容词“厉害”",
+      "title_en": "Adjective “厉害”",
+      "explanation": "形容词“厉害”可以放在动词或形容词的后面，表示程度很高，结构是“动词+得+（副词）+厉害”“形容词+得+厉害”。The adjective “厉害” can be placed after a verb or an adjective to indicate a very high degree. The structures are “Verb+得+(Adverb)+厉害” and “Adjective+得+厉害”.",
+      "examples": [
+        {
+          "hanzi": "我还发烧，一直咳嗽，咳得很厉害。",
+          "pinyin": "Wǒ hái fāshāo, yìzhí késou, ké de hěn lìhai.",
+          "english": "I also have a fever and keep coughing—I'm coughing really badly."
+        },
+        {
+          "hanzi": "我昨天跑步跑多了，今天腿疼得厉害。",
+          "pinyin": "Wǒ zuótiān pǎobù pǎo duō le, jīntiān tuǐ téng de lìhai.",
+          "english": "I ran too much yesterday, and today my legs ache terribly."
+        },
+        {
+          "hanzi": "这道菜辣得厉害，我吃了一口就不敢再吃了。",
+          "pinyin": "Zhè dào cài là de lìhai, wǒ chī le yì kǒu jiù bù gǎn zài chī le.",
+          "english": "This dish is extremely spicy; after one bite I didn't dare eat any more."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“（没）有什么（好）×的”",
+      "title_en": "Fixed Pattern “（没）有什么（好）×的”",
+      "explanation": "固定格式“（没）有什么（好）×的”表示没有必要做某件事或者有某种感受或状态。The fixed pattern “（没）有什么（好）×的” indicates that there is no need to do something, or to have a certain feeling or state.",
+      "examples": [
+        {
+          "hanzi": "你跟我有什么好客气的。",
+          "pinyin": "Nǐ gēn wǒ yǒu shénme hǎo kèqi de.",
+          "english": "There's no need for you to be so polite with me."
+        },
+        {
+          "hanzi": "这种事在网上有很多，没有什么奇怪的。",
+          "pinyin": "Zhè zhǒng shì zài wǎngshàng yǒu hěn duō, méiyǒu shénme qíguài de.",
+          "english": "There are many things like this online; there's nothing strange about it."
+        },
+        {
+          "hanzi": "我觉得这家商场里的东西都很一般，没有什么好买的。",
+          "pinyin": "Wǒ juéde zhè jiā shāngchǎng lǐ de dōngxi dōu hěn yìbān, méiyǒu shénme hǎo mǎi de.",
+          "english": "I think the things in this mall are all quite ordinary; there's nothing worth buying."
+        }
+      ]
+    },
+    {
+      "title_zh": "频率副词“偶尔”",
+      "title_en": "Adverb of Frequency “偶尔”",
+      "explanation": "频率副词“偶尔”表示动作或情况发生的次数很少。The adverb of frequency “偶尔” indicates that an action or situation happens only once in a while.",
+      "examples": [
+        {
+          "hanzi": "她告诉医生，自己平时身体不错，偶尔才会生一次病。",
+          "pinyin": "Tā gàosu yīshēng, zìjǐ píngshí shēntǐ búcuò, ǒu'ěr cái huì shēng yí cì bìng.",
+          "english": "She told the doctor that she is usually in good health and only gets sick occasionally."
+        },
+        {
+          "hanzi": "他经常在家看电影，偶尔才去电影院看。",
+          "pinyin": "Tā jīngcháng zài jiā kàn diànyǐng, ǒu'ěr cái qù diànyǐngyuàn kàn.",
+          "english": "He often watches movies at home and only occasionally goes to the cinema."
+        },
+        {
+          "hanzi": "我一般都在学校食堂吃饭，偶尔会跟朋友一起出去吃。",
+          "pinyin": "Wǒ yìbān dōu zài xuéxiào shítáng chīfàn, ǒu'ěr huì gēn péngyou yìqǐ chūqù chī.",
+          "english": "I generally eat in the school cafeteria and occasionally go out to eat with friends."
+        }
+      ]
+    },
+    {
+      "title_zh": "目的复句“……，好……”",
+      "title_en": "Purpose Complex Sentence “……，好……”",
+      "explanation": "前一分句说明某个动作或情况，后一分句说明其目的。The first clause states an action or situation, while the second clause states its purpose.",
+      "examples": [
+        {
+          "hanzi": "医生有时还会做一些检查，好给出合适的治疗方法。",
+          "pinyin": "Yīshēng yǒushí hái huì zuò yìxiē jiǎnchá, hǎo gěichū héshì de zhìliáo fāngfǎ.",
+          "english": "The doctor sometimes also runs some tests in order to provide an appropriate treatment method."
+        },
+        {
+          "hanzi": "你们先了解一下情况，好做出决定。",
+          "pinyin": "Nǐmen xiān liǎojiě yíxià qíngkuàng, hǎo zuòchū juédìng.",
+          "english": "You should first understand the situation so that you can make a decision."
+        },
+        {
+          "hanzi": "我把电话号码告诉你，以后有什么事好联系我。",
+          "pinyin": "Wǒ bǎ diànhuà hàomǎ gàosu nǐ, yǐhòu yǒu shénme shì hǎo liánxì wǒ.",
+          "english": "I'll give you my phone number so you can contact me if anything comes up in the future."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. Options: A 汗 (hàn), B 醒 (xǐng), C 护士 (hùshi), D 打针 (dǎzhēn), E 咳嗽 (késou), F 大厅 (dàtīng)",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Nurse in blue uniform holding a clipboard]",
+          "answer": "C 护士 (hùshi)",
+          "filled_sentence": "护士",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Modern spacious hospital/building lobby]",
+          "answer": "F 大厅 (dàtīng)",
+          "filled_sentence": "大厅",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Person's grey shirt soaked with sweat around the collar]",
+          "answer": "A 汗 (hàn)",
+          "filled_sentence": "汗",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture 4: Child stretching and waking up in bed]",
+          "answer": "B 醒 (xǐng)",
+          "filled_sentence": "醒",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "[Picture 5: Nurse giving an injection in the arm]",
+          "answer": "D 打针 (dǎzhēn)",
+          "filled_sentence": "打针",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "[Picture 6: Man sitting on sofa coughing into his hand]",
+          "answer": "E 咳嗽 (késou)",
+          "filled_sentence": "咳嗽",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你在中国生过病吗？生病后，你是怎么做的？",
+          "answer": "我在中国生过病。发烧的时候，我吃了一点儿药，多喝水，如果还不舒服就去医院看病。",
+          "filled_sentence": "我在中国生过病。生病后，我多喝水、按时吃药，严重的时候去医院看病。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        },
+        {
+          "num": "2",
+          "question": "你在中国的医院看过病吗？看病的过程中有没有遇到什么问题？",
+          "answer": "我看过病。第一次去医院的时候，因为不知道怎么挂号，所以我请中国朋友陪我一起去。",
+          "filled_sentence": "我看过病。看病的过程中一开始不太懂怎么挂号和跟医生交流，后来朋友帮了我。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文让白家月做什么？（ ） A 在家休息 B 陪他去医院 C 去医院检查 D 给他当翻译",
+          "answer": "C 去医院检查",
+          "filled_sentence": "李文让白家月去医院检查。",
+          "note": "Based on Text 1: 最好赶快去医院检查一下。"
+        },
+        {
+          "num": "2",
+          "question": "白家月担心什么？（ ） A 不知道吃什么药 B 不知道怎么看病 C 不知道哪家医院好 D 身体越来越不舒服",
+          "answer": "B 不知道怎么看病",
+          "filled_sentence": "白家月担心不知道怎么看病。",
+          "note": "Based on Text 1: 不知道怎么在中国的医院看病。"
+        }
+      ]
+    },
+    {
+      "section": "课文1 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月怎么了？",
+          "answer": "白家月身体不舒服，好像感冒了，还发烧，一直咳嗽，咳得很厉害。",
+          "filled_sentence": "白家月身体不舒服，发烧，而且一直咳嗽，咳得很厉害。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文为什么要陪白家月去医院？",
+          "answer": "因为白家月来中国后还没去过医院，不知道怎么在中国的医院看病，李文陪她一起去还能帮她翻译。",
+          "filled_sentence": "因为白家月不知道怎么在中国的医院看病，李文陪她去还能帮她翻译。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月给李文打电话，告诉他自己……，发烧，一直……，还……。李文觉得她病得……，建议她……。不过，白家月来中国后……，不知道……。李文让她在……，说马上去……，……去医院，还能帮她……。白家月觉得，有……，她就……。",
+          "answer": "身体不舒服 / 咳嗽 / 咳得很厉害 / 挺严重的 / 赶快去医院检查一下 / 还没去过医院 / 怎么在中国的医院看病 / 在家等一下 / 接她 / 陪她一起 / 翻译 / 李文陪着 / 放心多了",
+          "filled_sentence": "白家月给李文打电话，告诉他自己身体不舒服，发烧，一直咳嗽，还咳得很厉害。李文觉得她病得挺严重的，建议她赶快去医院检查一下。不过，白家月来中国后还没去过医院，不知道怎么在中国的医院看病。李文让她在家里等一下，说马上去接她，陪她一起去医院，还能帮她翻译。白家月觉得，有李文陪着，她就放心多了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 完成对话",
+      "prompt": "完成对话（使用形容词“厉害”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：外面刮风了，咱们是现在走还是过一会儿再走？\nB：我看________，咱们等会儿再走吧。",
+          "answer": "风刮得挺厉害的（/刮得很厉害）",
+          "filled_sentence": "我看风刮得很厉害，咱们等会儿再走吧。",
+          "note": "Uses Verb+得+(Adverb)+厉害."
+        },
+        {
+          "num": "2",
+          "question": "A：我已经咳嗽好几天了，今天还有点儿发烧。\nB：我看你________，快去医院看看吧。",
+          "answer": "病得挺厉害的（/咳得很厉害）",
+          "filled_sentence": "我看你病得很厉害，快去医院看看吧。",
+          "note": "Uses Verb+得+(Adverb)+厉害."
+        },
+        {
+          "num": "3",
+          "question": "A：你怎么了？哪儿不舒服吗？\nB：我刚吃完冰激凌，现在________。",
+          "answer": "肚子疼得厉害（/牙疼得厉害）",
+          "filled_sentence": "我刚吃完冰激凌，现在肚子疼得厉害。",
+          "note": "Uses Verb/Adj+得+厉害."
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "护士让李文做什么？（ ） A 排队等医生 B 在大厅休息 C 把护照交给她 D 在表上写病人的信息",
+          "answer": "D 在表上写病人的信息",
+          "filled_sentence": "护士让李文在表上写病人的信息。",
+          "note": "Based on Text 2: 请在这张表上写上病人的姓名、性别、国籍、年龄、电话号码和家庭地址。"
+        },
+        {
+          "num": "2",
+          "question": "李文要去做什幺？（ ） A 挂号 B 买药 C 办护照 D 找医生",
+          "answer": "A 挂号",
+          "filled_sentence": "李文要去挂号。",
+          "note": "Based on Text 2: 家月，我去排队挂号。"
+        }
+      ]
+    },
+    {
+      "section": "课文2 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文要在表上写什么？",
+          "answer": "病人的姓名、性别、国籍、年龄、电话号码和家庭地址。",
+          "filled_sentence": "李文要在表上写上病人的姓名、性别、国籍、年龄、电话号码和家庭地址。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文让白家月做什么？",
+          "answer": "李文让白家月先在大厅休息，别着急。",
+          "filled_sentence": "李文让白家月先在大厅休息，别着急。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 完成对话",
+      "prompt": "完成对话（使用“（没）有什么（好）×的”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你怎么这么快就打扫完房间了？\nB：前天刚打扫过，还很干净，________。",
+          "answer": "没有什么好打扫的",
+          "filled_sentence": "前天刚打扫过，还很干净，没有什么好打扫的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你的病严重吗？我特别担心。\nB：放心吧，我得的只是小感冒，________。",
+          "answer": "没有什么好担心的",
+          "filled_sentence": "放心吧，我得的只是小感冒，没有什么好担心的。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：你敢一个人看这个电影吗？我陪你一起看吧。\nB：谢谢你，________。",
+          "answer": "有什么好怕的（/我一个人看，没有什么好怕的）",
+          "filled_sentence": "谢谢你，这有什么好怕的。",
+          "note": "Open-ended; any logical use of （没）有什么（好）×的 is acceptable."
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力选择",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月告诉医生什么了？（ ） A 她总出汗 B 她吃过药了 C 她体温很低 D 她一直头疼",
+          "answer": "D 她一直头疼",
+          "filled_sentence": "白家月告诉医生她一直头疼。",
+          "note": "Based on Text 3: 这次她病得很厉害，头也一直疼，身上一点儿力气都没有。"
+        },
+        {
+          "num": "2",
+          "question": "第二天，白家月怎么样了？（ ） A 头更疼了 B 更不舒服了 C 体温变高了 D 不那么难受了",
+          "answer": "D 不那么难受了",
+          "filled_sentence": "第二天，白家月不那么难受了。",
+          "note": "Based on Text 3: 第二天醒来时，她感觉头不那么疼了，体温也低了一些，身体不那么难受了。"
+        }
+      ]
+    },
+    {
+      "section": "课文3 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月得了什么病？",
+          "answer": "白家月得了比较严重的流行性感冒。",
+          "filled_sentence": "白家月得了比较严重的流行性感冒。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "医生让白家月做什么？",
+          "answer": "医生让她打针把体温降下来，还让她回家以后按时吃药，多喝水，多休息。",
+          "filled_sentence": "医生让她打针把体温降下来，回家以后按时吃药，多喝水，多休息。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "下午白家月去看病了，她告诉医生，自己……，偶尔……。这次她……，头也……，身上……。医生给她……，检查结果……，发现她得了……。医生建议她……，因为那样……。医生还让她回家以后……，多……，多……。晚上，白家月睡觉时……。第二天醒来时，她感觉头……，体温……，身体……。",
+          "answer": "平时身体不错 / 才会生一次病 / 病得很厉害 / 一直疼 / 一点儿力气都没有 / 做了检查 / 出来后 / 比较严重的流行性感冒 / 打针 / 会更有效 / 按时吃药 / 喝水 / 休息 / 出了一身汗 / 不那么疼了 / 也低了一些 / 不那么难受了",
+          "filled_sentence": "下午白家月去看病了，她告诉医生，自己平时身体不错，偶尔才会生一次病。这次她病得很厉害，头也一直疼，身上一点儿力气都没有。医生给她做了检查，检查结果出来后，发现她得了比较严重的流行性感冒。医生建议她打针，因为那样会更有效。医生还让她回家以后按时吃药，多喝水，多休息。晚上，白家月睡觉时出了一身汗。第二天醒来时，她感觉头不那么疼了，体温也低了一些，身体不那么难受了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 完成句子",
+      "prompt": "完成句子（使用频率副词“偶尔”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我一般坐公交车，________________来学校。（自行车）",
+          "answer": "偶尔骑自行车",
+          "filled_sentence": "我一般坐公交车，偶尔骑自行车来学校。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我喜欢吃辣的菜，不过________________。（甜）",
+          "answer": "偶尔也会吃一点儿甜的菜",
+          "filled_sentence": "我喜欢吃辣的菜，不过偶尔也会吃一点儿甜的菜。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我一般在网上买东西，________________。（商场）",
+          "answer": "偶尔去商场买",
+          "filled_sentence": "我一般在网上买东西，偶尔去商场买。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 快速阅读",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "关于国际部里的医生，下列哪项正确？（ ） A 更专业 B 是外国医生 C 年龄比较大 D 一般会说英文",
+          "answer": "D 一般会说英文",
+          "filled_sentence": "关于国际部里的医生，一般会说英文是正确的。",
+          "note": "Based on Text 4: 有的医院有国际部，那里的医生一般会说英文，交流比较方便。"
+        },
+        {
+          "num": "2",
+          "question": "根据课文，在中国看病，怎么能顺利得到治疗？（ ） A 找一个翻译 B 去国际部看病 C 按照医生说的做 D 跟中国朋友一起去",
+          "answer": "C 按照医生说的做",
+          "filled_sentence": "只要按照医生说的一步一步来，一般都可以顺利得到治疗。",
+          "note": "Based on Text 4: 只要按照医生说的一步一步来，一般都可以顺利得到治疗。"
+        }
+      ]
+    },
+    {
+      "section": "课文4 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "外国人第一次在中国看病，可能会担心什么问题？",
+          "answer": "可能会担心语言不通，或者觉得看病的过程和自己的国家不同。",
+          "filled_sentence": "外国人第一次在中国看病，可能会担心语言不通，或者觉得看病的过程和自己的国家不同。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "在中国的医院，看病的过程是怎样的？",
+          "answer": "在中国看病要先挂号，然后再去找医生。医生会问病人的情况，有时还会做一些检查，好给出合适的治疗方法。",
+          "filled_sentence": "在中国的医院看病要先挂号，再找医生；医生询问情况并可能做检查，然后给出合适的治疗方法。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 完成句子",
+      "prompt": "完成句子（使用目的复句“……，好……”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我每天都给家人打电话，________________。",
+          "answer": "好让他们放心",
+          "filled_sentence": "我每天都给家人打电话，好让他们放心。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "你要早点儿准备好材料，________________。",
+          "answer": "好按时交给老师（/好早点儿开始工作）",
+          "filled_sentence": "你要早点儿准备好材料，好按时交给老师。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我今天就把工作做完，明天________________。",
+          "answer": "好陪你去医院（/好休息一天）",
+          "filled_sentence": "我今天就把工作做完，明天好休息一天。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (1-5)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 地址, B 咳嗽, C 赶快, D 护士, E 严重",
+      "items": [
+        {
+          "num": "1",
+          "question": "咱们过去问问________，看牙应该去几楼。",
+          "answer": "D 护士",
+          "filled_sentence": "咱们过去问问护士，看牙应该去几楼。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我这两天有点儿________，不知道是不是感冒了。",
+          "answer": "B 咳嗽",
+          "filled_sentence": "我这两天有点儿咳嗽，不知道是不是感冒了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "把你的________给我吧，我给你寄点儿东西。",
+          "answer": "A 地址",
+          "filled_sentence": "把你的地址给我吧，我给你寄点儿东西。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这个问题很________，我们必须马上想办法解决。",
+          "answer": "E 严重",
+          "filled_sentence": "这个问题很严重，我们必须马上想办法解决。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "你都发烧好几天了，________去医院检查一下吧。",
+          "answer": "C 赶快",
+          "filled_sentence": "你都发烧好几天了，赶快去医院检查一下吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (6-10)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 光, B 醒, C 有效, D 过程, E 情况",
+      "items": [
+        {
+          "num": "6",
+          "question": "A：这道菜是怎么做的？\nB：下次我把做菜的________拍下来发给你。",
+          "answer": "D 过程",
+          "filled_sentence": "下次我把做菜的过程拍下来发给你。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：你今天怎么这么饿？\nB：白天太忙了，________喝了点儿水，一口饭都没吃。",
+          "answer": "A 光",
+          "filled_sentence": "白天太忙了，光喝了点儿水，一口饭都没吃。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：经理叫你过去，要了解一下最近的工作________。\nB：好的，我现在就去他的办公室。",
+          "answer": "E 情况",
+          "filled_sentence": "经理叫你过去，要了解一下最近的工作情况。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：我早上给你打电话，你怎么没接啊？\nB：昨天睡得太晚了，今天10点才________。",
+          "answer": "B 醒",
+          "filled_sentence": "昨天睡得太晚了，今天10点才醒。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：你觉得看电影学中文怎么样？\nB：我觉得这种方法很________，不但能学语言，还能了解中国文化。",
+          "answer": "C 有效",
+          "filled_sentence": "我觉得这种方法很有效，不但能学语言，还能了解中国文化。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选择合适的内容完成短文",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. Options: A 按时吃药, B 帮你翻译, C 如果感觉身体不舒服, D 检查结果出来以后",
+      "items": [
+        {
+          "num": "1",
+          "question": "____(1)____，最好赶快去医院看看。第一次在中国的医院看病，可以先问护士应该怎么做。一般来说，顺序是先挂号，然后去找医生看病。要是怕听不懂医生说的话，可以找个中国朋友陪你一起去医院，____(2)____。看病时，医生会先问你哪儿不舒服，然后给你做一些检查。____(3)____，医生会给出治疗的方法。按照医生说的做，____(4)____，多休息，病就会好得更快。",
+          "answer": "(1) C 如果感觉身体不舒服; (2) B 帮你翻译; (3) D 检查结果出来以后; (4) A 按时吃药",
+          "filled_sentence": "如果感觉身体不舒服，最好赶快去医院看看。第一次在中国的医院看病，可以先问护士应该怎么做。一般来说，顺序是先挂号，然后去找医生看病。要是怕听不懂医生说的话，可以找个中国朋友陪你一起去医院，帮你翻译。看病时，医生会先问你哪儿不舒服，然后给你做一些检查。检查结果出来以后，医生会给出治疗的方法。按照医生说的做，按时吃药，多休息，病就会好得更快。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 看图，用词语造句",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: People standing in line at a hospital counter] 排队",
+          "answer": "大家都在大厅里排队挂号。",
+          "filled_sentence": "大家都在大厅里排队挂号。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Nurse checking a patient's temperature with an infrared thermometer on the wrist] 体温",
+          "answer": "护士正在给病人量体温。",
+          "filled_sentence": "护士正在给病人量体温。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Person lying in bed looking unwell] 难受",
+          "answer": "她感冒了，躺在床上觉得很难受。",
+          "filled_sentence": "她感冒了，躺在床上觉得很难受。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 Task-Based Activities",
+      "prompt": "小组讨论与写作。Group Discussion and Writing.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小组讨论：四人一组，讨论各自国家的医疗情况，比如医疗体系、看病流程以及常见病的处理方式等，并向全班简单介绍讨论结果。",
+          "answer": "Students discuss healthcare systems, hospital visit procedures, and common illness treatments in their respective countries.",
+          "filled_sentence": "在我的国家，看病一般需要提前预约，先去社区医院看家庭医生。",
+          "note": "Group speaking activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：你的一个中国朋友正在你的国家旅行。他/她最近生病了，给你发微信，询问如何在医院看病。请你根据上面讨论的内容，给他/她写回复，不少于120字。",
+          "answer": "Sample WeChat reply (>= 120 characters) explaining how to book an appointment, bring ID/insurance, see a doctor, and get medicine.",
+          "filled_sentence": "听说你生病了，现在好点儿了吗？在我的国家看病和在中国不太一样。首先，你最好提前在网上或打电话预约，不要直接去大医院排队。如果只是小感冒，可以先去附近的诊所，或者去药店买点儿药。去医院的时候，别忘了带上护照和保险卡。到了医院先在前台登记，填一张表，然后等着医生叫你的名字。医生检查以后，会给你开药方，你拿着药方去药店买药就行了。如果需要我陪你去或者帮你翻译，随时告诉我！祝你早日康复，好好休息，多喝水。",
+          "note": "Writing task (>= 120 characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content (6-1): 中医与中国人的日常健康观念 Traditional Chinese Medicine and Chinese People's Everyday Health Beliefs in China"
+  ]
+}

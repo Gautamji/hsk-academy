@@ -1,0 +1,1038 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 8,
+  "title_zh": "该放松时就放松",
+  "title_en": "Relax when it’s time to relax",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流关于减压方式和做法的话题。",
+      "en": "Be able to understand and discuss topics related to stress relief methods and practices."
+    },
+    {
+      "zh": "能够口头或书面表达关于减压和放松的观点。",
+      "en": "Be able to express opinions on stress relief and relaxation orally or in writing."
+    },
+    {
+      "zh": "了解周末时中国人一般去哪儿放松。",
+      "en": "Understand where Chinese people usually go to relax on weekends."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "pos": "adj.",
+      "english": "tense; nervous; in short supply",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "放松",
+      "pinyin": "fàngsōng",
+      "pos": "v.",
+      "english": "relax",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "呀",
+      "pinyin": "yā",
+      "pos": "int.",
+      "english": "wow",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不管",
+      "pinyin": "bùguǎn",
+      "pos": "conj.",
+      "english": "no matter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "郊区",
+      "pinyin": "jiāoqū",
+      "pos": "n.",
+      "english": "suburbs",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "游玩",
+      "pinyin": "yóuwán",
+      "pos": "v.",
+      "english": "go sightseeing",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "主意",
+      "pinyin": "zhǔyi",
+      "pos": "n.",
+      "english": "idea",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "外出",
+      "pinyin": "wàichū",
+      "pos": "v.",
+      "english": "go out",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "戴",
+      "pinyin": "dài",
+      "pos": "v.",
+      "english": "wear; put on",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "帽子",
+      "pinyin": "màozi",
+      "pos": "n.",
+      "english": "cap; hat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "长城",
+      "pinyin": "Chángchéng",
+      "pos": "",
+      "english": "Great Wall",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "pos": "n.",
+      "english": "project",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "加班",
+      "pinyin": "jiābān",
+      "pos": "v.",
+      "english": "work overtime",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "熬夜",
+      "pinyin": "áoyè",
+      "pos": "v.",
+      "english": "stay up late",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "否则",
+      "pinyin": "fǒuzé",
+      "pos": "conj.",
+      "english": "otherwise",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "失去",
+      "pinyin": "shīqù",
+      "pos": "v.",
+      "english": "lose",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "值得",
+      "pinyin": "zhídé",
+      "pos": "v.",
+      "english": "be worth",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "暂停",
+      "pinyin": "zàntíng",
+      "pos": "v.",
+      "english": "suspend",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "之后",
+      "pinyin": "zhīhòu",
+      "pos": "n.",
+      "english": "after",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "风景",
+      "pinyin": "fēngjǐng",
+      "pos": "n.",
+      "english": "scenery",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "效率",
+      "pinyin": "xiàolǜ",
+      "pos": "n.",
+      "english": "efficiency",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "pos": "v.",
+      "english": "decline; fall",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "相比",
+      "pinyin": "xiāngbǐ",
+      "pos": "v.",
+      "english": "compare",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "因此",
+      "pinyin": "yīncǐ",
+      "pos": "conj.",
+      "english": "therefore",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "提醒",
+      "pinyin": "tíxǐng",
+      "pos": "v.",
+      "english": "remind",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "与",
+      "pinyin": "yǔ",
+      "pos": "prep./conj.",
+      "english": "with; and",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大自然",
+      "pinyin": "dàzìrán",
+      "pos": "n.",
+      "english": "nature",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "美丽",
+      "pinyin": "měilì",
+      "pos": "adj.",
+      "english": "beautiful",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "景色",
+      "pinyin": "jǐngsè",
+      "pos": "n.",
+      "english": "scenery",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "首都",
+      "pinyin": "shǒudū",
+      "pos": "n.",
+      "english": "capital (of a country)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "市区",
+      "pinyin": "shìqū",
+      "pos": "n.",
+      "english": "urban district",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "眼前",
+      "pinyin": "yǎnqián",
+      "pos": "n.",
+      "english": "before one's eyes",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "美景",
+      "pinyin": "měijǐng",
+      "pos": "n.",
+      "english": "beautiful scenery",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "参观",
+      "pinyin": "cānguān",
+      "pos": "v.",
+      "english": "visit",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "景点",
+      "pinyin": "jǐngdiǎn",
+      "pos": "n.",
+      "english": "scenic site",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "交通",
+      "pinyin": "jiāotōng",
+      "pos": "n.",
+      "english": "traffic",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "乘坐",
+      "pinyin": "chéngzuò",
+      "pos": "v.",
+      "english": "take; ride",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "十分",
+      "pinyin": "shífēn",
+      "pos": "adv.",
+      "english": "very",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "实际上",
+      "pinyin": "shíjìshàng",
+      "pos": "adv.",
+      "english": "actually",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "故宫",
+      "pinyin": "Gùgōng",
+      "pos": "",
+      "english": "Palace Museum (in Beijing)",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "周五晚上，安妮给白家月打电话。On Friday night, Annie was on the phone with Bai Jiayue.",
+      "lines": [
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "家月，最近学习太紧张了，咱们明天出去放松放松吧。",
+          "pinyin": "Jiāyuè, zuìjìn xuéxí tài jǐnzhāng le, zánmen míngtiān chūqù fàngsōng fàngsōng ba.",
+          "english": "Jiayue, studying has been so intense lately. Let's go out and relax tomorrow."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "呀，正好我也想出去呢。咱们去哪儿好呢？",
+          "pinyin": "Yā, zhènghǎo wǒ yě xiǎng chūqù ne. Zánmen qù nǎr hǎo ne?",
+          "english": "Oh, I was just wanting to go out too! Where should we go?"
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "不管去哪儿，能放松的地方都行。",
+          "pinyin": "Bùguǎn qù nǎr, néng fàngsōng de dìfang dōu xíng.",
+          "english": "No matter where we go, anywhere we can relax is fine."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "郊区怎么样？",
+          "pinyin": "Jiāoqū zěnmeyàng?",
+          "english": "How about the suburbs?"
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "天中说，下周王老师要带咱们去郊区游玩呢。",
+          "pinyin": "Tiānzhōng shuō, xiàzhōu Wáng lǎoshī yào dài zánmen qù jiāoqū yóuwán ne.",
+          "english": "Tianzhong said Ms. Wang is going to take us to the suburbs for an outing next week."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "是吗？那咱们明天去爬长城吧，不是说“不到长城非好汉”吗？",
+          "pinyin": "Shì ma? Nà zánmen míngtiān qù pá Chángchéng ba, búshì shuō “bú dào Chángchéng fēi hǎohàn” ma?",
+          "english": "Really? Then let's go climb the Great Wall tomorrow. Doesn't the saying go, 'He who has never been to the Great Wall is not a true hero'?"
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "好主意！不过明天是个大晴天，外出记得戴帽子。",
+          "pinyin": "Hǎo zhǔyi! Búguò míngtiān shì gè dà qíngtiān, wàichū jìde dài màozi.",
+          "english": "Good idea! However, tomorrow will be a bright sunny day, so remember to wear a hat when going out."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "周末，李文、杨同乐等人去郊区游玩。On the weekend, Li Wen, Yang Tongle, and others were on an outing in the suburbs.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "同乐哥，你们平时工作忙吗？",
+          "pinyin": "Tónglè gē, nǐmen píngshí gōngzuò máng ma?",
+          "english": "Brother Tongle, are you usually busy at work?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "挺忙的。以前我总觉得年轻时要多学多干，所以参加了公司里的很多项目，经常加班、熬夜，身体也亮起了红灯。",
+          "pinyin": "Tǐng máng de. Yǐqián wǒ zǒng juéde niánqīng shí yào duō xué duō gàn, suǒyǐ cānjiā le gōngsī lǐ de hěn duō xiàngmù, jīngcháng jiābān, áoyè, shēntǐ yě liàngqǐ le hóngdēng.",
+          "english": "Pretty busy. In the past, I always felt that when you're young you should learn and work more, so I joined many projects at the company, often worked overtime and stayed up late, and my health flashed a red light."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "还是别给自己太大压力，否则，失去健康就不值得了。",
+          "pinyin": "Háishi bié gěi zìjǐ tài dà yālì, fǒuzé, shīqù jiànkāng jiù bù zhídé le.",
+          "english": "You'd better not put too much pressure on yourself; otherwise, losing your health isn't worth it."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "是啊，后来我就不接那么多项目了。我发现暂停下来、好好休息之后，我能把工作做得更快更好。",
+          "pinyin": "Shì a, hòulái wǒ jiù bù jiē nàme duō xiàngmù le. Wǒ fāxiàn zàntíng xiàlái, hǎohāo xiūxi zhīhòu, wǒ néng bǎ gōngzuò zuò de gèng kuài gèng hǎo.",
+          "english": "Yes, later I stopped taking on so many projects. I found that after pausing and resting well, I can do my work faster and better."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "对，该工作时就工作，该放松时就要放松。",
+          "pinyin": "Duì, gāi gōngzuò shí jiù gōngzuò, gāi fàngsōng shí jiù yào fàngsōng.",
+          "english": "Right, work when it's time to work, and relax when it's time to relax."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "是的，现在我周末常来郊区，在好山好水好风景中放松自己。",
+          "pinyin": "Shì de, xiànzài wǒ zhōumò cháng lái jiāoqū, zài hǎo shān hǎo shuǐ hǎo fēngjǐng zhōng fàngsōng zìjǐ.",
+          "english": "Yes, now I often come to the suburbs on weekends to relax among the lovely mountains, waters, and scenery."
+        }
+      ]
+    },
+    {
+      "section": "Text 3: 学会放松 Learning to Relax",
+      "setting": "Narrative passage about how resting and relaxing improve work efficiency.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "以前杨同乐总觉得自己年轻，就应该多学多干、积累经验。很多年轻人和他想法一样。但是，由于工作紧张，他们经常加班、熬夜，休息不够，结果工作效率下降，健康也受到了影响。",
+          "pinyin": "Yǐqián Yáng Tónglè zǒng juéde zìjǐ niánqīng, jiù yīnggāi duō xué duō gàn, jīlěi jīngyàn. Hěn duō niánqīngrén hé tā xiǎngfǎ yíyàng. Dànshì, yóuyú gōngzuò jǐnzhāng, tāmen jīngcháng jiābān, áoyè, xiūxi bú gòu, jiéguǒ gōngzuò xiàolǜ xiàjiàng, jiànkāng yě shòudào le yǐngxiǎng.",
+          "english": "In the past, Yang Tongle always felt that since he was young, he should learn and work more to accumulate experience. Many young people think the same way. However, due to intense work, they often work overtime and stay up late without enough rest; as a result, work efficiency declines and their health is also affected."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "现在越来越多的人认识到，跟一直加班相比，休息好了再工作，效率更高。因此，很多人开始做出改变，提醒自己减轻压力、多多放松。比如，杨同乐周末时或者与朋友们去郊区游玩，在大自然美丽的景色中好好放松自己；或者就在家里安安静静地看看书。休息好了，再回去上班时，心情愉快，工作效率也更高。",
+          "pinyin": "Xiànzài yuèláiyuè duō de rén rènshidào, gēn yìzhí jiābān xiāngbǐ, xiūxihǎo le zài gōngzuò, xiàolǜ gèng gāo. Yīncǐ, hěn duō rén kāishǐ zuòchū gǎibiàn, tíxǐng zìjǐ jiǎnqīng yālì, duōduō fàngsōng. Bǐrú, Yáng Tónglè zhōumò shí huòzhě yǔ péngyoumen qù jiāoqū yóuwán, zài dàzìrán měilì de jǐngsè zhōng hǎohāo fàngsōng zìjǐ; huòzhě jiù zài jiālǐ ān'ānjìngjìng de kànkan shū. Xiūxihǎo le, zài huíqù shàngbān shí, xīnqíng yúkuài, gōngzuò xiàolǜ yě gèng gāo.",
+          "english": "Nowadays, more and more people realize that compared to constantly working overtime, working after resting well leads to higher efficiency. Therefore, many people have started making changes, reminding themselves to reduce stress and relax more. For example, on weekends Yang Tongle either goes on outings to the suburbs with friends to relax in the beautiful scenery of nature, or stays quietly at home reading books. After resting well, when returning to work, one is in a pleasant mood and work efficiency is also higher."
+        }
+      ]
+    },
+    {
+      "section": "Text 4: 去哪儿放松好 Where Is a Good Place to Relax",
+      "setting": "First-person passage about weekend relaxation spots in Beijing.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "一到周末，很多人都喜欢外出游玩。你一般去哪里呢？",
+          "pinyin": "Yí dào zhōumò, hěn duō rén dōu xǐhuan wàichū yóuwán. Nǐ yìbān qù nǎlǐ ne?",
+          "english": "When the weekend arrives, many people like to go out for fun. Where do you usually go?"
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "我生活在中国的首都——北京。在北京，周末的时候，有人会在市区公园走走，看看眼前的美景；有人喜欢去参观长城、故宫等有名的景点，放松心情的同时，也能了解历史文化。北京交通很方便，所以我和家人更爱乘坐公交车去郊区，偶尔也会自己开车。郊区有山有水，还有很多农家乐，吃、玩、住都十分方便。",
+          "pinyin": "Wǒ shēnghuó zài Zhōngguó de shǒudū——Běijīng. Zài Běijīng, zhōumò de shíhou, yǒurén huì zài shìqū gōngyuán zǒuzou, kànkan yǎnqián de měijǐng; yǒurén xǐhuan qù cānguān Chángchéng, Gùgōng děng yǒumíng de jǐngdiǎn, fàngsōng xīnqíng de tóngshí, yě néng liǎojiě lìshǐ wénhuà. Běijīng jiāotōng hěn fāngbiàn, suǒyǐ wǒ hé jiārén gèng ài chéngzuò gōngjiāochē qù jiāoqū, ǒu'ěr yě huì zìjǐ kāichē. Jiāoqū yǒu shān yǒu shuǐ, hái yǒu hěn duō nóngjiālè, chī, wán, zhù dōu shífēn fāngbiàn.",
+          "english": "I live in China's capital—Beijing. In Beijing, on weekends, some people stroll in urban parks to admire the beautiful scenery before their eyes; others like to visit famous scenic sites like the Great Wall and the Palace Museum, relaxing while also learning about history and culture. Beijing's transportation is very convenient, so my family and I prefer taking the bus to the suburbs, and occasionally we drive ourselves. The suburbs have mountains and water, as well as many nongjiale (farmhouse resorts), making eating, playing, and staying very convenient."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "在我看来，不管去哪里玩，实际上都是为了放松。也可以说，只要能放松，去哪儿都合适。",
+          "pinyin": "Zài wǒ kànlái, bùguǎn qù nǎlǐ wán, shíjìshàng dōu shì wèile fàngsōng. Yě kěyǐ shuō, zhǐyào néng fàngsōng, qù nǎr dōu héshì.",
+          "english": "In my view, no matter where you go to have fun, it is actually all for relaxing. You could also say that as long as you can relax, anywhere is suitable."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "条件复句“不管……，都/也……”",
+      "title_en": "Conditional Complex Sentence “不管……，都/也……”",
+      "explanation": "前一分句是可能性条件，后一分句表示结果不会变。基本结构：不管+条件/情况/变化，（主语）+都/也+结果。The first clause presents a potential condition, while the second clause indicates that the result remains unchanged. Basic structure: 不管+Condition/Situation/Change, (Subject)+都/也+Result.",
+      "examples": [
+        {
+          "hanzi": "不管去哪儿，能放松的地方都行。",
+          "pinyin": "Bùguǎn qù nǎr, néng fàngsōng de dìfang dōu xíng.",
+          "english": "No matter where we go, anywhere we can relax is fine."
+        },
+        {
+          "hanzi": "不管有什么想法，你都要说出来，让我们知道。",
+          "pinyin": "Bùguǎn yǒu shénme xiǎngfǎ, nǐ dōu yào shuō chūlái, ràng wǒmen zhīdào.",
+          "english": "No matter what ideas you have, you should speak up and let us know."
+        },
+        {
+          "hanzi": "不管遇到多大困难，我们也要坚持，最后一定能完成任务。",
+          "pinyin": "Bùguǎn yùdào duō dà kùnnan, wǒmen yě yào jiānchí, zuìhòu yídìng néng wánchéng rènwù.",
+          "english": "No matter how great the difficulties we encounter, we must persevere and we will definitely complete the task in the end."
+        }
+      ]
+    },
+    {
+      "title_zh": "假设复句“……，否则……”",
+      "title_en": "Hypothetical Complex Sentence “……，否则……”",
+      "explanation": "前一分句提出要求、建议或条件，后一分句说明如果前一分句的情况没能实现会导致的后果。The first clause puts forward a requirement, suggestion, or condition, while the second clause explains the consequences that will occur if the situation in the first clause is not realized.",
+      "examples": [
+        {
+          "hanzi": "还是别给自己太大压力，否则，失去健康就不值得了。",
+          "pinyin": "Háishi bié gěi zìjǐ tài dà yālì, fǒuzé, shīqù jiànkāng jiù bù zhídé le.",
+          "english": "You'd better not put too much pressure on yourself; otherwise, losing your health isn't worth it."
+        },
+        {
+          "hanzi": "今晚早点儿睡吧，否则明天早上起不来，又该迟到了。",
+          "pinyin": "Jīnwǎn zǎodiǎnr shuì ba, fǒuzé míngtiān zǎoshang qǐbulái, yòu gāi chídào le.",
+          "english": "Go to bed earlier tonight; otherwise you won't be able to get up tomorrow morning and will be late again."
+        },
+        {
+          "hanzi": "吃不完的菜要放进冰箱，否则很容易坏。",
+          "pinyin": "Chībuwán de cài yào fàngjìn bīngxiāng, fǒuzé hěn róngyì huài.",
+          "english": "Leftover dishes should be put in the refrigerator; otherwise they will easily spoil."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较句“跟……相比”",
+      "title_en": "Comparative Sentence “跟……相比”",
+      "explanation": "“跟……相比”是表示比较的结构。介词“跟”一般在口语中、不太正式的场合中使用。在书面语、正式的场合中多用“与”。“跟……相比” is a structure used for comparison. The preposition “跟” is generally used in spoken Chinese and informal settings. In written Chinese and formal settings, “与” is more commonly used.",
+      "examples": [
+        {
+          "hanzi": "跟一直加班相比，休息好了再工作，效率更高。",
+          "pinyin": "Gēn yìzhí jiābān xiāngbǐ, xiūxihǎo le zài gōngzuò, xiàolǜ gèng gāo.",
+          "english": "Compared to constantly working overtime, working after resting well is more efficient."
+        },
+        {
+          "hanzi": "跟读研究生相比，我更想直接工作。",
+          "pinyin": "Gēn dú yánjiūshēng xiāngbǐ, wǒ gèng xiǎng zhíjiē gōngzuò.",
+          "english": "Compared to going to graduate school, I would rather go straight to work."
+        },
+        {
+          "hanzi": "跟用现金相比，手机支付更方便些。",
+          "pinyin": "Gēn yòng xiànjīn xiāngbǐ, shǒujī zhīfù gèng fāngbiàn xiē.",
+          "english": "Compared to using cash, mobile payment is somewhat more convenient."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定短语“有A有B”",
+      "title_en": "Set Phrase “有A有B”",
+      "explanation": "固定短语“有A有B”中，A、B多是单音节形式，少数为双音节形式。A和B一般意义相关、相近或相对。In the set phrase “有A有B”, A and B are mostly monosyllabic, with only a few being disyllabic. In terms of meaning, A and B are generally related, similar, or opposite to each other.",
+      "examples": [
+        {
+          "hanzi": "郊区有山有水，还有很多农家乐。",
+          "pinyin": "Jiāoqū yǒu shān yǒu shuǐ, hái yǒu hěn duō nóngjiālè.",
+          "english": "The suburbs have mountains and water, as well as many farmhouse resorts."
+        },
+        {
+          "hanzi": "超市里的苹果有大有小，有红有绿，看起来都非常好吃。",
+          "pinyin": "Chāoshì lǐ de píngguǒ yǒu dà yǒu xiǎo, yǒu hóng yǒu lǜ, kàn qǐlái dōu fēicháng hǎochī.",
+          "english": "The apples in the supermarket are big and small, red and green, and they all look delicious."
+        },
+        {
+          "hanzi": "春天，公园里到处都是人，有男有女，有大人有孩子，特别热闹。",
+          "pinyin": "Chūntiān, gōngyuán lǐ dàochù dōu shì rén, yǒu nán yǒu nǚ, yǒu dàrén yǒu háizi, tèbié rènào.",
+          "english": "In spring, the park is full of people everywhere—men and women, adults and children—it's especially lively."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. Options: A 参观 (cānguān), B 加班 (jiābān), C 下降 (xiàjiàng), D 风景 (fēngjǐng), E 乘坐 (chéngzuò), F 帽子 (màozi)",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Colleagues working late at night in front of a laptop]",
+          "answer": "B 加班 (jiābān)",
+          "filled_sentence": "加班",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Scenic mountains and river landscape]",
+          "answer": "D 风景 (fēngjǐng)",
+          "filled_sentence": "风景",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Red downward trend arrow on a bar chart]",
+          "answer": "C 下降 (xiàjiàng)",
+          "filled_sentence": "下降",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture 4: Woman riding on a train/bus looking out the window]",
+          "answer": "E 乘坐 (chéngzuò)",
+          "filled_sentence": "乘坐",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "[Picture 5: People visiting an exhibition/museum]",
+          "answer": "A 参观 (cānguān)",
+          "filled_sentence": "参观",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "[Picture 6: Two hats hanging on hooks]",
+          "answer": "F 帽子 (màozi)",
+          "filled_sentence": "帽子",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "压力大时，你会怎样放松自己？",
+          "answer": "压力大的时候，我会去郊区爬山、看风景，或者在家听听音乐、看看书。",
+          "filled_sentence": "压力大的时候，我喜欢去公园散步或者和朋友一起出去游玩。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        },
+        {
+          "num": "2",
+          "question": "外出游玩时，你喜欢看风景还是参观历史文化景点？",
+          "answer": "我都喜欢，既可以在美丽的风景中放松心情，也可以参观历史文化景点，了解当地的文化。",
+          "filled_sentence": "我更喜欢参观历史文化景点，因为放松的同时还能学到很多历史知识。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮想外出放松一下，白家月呢？（ ） A 没时间出去 B 想在家复习 C 有别的计划 D 正好也想出去",
+          "answer": "D 正好也想出去",
+          "filled_sentence": "白家月正好也想出去。",
+          "note": "Based on Text 1: 呀，正好我也想出去呢。"
+        },
+        {
+          "num": "2",
+          "question": "安妮和白家月最后决定去哪里？（ ） A 郊区 B 长城 C 世界公园 D 首都机场",
+          "answer": "B 长城",
+          "filled_sentence": "安妮和白家月最后决定去长城。",
+          "note": "Based on Text 1: 那咱们明天去爬长城吧……好主意！"
+        }
+      ]
+    },
+    {
+      "section": "课文1 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮为什么想出去放松放松？",
+          "answer": "因为最近学习太紧张了。",
+          "filled_sentence": "因为最近学习太紧张了，所以安妮想出去放松放松。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "安妮觉得白家月提的爬长城的建议怎么样？",
+          "answer": "安妮觉得是个好主意，还提醒白家月明天是个大晴天，外出记得戴帽子。",
+          "filled_sentence": "安妮觉得这是个好主意，并提醒白家月明天外出记得戴帽子。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "安妮最近学习……，于是她给白家月打电话，想……。去哪儿好呢？安妮觉得……都行。白家月问……，安妮告诉白家月，陈天中说下周王老师要带他们……。白家月又建议去……，安妮觉得这是个……，并提醒白家月，明天……，外出记得……。",
+          "answer": "太紧张了 / 明天一起出去放松放松 / 不管去哪儿，能放松的地方 / 郊区怎么样 / 去郊区游玩 / 爬长城 / 好主意 / 是个大晴天 / 戴帽子",
+          "filled_sentence": "安妮最近学习太紧张了，于是她给白家月打电话，想明天一起出去放松放松。去哪儿好呢？安妮觉得不管去哪儿，能放松的地方都行。白家月问郊区怎么样，安妮告诉白家月，陈天中说下周王老师要带他们去郊区游玩。白家月又建议去爬长城，安妮觉得这是个好主意，并提醒白家月，明天是个大晴天，外出记得戴帽子。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 完成对话",
+      "prompt": "完成对话（使用条件复句“不管……，都/也……”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这个房子不太大，你还租吗？\nB：不管这个房子大还是小，我________，因为这里离我的公司最近。",
+          "answer": "都要租（/都租）",
+          "filled_sentence": "不管这个房子大还是小，我都要租，因为这里离我的公司最近。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：外边雨特别大，你们还去看电影吗？\nB：票都买了，所以________，我们都________。",
+          "answer": "不管雨有多大 / 要去",
+          "filled_sentence": "票都买了，所以不管雨有多大，我们都要去看。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：时间不早了，你还要回家吃晚饭吗？\nB：________，________。",
+          "answer": "不管多晚 / 我都要回家吃饭",
+          "filled_sentence": "不管多晚，我都要回家吃晚饭。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐以前工作怎么样？（ ） A 经常加班 B 经常出差 C 总是迟到 D 压力不大",
+          "answer": "A 经常加班",
+          "filled_sentence": "杨同乐以前经常加班。",
+          "note": "Based on Text 2: 经常加班、熬夜，身体也亮起了红灯。"
+        },
+        {
+          "num": "2",
+          "question": "杨同乐周末来郊区是为了什么？（ ） A 种树 B 做调查 C 放松自己 D 参加活动",
+          "answer": "C 放松自己",
+          "filled_sentence": "杨同乐周末来郊区是为了放松自己。",
+          "note": "Based on Text 2: 现在我周末常来郊区，在好山好水好风景中放松自己。"
+        }
+      ]
+    },
+    {
+      "section": "课文2 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐以前为什么经常加班、熬夜？",
+          "answer": "因为以前他总觉得年轻时要多学多干，所以参加了公司里的很多项目。",
+          "filled_sentence": "因为以前他总觉得年轻时要多学多干，参加了公司里的很多项目。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文为什么说别给自己太大压力？",
+          "answer": "因为否则失去健康就不值得了。",
+          "filled_sentence": "李文觉得如果压力太大，失去健康就不值得了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 完成对话",
+      "prompt": "完成对话（使用假设复句“……，否则……”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：妈妈，我不想吃药。\nB：快吃吧，否则________。",
+          "answer": "病好不了（/会更严重的）",
+          "filled_sentence": "快吃吧，否则病好得慢。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你们一定要今天下午出发吗？\nB：对，________。",
+          "answer": "否则明天就来不及了",
+          "filled_sentence": "对，否则明天开会就赶不上了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：咱们吃完饭就出去跑步吧。\nB：刚吃完饭应该先休息半小时再运动，________。",
+          "answer": "否则对身体不好（/否则会肚子疼的）",
+          "filled_sentence": "刚吃完饭应该先休息半小时再运动，否则对身体不好。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力选择",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "根据课文，经常加班、熬夜会怎么样？（ ） A 工作效率变高 B 学习成绩提高 C 心情变得很差 D 健康受到影响",
+          "answer": "D 健康受到影响",
+          "filled_sentence": "经常加班、熬夜，结果工作效率下降，健康也受到了影响。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "周末好好休息，给杨同乐带来了什么变化？（ ） A 工作少了 B 朋友多了 C 心情更差 D 工作效率更高",
+          "answer": "D 工作效率更高",
+          "filled_sentence": "休息好了，再回去上班时，心情愉快，工作效率也更高。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "课文3 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "跟一直加班相比，现在人们认识到，怎样才能效率更高？",
+          "answer": "休息好了再工作，效率更高。",
+          "filled_sentence": "现在越来越多的人认识到，跟一直加班相比，休息好了再工作，效率更高。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "现在杨同乐周末时一般会怎样放松自己？",
+          "answer": "他或者与朋友们去郊区游玩，在大自然美丽的景色中好好放松自己；或者就在家里安安静静地看看书。",
+          "filled_sentence": "他周末时或者与朋友们去郊区游玩，或者就在家里安安静静地看看书。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "以前杨同乐总觉得……，就应该……、积累经验。很多年轻人……。但是，由于……，他们经常……，休息不够，结果……，健康也……。现在越来越多的人认识到，跟……相比，休息好了……，……更高。因此，很多人开始……，提醒自己……。比如，杨同乐周末时或者……，在……中好好放松自己；或者就在家里……。休息好了，再……时，心情……，……也更高。",
+          "answer": "自己年轻 / 多学多干 / 和他想法一样 / 工作紧张 / 加班、熬夜 / 工作效率下降 / 受到了影响 / 一直加班 / 再工作 / 效率 / 做出改变 / 减轻压力、多多放松 / 与朋友们去郊区游玩 / 大自然美丽的景色 / 安安静静地看看书 / 回去上班 / 愉快 / 工作效率",
+          "filled_sentence": "以前杨同乐总觉得自己年轻，就应该多学多干、积累经验。很多年轻人和他想法一样。但是，由于工作紧张，他们经常加班、熬夜，休息不够，结果工作效率下降，健康也受到了影响。现在越来越多的人认识到，跟一直加班相比，休息好了再工作，效率更高。因此，很多人开始做出改变，提醒自己减轻压力、多多放松。比如，杨同乐周末时或者与朋友们去郊区游玩，在大自然美丽的景色中好好放松自己；或者就在家里安安静静地看看书。休息好了，再回去上班时，心情愉快，工作效率也更高。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 完成句子",
+      "prompt": "完成句子（使用比较句“跟……相比”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "跟在家里看电视相比，________________。（大自然）",
+          "answer": "我更喜欢去大自然中放松",
+          "filled_sentence": "跟在家里看电视相比，我更喜欢去大自然中走走。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "________________，我更爱读和历史有关的书。（法律）",
+          "answer": "跟法律书相比",
+          "filled_sentence": "跟法律书相比，我更爱读和历史有关的书。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "________________相比，第一份工作更重要的是积累经验。（工资）",
+          "answer": "跟工资",
+          "filled_sentence": "跟工资相比，第一份工作更重要的是积累经验。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 快速阅读",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "根据课文，周末的时候，很多人都喜欢做什么？（ ） A 外出游玩 B 在家看书 C 去商场购物 D 去公司加班",
+          "answer": "A 外出游玩",
+          "filled_sentence": "一到周末，很多人都喜欢外出游玩。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "他和家人为什么喜欢坐公交车去郊区？（ ） A 公交车快 B 公交车人少 C 可以看风景 D 北京交通方便",
+          "answer": "D 北京交通方便",
+          "filled_sentence": "因为北京交通很方便，所以他和家人更爱乘坐公交车去郊区。",
+          "note": "Based on Text 4: 北京交通很方便，所以我和家人更爱乘坐公交车去郊区。"
+        }
+      ]
+    },
+    {
+      "section": "课文4 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "在北京，周末外出游玩，人们一般会去哪里？",
+          "answer": "有人会在市区公园走走，有人喜欢去参观长城、故宫等有名的景点，还有人会去郊区和农家乐。",
+          "filled_sentence": "人们一般会去市区公园、长城和故宫等著名景点，或者去郊区游玩。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "农家乐怎么样？",
+          "answer": "农家乐吃、玩、住都十分方便。",
+          "filled_sentence": "农家乐吃、玩、住都十分方便。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 完成句子",
+      "prompt": "完成句子（使用固定短语“有A有B”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小花园里________________，非常漂亮。",
+          "answer": "有花有草（/有红有绿）",
+          "filled_sentence": "小花园里有花有草，非常漂亮。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他们在一起________________，特别开心。",
+          "answer": "有说有笑",
+          "filled_sentence": "他们在一起有说有笑，特别开心。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "每个人的生活都不是一直顺顺利利的，总是________________。",
+          "answer": "有苦有乐（/有好有坏）",
+          "filled_sentence": "每个人的生活都不是一直顺顺利利的，总是有苦有乐。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (1-5)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 戴, B 主意, C 乘坐, D 提醒, E 紧张",
+      "items": [
+        {
+          "num": "1",
+          "question": "从北京________高铁去上海，四五个小时就能到，特别快。",
+          "answer": "C 乘坐",
+          "filled_sentence": "从北京乘坐高铁去上海，四五个小时就能到，特别快。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "下雨天妈妈总是________我，出门时别忘了带雨伞。",
+          "answer": "D 提醒",
+          "filled_sentence": "下雨天妈妈总是提醒我，出门时别忘了带雨伞。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "夏天比较热，出汗多，所以我一般不________手表。",
+          "answer": "A 戴",
+          "filled_sentence": "夏天比较热，出汗多，所以我一般不戴手表。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "他今天是第一次参加比赛，所以十分________。",
+          "answer": "E 紧张",
+          "filled_sentence": "他今天是第一次参加比赛，所以十分紧张。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "大家正不知道怎么办时，小文想出了一个好________，这个难题马上就解决了。",
+          "answer": "B 主意",
+          "filled_sentence": "大家正不知道怎么办时，小文想出了一个好主意，这个难题马上就解决了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (6-10)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 风景, B 下降, C 否则, D 景点, E 实际上",
+      "items": [
+        {
+          "num": "6",
+          "question": "A：明天有什么安排？\nB：明天就安排了一个________——八达岭（Bādálǐng）长城。因为有些远，需要坐高铁去。",
+          "answer": "D 景点",
+          "filled_sentence": "明天就安排了一个景点——八达岭长城。因为有些远，需要坐高铁去。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：八达岭长城的________太美了，我很喜欢。你以前来过吗？\nB：来过，这是我第三次来了。",
+          "answer": "A 风景",
+          "filled_sentence": "八达岭长城的风景太美了，我很喜欢。你以前来过吗？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你怎么了？感觉这段时间你的工作效率________了。\nB：可能是因为最近晚上睡不着，休息不好。",
+          "answer": "B 下降",
+          "filled_sentence": "感觉这段时间你的工作效率下降了。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：这道菜看着不太好吃，我不想吃。\nB：________挺好吃的，你尝尝。",
+          "answer": "E 实际上",
+          "filled_sentence": "实际上挺好吃的，你尝尝。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：我刚收到通知，今天下午要停水。\nB：那咱们赶快多接点儿水，________做不了饭了。",
+          "answer": "C 否则",
+          "filled_sentence": "那咱们赶快多接点儿水，否则做不了饭了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选择合适的内容完成短文",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. Options: A 累了就休息, B 这样效率才能更高, C 还经常感冒, D 中午也不按时吃饭",
+      "items": [
+        {
+          "num": "1",
+          "question": "工作或学习时间长了就要休息一会儿，____(1)____。我以前在学校读书时，很长一段时间里，除了上课，就是在图书馆学习，____(2)____。结果是不仅学习效果不好，____(3)____。后来，我开始注意锻炼身体，____(4)____，学习效率也提高了。",
+          "answer": "(1) B 这样效率才能更高; (2) D 中午也不按时吃饭; (3) C 还经常感冒; (4) A 累了就休息",
+          "filled_sentence": "工作或学习时间长了就要休息一会儿，这样效率才能更高。我以前在学校读书时，很长一段时间里，除了上课，就是在图书馆学习，中午也不按时吃饭。结果是不仅学习效果不好，还经常感冒。后来，我开始注意锻炼身体，累了就休息，学习效率也提高了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 看图，用词语造句",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: City skyline and urban park] 市区",
+          "answer": "周末很多人喜欢在市区公园里走走。",
+          "filled_sentence": "周末很多人喜欢在市区公园里走走。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Scenic lake, trees, and pink blossoms] 景色",
+          "answer": "这里大自然的景色十分美丽。",
+          "filled_sentence": "这里大自然的景色十分美丽。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Aerial view of a city intersection with cars] 交通",
+          "answer": "这个城市的交通非常方便。",
+          "filled_sentence": "这个城市的交通非常方便。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 Task-Based Activities",
+      "prompt": "小组讨论与写作。Group Discussion and Writing.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小组讨论：三至五人一组，以“人应该不应该有压力”为题进行讨论。讨论后，由一个人代表小组说一说大家的观点。",
+          "answer": "Appropriate pressure motivates people to learn and grow, while excessive pressure harms health and reduces efficiency.",
+          "filled_sentence": "我们认为人可以有一点儿压力，这样会更努力；但是不能给自己太大压力，该放松时就要放松。",
+          "note": "Group discussion activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：你去过哪些地方游玩？请选择一个你印象最深的地方，介绍一下你是怎么去那里的，那里有什么样的风景，等等，不少于120字。",
+          "answer": "Sample essay (>= 120 characters) describing a memorable place visited, transportation, and scenery.",
+          "filled_sentence": "上个月的周末，我和几个朋友一起去了北京郊区的一个地方游玩，那里的风景让我印象非常深刻。因为北京的交通很方便，我们一大早就乘坐公交车出发了，大约一个多小时就到了。一下车，我就看到了眼前的美景：那里有山有水，空气十分新鲜，树也绿绿的，跟热闹的市区完全不一样。我们一边爬山，一边聊天，在大自然美丽的景色中彻底放松了自己。中午我们还在附近的农家乐吃了饭，那里的菜非常好吃。我觉得平时学习紧张的时候，周末出去看看大自然真是一个好主意！",
+          "note": "Writing task (>= 120 characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip (Text 1): 意思是不登上长城就不是英雄。It means that you are not a true hero unless you climb the Great Wall.",
+    "小语助力 Xiaoyu's Tip (Text 2): “亮红灯”是汉语俗语，表示出现严重问题。“亮红灯” is a Chinese common saying, which means a serious problem has occurred.",
+    "小语助力 Xiaoyu's Tip (Text 4): 农家乐，是在乡村由农户提供餐饮、住宿及农事体验的休闲旅游地。到了周末，城里人常常去农家乐游玩。Nongjiale refers to a rural leisure destination run by local farm families, offering food, accommodation, and farming experiences. On weekends, city dwellers often go to nongjiale for recreation.",
+    "小语的彩蛋 Xiaoyu's Bonus Content (8-1): 中国长城 The Great Wall of China"
+  ]
+}

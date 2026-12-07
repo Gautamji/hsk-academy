@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import HanziWriter from "hanzi-writer";
-import { HSK1_LESSONS, HSK2_LESSONS, type LessonData, type VocabItem } from "@hsk/curriculum";
+import { HSK1_LESSONS, HSK2_LESSONS, HSK3_LESSONS, HSK4_LESSONS, type CourseCode, type LessonData, type VocabItem } from "@hsk/curriculum";
 import { COPY, useLang } from "../lib/i18n";
 
 export const Route = createFileRoute("/flashcards")({
@@ -10,7 +10,7 @@ export const Route = createFileRoute("/flashcards")({
 
 interface CardEntry {
   key: string;
-  course: "HSK1" | "HSK2";
+  course: CourseCode;
   lessonNum: number;
   lessonTitle: string;
   vocab: VocabItem;
@@ -98,7 +98,7 @@ function StrokeOrderWord({ word, replayKey }: { word: string; replayKey: number 
 function FlashcardsPage() {
   const { lang } = useLang();
   const t = COPY[lang];
-  const [courseFilter, setCourseFilter] = useState<"ALL" | "HSK1" | "HSK2">("HSK1");
+  const [courseFilter, setCourseFilter] = useState<"ALL" | CourseCode>("HSK1");
   const [lessonFilter, setLessonFilter] = useState<number>(0); // 0 = all lessons
   const [mode, setMode] = useState<"recognition" | "recall">("recognition");
   const [strokeOrderOn, setStrokeOrderOn] = useState(true);
@@ -118,7 +118,7 @@ function FlashcardsPage() {
 
   const allCards = useMemo<CardEntry[]>(() => {
     const out: CardEntry[] = [];
-    const buildFrom = (course: "HSK1" | "HSK2", list: LessonData[]) => {
+    const buildFrom = (course: CourseCode, list: LessonData[]) => {
       for (const l of list) {
         for (const v of l.vocabulary) {
           out.push({
@@ -134,6 +134,8 @@ function FlashcardsPage() {
     };
     buildFrom("HSK1", HSK1_LESSONS);
     buildFrom("HSK2", HSK2_LESSONS);
+    buildFrom("HSK3", HSK3_LESSONS);
+    buildFrom("HSK4", HSK4_LESSONS);
     return out;
   }, []);
 
@@ -205,14 +207,16 @@ function FlashcardsPage() {
         <select
           value={courseFilter}
           onChange={(e) => {
-            setCourseFilter(e.target.value as "ALL" | "HSK1" | "HSK2");
+            setCourseFilter(e.target.value as "ALL" | CourseCode);
             setFlipped(false);
           }}
           className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium"
         >
           <option value="HSK1">HSK 1 (330 words)</option>
           <option value="HSK2">HSK 2 (214 words)</option>
-          <option value="ALL">All HSK 1 + 2 (544 words)</option>
+          <option value="HSK3">HSK 3 (491 words)</option>
+          <option value="HSK4">HSK 4 (836 words)</option>
+          <option value="ALL">All HSK 1–4 (1,871 words)</option>
         </select>
 
         <select
@@ -223,8 +227,8 @@ function FlashcardsPage() {
           }}
           className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium"
         >
-          <option value={0}>All Lessons (1–15)</option>
-          {Array.from({ length: 15 }, (_, i) => i + 1).map((n) => (
+          <option value={0}>All Lessons (1–20)</option>
+          {Array.from({ length: 20 }, (_, i) => i + 1).map((n) => (
             <option key={n} value={n}>
               Lesson {String(n).padStart(2, "0")}
             </option>

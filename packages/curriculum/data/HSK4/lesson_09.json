@@ -1,0 +1,1023 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 9,
+  "title_zh": "遇见你，刚刚好",
+  "title_en": "Meeting you, just perfect",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流关于爱情、友情的话题。",
+      "en": "Be able to understand and discuss topics related to love and friendship."
+    },
+    {
+      "zh": "能够口头或书面表达爱情、友情的价值或意义。",
+      "en": "Be able to explain the value or significance of love and friendship orally or in writing."
+    },
+    {
+      "zh": "了解中国人的爱情观、友情观。",
+      "en": "Understand Chinese views on love and friendship."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "祝",
+      "pinyin": "zhù",
+      "pos": "v.",
+      "english": "wish",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "巧克力",
+      "pinyin": "qiǎokèlì",
+      "pos": "n.",
+      "english": "chocolate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感动",
+      "pinyin": "gǎndòng",
+      "pos": "adj./v.",
+      "english": "moved; move",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "浪漫",
+      "pinyin": "làngmàn",
+      "pos": "adj.",
+      "english": "romantic",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "幽默",
+      "pinyin": "yōumò",
+      "pos": "adj.",
+      "english": "humorous",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "耐心",
+      "pinyin": "nàixīn",
+      "pos": "adj./n.",
+      "english": "patient; patience",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "吸引",
+      "pinyin": "xīyǐn",
+      "pos": "v.",
+      "english": "attract",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "当时",
+      "pinyin": "dāngshí",
+      "pos": "n.",
+      "english": "that time",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "错过",
+      "pinyin": "cuòguò",
+      "pos": "v.",
+      "english": "miss",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "幸运",
+      "pinyin": "xìngyùn",
+      "pos": "adj./n.",
+      "english": "fortunate; good fortune",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "幸福",
+      "pinyin": "xìngfú",
+      "pos": "adj./n.",
+      "english": "happy; happiness",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "尽管",
+      "pinyin": "jǐnguǎn",
+      "pos": "conj.",
+      "english": "though",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "性格",
+      "pinyin": "xìnggé",
+      "pos": "n.",
+      "english": "character",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "共同",
+      "pinyin": "gòngtóng",
+      "pos": "adj.",
+      "english": "common",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "责任",
+      "pinyin": "zérèn",
+      "pos": "n.",
+      "english": "responsibility",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "相互",
+      "pinyin": "xiānghù",
+      "pos": "adv.",
+      "english": "each other; mutually",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "理解",
+      "pinyin": "lǐjiě",
+      "pos": "v.",
+      "english": "understand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "支持",
+      "pinyin": "zhīchí",
+      "pos": "v.",
+      "english": "support",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "印象",
+      "pinyin": "yìnxiàng",
+      "pos": "n.",
+      "english": "impression",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "实在",
+      "pinyin": "shízài",
+      "pos": "adj./adv.",
+      "english": "honest; dependable; really",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "阳光",
+      "pinyin": "yángguāng",
+      "pos": "adj./n.",
+      "english": "sunny; sunshine",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "负责",
+      "pinyin": "fùzé",
+      "pos": "adj./v.",
+      "english": "responsible; be responsible for",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "积极",
+      "pinyin": "jījí",
+      "pos": "adj.",
+      "english": "active",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "此",
+      "pinyin": "cǐ",
+      "pos": "pron.",
+      "english": "this",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "从此",
+      "pinyin": "cóngcǐ",
+      "pos": "adv.",
+      "english": "from then/now on",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "产生",
+      "pinyin": "chǎnshēng",
+      "pos": "v.",
+      "english": "arise; produce",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "爱情",
+      "pinyin": "àiqíng",
+      "pos": "n.",
+      "english": "love",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "间",
+      "pinyin": "jiān",
+      "pos": "n.",
+      "english": "space between",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "友情",
+      "pinyin": "yǒuqíng",
+      "pos": "n.",
+      "english": "friendship",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "美好",
+      "pinyin": "měihǎo",
+      "pos": "adj.",
+      "english": "good; fine",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "pos": "n.",
+      "english": "life",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "精彩",
+      "pinyin": "jīngcǎi",
+      "pos": "adj.",
+      "english": "wonderful",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感情",
+      "pinyin": "gǎnqíng",
+      "pos": "n.",
+      "english": "affection; love",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "深",
+      "pinyin": "shēn",
+      "pos": "adj.",
+      "english": "intimate; deep",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "经营",
+      "pinyin": "jīngyíng",
+      "pos": "v.",
+      "english": "plan and manage",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "对方",
+      "pinyin": "duìfāng",
+      "pos": "n.",
+      "english": "other party",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感受",
+      "pinyin": "gǎnshòu",
+      "pos": "n./v.",
+      "english": "feeling; feel",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "尤其",
+      "pinyin": "yóuqí",
+      "pos": "adv.",
+      "english": "especially",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "日子",
+      "pinyin": "rìzi",
+      "pos": "n.",
+      "english": "life; day",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "从来",
+      "pinyin": "cónglái",
+      "pos": "adv.",
+      "english": "always",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在餐馆里，李文给白家月过生日。At a restaurant, Li Wen was celebrating Bai Jiayue's birthday.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "家月，给你的，祝你生日快乐！",
+          "pinyin": "Jiāyuè, gěi nǐ de, zhù nǐ shēngrì kuàilè!",
+          "english": "Jiayue, this is for you. Happy birthday!"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "啊，好漂亮的花！还有巧克力！你怎么知道我喜欢这个巧克力？",
+          "pinyin": "A, hǎo piàoliang de huā! Hái yǒu qiǎokèlì! Nǐ zěnme zhīdào wǒ xǐhuan zhège qiǎokèlì?",
+          "english": "Ah, such beautiful flowers! And chocolate too! How did you know I like this chocolate?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "上次咱们去超市，看你拿起来看了看又放下了，我就记住了。",
+          "pinyin": "Shàngcì zánmen qù chāoshì, kàn nǐ ná qǐlái kàn le kàn yòu fàngxià le, wǒ jiù jìzhù le.",
+          "english": "Last time we went to the supermarket, I saw you pick it up, look at it, and put it back down, so I remembered it."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "好感动！我不说你也懂我在想什么，你真是细心又浪漫。其实刚认识不久，你的幽默与耐心就很吸引我，不过我当时也只把你当普通朋友。如果你没有一直找我聊天儿，我们可能就错过了。",
+          "pinyin": "Hǎo gǎndòng! Wǒ bù shuō nǐ yě dǒng wǒ zài xiǎng shénme, nǐ zhēn shì xìxīn yòu làngmàn. Qíshí gāng rènshi bùjiǔ, nǐ de yōumò yǔ nàixīn jiù hěn xīyǐn wǒ, búguò wǒ dāngshí yě zhǐ bǎ nǐ dāng pǔtōng péngyou. Rúguǒ nǐ méiyǒu yìzhí zhǎo wǒ liáotiānr, wǒmen kěnéng jiù cuòguò le.",
+          "english": "I'm so touched! Even without me saying anything, you know what I'm thinking—you're really thoughtful and romantic. Actually, shortly after we met, your humor and patience already attracted me, though at that time I only thought of you as an ordinary friend. If you hadn't kept chatting with me, we might have missed each other."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我终于遇见了对的人，哪能错过呢？",
+          "pinyin": "Wǒ zhōngyú yùjiàn le duì de rén, nǎ néng cuòguò ne?",
+          "english": "I finally met the right person—how could I let that slip by?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "遇见你，我也觉得很幸运。",
+          "pinyin": "Yùjiàn nǐ, wǒ yě juéde hěn xìngyùn.",
+          "english": "Meeting you, I also feel very fortunate."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在家里，王一雪和刘明谈论王一飞和杨同乐的婚姻。At home, Wang Yixue and Liu Ming were talking about Wang Yifei and Yang Tongle's marriage.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "看到一飞和同乐结婚后这么幸福，我这个介绍人也特别开心。",
+          "pinyin": "Kàndào Yìfēi hé Tónglè jiéhūn hòu zhème xìngfú, wǒ zhège jièshàorén yě tèbié kāixīn.",
+          "english": "Seeing Yifei and Tongle so happy after getting married, I as the matchmaker am especially happy too."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "是啊，同乐是你的好朋友，一飞是你妹妹，你都很了解。",
+          "pinyin": "Shì a, Tónglè shì nǐ de hǎo péngyou, Yìfēi shì nǐ mèimei, nǐ dōu hěn liǎojiě.",
+          "english": "Yes, Tongle is your good friend and Yifei is your younger sister—you know both of them very well."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "嗯，他们尽管性格不同，但是有很多共同爱好。特别是同乐人好，性格也好，很有责任感。",
+          "pinyin": "Ng, tāmen jǐnguǎn xìnggé bùtóng, dànshì yǒu hěn duō gòngtóng àihào. Tèbié shì Tónglè rén hǎo, xìnggé yě hǎo, hěn yǒu zérèngǎn.",
+          "english": "Yes, although their personalities are different, they have many common hobbies. Especially Tongle—he's a good person, has a great personality, and a strong sense of responsibility."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "是的，一飞也算在对的时间遇到了对的人。后边的路还很长，希望他们能一直相互理解、相互支持。",
+          "pinyin": "Shì de, Yìfēi yě suàn zài duì de shíjiān yùdào le duì de rén. Hòubian de lù hái hěn cháng, xīwàng tāmen néng yìzhí xiānghù lǐjiě, xiānghù zhīchí.",
+          "english": "Yes, Yifei can be said to have met the right person at the right time. The road ahead is still long; I hope they can always understand and support each other."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我了解同乐，更了解一飞，相信他们会一直走下去的。",
+          "pinyin": "Wǒ liǎojiě Tónglè, gèng liǎojiě Yìfēi, xiāngxìn tāmen huì yìzhí zǒu xiàqù de.",
+          "english": "I know Tongle, and I know Yifei even better; I believe they will walk together all the way."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "祝他们越来越幸福。",
+          "pinyin": "Zhù tāmen yuèláiyuè xìngfú.",
+          "english": "Wishing them ever greater happiness."
+        }
+      ]
+    },
+    {
+      "section": "Text 3: 杨同乐的双份幸运 Yang Tongle's Double Fortune",
+      "setting": "Narrative passage about how Yang Tongle's friendship with Wang Yixue led to his marriage with Wang Yifei.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "王一雪比杨同乐更早进入公司。杨同乐刚来不久，王一雪对他印象就非常好：人很实在，性格阳光，工作负责，表现积极……后来他们一起出了次差，此次出差，让两人熟悉了起来，从此成了好朋友。一次聊天儿时，王一雪了解到杨同乐还没女朋友，正好自己的妹妹王一飞也没有男朋友，于是王一雪就把王一飞介绍给了他。",
+          "pinyin": "Wáng Yīxuě bǐ Yáng Tónglè gèng zǎo jìnrù gōngsī. Yáng Tónglè gāng lái bùjiǔ, Wáng Yīxuě duì tā yìnxiàng jiù fēicháng hǎo: rén hěn shízài, xìnggé yángguāng, gōngzuò fùzé, biǎoxiàn jījí…… Hòulái tāmen yìqǐ chū le cì chāi, cǐ cì chūchāi, ràng liǎng rén shúxī le qǐlái, cóngcǐ chéng le hǎo péngyou. Yí cì liáotiānr shí, Wáng Yīxuě liǎojiě dào Yáng Tónglè hái méi nǚpéngyou, zhènghǎo zìjǐ de mèimei Wáng Yìfēi yě méiyǒu nánpéngyou, yúshì Wáng Yīxuě jiù bǎ Wáng Yìfēi jièshào gěi le tā.",
+          "english": "Wang Yixue joined the company earlier than Yang Tongle. Not long after Yang Tongle arrived, Wang Yixue already had a very good impression of him: he was dependable, had a sunny personality, was responsible at work, and performed actively... Later they went on a business trip together; this trip allowed the two to get familiar with each other, and from then on they became good friends. Once while chatting, Wang Yixue learned that Yang Tongle didn't have a girlfriend yet, and it happened that her younger sister Wang Yifei didn't have a boyfriend either, so Wang Yixue introduced Wang Yifei to him."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "杨同乐和王一飞认识后，很聊得来，两人之间慢慢产生了爱情，最后成了夫妻。杨同乐说自己很幸运，和王一雪这份同事间的友情，给他带来了美好的爱情。",
+          "pinyin": "Yáng Tónglè hé Wáng Yìfēi rènshi hòu, hěn liáodelái, liǎng rén zhījiān mànmàn chǎnshēng le àiqíng, zuìhòu chéng le fūqī. Yáng Tónglè shuō zìjǐ hěn xìngyùn, hé Wáng Yīxuě zhè fèn tóngshì jiān de yǒuqíng, gěi tā dàilái le měihǎo de àiqíng.",
+          "english": "After Yang Tongle and Wang Yifei met, they got along very well, love gradually developed between them, and in the end they became husband and wife. Yang Tongle said he was very fortunate that this friendship between colleagues with Wang Yixue brought him wonderful love."
+        }
+      ]
+    },
+    {
+      "section": "Text 4: 爱更需要经营 Love Needs to Be Nurtured Even More",
+      "setting": "Reflective passage on meeting the right person and nurturing love and family.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "李文在校园里遇见白家月，从此，他们的人生变得更加精彩；王一飞和杨同乐通过王一雪介绍认识后，感情越来越深，最后两人幸福地走到了一起。",
+          "pinyin": "Lǐ Wén zài xiàoyuán lǐ yùjiàn Bái Jiāyuè, cóngcǐ, tāmen de rénshēng biàn de gèngjiā jīngcǎi; Wáng Yìfēi hé Yáng Tónglè tōngguò Wáng Yīxuě jièshào rènshi hòu, gǎnqíng yuèláiyuè shēn, zuìhòu liǎng rén xìngfú de zǒudào le yìqǐ.",
+          "english": "Li Wen met Bai Jiayue on campus, and from then on, their lives became even more wonderful; after Wang Yifei and Yang Tongle met through Wang Yixue's introduction, their affection grew deeper and deeper, and finally the two happily came together."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "在我看来，遇见爱情的方式并不重要，重要的是在合适的时间遇到了合适的人。遇见你，刚刚好。不过美好的遇见只是爱的开始，爱更需要经营。在一段感情中，两个人要多关注对方的感受，尤其是结婚后，更要共同经营好家庭，日子才能越过越好。爱，从来都是相互尊重、理解与支持，不是吗？",
+          "pinyin": "Zài wǒ kànlái, yùjiàn àiqíng de fāngshì bìng bú zhòngyào, zhòngyào de shì zài héshì de shíjiān yùdào le héshì de rén. Yùjiàn nǐ, gānggānghǎo. Búguò měihǎo de yùjiàn zhǐshì ài de kāishǐ, ài gèng xūyào jīngyíng. Zài yí duàn gǎnqíng zhōng, liǎng gè rén yào duō guānzhù duìfāng de gǎnshòu, yóuqí shì jiéhūn hòu, gèng yào gòngtóng jīngyíng hǎo jiātíng, rìzi cái néng yuèguò yuè hǎo. Ài, cónglái dōu shì xiānghù zūnzhòng, lǐjiě yǔ zhīchí, búshì ma?",
+          "english": "In my view, how you encounter love is not important; what matters is meeting the right person at the right time. Meeting you, just perfect. However, a wonderful encounter is only the beginning of love—love needs to be nurtured even more. In a relationship, two people need to pay more attention to each other's feelings, especially after marriage, and work together to manage their family well so that life can get better and better. Love has always been about mutual respect, understanding, and support, hasn't it?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "紧缩复句“不……也……”",
+      "title_en": "Contracted Complex Sentence “不……也……”",
+      "explanation": "紧缩复句“不……也……”表示即使在某种否定条件下，后边的结果仍然是确定的。口语中常用。The contracted complex sentence “不……也……” indicates that even if under a negative condition, the subsequent result remains certain. It is commonly used in spoken Chinese.",
+      "examples": [
+        {
+          "hanzi": "我不说你也懂我在想什么。",
+          "pinyin": "Wǒ bù shuō nǐ yě dǒng wǒ zài xiǎng shénme.",
+          "english": "Even without me saying it, you know what I'm thinking."
+        },
+        {
+          "hanzi": "他不复习也能考出好成绩。",
+          "pinyin": "Tā bù fùxí yě néng kǎochū hǎo chéngjì.",
+          "english": "Even without reviewing, he can still get good grades on the exam."
+        },
+        {
+          "hanzi": "我很清楚他为什么生气，不问我也知道。",
+          "pinyin": "Wǒ hěn qīngchu tā wèishénme shēngqì, bú wèn wǒ yě zhīdào.",
+          "english": "I'm very clear why he is angry; even without asking, I know."
+        }
+      ]
+    },
+    {
+      "title_zh": "转折复句“尽管……，但是/可是……”",
+      "title_en": "Adversative Complex Sentence “尽管……，但是/可是……”",
+      "explanation": "复句“尽管……，但是/可是……”表示转折。“尽管”表示“虽然”，用于引出某种情况，“但是、可是”引出相反的情况或结果。The complex sentence “尽管……，但是/可是……” indicates a turn in meaning. “尽管” means “though” and is used to introduce a certain situation, while “但是” or “可是” introduces an opposite situation or result.",
+      "examples": [
+        {
+          "hanzi": "他们尽管性格不同，但是有很多共同爱好。",
+          "pinyin": "Tāmen jǐnguǎn xìnggé bùtóng, dànshì yǒu hěn duō gòngtóng àihào.",
+          "english": "Though their personalities are different, they have many common hobbies."
+        },
+        {
+          "hanzi": "尽管时间紧张、压力很大，但是他们还是完成了任务。",
+          "pinyin": "Jǐnguǎn shíjiān jǐnzhāng, yālì hěn dà, dànshì tāmen háishi wánchéng le rènwù.",
+          "english": "Although time was tight and the pressure was high, they still completed the task."
+        },
+        {
+          "hanzi": "尽管她已经很累了，可是还是很耐心地给女儿读睡前故事。",
+          "pinyin": "Jǐnguǎn tā yǐjīng hěn lèi le, kěshì háishi hěn nàixīn de gěi nǚ'ér dú shuìqián gùshi.",
+          "english": "Although she was already very tired, she still patiently read bedtime stories to her daughter."
+        }
+      ]
+    },
+    {
+      "title_zh": "指示代词“此”",
+      "title_en": "Demonstrative Pronoun “此”",
+      "explanation": "指示代词“此”表示“这、这个”，多用于书面语或正式场合。The demonstrative pronoun “此” means “this” or “this one”, and is primarily used in written Chinese or formal settings.",
+      "examples": [
+        {
+          "hanzi": "此次出差，让两人熟悉了起来，从此成了好朋友。",
+          "pinyin": "Cǐ cì chūchāi, ràng liǎng rén shúxī le qǐlái, cóngcǐ chéng le hǎo péngyou.",
+          "english": "This business trip allowed the two to get familiar with each other, and from then on they became good friends."
+        },
+        {
+          "hanzi": "此人聪明、有能力，一定能顺利完成任务。",
+          "pinyin": "Cǐ rén cōngming, yǒu nénglì, yídìng néng shùnlì wánchéng rènwù.",
+          "english": "This person is smart and capable, and will definitely complete the task smoothly."
+        },
+        {
+          "hanzi": "此材料很重要，必须直接交给他。",
+          "pinyin": "Cǐ cáiliào hěn zhòngyào, bìxū zhíjiē jiāogěi tā.",
+          "english": "This material is very important and must be handed directly to him."
+        }
+      ]
+    },
+    {
+      "title_zh": "时间副词“从来”",
+      "title_en": "Adverb of Time “从来”",
+      "explanation": "时间副词“从来”指从过去到现在一直如此。常用在否定句中，有时也用于肯定句中。The adverb of time “从来” indicates that something has always been the case from the past to the present. It is often used in negative sentences and sometimes in affirmative sentences.",
+      "examples": [
+        {
+          "hanzi": "爱，从来都是相互尊重、理解与支持，不是吗？",
+          "pinyin": "Ài, cónglái dōu shì xiānghù zūnzhòng, lǐjiě yǔ zhīchí, búshì ma?",
+          "english": "Love has always been mutual respect, understanding, and support, hasn't it?"
+        },
+        {
+          "hanzi": "我从来没见过这个颜色的花，它叫什么名字啊？",
+          "pinyin": "Wǒ cónglái méi jiànguo zhège yánsè de huā, tā jiào shénme míngzi a?",
+          "english": "I have never seen a flower of this color before—what is its name?"
+        },
+        {
+          "hanzi": "我从来不喜欢一个人旅游，每次都要和家人或朋友一起去。",
+          "pinyin": "Wǒ cónglái bù xǐhuan yí gè rén lǚyóu, měicì dōu yào hé jiārén huò péngyou yìqǐ qù.",
+          "english": "I have never liked traveling alone; every time I have to go with family or friends."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. Options: A 浪漫 (làngmàn), B 人生 (rénshēng), C 巧克力 (qiǎokèlì), D 支持 (zhīchí), E 耐心 (nàixīn), F 祝 (zhù)",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Girl patiently putting together a large jigsaw puzzle]",
+          "answer": "E 耐心 (nàixīn)",
+          "filled_sentence": "耐心",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Hands holding each other firmly]",
+          "answer": "D 支持 (zhīchí)",
+          "filled_sentence": "支持",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Man kneeling on a beach proposing at sunset]",
+          "answer": "A 浪漫 (làngmàn)",
+          "filled_sentence": "浪漫",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture 4: Friends/family celebrating a birthday with cake and candles]",
+          "answer": "F 祝 (zhù)",
+          "filled_sentence": "祝",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "[Picture 5: Timeline of life stages from age 10 to 60]",
+          "answer": "B 人生 (rénshēng)",
+          "filled_sentence": "人生",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "[Picture 6: Pieces of dark chocolate]",
+          "answer": "C 巧克力 (qiǎokèlì)",
+          "filled_sentence": "巧克力",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "生日这天你一般都怎么过？",
+          "answer": "生日这天我一般会和家人或者好朋友一起吃饭、吃生日蛋糕，有时还会出去游玩。",
+          "filled_sentence": "生日这天我一般和好朋友一起吃顿饭、聊聊天儿。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        },
+        {
+          "num": "2",
+          "question": "你和好朋友是怎么认识的？你们经常见面吗？",
+          "answer": "我和好朋友是在大学认识的。虽然现在不在同一个城市，但是我们经常在网上聊天儿，假期也会见面。",
+          "filled_sentence": "我和好朋友是在学校认识的，虽然平时很忙，但周末经常见面。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月过生日时，李文送了什么生日礼物？（ ） A 水果 B 生日蛋糕 C 花和巧克力 D 什么都没送",
+          "answer": "C 花和巧克力",
+          "filled_sentence": "白家月过生日时，李文送了花和巧克力。",
+          "note": "Based on Text 1: 啊，好漂亮的花！还有巧克力！"
+        },
+        {
+          "num": "2",
+          "question": "白家月认为李文是个什么样的人？（ ） A 非常负责 B 没有耐心 C 喜欢运动 D 特别幽默",
+          "answer": "D 特别幽默",
+          "filled_sentence": "白家月认为李文是个特别幽默的人。",
+          "note": "Based on Text 1: 你的幽默与耐心就很吸引我。"
+        }
+      ]
+    },
+    {
+      "section": "课文1 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文是怎么知道白家月喜欢那个巧克力的？",
+          "answer": "上次他们去超市时，李文看到白家月拿起来看了看又放下了，就记住了。",
+          "filled_sentence": "上次去超市时，李文看白家月拿起来看了看又放下了，就记住了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月是怎么被李文吸引住的？",
+          "answer": "刚认识不久，李文的幽默与耐心就很吸引她，而且李文一直找她聊天儿，细心又浪漫。",
+          "filled_sentence": "李文的幽默、耐心、细心和浪漫吸引了白家月。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月……时，李文给她买了……和……。李文告诉她，上次……时，看到白家月拿起了这个巧克力……，他就记住了。白家月特别……，觉得自己不说李文也……，他真是个……的人。白家月告诉李文，其实刚认识不久，李文的……就很吸引她，不过她当时也只把李文……。如果李文没有……，他们可能……。李文认为自己终于……，……？遇见李文，白家月也……。",
+          "answer": "过生日 / 花 / 巧克力 / 去超市 / 看了看又放下 / 感动 / 懂她在想什么 / 细心又浪漫 / 幽默与耐心 / 当普通朋友 / 一直找她聊天儿 / 就错过了 / 遇见了对的人 / 哪能错过呢 / 觉得很幸运",
+          "filled_sentence": "白家月过生日时，李文给她买了花和巧克力。李文告诉她，上次去超市时，看到白家月拿起了这个巧克力看了看又放下，他就记住了。白家月特别感动，觉得自己不说李文也懂她在想什么，他真是个细心又浪漫的人。白家月告诉李文，其实刚认识不久，李文的幽默与耐心就很吸引她，不过她当时也只把李文当普通朋友。如果李文没有一直找她聊天儿，他们可能就错过了。李文认为自己终于遇见了对的人，哪能错过呢？遇见李文，白家月也觉得很幸运。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 完成对话",
+      "prompt": "完成对话（使用紧缩复句“不……也……”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：昨天你怎么没吃晚饭？\nB：我中午吃得太饱了，晚上________也不饿。",
+          "answer": "不吃",
+          "filled_sentence": "我中午吃得太饱了，晚上不吃也不饿。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你不用查一下地址吗？\nB：________，我上个月刚去过，还记得。",
+          "answer": "不查也知道",
+          "filled_sentence": "不查也知道，我上个月刚去过，还记得。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：你中午不休息一会儿吗？\nB：我早上喝了一杯咖啡，________。",
+          "answer": "不休息也不困",
+          "filled_sentence": "我早上喝了一杯咖啡，不休息也不困。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞和杨同乐结婚后怎么样？（ ） A 比较高兴 B 不太适应 C 非常幸福 D 不太开心",
+          "answer": "C 非常幸福",
+          "filled_sentence": "王一飞和杨同乐结婚后非常幸福。",
+          "note": "Based on Text 2: 看到一飞和同乐结婚后这么幸福，我这个介绍人也特别开心。"
+        },
+        {
+          "num": "2",
+          "question": "刘明对王一飞和杨同乐有什么希望？（ ） A 互相学习 B 相互理解与支持 C 有更多共同爱好 D 把爱情放在第一位",
+          "answer": "B 相互理解与支持",
+          "filled_sentence": "刘明希望他们能一直相互理解与支持。",
+          "note": "Based on Text 2: 希望他们能一直相互理解、相互支持。"
+        }
+      ]
+    },
+    {
+      "section": "课文2 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐和王一飞为什么能成为夫妻？",
+          "answer": "他们通过王一雪介绍认识，尽管性格不同，但有很多共同爱好，而且杨同乐人好、性格好、很有责任感，王一飞也在对的时间遇到了对的人。",
+          "filled_sentence": "他们尽管性格不同，但有很多共同爱好，并且在对的时间遇到了对的人。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪为什么说她相信杨同乐和王一飞“会一直走下去的”？",
+          "answer": "因为她了解杨同乐，更了解自己的妹妹王一飞。",
+          "filled_sentence": "因为王一雪了解同乐，更了解一飞，相信他们会一直走下去。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 完成对话",
+      "prompt": "完成对话（使用转折复句“尽管……，但是/可是……”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：今天和老同学的聚餐怎么样？\nB：尽管很久没见了，________。",
+          "answer": "但是我们还是像以前一样聊得很开心",
+          "filled_sentence": "尽管很久没见了，但是大家还是聊得特别开心。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你们坐上飞机了吧？\nB：是的，________，但是我们最后还是坐上了飞机。",
+          "answer": "尽管路上有点儿堵车",
+          "filled_sentence": "是的，尽管去机场的路上有点儿堵车，但是我们最后还是坐上了飞机。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：你最后买那台电脑了吗？\nB：________，________。",
+          "answer": "尽管价格有点儿贵 / 可是我觉得很好用，还是买了",
+          "filled_sentence": "尽管那台电脑有点儿贵，可是质量很好，我还是买了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力选择",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐是什么时候认识王一雪的？（ ） A 打篮球时 B 看电影时 C 来公司后 D 来公司前",
+          "answer": "C 来公司后",
+          "filled_sentence": "杨同乐是来公司后认识王一雪的。",
+          "note": "Based on Text 3: 王一雪比杨同乐更早进入公司。"
+        },
+        {
+          "num": "2",
+          "question": "王一雪和杨同乐是怎么熟悉起来的？（ ） A 一起开会 B 一起出差 C 一起做项目 D 一起吃午饭",
+          "answer": "B 一起出差",
+          "filled_sentence": "王一雪和杨同乐是一起出差熟悉起来的。",
+          "note": "Based on Text 3: 后来他们一起出了次差，此次出差，让两人熟悉了起来。"
+        }
+      ]
+    },
+    {
+      "section": "课文3 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "杨同乐进入公司后，王一雪对他的印象怎么样？",
+          "answer": "印象非常好：人很实在，性格阳光，工作负责，表现积极。",
+          "filled_sentence": "王一雪对他的印象非常好，觉得他人很实在，性格阳光，工作负责，表现积极。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "杨同乐为什么感觉自己很幸运？",
+          "answer": "因为他和王一雪这份同事间的友情，给他带来了美好的爱情。",
+          "filled_sentence": "因为和王一雪这份同事间的友情给他带来了美好的爱情。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪比杨同乐……。杨同乐刚来不久，王一雪对他……：人……，性格……，工作……，……积极……后来他们一起……，此次出差，让两人……，从此……。一次聊天儿时，王一雪了解到……，正好自己的妹妹王一飞……，于是王一雪就……。杨同乐和王一飞认识后，……，两人之间……，最后……。杨同乐说……，和王一雪这份……，给他带来了……。",
+          "answer": "更早进入公司 / 印象就非常好 / 很实在 / 阳光 / 负责 / 表现 / 出了次差 / 熟悉了起来 / 成了好朋友 / 杨同乐还没女朋友 / 也没有男朋友 / 把王一飞介绍给了他 / 很聊得来 / 慢慢产生了爱情 / 成了夫妻 / 自己很幸运 / 同事间的友情 / 美好的爱情",
+          "filled_sentence": "王一雪比杨同乐更早进入公司。杨同乐刚来不久，王一雪对他印象就非常好：人很实在，性格阳光，工作负责，表现积极。后来他们一起出了次差，此次出差，让两人熟悉了起来，从此成了好朋友。一次聊天儿时，王一雪了解到杨同乐还没女朋友，正好自己的妹妹王一飞也没有男朋友，于是王一雪就把王一飞介绍给了他。杨同乐和王一飞认识后，很聊得来，两人之间慢慢产生了爱情，最后成了夫妻。杨同乐说自己很幸运，和王一雪这份同事间的友情，给他带来了美好的爱情。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 完成句子",
+      "prompt": "完成句子（使用指示代词“此”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "此项（xiàng, item）工作交给你，________________。（负责）",
+          "answer": "你一定要认真负责",
+          "filled_sentence": "此项工作交给你，你一定要认真负责。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "很幸运此生________________，________________。（错过）",
+          "answer": "能遇见你 / 没有错过",
+          "filled_sentence": "很幸运此生能遇见你，没有错过。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "________________地点是校图书馆。（活动）",
+          "answer": "此次活动的",
+          "filled_sentence": "此次活动的地点是校图书馆。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 快速阅读",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文是在哪儿遇见白家月的？（ ） A 饭馆里 B 超市里 C 校园里 D 书店外",
+          "answer": "C 校园里",
+          "filled_sentence": "李文是在校园里遇见白家月的。",
+          "note": "Based on Text 4: 李文在校园里遇见白家月。"
+        },
+        {
+          "num": "2",
+          "question": "“遇见你，刚刚好”是什么意思？（ ） A 刚刚才认识你 B 遇到你时天气刚刚好 C 在合适的地点遇见你 D 在合适的时间遇到合适的人",
+          "answer": "D 在合适的时间遇到合适的人",
+          "filled_sentence": "“遇见你，刚刚好”的意思是在合适的时间遇到合适的人。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "课文4 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "遇见爱情的方式并不重要，重要的是什么？",
+          "answer": "重要的是在合适的时间遇到了合适的人。",
+          "filled_sentence": "重要的是在合适的时间遇到了合适的人。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "爱需要怎样经营？",
+          "answer": "两个人要多关注对方的感受，相互尊重、理解与支持；尤其是结婚后，更要共同经营好家庭。",
+          "filled_sentence": "两个人要多关注对方的感受，相互尊重、理解与支持，共同经营好家庭。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 完成句子",
+      "prompt": "完成句子（使用时间副词“从来”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "她性格很好，________________。",
+          "answer": "从来不跟别人发脾气（/从来不生气）",
+          "filled_sentence": "她性格很好，从来不跟别人发脾气。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我住的地方离公司很近，________________。",
+          "answer": "我上班从来不迟到",
+          "filled_sentence": "我住的地方离公司很近，我上班从来不迟到。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "这个习惯他一直坚持到现在，________________。",
+          "answer": "从来没有改变过",
+          "filled_sentence": "这个习惯他一直坚持到现在，从来没有改变过。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (1-5)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 祝, B 尤其, C 性格, D 吸引, E 负责",
+      "items": [
+        {
+          "num": "1",
+          "question": "这次比赛________了很多同学参加，大家都表现得非常积极。",
+          "answer": "D 吸引",
+          "filled_sentence": "这次比赛吸引了很多同学参加，大家都表现得非常积极。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我特别喜欢吃水果，________喜欢吃香蕉。",
+          "answer": "B 尤其",
+          "filled_sentence": "我特别喜欢吃水果，尤其喜欢吃香蕉。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "今天是妈妈的生日，我和爸爸给她买了生日蛋糕，一起给她唱生日歌，________她永远（yǒngyuǎn, forever）年轻、美丽。",
+          "answer": "A 祝",
+          "filled_sentence": "一起给她唱生日歌，祝她永远年轻、美丽。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "人要对自己说过的话________，说到就一定要做到。",
+          "answer": "E 负责",
+          "filled_sentence": "人要对自己说过的话负责，说到就一定要做到。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "这位新同事做事积极，________也很好，大家都很喜欢她。",
+          "answer": "C 性格",
+          "filled_sentence": "这位新同事做事积极，性格也很好，大家都很喜欢她。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (6-10)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 日子, B 感受, C 感情, D 深, E 爱情",
+      "items": [
+        {
+          "num": "6",
+          "question": "A：他们夫妻两人的________一直特别好。\nB：是的，他们家真是一个幸福的家庭。",
+          "answer": "C 感情",
+          "filled_sentence": "他们夫妻两人的感情一直特别好。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：你结婚的________定（dìng, set）了吗？\nB：嗯，定在了下周六，到时候你一定要来啊！",
+          "answer": "A 日子",
+          "filled_sentence": "你结婚的日子定了吗？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：我希望自己遇见的________简单、美好，你呢？\nB：我的想法和你一样，我也希望遇到简单的人，结婚后过简单的日子。",
+          "answer": "E 爱情",
+          "filled_sentence": "我希望自己遇见的爱情简单、美好，你呢？",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：我记得第一次看这个电影时，我都感动得哭了。\nB：嗯，我对它的印象也很________。",
+          "answer": "D 深",
+          "filled_sentence": "嗯，我对它的印象也很深。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：看完刚才的足球比赛，你有什么________？\nB：我觉得球员们踢得很精彩，尤其是8号，表现特别好。",
+          "answer": "B 感受",
+          "filled_sentence": "看完刚才的足球比赛，你有什么感受？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选择合适的内容完成短文",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. Options: A 于是她们相互加了微信, B 后来去了不同城市上大学, C 尽管这么多年过去了, D 她看了好一会儿",
+      "items": [
+        {
+          "num": "1",
+          "question": "去年，我刷短视频（shìpín, video clip）时看到有个人发了很多老照片，照片里有个女孩儿特别像我妈妈。我给妈妈看了这个视频，____(1)____，说那就是她。原来那些照片是她和她以前的好朋友小江一起拍的。她们从小一起长大，____(2)____，从此就慢慢失去了联系。\n我跟发视频的人联系了一下，对方马上向我要了妈妈的微信号，____(3)____。从此，她们常在网上聊天儿，好像回到了年轻时。妈妈说，____(4)____，但是她们还能联系上，而且美好的友情还在，她觉得很幸运。",
+          "answer": "(1) D 她看了好一会儿; (2) B 后来去了不同城市上大学; (3) A 于是她们相互加了微信; (4) C 尽管这么多年过去了",
+          "filled_sentence": "去年，我刷短视频时看到有个人发了很多老照片，照片里有个女孩儿特别像我妈妈。我给妈妈看了这个视频，她看了好一会儿，说那就是她。原来那些照片是她和她以前的好朋友小江一起拍的。她们从小一起长大，后来去了不同城市上大学，从此就慢慢失去了联系。我跟发视频的人联系了一下，对方马上向我要了妈妈的微信号，于是她们相互加了微信。从此，她们常在网上聊天儿，好像回到了年轻时。妈妈说，尽管这么多年过去了，但是她们还能联系上，而且美好的友情还在，她觉得很幸运。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 看图，用词语造句",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Women playing a basketball game] 精彩",
+          "answer": "这场篮球比赛非常精彩。",
+          "filled_sentence": "这场篮球比赛非常精彩。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Three young women hugging and smiling together] 友情",
+          "answer": "她们之间的友情很深。",
+          "filled_sentence": "她们之间的友情很深。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Man with backpack watching a plane take off through airport window] 错过",
+          "answer": "他来晚了，错过了这班飞机。",
+          "filled_sentence": "他来晚了，错过了这班飞机。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 Task-Based Activities",
+      "prompt": "小组讨论与写作。Group Discussion and Writing.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小组讨论：两人一组，对比你们国家的人和中国人的爱情观或友情观有哪些相同的地方，有哪些不同的地方，填写在表格中。",
+          "answer": "Similarities: valuing mutual respect, understanding, support, and sincerity. Differences: attitudes toward marriage age, family involvement, or ways of expressing affection.",
+          "filled_sentence": "相同点是大家都认为爱情和友情都需要相互理解与支持；不同点是在表达方式和家庭观念上可能有所不同。",
+          "note": "Pair discussion activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：请根据课文内容写一篇短文，说说你对爱情或友情的看法，不少于120字。",
+          "answer": "Sample essay (>= 120 characters) discussing views on love or friendship.",
+          "filled_sentence": "在我看来，无论是爱情还是友情，都是人生中非常美好的感情。先说友情吧，一个真正的朋友会在你遇到困难时支持你，在你开心时为你感到高兴。尽管朋友之间性格可能不同，甚至有时不在同一个城市，但是只要相互理解、经常联系，这份友情就会一直都在。至于爱情，遇见对的人固然幸运，但美好的遇见只是开始，爱更需要两个人共同经营。平时多关注对方的感受，遇到问题相互尊重、耐心沟通，这样的感情才能长久，日子也会越过越好。",
+          "note": "Writing task (>= 120 characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语的彩蛋 Xiaoyu's Bonus Content (9-1): 中国人的婚礼仪式 Wedding Ceremonies in China"
+  ]
+}

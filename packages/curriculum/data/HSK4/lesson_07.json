@@ -1,0 +1,1019 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 7,
+  "title_zh": "在工作中学习",
+  "title_en": "Learning on the job",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流工作任务和安排等内容。",
+      "en": "Be able to understand and discuss work tasks, arrangements, and so on."
+    },
+    {
+      "zh": "能够口头或书面表达工作经验和职业发展建议。",
+      "en": "Be able to share work experience and give career development advice orally or in writing."
+    },
+    {
+      "zh": "了解职场中重视学习和积累经验的做法。",
+      "en": "Understand workplace practices that value learning and accumulating experience."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "打扰",
+      "pinyin": "dǎrǎo",
+      "pos": "v.",
+      "english": "bother; disturb",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "pos": "n.",
+      "english": "market",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "调查",
+      "pinyin": "diàochá",
+      "pos": "v.",
+      "english": "survey; inquire into",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "计划",
+      "pinyin": "jìhuà",
+      "pos": "n./v.",
+      "english": "plan",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "内容",
+      "pinyin": "nèiróng",
+      "pos": "n.",
+      "english": "content",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "改",
+      "pinyin": "gǎi",
+      "pos": "v.",
+      "english": "change; alter; correct",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "细心",
+      "pinyin": "xìxīn",
+      "pos": "adj.",
+      "english": "careful; attentive",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "pos": "n.",
+      "english": "customer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēnzhèng",
+      "pos": "adj./adv.",
+      "english": "real; really",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "想法",
+      "pinyin": "xiǎngfǎ",
+      "pos": "n.",
+      "english": "opinion; idea",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "任务",
+      "pinyin": "rènwù",
+      "pos": "n.",
+      "english": "task",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "及时",
+      "pinyin": "jíshí",
+      "pos": "adv./adj.",
+      "english": "promptly; in time; timely",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出差",
+      "pinyin": "chūchāi",
+      "pos": "v.",
+      "english": "go on a business trip",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "经验",
+      "pinyin": "jīngyàn",
+      "pos": "n.",
+      "english": "experience",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "采访",
+      "pinyin": "cǎifǎng",
+      "pos": "v.",
+      "english": "interview",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "pos": "n.",
+      "english": "product",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "看法",
+      "pinyin": "kànfǎ",
+      "pos": "n.",
+      "english": "opinion",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "提前",
+      "pinyin": "tíqián",
+      "pos": "v.",
+      "english": "do sth in advance",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "便于",
+      "pinyin": "biànyú",
+      "pos": "v.",
+      "english": "be convenient for",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "pos": "conj.",
+      "english": "now that; since",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "谈",
+      "pinyin": "tán",
+      "pos": "v.",
+      "english": "discuss; talk",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "pos": "m.",
+      "english": "for sums of money, financial accounts, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "生意",
+      "pinyin": "shēngyi",
+      "pos": "n.",
+      "english": "business; trade",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "困难",
+      "pinyin": "kùnnan",
+      "pos": "n./adj.",
+      "english": "difficulty; difficult",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "优点",
+      "pinyin": "yōudiǎn",
+      "pos": "n.",
+      "english": "advantage",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "缺点",
+      "pinyin": "quēdiǎn",
+      "pos": "n.",
+      "english": "disadvantage; weakness",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "实际",
+      "pinyin": "shíjì",
+      "pos": "adj./n.",
+      "english": "actual; reality",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "效果",
+      "pinyin": "xiàoguǒ",
+      "pos": "n.",
+      "english": "result; effect",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "n.",
+      "english": "point",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "pos": "adv.",
+      "english": "all at once",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "pos": "m.",
+      "english": "used to indicate portions, copies, sets, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "积累",
+      "pinyin": "jīlěi",
+      "pos": "v.",
+      "english": "accumulate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "使",
+      "pinyin": "shǐ",
+      "pos": "v.",
+      "english": "cause; make",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "进入",
+      "pinyin": "jìnrù",
+      "pos": "v.",
+      "english": "enter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "社会",
+      "pinyin": "shèhuì",
+      "pos": "n.",
+      "english": "society",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "管理",
+      "pinyin": "guǎnlǐ",
+      "pos": "v.",
+      "english": "manage",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "基础",
+      "pinyin": "jīchǔ",
+      "pos": "n.",
+      "english": "foundation",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "能力",
+      "pinyin": "nénglì",
+      "pos": "n.",
+      "english": "ability",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "今后",
+      "pinyin": "jīnhòu",
+      "pos": "n.",
+      "english": "in future",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在王一雪办公室，同事向她汇报工作。In Wang Yixue's office, a colleague was reporting to her.",
+      "lines": [
+        {
+          "speaker": "同事 (Colleague)",
+          "hanzi": "经理，打扰您一下。市场调查的计划书我昨天发到您邮箱了。在内容方面，您觉得有需要改的吗？",
+          "pinyin": "Jīnglǐ, dǎrǎo nín yíxià. Shìchǎng diàochá de jìhuàshū wǒ zuótiān fādào nín yóuxiāng le. Zài nèiróng fāngmiàn, nín juéde yǒu xūyào gǎi de ma?",
+          "english": "Manager, excuse me for bothering you. I sent the market research proposal to your email yesterday. In terms of content, do you think anything needs to be changed?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我看过了，写得不错，就是调查的地点只有超市，不太够。",
+          "pinyin": "Wǒ kànguo le, xiě de búcuò, jiùshì diàochá de dìdiǎn zhǐ yǒu chāoshì, bú tài gòu.",
+          "english": "I've read it. It's well written, except the survey locations only include supermarkets, which isn't quite enough."
+        },
+        {
+          "speaker": "同事 (Colleague)",
+          "hanzi": "好的，那我再加一些网店。",
+          "pinyin": "Hǎo de, nà wǒ zài jiā yìxiē wǎngdiàn.",
+          "english": "Okay, then I'll add some online stores."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "行。做调查的时候要细心，注意了解客户真正的想法。",
+          "pinyin": "Xíng. Zuò diàochá de shíhou yào xìxīn, zhùyì liǎojiě kèhù zhēnzhèng de xiǎngfǎ.",
+          "english": "Alright. Be careful when conducting the survey, and pay attention to understanding the customers' true thoughts."
+        },
+        {
+          "speaker": "同事 (Colleague)",
+          "hanzi": "明白了，我会认真准备，按时完成任务。",
+          "pinyin": "Míngbai le, wǒ huì rènzhēn zhǔnbèi, ànshí wánchéng rènwù.",
+          "english": "Understood. I will prepare carefully and complete the task on time."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "嗯，如果遇到什么问题，及时跟我联系。",
+          "pinyin": "Ng, rúguǒ yùdào shénme wèntí, jíshí gēn wǒ liánxì.",
+          "english": "Yes, if you run into any problems, contact me promptly."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在公司，同事向杨同乐征求建议。At the company, the colleague was asking Yang Tongle for advice.",
+      "lines": [
+        {
+          "speaker": "同事 (Colleague)",
+          "hanzi": "杨哥，经理让我下周去上海出差，做市场调查，你有这方面的经验吗？",
+          "pinyin": "Yáng gē, jīnglǐ ràng wǒ xiàzhōu qù Shànghǎi chūchāi, zuò shìchǎng diàochá, nǐ yǒu zhè fāngmiàn de jīngyàn ma?",
+          "english": "Brother Yang, the manager asked me to go on a business trip to Shanghai next week to do market research. Do you have experience in this area?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "你要去几天？主要调查什么内容？",
+          "pinyin": "Nǐ yào qù jǐ tiān? Zhǔyào diàochá shénme nèiróng?",
+          "english": "How many days are you going for? What content will you mainly be researching?"
+        },
+        {
+          "speaker": "同事 (Colleague)",
+          "hanzi": "去四天，打算采访一些客户，了解他们对新产品的看法。",
+          "pinyin": "Qù sì tiān, dǎsuàn cǎifǎng yìxiē kèhù, liǎojiě tāmen duì xīn chǎnpǐn de kànfǎ.",
+          "english": "Four days. I plan to interview some clients to understand their opinions on the new product."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "那你要提前准备好问题，便于和客户交流。",
+          "pinyin": "Nà nǐ yào tíqián zhǔnbèihǎo wèntí, biànyú hé kèhù jiāoliú.",
+          "english": "Then you should prepare your questions in advance so it's convenient for communicating with the clients."
+        },
+        {
+          "speaker": "同事 (Colleague)",
+          "hanzi": "好的，我已经准备了一些问题。",
+          "pinyin": "Hǎo de, wǒ yǐjīng zhǔnbèi le yìxiē wèntí.",
+          "english": "Okay, I've already prepared some questions."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "很好。既然出差时间不长，就要安排好时间，多获得有用的信息。",
+          "pinyin": "Hěn hǎo. Jìrán chūchāi shíjiān bù cháng, jiù yào ānpáihǎo shíjiān, duō huòdé yǒuyòng de xìnxī.",
+          "english": "Very good. Since the business trip isn't long, you should arrange your time well and gather as much useful information as possible."
+        }
+      ]
+    },
+    {
+      "section": "Text 3: 不同客户，不同方法 Different Clients, Different Approaches",
+      "setting": "Narrative passage about how Yang Tongle's colleague learned to tailor her sales approach to different clients.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "前段时间，杨同乐的同事谈成了一笔不错的生意。刚开始，这位同事也遇到了一些困难。拿和客户交流来说，虽然她能把产品的优缺点说得很清楚，但实际效果并不理想。杨同乐告诉她，这是因为她介绍的方式都一样。其实，不同年龄、不同性别的客户对产品的关注点是不一样的。",
+          "pinyin": "Qián duàn shíjiān, Yáng Tónglè de tóngshì tánchéng le yì bǐ búcuò de shēngyi. Gāng kāishǐ, zhè wèi tóngshì yě yùdào le yìxiē kùnnan. Ná hé kèhù jiāoliú lái shuō, suīrán tā néng bǎ chǎnpǐn de yōuquēdiǎn shuō de hěn qīngchu, dàn shíjì xiàoguǒ bìng bù lǐxiǎng. Yáng Tónglè gàosu tā, zhè shì yīnwèi tā jièshào de fāngshì dōu yíyàng. Qíshí, bùtóng niánlíng, bùtóng xìngbié de kèhù duì chǎnpǐn de guānzhùdiǎn shì bù yíyàng de.",
+          "english": "A while ago, Yang Tongle's colleague closed a pretty good business deal. At the beginning, this colleague also encountered some difficulties. Take communicating with clients for example: although she could clearly explain the product's pros and cons, the actual results were not ideal. Yang Tongle told her that this was because she introduced it the same way to everyone. In fact, clients of different ages and genders focus on different aspects of a product."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "于是，这位同事又认真地进行了几次市场调查，了解不同客户的想法。后来她在面对不同客户时，能根据他们的情况介绍产品，效果一下就好了很多。",
+          "pinyin": "Yúshì, zhè wèi tóngshì yòu rènzhēn de jìnxíng le jǐ cì shìchǎng diàochá, liǎojiě bùtóng kèhù de xiǎngfǎ. Hòulái tā zài miànduì bùtóng kèhù shí, néng gēnjù tāmen de qíngkuàng jièshào chǎnpǐn, xiàoguǒ yíxià jiù hǎo le hěn duō.",
+          "english": "So, this colleague carefully conducted a few more market surveys to understand the thoughts of different clients. Later, when facing different clients, she was able to introduce the product according to their specific situations, and the results immediately improved a lot."
+        }
+      ]
+    },
+    {
+      "section": "Text 4: 工作的选择与发展 Career Choice and Development",
+      "setting": "Opinion passage discussing job-hopping and the importance of learning early in one's career.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "hanzi": "有的年轻人经常换工作，总觉得下一份工作会更好。但是，适应新工作往往需要比较长的时间。如果总是换工作，不但很难积累经验，还可能会使自己的发展受到影响。",
+          "pinyin": "Yǒu de niánqīngrén jīngcháng huàn gōngzuò, zǒng juéde xià yí fèn gōngzuò huì gèng hǎo. Dànshì, shìyìng xīn gōngzuò wǎngwǎng xūyào bǐjiào cháng de shíjiān. Rúguǒ zǒngshì huàn gōngzuò, búdàn hěn nán jīlěi jīngyàn, hái kěnéng huì shǐ zìjǐ de fāzhǎn shòudào yǐngxiǎng.",
+          "english": "Some young people change jobs frequently, always thinking the next job will be better. However, adapting to a new job often takes a relatively long time. If one keeps changing jobs, not only is it hard to accumulate experience, it may also negatively affect one's career development."
+        },
+        {
+          "speaker": "Narrator",
+          "hanzi": "我认为，年轻人刚进入社会时，不能只关心工资的高低，更要重视学习。比如，学习课本中没有的专业知识，了解公司的管理方式，学会和同事有效交流，等等。只有把这些基础打好，提高工作能力，今后才会有更好的发展机会。",
+          "pinyin": "Wǒ rènwéi, niánqīngrén gāng jìnrù shèhuì shí, bù néng zhǐ guānxīn gōngzī de gāodī, gèng yào zhòngshì xuéxí. Bǐrú, xuéxí kèběn zhōng méiyǒu de zhuānyè zhīshi, liǎojiě gōngsī de guǎnlǐ fāngshì, xuéhuì hé tóngshì yǒuxiào jiāoliú, děngděng. Zhǐyǒu bǎ zhèxiē jīchǔ dǎhǎo, tígāo gōngzuò nénglì, jīnhòu cái huì yǒu gèng hǎo de fāzhǎn jīhuì.",
+          "english": "I believe that when young people first enter society, they shouldn't only care about the level of salary, but should place even greater importance on learning—for example, learning specialized knowledge not found in textbooks, understanding the company's management style, learning to communicate effectively with colleagues, and so on. Only by laying a solid foundation and improving work ability will they have better development opportunities in the future."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“在……方面”",
+      "title_en": "Fixed Pattern “在……方面”",
+      "explanation": "固定格式“在……方面”用于限定讨论的范围或领域。The fixed pattern “在……方面” is used to define the scope or field of discussion.",
+      "examples": [
+        {
+          "hanzi": "在内容方面，您觉得有需要改的吗？",
+          "pinyin": "Zài nèiróng fāngmiàn, nín juéde yǒu xūyào gǎi de ma?",
+          "english": "In terms of content, do you think anything needs to be changed?"
+        },
+        {
+          "hanzi": "在时间安排方面，你可以再想一想。",
+          "pinyin": "Zài shíjiān ānpái fāngmiàn, nǐ kěyǐ zài xiǎng yì xiǎng.",
+          "english": "Regarding time arrangement, you can think it over again."
+        },
+        {
+          "hanzi": "他才来中国两个月，在生活方面，还不太习惯。",
+          "pinyin": "Tā cái lái Zhōngguó liǎng gè yuè, zài shēnghuó fāngmiàn, hái bú tài xíguàn.",
+          "english": "He has only been in China for two months, so in terms of daily life, he's still not quite used to it."
+        }
+      ]
+    },
+    {
+      "title_zh": "因果复句“既然……，就……”",
+      "title_en": "Causal Complex Sentence “既然……，就……”",
+      "explanation": "前一分句说明前提，后一分句说明根据这个前提推出的结论。The first clause presents the premise, while the second clause states the conclusion deduced from it.",
+      "examples": [
+        {
+          "hanzi": "既然出差时间不长，就要安排好时间，多获得有用的信息。",
+          "pinyin": "Jìrán chūchāi shíjiān bù cháng, jiù yào ānpáihǎo shíjiān, duō huòdé yǒuyòng de xìnxī.",
+          "english": "Since the business trip isn't long, you should arrange your time well and gather more useful information."
+        },
+        {
+          "hanzi": "既然大家都同意，我们就这么做吧。",
+          "pinyin": "Jìrán dàjiā dōu tóngyì, wǒmen jiù zhème zuò ba.",
+          "english": "Since everyone agrees, let's do it this way."
+        },
+        {
+          "hanzi": "既然你们已经决定了，就不要再改了。",
+          "pinyin": "Jìrán nǐmen yǐjīng juédìng le, jiù búyào zài gǎi le.",
+          "english": "Since you have already decided, don't change it anymore."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“拿……来说”",
+      "title_en": "Fixed Pattern “拿……来说”",
+      "explanation": "固定格式“拿……来说”用于引出具体方面或例子。The fixed pattern “拿……来说” is used to introduce a specific aspect or example.",
+      "examples": [
+        {
+          "hanzi": "拿和客户交流来说，虽然她能把产品的优缺点说得很清楚，但实际效果并不理想。",
+          "pinyin": "Ná hé kèhù jiāoliú lái shuō, suīrán tā néng bǎ chǎnpǐn de yōuquēdiǎn shuō de hěn qīngchu, dàn shíjì xiàoguǒ bìng bù lǐxiǎng.",
+          "english": "Take communicating with clients for example: although she could clearly explain the product's pros and cons, the actual results were not ideal."
+        },
+        {
+          "hanzi": "现在的生活很方便。拿购物来说，人们不出门就能买到想要的东西。",
+          "pinyin": "Xiànzài de shēnghuó hěn fāngbiàn. Ná gòuwù lái shuō, rénmen bù chūmén jiù néng mǎidào xiǎngyào de dōngxi.",
+          "english": "Life today is very convenient. Take shopping for example: people can buy what they want without leaving home."
+        },
+        {
+          "hanzi": "在中国，南北方的生活习惯不同。拿吃饭来说，一般南方人更爱吃米饭。",
+          "pinyin": "Zài Zhōngguó, nánběifāng de shēnghuó xíguàn bù tóng. Ná chīfàn lái shuō, yìbān nánfāngrén gèng ài chī mǐfàn.",
+          "english": "In China, living habits differ between the south and north. Take eating for example: generally southerners prefer rice."
+        }
+      ]
+    },
+    {
+      "title_zh": "兼语句“主语+使+宾语+动词短语”",
+      "title_en": "Pivotal Sentence “Subject+使+Object+Verbal Phrase”",
+      "explanation": "兼语句“主语+使+宾语+动词短语”表示某种情况或原因致使人或事物发生变化或产生结果。The pivotal sentence “Subject+使+Object+Verbal Phrase” indicates that a certain situation or reason causes a person or thing to change or produce a result.",
+      "examples": [
+        {
+          "hanzi": "如果总是换工作，可能会使自己的发展受到影响。",
+          "pinyin": "Rúguǒ zǒngshì huàn gōngzuò, kěnéng huì shǐ zìjǐ de fāzhǎn shòudào yǐngxiǎng.",
+          "english": "If one keeps changing jobs, it may cause one's own development to be affected."
+        },
+        {
+          "hanzi": "这个新方法使工作变得更加简单了。",
+          "pinyin": "Zhège xīn fāngfǎ shǐ gōngzuò biàn de gèngjiā jiǎndān le.",
+          "english": "This new method made the work become even simpler."
+        },
+        {
+          "hanzi": "参加这些交流活动使留学生更快适应了大学生活。",
+          "pinyin": "Cānjiā zhèxiē jiāoliú huódòng shǐ liúxuéshēng gèng kuài shìyìng le dàxué shēnghuó.",
+          "english": "Participating in these exchange activities enabled the international students to adapt to university life faster."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures. Options: A 市场 (shìchǎng), B 想法 (xiǎngfǎ), C 打扰 (dǎrǎo), D 谈 (tán), E 计划 (jìhuà), F 出差 (chūchāi)",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Colleague interrupting a woman working at her laptop]",
+          "answer": "C 打扰 (dǎrǎo)",
+          "filled_sentence": "打扰",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Businessman walking with a suitcase in a terminal]",
+          "answer": "F 出差 (chūchāi)",
+          "filled_sentence": "出差",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Man thinking with question marks and exclamation mark]",
+          "answer": "B 想法 (xiǎngfǎ)",
+          "filled_sentence": "想法",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "[Picture 4: Two people talking at an office table]",
+          "answer": "D 谈 (tán)",
+          "filled_sentence": "谈",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "[Picture 5: Spiral planner/notebook with red checkmarks]",
+          "answer": "E 计划 (jìhuà)",
+          "filled_sentence": "计划",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "[Picture 6: Busy indoor market with fruit and vegetable stalls]",
+          "answer": "A 市场 (shìchǎng)",
+          "filled_sentence": "市场",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你最想做什么工作？为什么？",
+          "answer": "我最想做市场调查或者国际贸易方面的工作，因为我喜欢和不同的人交流，也能用到中文。",
+          "filled_sentence": "我最想做国际贸易方面的工作，因为可以和不同国家的人交流。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        },
+        {
+          "num": "2",
+          "question": "你觉得刚开始工作时，要注意什么？",
+          "answer": "刚开始工作时，要细心、多向有经验的同事学习，遇到不懂的问题及时请教。",
+          "filled_sentence": "刚开始工作时，要认真学习专业知识，多积累经验，还要学会和同事有效交流。",
+          "note": "Open-ended pair discussion; sample answer provided."
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "同事把什么发到王一雪的邮箱了？（ ） A 网店的名字 B 客户的信息 C 要买的东西 D 调查的计划",
+          "answer": "D 调查的计划",
+          "filled_sentence": "同事把调查的计划发到王一雪的邮箱了。",
+          "note": "Based on Text 1: 市场调查的计划书我昨天发到您邮箱了。"
+        },
+        {
+          "num": "2",
+          "question": "除了超市，同事还打算在哪儿进行调查？（ ） A 网店 B 大学 C 菜市场 D 国际公司",
+          "answer": "A 网店",
+          "filled_sentence": "除了超市，同事还打算在网店进行调查。",
+          "note": "Based on Text 1: 好的，那我再加一些网店。"
+        }
+      ]
+    },
+    {
+      "section": "课文1 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "同事交的计划书有什么问题？",
+          "answer": "调查的地点只有超市，不太够。",
+          "filled_sentence": "同事交的计划书里调查的地点只有超市，不太够。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪建议调查的时候要怎么做？",
+          "answer": "做调查的时候要细心，注意了解客户真正的想法；如果遇到什么问题，及时跟她联系。",
+          "filled_sentence": "王一雪建议做调查的时候要细心，注意了解客户真正的想法，遇到问题及时跟她联系。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "昨天同事把……发到……，并请她看看……。王一雪觉得……，就是……。同事说她会再加……，并认真准备，按时……。王一雪建议她做调查的时候要……，注意了解……，如果遇到什么问题，……。",
+          "answer": "市场调查的计划书 / 王一雪的邮箱 / 在内容方面有没有需要改的 / 写得不错 / 调查的地点只有超市，不太够 / 一些网店 / 完成任务 / 细心 / 客户真正的想法 / 及时跟她联系",
+          "filled_sentence": "昨天同事把市场调查的计划书发到王一雪的邮箱，并请她看看在内容方面有没有需要改的。王一雪觉得写得不错，就是调查的地点只有超市，不太够。同事说她会再加一些网店，并认真准备，按时完成任务。王一雪建议她做调查的时候要细心，注意了解客户真正的想法，如果遇到什么问题，及时跟她联系。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 完成对话",
+      "prompt": "完成对话（使用“在……方面”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你建议我去医院的国际部看病吗？\nB：________________。",
+          "answer": "在交流方面，国际部比较方便，不过收费比较高",
+          "filled_sentence": "在交流方面，国际部比较方便，但是收费比较高。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：为什么现在很多人都喜欢骑电动车？\nB：________________。",
+          "answer": "在价格和环保方面，电动车都有很多优点（/在上班方面，骑电动车很方便）",
+          "filled_sentence": "在出行方面，骑电动车既方便又省钱。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：老师，我儿子最近在学校的表现怎么样？\nB：________________。",
+          "answer": "在学习方面，他比以前更认真了",
+          "filled_sentence": "在学习方面，他比以前认真多了，进步很大。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力选择",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "同事要去上海做什么？（ ） A 出差 B 旅游 C 购物 D 看朋友",
+          "answer": "A 出差",
+          "filled_sentence": "同事要去上海出差。",
+          "note": "Based on Text 2: 经理让我下周去上海出差，做市场调查。"
+        },
+        {
+          "num": "2",
+          "question": "同事已经准备好什么了？（ ） A 行李 B 新产品 C 要问的问题 D 给客户的礼物",
+          "answer": "C 要问的问题",
+          "filled_sentence": "同事已经准备好要问的问题了。",
+          "note": "Based on Text 2: 好的，我已经准备了一些问题。"
+        }
+      ]
+    },
+    {
+      "section": "课文2 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "同事要调查什么内容？",
+          "answer": "打算采访一些客户，了解他们对新产品的看法。",
+          "filled_sentence": "同事要采访一些客户，了解他们对新产品的看法。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "杨同乐提了什么建议？",
+          "answer": "杨同乐建议她提前准备好问题，便于和客户交流；既然出差时间不长，就要安排好时间，多获得有用的信息。",
+          "filled_sentence": "杨同乐建议她提前准备好问题，并且安排好时间，多获得有用的信息。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 完成对话",
+      "prompt": "完成对话（使用“既然……，就……”）。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：老师，我有点儿不舒服。\nB：________，________。",
+          "answer": "既然你身体不舒服 / 就回家好好休息吧（/就去医院看看吧）",
+          "filled_sentence": "既然你身体不舒服，就回家好好休息吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：外面下雨了，咱们还出去吗？\nB：________，________。",
+          "answer": "既然下雨了 / 就在家看电影吧（/就别出去了）",
+          "filled_sentence": "既然外面下雨了，咱们就在家看电影吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：我觉得这个工作没什么发展机会。\nB：________，________。",
+          "answer": "既然觉得没发展机会 / 那就考虑换一份工作吧",
+          "filled_sentence": "既然你觉得这个工作没什么发展机会，那就换一份工作吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力选择",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "前段时间，杨同乐的同事怎么了？（ ） A 生病了 B 休假了 C 当上了经理 D 谈成了生意",
+          "answer": "D 谈成了生意",
+          "filled_sentence": "前段时间，杨同乐的同事谈成了生意。",
+          "note": "Based on Text 3: 前段时间，杨同乐的同事谈成了一笔不错的生意。"
+        },
+        {
+          "num": "2",
+          "question": "同事是通过什么办法解决问题的？（ ） A 找经理帮忙 B 做市场调查 C 请客户吃饭 D 提前准备问题",
+          "answer": "B 做市场调查",
+          "filled_sentence": "同事是通过做市场调查解决问题的。",
+          "note": "Based on Text 3: 于是，这位同事又认真地进行了几次市场调查，了解不同客户的想法。"
+        }
+      ]
+    },
+    {
+      "section": "课文3 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刚开始的时候，同事遇到了什么困难？",
+          "answer": "虽然她能把产品的优缺点说得很清楚，但实际效果并不理想。",
+          "filled_sentence": "刚开始的时候，她虽然能把产品的优缺点说得很清楚，但和客户交流的实际效果并不理想。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "后来同事是怎么做的？",
+          "answer": "她认真地进行了几次市场调查，了解不同客户的想法。在面对不同客户时，能根据他们的情况介绍产品。",
+          "filled_sentence": "后来她认真做了几次市场调查，了解不同客户的想法，并根据客户的情况介绍产品。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 复述课文",
+      "prompt": "根据给出的提示复述课文。Retell the text using the provided prompts.",
+      "items": [
+        {
+          "num": "1",
+          "question": "前段时间，杨同乐的同事……。刚开始，这位同事……。拿……来说，虽然她能……，但实际效果……。杨同乐告诉她，这是因为……。其实，不同年龄、不同性别的客户……。于是，这位同事……，了解……。后来她在面对不同客户时，能……，效果……。",
+          "answer": "谈成了一笔不错的生意 / 也遇到了一些困难 / 和客户交流 / 把产品的优缺点说得很清楚 / 并不理想 / 她介绍的方式都一样 / 对产品的关注点是不一样的 / 又认真地进行了几次市场调查 / 不同客户的想法 / 根据他们的情况介绍产品 / 一下就好了很多",
+          "filled_sentence": "前段时间，杨同乐的同事谈成了一笔不错的生意。刚开始，这位同事也遇到了一些困难。拿和客户交流来说，虽然她能把产品的优缺点说得很清楚，但实际效果并不理想。杨同乐告诉她，这是因为她介绍的方式都一样。其实，不同年龄、不同性别的客户对产品的关注点是不一样的。于是，这位同事又认真地进行了几次市场调查，了解不同客户的想法。后来她在面对不同客户时，能根据他们的情况介绍产品，效果一下就好了很多。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 完成句子",
+      "prompt": "完成句子（使用“拿……来说”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我很喜欢这个小区。________________。（环境）",
+          "answer": "拿环境来说，这里不仅干净，而且非常安静",
+          "filled_sentence": "我很喜欢这个小区。拿环境来说，这里到处都是树，非常安静。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "现在快递的速度很快。________________。（网购）",
+          "answer": "拿网购来说，今天买的东西明天就能送到",
+          "filled_sentence": "现在快递的速度很快。拿网购来说，今天买的东西明天就能收到。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我们班同学之间经常互相帮助。________________。（学习）",
+          "answer": "拿学习来说，大家有不懂的问题都会一起讨论",
+          "filled_sentence": "我们班同学之间经常互相帮助。拿学习来说，大家常常一起复习，互相检查作业。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 快速阅读",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "根据课文，为什么有的年轻人经常换工作？（ ） A 工资太低 B 工作没意思 C 对自己要求高 D 觉得下一份工作会更好",
+          "answer": "D 觉得下一份工作会更好",
+          "filled_sentence": "有的年轻人经常换工作，是因为总觉得下一份工作会更好。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "他认为，年轻人刚进入社会时，应该更重视什么？（ ） A 工资 B 学习 C 休息 D 心情",
+          "answer": "B 学习",
+          "filled_sentence": "他认为，年轻人刚进入社会时，应该更重视学习。",
+          "note": "Based on Text 4: 不能只关心工资的高低，更要重视学习。"
+        }
+      ]
+    },
+    {
+      "section": "课文4 回答问题",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "为什么不建议年轻人总换工作？",
+          "answer": "因为适应新工作往往需要比较长的时间，如果总是换工作，不但很难积累经验，还可能会使自己的发展受到影响。",
+          "filled_sentence": "因为如果总是换工作，不但很难积累经验，还可能会使自己的发展受到影响。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "年轻人怎样才能获得更好的发展机会？",
+          "answer": "要重视学习，把基础打好，提高工作能力，今后才会有更好的发展机会。",
+          "filled_sentence": "年轻人只有把基础打好，提高工作能力，今后才会有更好的发展机会。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 完成句子",
+      "prompt": "完成句子（使用兼语句“主语+使+宾语+动词短语”）。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "和同事多交流________________。",
+          "answer": "使我学到了很多新经验（/使我们的关系更好了）",
+          "filled_sentence": "和同事多交流使我学到了很多工作经验。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "长时间不休息________________。",
+          "answer": "使他的身体变得很差（/会使人感到非常疲劳）",
+          "filled_sentence": "长时间不休息会使身体感到非常难受。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "这次市场调查________________。",
+          "answer": "使我们了解了客户真正的想法",
+          "filled_sentence": "这次市场调查使我们了解了很多有用的信息。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (1-5)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 改, B 想法, C 便于, D 打扰, E 及时",
+      "items": [
+        {
+          "num": "1",
+          "question": "发现问题以后，我们要________解决。",
+          "answer": "E 及时",
+          "filled_sentence": "发现问题以后，我们要及时解决。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "不好意思，这么晚还来________您休息。",
+          "answer": "D 打扰",
+          "filled_sentence": "不好意思，这么晚还来打扰您休息。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我刚才把家庭地址写错了，可以________一下吗？",
+          "answer": "A 改",
+          "filled_sentence": "我刚才把家庭地址写错了，可以改一下吗？",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "他和同事交流了一下，了解了大家的________。",
+          "answer": "B 想法",
+          "filled_sentence": "他和同事交流了一下，了解了大家的想法。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "老师把学习材料放到了网上，________学生们复习。",
+          "answer": "C 便于",
+          "filled_sentence": "老师把学习材料放到了网上，便于学生们复习。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选词填空 (6-10)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. Options: A 一下, B 基础, C 优点, D 效果, E 管理",
+      "items": [
+        {
+          "num": "6",
+          "question": "A：听说你最近一直坚持跑步。\nB：是的，我觉得________很好，身体比以前好多了。",
+          "answer": "D 效果",
+          "filled_sentence": "是的，我觉得效果很好，身体比以前好多了。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：经理为什么让小王去做市场调查？\nB：经理说他的________是很会和别人交流。",
+          "answer": "C 优点",
+          "filled_sentence": "经理说他的优点是很会和别人交流。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：我想学好中文，有什么建议吗？\nB：刚开始的时候别太着急，先把________打好。",
+          "answer": "B 基础",
+          "filled_sentence": "刚开始的时候别太着急，先把基础打好。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：你在大学学的是什么专业？\nB：我学的是酒店________专业，现在在一家酒店工作。",
+          "answer": "E 管理",
+          "filled_sentence": "我学的是酒店管理专业，现在在一家酒店工作。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：您讲得真好，讲完我________就明白了。谢谢您！\nB：别客气，还有不懂的就来问我。",
+          "answer": "A 一下",
+          "filled_sentence": "您讲得真好，讲完我一下就明白了。谢谢您！",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 选择合适的内容完成短文",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. Options: A 按时完成了任务, B 也积累了不少经验, C 去几家公司做市场调查了, D 了解他们对新产品的看法",
+      "items": [
+        {
+          "num": "1",
+          "question": "上周，小张接到经理的任务，____(1)____。她和一些客户交流了一下，____(2)____。有的客户觉得价格有点儿高，有的客户更关心产品好用不好用。\n昨天，小张按照客户的年龄和性别，写好了调查结果，并交给了经理，____(3)____。通过这次调查，她对客户的想法有了更多了解，____(4)____。",
+          "answer": "(1) C 去几家公司做市场调查了; (2) D 了解他们对新产品的看法; (3) A 按时完成了任务; (4) B 也积累了不少经验",
+          "filled_sentence": "上周，小张接到经理的任务，去几家公司做市场调查了。她和一些客户交流了一下，了解他们对新产品的看法。有的客户觉得价格有点儿高，有的客户更关心产品好用不好用。昨天，小张按照客户的年龄和性别，写好了调查结果，并交给了经理，按时完成了任务。通过这次调查，她对客户的想法有了更多了解，也积累了不少经验。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 看图，用词语造句",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "[Picture 1: Person writing on a clipboard while interviewing someone] 调查",
+          "answer": "他正在认真地做市场调查。",
+          "filled_sentence": "他正在认真地做市场调查。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "[Picture 2: Business team collaborating and discussing in an office] 能力",
+          "answer": "在工作中学习能提高我们的工作能力。",
+          "filled_sentence": "在工作中学习能提高我们的工作能力。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "[Picture 3: Boy writing attentively at his desk] 细心",
+          "answer": "他写作业的时候非常细心。",
+          "filled_sentence": "他写作业的时候非常细心。",
+          "note": "Sample sentence."
+        }
+      ]
+    },
+    {
+      "section": "任务活动 Task-Based Activities",
+      "prompt": "小组辩论与写作。Group Debate and Writing.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小组辩论：全班分成两组，以“换工作还是继续做”为题进行辩论。正方：年轻人应该多换几份工作，找到最适合自己的。反方：年轻人应该坚持一份工作，积累更多工作经验。",
+          "answer": "Pro side argues changing jobs helps find the best fit; Con side argues staying builds deeper experience and foundation.",
+          "filled_sentence": "我认为年轻人刚开始工作时应该坚持一份工作，因为只有把基础打好，才能积累更多工作经验。",
+          "note": "Group debate activity."
+        },
+        {
+          "num": "2",
+          "question": "写作：你的一个朋友最近很苦恼，他/她不喜欢现在的工作，觉得没有发展机会。请你根据上面辩论的内容，给他/她写一封邮件，谈谈你的看法，不少于120字。",
+          "answer": "Sample email (>= 120 characters) advising the friend on whether to stay and build experience or carefully consider switching jobs.",
+          "filled_sentence": "你好！听说你最近对现在的工作不太满意，觉得没有发展机会，我非常理解你的心情。关于要不要换工作，我觉得你可以再认真想一想。如果这份工作还能让你学到专业知识、积累经验，那我建议你先坚持一段时间，把基础打好，提高自己的工作能力。因为适应新工作往往需要较长的时间，总是换工作可能会使自己的发展受到影响。当然，如果你已经在这份工作里学不到新东西了，而且确实不适合自己，也可以提前做好计划，找一份更有发展空间的工作。希望我的建议对你有帮助！",
+          "note": "Writing task (>= 120 characters)."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip (Text 2): 在中国职场中，同事之间常常会根据年龄、关系和工作环境，使用一些带有亲近感的称呼，比如用“×哥”“×姐”来称呼比自己年龄大一些、关系比较亲近的同事。不过，在正式场合，还是会使用“经理”等职位名称。In Chinese workplaces, colleagues often use friendly terms based on age, relationships, and workplace setting, such as calling close, slightly older colleagues “×哥” or “×姐”. However, in formal settings, position titles like “经理” are still used.",
+    "小语助力 Xiaoyu's Tip (Text 2 Q&A): 这里“提”的意思是“提出”。Here, “提” means “put forward”.",
+    "小语助力 Xiaoyu's Tip (Text 3): “优缺点”是“优点和缺点”的缩略形式。“优缺点” is an abbreviated form of “优点和缺点”.",
+    "小语的彩蛋 Xiaoyu's Bonus Content (7-1): 中国职场流行语：从“小白”到“大牛” Chinese Workplace Buzzwords: From “小白” to “大牛”"
+  ]
+}

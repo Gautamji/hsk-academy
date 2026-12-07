@@ -1,0 +1,931 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 8,
+  "title_zh": "今天我出院了",
+  "title_en": "Today I was discharged from the hospital",
+  "objectives": [
+    {
+      "zh": "能听懂并描述看病经历及用药方法。",
+      "en": "Be able to understand and describe medical visits and methods of medication."
+    },
+    {
+      "zh": "能听懂并交流身体状况和健康习惯。",
+      "en": "Be able to understand and talk about physical conditions and healthy habits."
+    },
+    {
+      "zh": "掌握时量补语（2）的用法，能表达动作结束后延续到现在的时长。",
+      "en": "Master the use of the complement of duration (2) to express how much time has passed since an action ended."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "最近",
+      "pinyin": "zuìjìn",
+      "pos": "n.",
+      "english": "lately; recently",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "常",
+      "pinyin": "cháng",
+      "pos": "adv.",
+      "english": "often",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "体育馆",
+      "pinyin": "tǐyùguǎn",
+      "pos": "n.",
+      "english": "gymnasium",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "pos": "n./v.",
+      "english": "habit; be used to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "pos": "adj.",
+      "english": "fat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "健康",
+      "pinyin": "jiànkāng",
+      "pos": "adj.",
+      "english": "healthy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "pos": "n.",
+      "english": "after; afterward",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "羽毛球",
+      "pinyin": "yǔmáoqiú",
+      "pos": "n.",
+      "english": "badminton",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "耳朵",
+      "pinyin": "ěrduo",
+      "pos": "n.",
+      "english": "ear",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感冒",
+      "pinyin": "gǎnmào",
+      "pos": "v./n.",
+      "english": "catch a cold; cold",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "发烧",
+      "pinyin": "fāshāo",
+      "pos": "v.",
+      "english": "have a fever",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "低",
+      "pinyin": "dī",
+      "pos": "adj.",
+      "english": "low",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "关心",
+      "pinyin": "guānxīn",
+      "pos": "v.",
+      "english": "be concerned about",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "注意",
+      "pinyin": "zhùyì",
+      "pos": "v.",
+      "english": "pay attention to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "突然",
+      "pinyin": "tūrán",
+      "pos": "adj.",
+      "english": "sudden",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "住院",
+      "pinyin": "zhùyuàn",
+      "pos": "v.",
+      "english": "be in hospital",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "pos": "v.",
+      "english": "worry",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "腿",
+      "pinyin": "tuǐ",
+      "pos": "n.",
+      "english": "leg",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "病人",
+      "pinyin": "bìngrén",
+      "pos": "n.",
+      "english": "patient",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "pos": "adv./adj.",
+      "english": "almost; similar",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "děi",
+      "pos": "mod.",
+      "english": "need; have to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "开心",
+      "pinyin": "kāixīn",
+      "pos": "adj.",
+      "english": "happy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出院",
+      "pinyin": "chūyuàn",
+      "pos": "v.",
+      "english": "(of a patient) leave hospital",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "pos": "v.",
+      "english": "prescribe",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "pos": "m.",
+      "english": "kind; type",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "方法",
+      "pinyin": "fāngfǎ",
+      "pos": "n.",
+      "english": "method",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "其他",
+      "pinyin": "qítā",
+      "pos": "pron.",
+      "english": "other",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "心里",
+      "pinyin": "xīnlǐ",
+      "pos": "n.",
+      "english": "mind; heart",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在学校的体育馆，李文遇到了陈天中。In the school gymnasium, Li Wen met Chen Tianzhong.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "天中，最近常看见你来体育馆。",
+          "pinyin": "Tiānzhōng, zuìjìn cháng kànjiàn nǐ lái tǐyùguǎn.",
+          "english": "Tianzhong, I've been seeing you at the gymnasium often lately."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我每天下午都来跑一个小时步。",
+          "pinyin": "Wǒ měitiān xiàwǔ dōu lái pǎo yí gè xiǎoshí bù.",
+          "english": "I come to run for an hour every afternoon."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "你的运动习惯真不错。",
+          "pinyin": "Nǐ de yùndòng xíguàn zhēn búcuò.",
+          "english": "Your exercise habits are really good."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "因为我今年胖了十多斤，不能再胖下去了，有点儿不健康。",
+          "pinyin": "Yīnwèi wǒ jīnnián pàng le shí duō jīn, bù néng zài pàng xiàqù le, yǒudiǎnr bú jiànkāng.",
+          "english": "Because I gained over ten jin this year; I can't keep getting fatter—it's a bit unhealthy."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我下课以后常去打羽毛球，你也来玩吧。",
+          "pinyin": "Wǒ xiàkè yǐhòu cháng qù dǎ yǔmáoqiú, nǐ yě lái wán ba.",
+          "english": "I often go play badminton after class; come join us too."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我知道，但是你们的水平太高了，我打得不怎么样。",
+          "pinyin": "Wǒ zhīdào, dànshì nǐmen de shuǐpíng tài gāo le, wǒ dǎ de bù zěnmeyàng.",
+          "english": "I know, but your level is too high; I don't play very well."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "没关系，我可以教你。",
+          "pinyin": "Méi guānxi, wǒ kěyǐ jiāo nǐ.",
+          "english": "No problem, I can teach you."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在教室，安妮问候陈天中。In the classroom, Annie expressed concern for Chen Tianzhong.",
+      "lines": [
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "你怎么了？看上去有点儿不舒服。",
+          "pinyin": "Nǐ zěnme le? Kàn shàngqù yǒudiǎnr bù shūfu.",
+          "english": "What's wrong with you? You look a bit unwell."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "昨天游完泳以后，耳朵一直有点儿疼。",
+          "pinyin": "Zuótiān yóu wán yǒng yǐhòu, ěrduo yìzhí yǒudiǎnr téng.",
+          "english": "After swimming yesterday, my ear has been hurting a bit."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "是不是感冒了？发烧吗？",
+          "pinyin": "Shì bu shì gǎnmào le? Fāshāo ma?",
+          "english": "Did you catch a cold? Do you have a fever?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "好像发低烧了。",
+          "pinyin": "Hǎoxiàng fā dīshāo le.",
+          "english": "It seems I have a low fever."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "我送你去医院，让医生检查一下吧。",
+          "pinyin": "Wǒ sòng nǐ qù yīyuàn, ràng yīshēng jiǎnchá yíxià ba.",
+          "english": "Let me take you to the hospital and have a doctor check you."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我先回去睡一觉，可能休息休息就好了。",
+          "pinyin": "Wǒ xiān huíqù shuì yí jiào, kěnéng xiūxi xiūxi jiù hǎo le.",
+          "english": "I'll go back and get some sleep first; maybe I'll be fine after resting."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "好吧，如果下午还发烧，就一定要去看医生。",
+          "pinyin": "Hǎo ba, rúguǒ xiàwǔ hái fāshāo, jiù yídìng yào qù kàn yīshēng.",
+          "english": "Okay, if you still have a fever this afternoon, you must definitely go see a doctor."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "谢谢关心，我会注意的。",
+          "pinyin": "Xièxie guānxīn, wǒ huì zhùyì de.",
+          "english": "Thank you for your concern, I'll pay attention to it."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在医院病房，安妮探望陈天中。In the hospital ward, Annie visited Chen Tianzhong.",
+      "lines": [
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "你怎么突然住院了？大家都很担心你。",
+          "pinyin": "Nǐ zěnme tūrán zhùyuàn le? Dàjiā dōu hěn dānxīn nǐ.",
+          "english": "Why were you suddenly hospitalized? Everyone is very worried about you."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我的腿疼了几个星期了，医生说需要住院做检查。",
+          "pinyin": "Wǒ de tuǐ téng le jǐ gè xīngqī le, yīshēng shuō xūyào zhùyuàn zuò jiǎnchá.",
+          "english": "My leg has been hurting for several weeks, and the doctor said I need to be hospitalized for tests."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "你看起来一点儿也不像病人。",
+          "pinyin": "Nǐ kàn qǐlái yìdiǎnr yě bú xiàng bìngrén.",
+          "english": "You don't look like a patient at all."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "是啊，我很少生病。我上次来医院已经过去差不多两年了。",
+          "pinyin": "Shì a, wǒ hěn shǎo shēngbìng. Wǒ shàng cì lái yīyuàn yǐjīng guòqù chàbuduō liǎng nián le.",
+          "english": "Yes, I rarely get sick. It's been almost two years since the last time I came to the hospital."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "你每天跑步，有时候还去游泳，是不是运动太多了？",
+          "pinyin": "Nǐ měitiān pǎobù, yǒu shíhou hái qù yóuyǒng, shì bu shì yùndòng tài duō le?",
+          "english": "You run every day and sometimes go swimming too—could it be that you're exercising too much?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "医生也这么说，但是还得做完检查才能知道。",
+          "pinyin": "Yīshēng yě zhème shuō, dànshì hái děi zuò wán jiǎnchá cái néng zhīdào.",
+          "english": "The doctor said the same thing, but we still have to finish the tests to know for sure."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "别担心！听医生的话，好好休息，你的腿一定能好。",
+          "pinyin": "Bié dānxīn! Tīng yīshēng de huà, hǎohāo xiūxi, nǐ de tuǐ yídìng néng hǎo.",
+          "english": "Don't worry! Listen to the doctor, rest well, and your leg will definitely get better."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "谢谢。有人来看我，我就开心多了。",
+          "pinyin": "Xièxie. Yǒu rén lái kàn wǒ, wǒ jiù kāixīn duō le.",
+          "english": "Thank you. Having someone come visit me makes me much happier."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，陈天中吃药、休息。At home, Chen Tianzhong took medicine and rested.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "今天我出院了。出院前，医生给我开了几种药，而且告诉了我吃药的方法。有一种药需要每天睡前吃一次，其他几种每天吃三次，饭后吃。除了吃药，医生还说最重要的是多休息。我都记在心里了，回家以后一定会多注意。希望我的腿能快一点儿好。",
+          "pinyin": "Jīntiān wǒ chūyuàn le. Chūyuàn qián, yīshēng gěi wǒ kāi le jǐ zhǒng yào, érqiě gàosu le wǒ chī yào de fāngfǎ. Yǒu yì zhǒng yào xūyào měitiān shuì qián chī yí cì, qítā jǐ zhǒng měitiān chī sān cì, fàn hòu chī. Chúle chī yào, yīshēng hái shuō zuì zhòngyào de shì duō xiūxi. Wǒ dōu jì zài xīnlǐ le, huí jiā yǐhòu yídìng huì duō zhùyì. Xīwàng wǒ de tuǐ néng kuài yìdiǎnr hǎo.",
+          "english": "Today I was discharged from the hospital. Before leaving the hospital, the doctor prescribed several kinds of medicine for me and told me how to take them. One kind of medicine needs to be taken once a day before bed, and the other kinds are taken three times a day after meals. Besides taking medicine, the doctor also said the most important thing is to get plenty of rest. I've kept all of this in mind, and after returning home I will definitely pay more attention. I hope my leg can get better a bit sooner."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "趋向补语的引申用法（1）",
+      "title_en": "Extended Use of the Complement of Direction (1)",
+      "explanation": "趋向补语“下去”用在动词或形容词后面，表示已经开始的动作或者状态还要继续。When the complement of direction “下去” is used after a verb or an adjective, it indicates that an action or a state that has already started is to continue.",
+      "examples": [
+        {
+          "hanzi": "我今年胖了十多斤，不能再胖下去了。",
+          "pinyin": "Wǒ jīnnián pàng le shí duō jīn, bù néng zài pàng xiàqù le.",
+          "english": "I gained over ten jin this year; I can't keep getting fatter."
+        },
+        {
+          "hanzi": "她读完了第一个问题，后面的你读下去。",
+          "pinyin": "Tā dú wán le dì yī gè wèntí, hòumiàn de nǐ dú xiàqù.",
+          "english": "She finished reading the first question; you continue reading the rest."
+        },
+        {
+          "hanzi": "这几天太热了，如果再热下去就不能出门了。",
+          "pinyin": "Zhè jǐ tiān tài rè le, rúguǒ zài rè xiàqù jiù bù néng chūmén le.",
+          "english": "It's been too hot these past few days; if it stays this hot, we won't be able to go out."
+        }
+      ]
+    },
+    {
+      "title_zh": "离合词（2）",
+      "title_en": "Separable Words (2)",
+      "explanation": "离合词一般不能直接加宾语。使用离合词的句子中如果有补语，一般都放在离合词的中间。Separable words generally cannot directly take an object. If there is a complement in a sentence with a separable word, it is generally placed between the two parts of the separable word.",
+      "examples": [
+        {
+          "hanzi": "昨天游完泳以后，我的耳朵一直有点儿疼。",
+          "pinyin": "Zuótiān yóu wán yǒng yǐhòu, wǒ de ěrduo yìzhí yǒudiǎnr téng.",
+          "english": "After swimming yesterday, my ear has been hurting a bit."
+        },
+        {
+          "hanzi": "今年夏天只下了两次雨。",
+          "pinyin": "Jīnnián xiàtiān zhǐ xià le liǎng cì yǔ.",
+          "english": "It only rained twice this summer."
+        },
+        {
+          "hanzi": "小张下个月跟他女朋友结婚。",
+          "pinyin": "Xiǎo Zhāng xià gè yuè gēn tā nǚpéngyou jiéhūn.",
+          "english": "Xiao Zhang is getting married to his girlfriend next month."
+        }
+      ]
+    },
+    {
+      "title_zh": "时量补语（2）",
+      "title_en": "Complement of Duration (2)",
+      "explanation": "时量补语用在动词的后面，表示动作或者状态持续时间的长短。有些动词不能持续，这时动词后的时量补语表示动作从完成到说话时过了多长时间。The complement of duration is used after a verb to indicate the duration of actions or states. For non-durative verbs, the complement of duration following the verb indicates how long it has been from the completion of the action up to the moment of speaking.",
+      "examples": [
+        {
+          "hanzi": "我上次来医院已经过去差不多两年了。",
+          "pinyin": "Wǒ shàng cì lái yīyuàn yǐjīng guòqù chàbuduō liǎng nián le.",
+          "english": "It's been almost two years since the last time I came to the hospital."
+        },
+        {
+          "hanzi": "她回家两个月了。",
+          "pinyin": "Tā huí jiā liǎng gè yuè le.",
+          "english": "She has been back home for two months."
+        },
+        {
+          "hanzi": "开学已经三个多星期了。",
+          "pinyin": "Kāixué yǐjīng sān gè duō xīngqī le.",
+          "english": "School has been in session for more than three weeks."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“……以前/以后/前/后”",
+      "title_en": "Fixed Pattern “……以前/以后/前/后”",
+      "explanation": "“时间/事件+以前/前”表示某个时间或事件之前；“时间/事件+以后/后”表示某个时间或事件之后。“Time/Event+以前/前” indicates the time before a certain time or event. “Time/Event+以后/后” indicates the time after a certain time or event.",
+      "examples": [
+        {
+          "hanzi": "这种药需要每天睡前吃一次。",
+          "pinyin": "Zhè zhǒng yào xūyào měitiān shuì qián chī yí cì.",
+          "english": "This kind of medicine needs to be taken once a day before bed."
+        },
+        {
+          "hanzi": "我们决定下班后一起去看个电影。",
+          "pinyin": "Wǒmen juédìng xiàbān hòu yìqǐ qù kàn gè diànyǐng.",
+          "english": "We decided to go watch a movie together after work."
+        },
+        {
+          "hanzi": "考完试以后，咱们一起去旅游吧。",
+          "pinyin": "Kǎo wán shì yǐhòu, zánmen yìqǐ qù lǚyóu ba.",
+          "english": "After the exam is over, let's go traveling together."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "A",
+          "question": "耳朵 (ěrduo)",
+          "answer": "Row 2, Picture 1 (ear)",
+          "filled_sentence": "A 耳朵 — close-up of an ear",
+          "note": ""
+        },
+        {
+          "num": "B",
+          "question": "腿 (tuǐ)",
+          "answer": "Row 2, Picture 2 (person pointing to leg/knee)",
+          "filled_sentence": "B 腿 — woman holding her leg/knee",
+          "note": ""
+        },
+        {
+          "num": "C",
+          "question": "发烧 (fāshāo)",
+          "answer": "Row 1, Picture 2 (thermometer in front of someone resting)",
+          "filled_sentence": "C 发烧 — thermometer with person in bed",
+          "note": ""
+        },
+        {
+          "num": "D",
+          "question": "病人 (bìngrén)",
+          "answer": "Row 1, Picture 1 (patient in hospital bed with IV)",
+          "filled_sentence": "D 病人 — patient in hospital bed with IV",
+          "note": ""
+        },
+        {
+          "num": "E",
+          "question": "感冒 (gǎnmào)",
+          "answer": "Row 2, Picture 3 (woman blowing her nose with tissue)",
+          "filled_sentence": "E 感冒 — woman blowing her nose",
+          "note": ""
+        },
+        {
+          "num": "F",
+          "question": "胖 (pàng)",
+          "answer": "Row 1, Picture 3 (measuring waist with tape measure)",
+          "filled_sentence": "F 胖 — measuring waist circumference",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "陈天中为什么每天运动？ A 他喜欢跑步 B 他要学打羽毛球 C 他不想再胖下去了",
+          "answer": "C",
+          "filled_sentence": "陈天中不想再胖下去了。",
+          "note": "Based on Text 1: 因为我今年胖了十多斤，不能再胖下去了。"
+        },
+        {
+          "num": "(2)",
+          "question": "李文要教陈天中做什么？ A 跑步 B 打篮球 C 打羽毛球",
+          "answer": "C",
+          "filled_sentence": "李文要教陈天中打羽毛球。",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "陈天中每天下午去体育馆做什么？",
+          "answer": "他每天下午都去体育馆跑一个小时步。",
+          "filled_sentence": "陈天中每天下午去体育馆跑一个小时步。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "李文下课以后经常做什么？",
+          "answer": "他下课以后常去打羽毛球。",
+          "filled_sentence": "李文下课以后常去打羽毛球。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "陈天中羽毛球打得怎么样？",
+          "answer": "他打得不怎么样。",
+          "filled_sentence": "陈天中羽毛球打得不怎么样。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (Extended Use of Complement of Direction 1)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "现在她很喜欢汉语，还打算________。",
+          "answer": "继续学下去",
+          "filled_sentence": "现在她很喜欢汉语，还打算继续学下去。",
+          "note": "Sample answer using 下去."
+        },
+        {
+          "num": "(2)",
+          "question": "这本书太有意思了，我想一直________。",
+          "answer": "读下去 / 看下去",
+          "filled_sentence": "这本书太有意思了，我想一直读下去。",
+          "note": "Sample answer using 下去."
+        },
+        {
+          "num": "(3)",
+          "question": "我不想在这里________，下个星期就去找新房子。",
+          "answer": "住下去了",
+          "filled_sentence": "我不想在这里住下去了，下个星期就去找新房子。",
+          "note": "Sample answer using 下去."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "陈天中怎么了？ A 头疼 B 发高烧 C 耳朵不舒服",
+          "answer": "C",
+          "filled_sentence": "陈天中耳朵不舒服（而且好像发低烧了）。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "(2)",
+          "question": "如果下午还发烧，应该怎么办？ A 去看医生 B 吃点儿药 C 回家休息",
+          "answer": "A",
+          "filled_sentence": "如果下午还发烧，就一定要去看医生。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "陈天中是什么时候开始不舒服的？",
+          "answer": "昨天游完泳以后。",
+          "filled_sentence": "陈天中昨天游完泳以后开始不舒服的。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "安妮想怎么帮助他？",
+          "answer": "安妮想送他去医院，让医生检查一下。",
+          "filled_sentence": "安妮想送他去医院，让医生检查一下。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "陈天中想不想去医院？他想做什么？",
+          "answer": "他不想去医院，他想先回去睡一觉，休息休息。",
+          "filled_sentence": "陈天中不想去医院，他想先回去睡一觉，休息休息。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (Separable Words 2)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "________，我要和朋友去旅游。（考试）",
+          "answer": "考完试以后",
+          "filled_sentence": "考完试以后，我要和朋友去旅游。",
+          "note": "Uses separable word 考试 with complement 完."
+        },
+        {
+          "num": "(2)",
+          "question": "学校________，大家都很高兴。（放假）",
+          "answer": "放了假 / 放假了",
+          "filled_sentence": "学校放了假，大家都很高兴。",
+          "note": "Uses separable word 放假."
+        },
+        {
+          "num": "(3)",
+          "question": "天气太热了，我想________，再去吃饭。（洗澡 xǐzǎo, take a shower）",
+          "answer": "洗个澡 / 洗完澡",
+          "filled_sentence": "天气太热了，我想洗个澡，再去吃饭。",
+          "note": "Uses separable word 洗澡."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "陈天中上次来医院是什么时候？ A 几个星期前 B 一个月前 C 两年前",
+          "answer": "C",
+          "filled_sentence": "陈天中上次来医院是两年前。",
+          "note": "Based on Text 3: 我上次来医院已经过去差不多两年了。"
+        },
+        {
+          "num": "(2)",
+          "question": "陈天中为什么觉得开心多了？ A 有人来看他 B 他的腿不疼了 C 马上就能回家了",
+          "answer": "A",
+          "filled_sentence": "因为有人来看他，他就开心多了。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Reading Comprehension",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "陈天中为什么住院了？",
+          "answer": "因为他的腿疼了几个星期了，医生说需要住院做检查。",
+          "filled_sentence": "因为他的腿疼了几个星期了，医生说需要住院做检查。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "安妮觉得陈天中为什么腿疼？",
+          "answer": "她觉得是不是因为陈天中运动太多了。",
+          "filled_sentence": "安妮觉得陈天中可能是运动太多了。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "医生是怎么说陈天中的腿的？",
+          "answer": "医生也说可能是运动太多了，但是还得做完检查才能知道。",
+          "filled_sentence": "医生也这么说，但是还得做完检查才能知道。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (Complement of Duration 2)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "A: 你来中国多长时间了？ B: 我________。",
+          "answer": "来中国一年了",
+          "filled_sentence": "B: 我来中国一年了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "(2)",
+          "question": "A: 听说你们已经结婚了？ B: 我们是前年（qiánnián, the year before last）结的，已经________。",
+          "answer": "结婚两年了",
+          "filled_sentence": "B: 我们是前年结的，已经结婚两年了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "(3)",
+          "question": "A: 那次去上海玩得开心极了。 B: 是啊！虽然________，但是我也常想起那次旅游。",
+          "answer": "已经过去三年了",
+          "filled_sentence": "B: 是啊！虽然已经过去三年了，但是我也常想起那次旅游。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Listening",
+      "prompt": "听两遍课文，选择正确答案。Listen to the text twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "陈天中现在怎么样了？ A 出院了 B 病都好了 C 还不能回家",
+          "answer": "A",
+          "filled_sentence": "陈天中今天出院了。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "(2)",
+          "question": "医生说什么最重要？ A 多走路 B 多休息 C 吃药的方法",
+          "answer": "B",
+          "filled_sentence": "医生说最重要的是多休息。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "朗读课文，读后回答问题。Read the text and then answer the questions.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "陈天中出院前，医生做什么了？",
+          "answer": "医生给他开了几种药，而且告诉了他吃药的方法。",
+          "filled_sentence": "出院前，医生给他开了几种药，而且告诉了他吃药的方法。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "医生给陈天中开的药应该怎么吃？",
+          "answer": "有一种药需要每天睡前吃一次，其他几种每天吃三次，饭后吃。",
+          "filled_sentence": "有一种药需要每天睡前吃一次，其他几种每天吃三次，饭后吃。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "陈天中回家以后应该注意什么？",
+          "answer": "除了按时吃药，最重要的是多休息。",
+          "filled_sentence": "陈天中回家以后应该注意按时吃药和多休息。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (Fixed Pattern ……以前/以后/前/后)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "________，别忘了换一下衣服。",
+          "answer": "出门前 / 回家以后",
+          "filled_sentence": "出门前，别忘了换一下衣服。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "(2)",
+          "question": "________，请大家检查自己的行李。",
+          "answer": "下车以前 / 出门前",
+          "filled_sentence": "下车以前，请大家检查自己的行李。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "(3)",
+          "question": "________，好好问一下医生这些药怎么吃。",
+          "answer": "出院前",
+          "filled_sentence": "出院前，好好问一下医生这些药怎么吃。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises - 选词填空",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "(1)",
+          "question": "李医生特别________病人。(A 开 B 得 C 种 D 关心 E 方法)",
+          "answer": "D",
+          "filled_sentence": "李医生特别关心病人。",
+          "note": ""
+        },
+        {
+          "num": "(2)",
+          "question": "医生说你下个星期________回来检查一下。(A 开 B 得 C 种 D 关心 E 方法)",
+          "answer": "B",
+          "filled_sentence": "医生说你下个星期得回来检查一下。",
+          "note": ""
+        },
+        {
+          "num": "(3)",
+          "question": "您一直很健康，有什么好的锻炼________吗？(A 开 B 得 C 种 D 关心 E 方法)",
+          "answer": "E",
+          "filled_sentence": "您一直很健康，有什么好的锻炼方法吗？",
+          "note": ""
+        },
+        {
+          "num": "(4)",
+          "question": "如果你的病好了，医生就不会给你________药了。(A 开 B 得 C 种 D 关心 E 方法)",
+          "answer": "A",
+          "filled_sentence": "如果你的病好了，医生就不会给你开药了。",
+          "note": ""
+        },
+        {
+          "num": "(5)",
+          "question": "感冒的时候能吃这________药吗？你再问一下医生。(A 开 B 得 C 种 D 关心 E 方法)",
+          "answer": "C",
+          "filled_sentence": "感冒的时候能吃这种药吗？你再问一下医生。",
+          "note": ""
+        },
+        {
+          "num": "(6)",
+          "question": "A: 你什么时候能出院？ B: 可能两天________，我还需要做几个检查。(A 注意 B 突然 C 差不多 D 其他 E 以后)",
+          "answer": "E",
+          "filled_sentence": "B: 可能两天以后，我还需要做几个检查。",
+          "note": ""
+        },
+        {
+          "num": "(7)",
+          "question": "A: 你是不是生病了？ B: 是，我昨天晚上________头疼、发烧，吃完药好多了。(A 注意 B 突然 C 差不多 D 其他 E 以后)",
+          "answer": "B",
+          "filled_sentence": "B: 是，我昨天晚上突然头疼、发烧，吃完药好多了。",
+          "note": ""
+        },
+        {
+          "num": "(8)",
+          "question": "A: 你的腿可以走路，但是还不能运动。 B: 我知道了，我会________的。(A 注意 B 突然 C 差不多 D 其他 E 以后)",
+          "answer": "A",
+          "filled_sentence": "B: 我知道了，我会注意的。",
+          "note": ""
+        },
+        {
+          "num": "(9)",
+          "question": "A: 刘医生，您下个星期来医院吗？ B: 我下个星期一不来，________时间都在。(A 注意 B 突然 C 差不多 D 其他 E 以后)",
+          "answer": "D",
+          "filled_sentence": "B: 我下个星期一不来，其他时间都在。",
+          "note": ""
+        },
+        {
+          "num": "(10)",
+          "question": "A: 你疼了多长时间了？ B: 有时候疼，有时候不疼，________一个月吧。(A 注意 B 突然 C 差不多 D 其他 E 以后)",
+          "answer": "C",
+          "filled_sentence": "B: 有时候疼，有时候不疼，差不多一个月吧。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises - 看图描述",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A: 爷爷最近身体不太舒服，昨天晚上发低烧了，如果再____。 B: 别____，你爷爷身体很健康，不会有问题。 A: 他上次去医院已经____，我早就想让他再去检查一下。 B: 那这次让医生给你爷爷好好检查检查。",
+          "answer": "烧下去（这样下去）就得去医院了 / 担心 / 过去差不多一年了",
+          "filled_sentence": "A: 爷爷最近身体不太舒服，昨天晚上发低烧了，如果再烧下去就得去医院了。 B: 别担心，你爷爷身体很健康，不会有问题。 A: 他上次去医院已经过去差不多一年了，我早就想让他再去检查一下。",
+          "note": "Picture 1: elderly man lying in bed."
+        },
+        {
+          "num": "2",
+          "question": "A: 您看起来真年轻，有什么____？ B: 我每天____都要锻炼一个小时。 A: 这个习惯太好了，我以后吃完早饭也出来运动。 B: 只锻炼几天没用，你要一直____。",
+          "answer": "健康的方法 / 吃完早饭以后 / 坚持下去（锻炼下去）",
+          "filled_sentence": "A: 您看起来真年轻，有什么健康的方法？ B: 我每天吃完早饭以后都要锻炼一个小时。 A: 这个习惯太好了，我以后吃完早饭也出来运动。 B: 只锻炼几天没用，你要一直锻炼下去。",
+          "note": "Picture 2: elderly person doing tai chi in the park."
+        },
+        {
+          "num": "3",
+          "question": "A: 医生说你____？我去医院接你。 B: 医生说明天。很多病人等着住院呢，不能再____。 A: 你要记住医生的话，____要多休息。 B: 放心吧，我会记住的。",
+          "answer": "什么时候出院 / 住下去了 / 回家以后",
+          "filled_sentence": "A: 医生说你什么时候出院？我去医院接你。 B: 医生说明天。很多病人等着住院呢，不能再住下去了。 A: 你要记住医生的话，回家以后要多休息。 B: 放心吧，我会记住的。",
+          "note": "Picture 3: patient with a cast on leg and crutches."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “不怎么样”是一个口语表达，意思是不太好、很一般，带有谦虚或评价不高的语气。“不怎么样” is a colloquial expression meaning “not very good” or “just average”. It carries a tone of modesty or low evaluation.",
+    "小语的彩蛋 Xiaoyu's Bonus Content: 在中国看病 Medical Care in China"
+  ]
+}

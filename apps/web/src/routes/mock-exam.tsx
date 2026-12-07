@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { HSK1_LESSONS, HSK2_LESSONS } from "@hsk/curriculum";
+import { HSK1_LESSONS, HSK2_LESSONS, HSK3_LESSONS, HSK4_LESSONS } from "@hsk/curriculum";
 import { useSession } from "@hsk/auth/client";
 
 export const Route = createFileRoute("/mock-exam")({
@@ -9,14 +9,21 @@ export const Route = createFileRoute("/mock-exam")({
 
 function MockExamPage() {
   const { data: session } = useSession();
-  const [level, setLevel] = useState<"HSK1" | "HSK2">("HSK1");
+  const [level, setLevel] = useState<"HSK1" | "HSK2" | "HSK3" | "HSK4">("HSK1");
   const [started, setStarted] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(15 * 60);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [finished, setFinished] = useState(false);
 
   const questions = useMemo(() => {
-    const src = level === "HSK1" ? HSK1_LESSONS : HSK2_LESSONS;
+    const src =
+      level === "HSK1"
+        ? HSK1_LESSONS
+        : level === "HSK2"
+          ? HSK2_LESSONS
+          : level === "HSK3"
+            ? HSK3_LESSONS
+            : HSK4_LESSONS;
     const out: Array<{ id: string; prompt: string; choices: string[]; answer: string }> = [];
     for (const l of src) {
       const v = l.vocabulary[0];
@@ -70,8 +77,8 @@ function MockExamPage() {
 
       {!started ? (
         <div className="rounded-2xl border border-slate-200 bg-white p-8 text-center space-y-4">
-          <div className="flex justify-center gap-3">
-            {(["HSK1", "HSK2"] as const).map((lv) => (
+          <div className="flex flex-wrap justify-center gap-3">
+            {(["HSK1", "HSK2", "HSK3", "HSK4"] as const).map((lv) => (
               <button
                 key={lv}
                 type="button"

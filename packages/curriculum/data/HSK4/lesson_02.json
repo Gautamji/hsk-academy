@@ -1,0 +1,956 @@
+{
+  "course": "HSK 4A",
+  "lesson_num": 2,
+  "title_zh": "租到了合适的房子",
+  "title_en": "I have rented a suitable apartment",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流关于租房的话题。",
+      "en": "Be able to understand and discuss topics related to renting an apartment."
+    },
+    {
+      "zh": "能够口头或书面表达租房意愿、要求等。",
+      "en": "Be able to express rental intentions and requirements, etc. orally or in writing."
+    },
+    {
+      "zh": "了解中国人的住房观念。",
+      "en": "Understand Chinese perspectives on housing."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "房东",
+      "pinyin": "fángdōng",
+      "pos": "n.",
+      "english": "landlord; landlady",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出租",
+      "pinyin": "chūzū",
+      "pos": "v.",
+      "english": "rent out",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "房租",
+      "pinyin": "fángzū",
+      "pos": "n.",
+      "english": "house rent",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "收拾",
+      "pinyin": "shōushi",
+      "pos": "v.",
+      "english": "tidy up; clear away",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "租",
+      "pinyin": "zū",
+      "pos": "v.",
+      "english": "rent",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "嗯",
+      "pinyin": "ǹg",
+      "pos": "int.",
+      "english": "mhm; yes",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "亮",
+      "pinyin": "liàng",
+      "pos": "adj./v.",
+      "english": "bright; shine",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "pos": "part.",
+      "english": "usually used with “了” at the end of a sentence to give force to the statement",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhòng",
+      "pos": "v.",
+      "english": "plant",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "周围",
+      "pinyin": "zhōuwéi",
+      "pos": "n.",
+      "english": "surroundings",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不过",
+      "pinyin": "búguò",
+      "pos": "conj.",
+      "english": "but; however",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bìyè",
+      "pos": "v.",
+      "english": "graduate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "恐怕",
+      "pinyin": "kǒngpà",
+      "pos": "adv.",
+      "english": "perhaps",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "热闹",
+      "pinyin": "rènao",
+      "pos": "v./adj./n.",
+      "english": "have a jolly time; bustling with noise and excitement; excitement",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "入住",
+      "pinyin": "rùzhù",
+      "pos": "v.",
+      "english": "move into (a new house); check into (a hotel)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "日记",
+      "pinyin": "rìjì",
+      "pos": "n.",
+      "english": "diary",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "顺利",
+      "pinyin": "shùnlì",
+      "pos": "adj.",
+      "english": "successful; smooth",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "并",
+      "pinyin": "bìng",
+      "pos": "conj./adv.",
+      "english": "and; what's more; actually; definitely",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "客厅",
+      "pinyin": "kètīng",
+      "pos": "n.",
+      "english": "living room",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "台",
+      "pinyin": "tái",
+      "pos": "m.",
+      "english": "for certain machinery, apparatus, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "厨房",
+      "pinyin": "chúfáng",
+      "pos": "n.",
+      "english": "kitchen",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "平常",
+      "pinyin": "píngcháng",
+      "pos": "n./adj.",
+      "english": "usual days; usual; ordinary",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "基本上",
+      "pinyin": "jīběnshàng",
+      "pos": "adv.",
+      "english": "in general; basically",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "整个",
+      "pinyin": "zhěnggè",
+      "pos": "adj.",
+      "english": "whole",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "毛巾",
+      "pinyin": "máojīn",
+      "pos": "n.",
+      "english": "towel",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "建议",
+      "pinyin": "jiànyì",
+      "pos": "n./v.",
+      "english": "suggestion; suggest",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "查看",
+      "pinyin": "chákàn",
+      "pos": "v.",
+      "english": "check",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "信息",
+      "pinyin": "xìnxī",
+      "pos": "n.",
+      "english": "information; message",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "查找",
+      "pinyin": "cházhǎo",
+      "pos": "v.",
+      "english": "look for",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "接着",
+      "pinyin": "jiēzhe",
+      "pos": "adv./v.",
+      "english": "after that; go on (with)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "同时",
+      "pinyin": "tóngshí",
+      "pos": "conj./n.",
+      "english": "in addition; same time",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "位置",
+      "pinyin": "wèizhì",
+      "pos": "n.",
+      "english": "location",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "价格",
+      "pinyin": "jiàgé",
+      "pos": "n.",
+      "english": "price",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "理想",
+      "pinyin": "lǐxiǎng",
+      "pos": "adj./n.",
+      "english": "ideal",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "由于",
+      "pinyin": "yóuyú",
+      "pos": "conj./prep.",
+      "english": "because; because of",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "工资",
+      "pinyin": "gōngzī",
+      "pos": "n.",
+      "english": "wage; salary; pay",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感",
+      "pinyin": "gǎn",
+      "pos": "suf.",
+      "english": "sense",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "白家月想租房，李文陪白家月去看房。Bai Jiayue wanted to rent an apartment, and Li Wen was accompanying her to view one.",
+      "lines": [
+        {
+          "speaker": "房东 (Landlord)",
+          "hanzi": "请进！我给你们介绍一下，这个房子有两个房间，那个大房间出租，房租每月5500元。现在已经收拾好了，想租的话，今天就可以搬进来。",
+          "pinyin": "Qǐng jìn! Wǒ gěi nǐmen jièshào yíxià, zhège fángzi yǒu liǎng gè fángjiān, nàge dà fángjiān chūzū, fángzū měiyuè wǔqiān wǔbǎi yuán. Xiànzài yǐjīng shōushi hǎo le, xiǎng zū dehuà, jīntiān jiù kěyǐ bān jìnlái.",
+          "english": "Please come in! Let me show you around: this apartment has two rooms, and that big room is for rent. The rent is 5,500 yuan per month. It's already tidied up now; if you want to rent it, you can move in today."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "嗯，这个房间真不小，还挺亮。小区离我们学校也不远。",
+          "pinyin": "Ǹg, zhège fángjiān zhēn bù xiǎo, hái tǐng liàng. Xiǎoqū lí wǒmen xuéxiào yě bù yuǎn.",
+          "english": "Mhm, this room is really not small, and it's quite bright. The residential compound isn't far from our school either."
+        },
+        {
+          "speaker": "房东 (Landlord)",
+          "hanzi": "是的，我们小区离地铁站也很近，生活上很方便。如果决定租了，告诉我就是了。",
+          "pinyin": "Shì de, wǒmen xiǎoqū lí dìtiězhàn yě hěn jìn, shēnghuó shàng hěn fāngbiàn. Rúguǒ juédìng zū le, gàosu wǒ jiùshì le.",
+          "english": "Yes, our compound is also very close to the subway station, so daily life is very convenient. If you decide to rent it, just let me know."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "好的，我们再去看看外边的环境。",
+          "pinyin": "Hǎo de, wǒmen zài qù kànkan wàibian de huánjìng.",
+          "english": "Okay, let's go check out the surroundings outside as well."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在小区里，白家月和李文继续查看周围环境。In the neighborhood, Bai Jiayue and Li Wen continued to check out the surroundings.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "家月，你看，那边还有个小花园。",
+          "pinyin": "Jiāyuè, nǐ kàn, nàbian hái yǒu gè xiǎo huāyuán.",
+          "english": "Jiayue, look, there's even a small garden over there."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "嗯，这个小区到处是花，还种了不少树，周围也很安静。",
+          "pinyin": "Ǹg, zhège xiǎoqū dàochù shì huā, hái zhòng le bùshǎo shù, zhōuwéi yě hěn ānjìng.",
+          "english": "Mhm, there are flowers everywhere in this compound, lots of trees planted too, and the surroundings are very quiet."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "是啊！这个小区的环境真不错，不过我听说，附近有十几家公司，很多刚毕业的学生都租住在这里。周末他们可能会玩到很晚，恐怕会影响你休息。",
+          "pinyin": "Shì a! Zhège xiǎoqū de huánjìng zhēn búcuò, búguò wǒ tīngshuō, fùjìn yǒu shíjǐ jiā gōngsī, hěn duō gāng bìyè de xuésheng dōu zūzhù zài zhèlǐ. Zhōumò tāmen kěnéng huì wán dào hěn wǎn, kǒngpà huì yǐngxiǎng nǐ xiūxi.",
+          "english": "Yeah! The environment in this compound is really nice, though I heard there are over a dozen companies nearby and many recent graduates rent apartments here. On weekends they might stay up late having fun, which I'm afraid might affect your rest."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "没关系，我还想多认识一些朋友，和他们一起玩呢。",
+          "pinyin": "Méi guānxi, wǒ hái xiǎng duō rènshi yìxiē péngyou, hé tāmen yìqǐ wán ne.",
+          "english": "That's okay, I actually want to meet more friends and hang out with them."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "是呢，大家可以一起热闹热闹。",
+          "pinyin": "Shì ne, dàjiā kěyǐ yìqǐ rènao rènao.",
+          "english": "True, everyone can have a lively time together."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这里房租合适，环境很好，而且房东也热情，所以我决定租这个房子了，明天就入住新家。",
+          "pinyin": "Zhèlǐ fángzū héshì, huánjìng hěn hǎo, érqiě fángdōng yě rèqíng, suǒyǐ wǒ juédìng zū zhège fángzi le, míngtiān jiù rùzhù xīnjiā.",
+          "english": "The rent here is reasonable, the environment is great, and the landlord is also warm and friendly, so I've decided to rent this apartment and move into my new home tomorrow."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "搬进新家后，白家月很开心，写了一篇日记。After moving into her new home, Bai Jiayue was very happy and wrote a diary entry.",
+      "lines": [
+        {
+          "speaker": "白家月日记 (Bai Jiayue's Diary)",
+          "hanzi": "8月25日，晴\n昨天我顺利租到了合适的房子，今天李文帮我搬家。搬进去的时候，房东又向我介绍了一下房子里的东西，并告诉我这些东西怎么用。",
+          "pinyin": "Bā yuè èrshíwǔ rì, qíng. Zuótiān wǒ shùnlì zūdào le héshì de fángzi, jīntiān Lǐ Wén bāng wǒ bānjiā. Bān jìnqù de shíhou, fángdōng yòu xiàng wǒ jièshào le yíxià fángzi lǐ de dōngxi, bìng gàosu wǒ zhèxiē dōngxi zěnme yòng.",
+          "english": "August 25, Sunny. Yesterday I smoothly rented a suitable apartment, and today Li Wen helped me move. When I moved in, the landlord showed me around the things in the apartment again and told me how to use them."
+        },
+        {
+          "speaker": "白家月日记 (Bai Jiayue's Diary)",
+          "hanzi": "我看了一下，客厅里有椅子、沙发，还有一台大电视；厨房里有冰箱和一些做饭用的东西，不过，我平常主要在学校食堂吃，基本上不做饭。我租的房间里，除了一张床以外，还有一台空调、一张书桌和一把椅子。",
+          "pinyin": "Wǒ kàn le yíxià, kètīng lǐ yǒu yǐzi, shāfā, hái yǒu yì tái dà diànshì; chúfáng lǐ yǒu bīngxiāng hé yìxiē zuòfàn yòng de dōngxi, búguò, wǒ píngcháng zhǔyào zài xuéxiào shítáng chī, jīběnshàng bú zuòfàn. Wǒ zū de fángjiān lǐ, chúle yì zhāng chuáng yǐwài, hái yǒu yì tái kōngtiáo, yì zhāng shūzhuō hé yì bǎ yǐzi.",
+          "english": "I took a look: in the living room there are chairs, a sofa, and a big TV; in the kitchen there's a refrigerator and some cooking utensils, though I usually eat at the school dining hall and basically don't cook. In the room I rented, besides a bed, there is also an air conditioner, a desk, and a chair."
+        },
+        {
+          "speaker": "白家月日记 (Bai Jiayue's Diary)",
+          "hanzi": "看完整个房子后，我准备再去买几条毛巾，其他东西还不需要。",
+          "pinyin": "Kànwán zhěnggè fángzi hòu, wǒ zhǔnbèi zài qù mǎi jǐ tiáo máojīn, qítā dōngxi hái bù xūyào.",
+          "english": "After looking over the whole apartment, I'm planning to go buy a few towels; I don't need anything else for now."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "怎样租到合适的房子 How to Rent a Suitable Apartment",
+      "lines": [
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "在李文的帮助下，白家月租到了合适的房子。对白家月来说，这次租房并不容易。根据李文的建议，她先在租房网站和App上查看有关信息，查找合适的房子，接着又去看了看房子，同时了解房子周围的环境。她看了好几个房子，才找到一个位置、环境和价格都合适的，最后顺利租到了理想的房子。",
+          "pinyin": "Zài Lǐ Wén de bāngzhù xià, Bái Jiāyuè zūdào le héshì de fángzi. Duì Bái Jiāyuè láishuō, zhè cì zūfáng bìng bù róngyì. Gēnjù Lǐ Wén de jiànyì, tā xiān zài zūfáng wǎngzhàn hé App shàng chákàn yǒuguān xìnxī, cházhǎo héshì de fángzi, jiēzhe yòu qù kàn le kàn fángzi, tóngshí liǎojiě fángzi zhōuwéi de huánjìng. Tā kàn le hǎojǐ gè fángzi, cái zhǎodào yí gè wèizhì, huánjìng hé jiàgé dōu héshì de, zuìhòu shùnlì zūdào le lǐxiǎng de fángzi.",
+          "english": "With Li Wen's help, Bai Jiayue rented a suitable apartment. For Bai Jiayue, renting an apartment this time wasn't easy at all. Following Li Wen's advice, she first checked relevant information on rental websites and apps to look for suitable apartments, then went to view the apartments while also learning about the surrounding environment. She viewed several apartments before finding one with a suitable location, environment, and price, and finally rented her ideal apartment smoothly."
+        },
+        {
+          "speaker": "课文 (Text)",
+          "hanzi": "租房的时候，李文告诉白家月，在中国，由于很多刚工作的年轻人工资还不太高，所以他们一开始也不买房，都选择租房。工作几年后，不少人就会买房，因为大家一直觉得，有房才有家，有自己的房子会更有安全感。",
+          "pinyin": "Zūfáng de shíhou, Lǐ Wén gàosu Bái Jiāyuè, zài Zhōngguó, yóuyú hěn duō gāng gōngzuò de niánqīngrén gōngzī hái bú tài gāo, suǒyǐ tāmen yì kāishǐ yě bù mǎifáng, dōu xuǎnzé zūfáng. Gōngzuò jǐ nián hòu, bùshǎo rén jiù huì mǎifáng, yīnwèi dàjiā yìzhí juéde, yǒu fáng cái yǒu jiā, yǒu zìjǐ de fángzi huì gèng yǒu ānquángǎn.",
+          "english": "While renting, Li Wen told Bai Jiayue that in China, because many young people who have just started working don't have very high salaries yet, they don't buy a home at first and all choose to rent. After working for a few years, quite a few people buy a home, because people have always felt that having a house makes a home, and having one's own place gives a greater sense of security."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“×就是了”",
+      "title_en": "Fixed Pattern “×就是了”",
+      "explanation": "固定格式“×就是了”用于口语中，在句子末尾表示肯定。The fixed pattern “×就是了” is used in spoken Chinese at the end of a sentence to indicate affirmation.",
+      "examples": [
+        {
+          "hanzi": "如果决定租了，告诉我就是了。",
+          "pinyin": "Rúguǒ juédìng zū le, gàosu wǒ jiùshì le.",
+          "english": "If you decide to rent it, just tell me."
+        },
+        {
+          "hanzi": "我一定能办到，您放心就是了。",
+          "pinyin": "Wǒ yídìng néng bàndào, nín fàngxīn jiùshì le.",
+          "english": "I can definitely get it done; just rest assured."
+        },
+        {
+          "hanzi": "这次考得不好没关系，下次努力就是了。",
+          "pinyin": "Zhè cì kǎo de bù hǎo méi guānxi, xià cì nǔlì jiùshì le.",
+          "english": "It's okay if you didn't do well on this test; just work hard next time."
+        }
+      ]
+    },
+    {
+      "title_zh": "转折复句“……，不过……”",
+      "title_en": "Adversative Complex Sentence “……，不过……”",
+      "explanation": "连词“不过”用在两个分句中后一个分句的开头，表示转折。The conjunction “不过” is used at the beginning of the second clause to indicate a turn in meaning.",
+      "examples": [
+        {
+          "hanzi": "这个小区的环境真不错，不过我听说，附近有十几家公司，很多刚毕业的学生都租住在这里。",
+          "pinyin": "Zhège xiǎoqū de huánjìng zhēn búcuò, búguò wǒ tīngshuō, fùjìn yǒu shíjǐ jiā gōngsī, hěn duō gāng bìyè de xuésheng dōu zūzhù zài zhèlǐ.",
+          "english": "The environment in this compound is really nice, though I heard there are over a dozen companies nearby and many recent graduates rent here."
+        },
+        {
+          "hanzi": "我们在动物园看见了很多动物，不过没看见大熊猫。",
+          "pinyin": "Wǒmen zài dòngwùyuán kànjiàn le hěn duō dòngwù, búguò méi kànjiàn dàxióngmāo.",
+          "english": "We saw many animals at the zoo, though we didn't see giant pandas."
+        },
+        {
+          "hanzi": "我刚来北京时还不太习惯这里的天气，不过很快就适应了。",
+          "pinyin": "Wǒ gāng lái Běijīng shí hái bú tài xíguàn zhèlǐ de tiānqì, búguò hěn kuài jiù shìyìng le.",
+          "english": "When I first came to Beijing I wasn't quite used to the weather here, but I adapted very quickly."
+        }
+      ]
+    },
+    {
+      "title_zh": "连词/副词“并”",
+      "title_en": "Conjunction/Adverb “并”",
+      "explanation": "“并”有多种用法，本课介绍“并”的连词和副词用法：（1）“并”作连词，连接并列的双音节动词、短语或小句，表示并列关系，有更进一层的意思；（2）“并”作副词，用在否定词前，加强否定语气，说明事实并非如此。“并” has multiple usages: (1) as a conjunction, it connects parallel disyllabic verbs, phrases, or clauses to indicate a coordinative relationship with further progression; (2) as an adverb, it is placed before negative words to strengthen the negative tone, indicating that the fact is not as such.",
+      "examples": [
+        {
+          "hanzi": "房东又向我介绍了一下房子里的东西，并告诉我这些东西怎么用。",
+          "pinyin": "Fángdōng yòu xiàng wǒ jièshào le yíxià fángzi lǐ de dōngxi, bìng gàosu wǒ zhèxiē dōngxi zěnme yòng.",
+          "english": "The landlord introduced the things in the apartment to me again, and told me how to use them."
+        },
+        {
+          "hanzi": "她考上了北京大学并申请到了奖学金。",
+          "pinyin": "Tā kǎoshàng le Běijīng Dàxué bìng shēnqǐngdào le jiǎngxuéjīn.",
+          "english": "She was admitted to Peking University and also won a scholarship."
+        },
+        {
+          "hanzi": "我并没有答应你就租这个房子，我还要再想想。",
+          "pinyin": "Wǒ bìng méiyǒu dāying nǐ jiù zū zhège fángzi, wǒ hái yào zài xiǎngxiang.",
+          "english": "I didn't agree to rent this apartment yet; I still need to think about it."
+        }
+      ]
+    },
+    {
+      "title_zh": "连词/介词“由于”",
+      "title_en": "Conjunction/Preposition “由于”",
+      "explanation": "“由于”有两种用法：（1）作连词，用在复句中前一分句的开头，表示原因，后一分句开头一般有“所以、因此”等词语；（2）作介词，表示原因或理由。“由于” has two usages: (1) as a conjunction, used at the beginning of the first clause in a complex sentence to indicate cause, with the second clause generally beginning with “所以” or “因此”; (2) as a preposition, indicating cause or reason.",
+      "examples": [
+        {
+          "hanzi": "在中国，由于很多刚工作的年轻人工资还不太高，所以他们一开始也不买房，都选择租房。",
+          "pinyin": "Zài Zhōngguó, yóuyú hěn duō gāng gōngzuò de niánqīngrén gōngzī hái bú tài gāo, suǒyǐ tāmen yì kāishǐ yě bù mǎifáng, dōu xuǎnzé zūfáng.",
+          "english": "In China, because many young people who just started working don't have very high salaries yet, they don't buy a home at first and choose to rent."
+        },
+        {
+          "hanzi": "由于一直下大雨，所以我们决定不爬山了。",
+          "pinyin": "Yóuyú yìzhí xià dàyǔ, suǒyǐ wǒmen juédìng bù páshān le.",
+          "english": "Because it kept raining heavily, we decided not to go mountain climbing."
+        },
+        {
+          "hanzi": "由于大家的努力，这次运动会我们班获得了第一名。",
+          "pinyin": "Yóuyú dàjiā de nǔlì, zhè cì yùndònghuì wǒmen bān huòdé le dì-yī míng.",
+          "english": "Due to everyone's efforts, our class won first place at this sports meet."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left)",
+          "question": "Picture of graduates in academic regalia",
+          "answer": "D 毕业 (bìyè)",
+          "filled_sentence": "D 毕业",
+          "note": ""
+        },
+        {
+          "num": "2 (top-middle)",
+          "question": "Picture of a woman cleaning/tidying up",
+          "answer": "C 收拾 (shōushi)",
+          "filled_sentence": "C 收拾",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right)",
+          "question": "Picture of a living room with sofa",
+          "answer": "A 客厅 (kètīng)",
+          "filled_sentence": "A 客厅",
+          "note": ""
+        },
+        {
+          "num": "4 (bottom-left)",
+          "question": "Picture of a kitchen",
+          "answer": "E 厨房 (chúfáng)",
+          "filled_sentence": "E 厨房",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle)",
+          "question": "Picture of price tags (¥99, ¥69, ¥59)",
+          "answer": "F 价格 (jiàgé)",
+          "filled_sentence": "F 价格",
+          "note": ""
+        },
+        {
+          "num": "6 (bottom-right)",
+          "question": "Picture of hands planting a seedling",
+          "answer": "B 种 (zhòng)",
+          "filled_sentence": "B 种",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况互相问答。Work in pairs and ask each other questions based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你觉得租房子好，还是买房子好？为什么？",
+          "answer": "我觉得刚工作时租房子比较好，因为经济压力没那么大；工作几年后再买房子，更有安全感。",
+          "filled_sentence": "我觉得刚工作时租房子比较好，工作几年后再买房子。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "如果租房子，你喜欢租什么样的房子？",
+          "answer": "我喜欢租离地铁站近、周围环境安静、房间大又亮的房子。",
+          "filled_sentence": "我喜欢租离地铁站近、周围安静、房间大又亮的房子。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Questions",
+      "prompt": "听对话，选择正确答案；根据课文内容回答问题及复述课文。",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月在看的房子每个月房租是多少？ A 3500元 B 5000元 C 5500元 D 6500元",
+          "answer": "C 5500元",
+          "filled_sentence": "白家月在看的房子每个月房租是5500元。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月在看的房子离哪里近？ A 公司 B 地铁站 C 公交站 D 大超市",
+          "answer": "B 地铁站",
+          "filled_sentence": "白家月在看的房子离地铁站很近。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "房东要出租哪个房间？那个房间怎么样？",
+          "answer": "房东要出租那个大房间。那个房间不小，还挺亮，现在已经收拾好了。",
+          "filled_sentence": "房东要出租那个大房间，房间不小，还挺亮，已经收拾好了。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "房东为什么说住在那个小区生活上很方便？",
+          "answer": "因为小区离地铁站很近。",
+          "filled_sentence": "因为小区离地铁站很近，所以生活上很方便。",
+          "note": ""
+        },
+        {
+          "num": "5 (Retell)",
+          "question": "李文和白家月到房东家看房子。房东要出租的是______，房租______。房东告诉白家月，要出租的房间现在______，想租的话，今天______。这个房间______，还______。小区离白家月的______不远，离地铁站______，生活上______。白家月比较满意，他们决定再______。",
+          "answer": "那个大房间；每月5500元；已经收拾好了；就可以搬进来；真不小；挺亮；学校；也很近；很方便；去看看外边的环境",
+          "filled_sentence": "李文和白家月到房东家看房子。房东要出租的是那个大房间，房租每月5500元。房东告诉白家月，要出租的房间现在已经收拾好了，想租的话，今天就可以搬进来。这个房间真不小，还挺亮。小区离白家月的学校不远，离地铁站也很近，生活上很方便。白家月比较满意，他们决定再去看看外边的环境。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习",
+      "prompt": "完成对话。Complete the dialogues (using ×就是了).",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这个房子很干净，小区也安静，我租不租呢？ B：______。",
+          "answer": "这么好的房子，租下来就是了",
+          "filled_sentence": "B：这么好的房子，租下来就是了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "A：这里离地铁站比较远，我怎么去好呢？ B：______。",
+          "answer": "你坐公交车或者打车去就是了",
+          "filled_sentence": "B：你坐公交车或者打车去就是了。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A：你觉得这件衣服怎么样？我要不要买？ B：我觉得很漂亮，______。",
+          "answer": "喜欢就买就是了",
+          "filled_sentence": "B：我觉得很漂亮，喜欢就买就是了。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Questions",
+      "prompt": "听对话，选择正确答案及回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月觉得小区的环境怎么样？ A 树太少 B 不太好 C 很安静 D 很干净",
+          "answer": "C 很安静",
+          "filled_sentence": "白家月觉得小区周围很安静。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月想什么时候搬进新房子？ A 今天 B 明天 C 后天下午 D 后天晚上",
+          "answer": "B 明天",
+          "filled_sentence": "白家月想明天就入住新家。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "李文为什么担心周末白家月休息不好？",
+          "answer": "因为附近有十几家公司，很多刚毕业的学生租住在这里，周末他们可能会玩到很晚。",
+          "filled_sentence": "因为很多刚毕业的学生住在这里，周末可能会玩到很晚，恐怕影响她休息。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "白家月为什么决定租那个房子？",
+          "answer": "因为这里房租合适，环境很好，而且房东也热情。",
+          "filled_sentence": "因为这里房租合适，环境很好，而且房东也热情。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习",
+      "prompt": "完成对话。Complete the dialogues (using 不过).",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你觉得这个手机怎么样？ B：还可以，不过______。",
+          "answer": "价格有点儿贵",
+          "filled_sentence": "B：还可以，不过价格有点儿贵。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "A：你生病了吗？ B：没有，______。",
+          "answer": "不过昨天睡得太晚，今天有点儿累",
+          "filled_sentence": "B：没有，不过昨天睡得太晚，今天有点儿累。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "A：我们可以走着去那里吗？ B：可以，______。",
+          "answer": "不过路有点儿远，可能要走半个小时",
+          "filled_sentence": "B：可以，不过路有点儿远，可能要走半个小时。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening, Questions & Retell",
+      "prompt": "听课文，选择正确答案；回答问题及复述课文。",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月租的房子，客厅里都有什么？ A 椅子、沙发和电视 B 椅子、空调和书桌 C 冰箱、电视和空调 D 书桌、椅子和沙发",
+          "answer": "A 椅子、沙发和电视",
+          "filled_sentence": "客厅里有椅子、沙发，还有一台大电视。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月平常主要在哪儿吃饭？ A 家里 B 饭馆 C 邻居家 D 学校食堂",
+          "answer": "D 学校食堂",
+          "filled_sentence": "白家月平常主要在学校食堂吃饭。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "白家月租的房间里都有什么？",
+          "answer": "除了一张床以外，还有一台空调、一张书桌和一把椅子。",
+          "filled_sentence": "除了一张床以外，还有一台空调、一张书桌和一把椅子。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "白家月准备去买什么？",
+          "answer": "准备再去买几条毛巾。",
+          "filled_sentence": "白家月准备再去买几条毛巾。",
+          "note": ""
+        },
+        {
+          "num": "5 (Retell)",
+          "question": "昨天白家月顺利______，今天李文帮她______。搬进去的时候，房东又向白家月______，并告诉她______。白家月看到，客厅里有______，还有______；厨房里有冰箱和______，不过，白家月平常______，基本上______。白家月租的房间里，除了______以外，还有一台空调、______。看完整个房子后，她觉得再去______就行了。",
+          "answer": "租到了合适的房子；搬家；介绍了一下房子里的东西；这些东西怎么用；椅子、沙发；一台大电视；一些做饭用的东西；主要在学校食堂吃；不做饭；一张床；一张书桌和一把椅子；买几条毛巾",
+          "filled_sentence": "昨天白家月顺利租到了合适的房子，今天李文帮她搬家。搬进去的时候，房东又向白家月介绍了一下房子里的东西，并告诉她这些东西怎么用。白家月看到，客厅里有椅子、沙发，还有一台大电视；厨房里有冰箱和一些做饭用的东西，不过，白家月平常主要在学校食堂吃，基本上不做饭。白家月租的房间里，除了一张床以外，还有一台空调、一张书桌和一把椅子。看完整个房子后，她觉得再去买几条毛巾就行了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习",
+      "prompt": "完成句子。Complete the sentences (using 并).",
+      "items": [
+        {
+          "num": "1",
+          "question": "他毕业后来到北京工作，______。（租）",
+          "answer": "并在公司附近租了一套房子",
+          "filled_sentence": "他毕业后来到北京工作，并在公司附近租了一套房子。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "我吃完饭______后，才去公园跑步。（收拾）",
+          "answer": "并收拾好厨房",
+          "filled_sentence": "我吃完饭并收拾好厨房后，才去公园跑步。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "她______这个小区，这里人太多，她不喜欢。（入住）",
+          "answer": "并没有入住",
+          "filled_sentence": "她并没有入住这个小区，这里人太多，她不喜欢。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading & Questions",
+      "prompt": "快速阅读短文，选择正确答案及回答问题。",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月觉得这次租房怎么样？ A 很简单 B 不容易 C 不理想 D 有意思",
+          "answer": "B 不容易",
+          "filled_sentence": "对白家月来说，这次租房并不容易。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "根据课文，很多刚工作的年轻人为什么选择租房？ A 更有安全感 B 不喜欢买房 C 喜欢租房子住 D 工资还不太高",
+          "answer": "D 工资还不太高",
+          "filled_sentence": "由于很多刚工作的年轻人工资还不太高，所以都选择租房。",
+          "note": ""
+        },
+        {
+          "num": "3 (Q1)",
+          "question": "白家月是怎么租到合适的房子的？",
+          "answer": "她先在租房网站和App上查看有关信息，查找合适的房子，接着又去看了看房子，同时了解周围的环境，看了好几个房子后才顺利租到。",
+          "filled_sentence": "她先在网上查看信息、查找合适的房子，接着去看房并了解周围环境，看了好几个才租到。",
+          "note": ""
+        },
+        {
+          "num": "4 (Q2)",
+          "question": "在中国，为什么不少人工作几年后会买房？",
+          "answer": "因为大家一直觉得，有房才有家，有自己的房子会更有安全感。",
+          "filled_sentence": "因为大家觉得有房才有家，有自己的房子会更有安全感。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 4 练习",
+      "prompt": "完成句子。Complete the sentences (using 由于).",
+      "items": [
+        {
+          "num": "1",
+          "question": "由于手机没电了，______。",
+          "answer": "所以我没能及时给你打电话",
+          "filled_sentence": "由于手机没电了，所以我没能及时给你打电话。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "2",
+          "question": "由于这个小区很安静，房子价格也不高，因此，______。",
+          "answer": "他决定租这里的房子",
+          "filled_sentence": "由于这个小区很安静，房子价格也不高，因此，他决定租这里的房子。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "______，我们很快就完成了这个工作。",
+          "answer": "由于大家的互相帮助",
+          "filled_sentence": "由于大家的互相帮助，我们很快就完成了这个工作。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 1",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "这个小区环境好，______也不高，一个月才5000元。（A 收拾 B 房租 C 入住 D 租 E 查看）",
+          "answer": "B 房租",
+          "filled_sentence": "这个小区环境好，房租也不高，一个月才5000元。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "要______一个好房子也不容易，需要多多比较。",
+          "answer": "D 租",
+          "filled_sentence": "要租一个好房子也不容易，需要多多比较。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我女儿每天都把房间______得干干净净的。",
+          "answer": "A 收拾",
+          "filled_sentence": "我女儿每天都把房间收拾得干干净净的。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这次比赛的通知已经发到大家的邮箱了，请注意______。",
+          "answer": "E 查看",
+          "filled_sentence": "这次比赛的通知已经发到大家的邮箱了，请注意查看。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "______后我发现，宾馆房间的灯是坏的。",
+          "answer": "C 入住",
+          "filled_sentence": "入住后我发现，宾馆房间的灯是坏的。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：我最近打算在公司附近租个房子。 B：那你上网______租房信息时，一定要小心，不要只看价格。（A 周围 B 建议 C 查找 D 客厅 E 接着）",
+          "answer": "C 查找",
+          "filled_sentence": "B：那你上网查找租房信息时，一定要小心，不要只看价格。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：你假期打算做什么？ B：我要先回家住几天，______跟朋友去上海玩。",
+          "answer": "E 接着",
+          "filled_sentence": "B：我要先回家住几天，接着跟朋友去上海玩。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：听说小区______有很多公司，很多年轻人都租住在附近。 B：是的，所以周末时特别热闹。",
+          "answer": "A 周围",
+          "filled_sentence": "A：听说小区周围有很多公司，很多年轻人都租住在附近。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：这个房子怎么样？ B：很大，______也大，里边除了沙发以外，还有一台大电视。",
+          "answer": "D 客厅",
+          "filled_sentence": "B：很大，客厅也大，里边除了沙发以外，还有一台大电视。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：关于租什么样的房子合适，你还有什么好______？ B：除了离公司近以外，我觉得生活上方便也很重要。",
+          "answer": "B 建议",
+          "filled_sentence": "A：关于租什么样的房子合适，你还有什么好建议？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 2",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小张最近换了一个比较理想的工作。由于新公司离她现在住的地方比较远，______。",
+          "answer": "C 她决定在公司附近租个房子",
+          "filled_sentence": "由于新公司离她现在住的地方比较远，她决定在公司附近租个房子。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "她在网上查找到一条出租信息，______。",
+          "answer": "A 就给房东打了电话",
+          "filled_sentence": "她在网上查找到一条出租信息，就给房东打了电话。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "房东说，小张要租的房子不太大，______，房租不高，位置也比较好。",
+          "answer": "D 但是很干净",
+          "filled_sentence": "房东说，小张要租的房子不太大，但是很干净，房租不高，位置也比较好。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "接着，房东又建议小张过去看看。小张看了以后，______，就租了下来。",
+          "answer": "B 觉得房子很不错",
+          "filled_sentence": "小张看了以后，觉得房子很不错，就租了下来。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 Comprehensive Exercises 3",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "房东 (picture of landlord showing an apartment)",
+          "answer": "房东非常热情地向我们介绍房子里的情况。",
+          "filled_sentence": "房东非常热情地向我们介绍房子里的情况。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "毛巾 (picture of folded towels on shelves)",
+          "answer": "商店里有各种颜色的毛巾。",
+          "filled_sentence": "商店里有各种颜色的毛巾。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "理想 (picture of Peking University gate)",
+          "answer": "北京大学是我理想的大学。",
+          "filled_sentence": "北京大学是我理想的大学。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "任务活动 Task-Based Activities (角色扮演 Role-Play): 一个人扮演租房人，另一个人扮演房东。租房人到房东那儿看房子，询问租房价格、房屋情况及周围环境等，房东一一向租房人介绍。",
+    "任务活动 Task-Based Activities (写作 Writing): 假如你是一个刚毕业的大学生，想要租房子。请你写一段租房需求信息，不少于120字。"
+  ]
+}

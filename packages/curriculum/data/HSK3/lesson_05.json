@@ -1,0 +1,960 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 5,
+  "title_zh": "这样的照片才好看",
+  "title_en": "Photos like these are the best",
+  "objectives": [
+    {
+      "zh": "能听懂并介绍自己喜爱的休闲生活。",
+      "en": "Be able to understand and talk about your favorite leisure activities."
+    },
+    {
+      "zh": "能听懂并表达两个动作行为接连发生。",
+      "en": "Be able to understand and describe two actions that occur consecutively."
+    },
+    {
+      "zh": "掌握存现句（3）的用法，能表达人或事物的出现或消失。",
+      "en": "Master the use of existential sentences (3) to express the appearance or disappearance of people or things."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒngshì",
+      "pos": "adv.",
+      "english": "always",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "终于",
+      "pinyin": "zhōngyú",
+      "pos": "adv.",
+      "english": "finally",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "爬",
+      "pinyin": "pá",
+      "pos": "v.",
+      "english": "climb",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "山",
+      "pinyin": "shān",
+      "pos": "n.",
+      "english": "mountain; hill",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "pos": "v.",
+      "english": "take exercise",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "照",
+      "pinyin": "zhào",
+      "pos": "v.",
+      "english": "take a picture",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "鞋",
+      "pinyin": "xié",
+      "pos": "n.",
+      "english": "shoe",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大衣",
+      "pinyin": "dàyī",
+      "pos": "n.",
+      "english": "overcoat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "拍照",
+      "pinyin": "pāizhào",
+      "pos": "v.",
+      "english": "take a picture",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感兴趣",
+      "pinyin": "gǎn xìngqù",
+      "pos": "",
+      "english": "be interested in",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "照相",
+      "pinyin": "zhàoxiàng",
+      "pos": "v.",
+      "english": "take a picture",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "难看",
+      "pinyin": "nánkàn",
+      "pos": "adj.",
+      "english": "bad-looking; ugly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "比较",
+      "pinyin": "bǐjiào",
+      "pos": "v./adv.",
+      "english": "compare; relatively",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "水平",
+      "pinyin": "shuǐpíng",
+      "pos": "n.",
+      "english": "level",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "太阳",
+      "pinyin": "tàiyáng",
+      "pos": "n.",
+      "english": "sun",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "树",
+      "pinyin": "shù",
+      "pos": "n.",
+      "english": "tree",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "干",
+      "pinyin": "gàn",
+      "pos": "v.",
+      "english": "do",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "电",
+      "pinyin": "diàn",
+      "pos": "n.",
+      "english": "electricity",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "收到",
+      "pinyin": "shōudào",
+      "pos": "v.",
+      "english": "receive",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "封",
+      "pinyin": "fēng",
+      "pos": "m.",
+      "english": "for letters or mail",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "邮件",
+      "pinyin": "yóujiàn",
+      "pos": "n.",
+      "english": "email",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "难过",
+      "pinyin": "nánguò",
+      "pos": "adj.",
+      "english": "sad",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "哈哈",
+      "pinyin": "hāhā",
+      "pos": "",
+      "english": "(indicating laughter) haha",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "pos": "n.",
+      "english": "music",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "兴趣",
+      "pinyin": "xìngqù",
+      "pos": "n.",
+      "english": "interest",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "pos": "n.",
+      "english": "gathering; party",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "结束",
+      "pinyin": "jiéshù",
+      "pos": "v.",
+      "english": "finish",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在街上，白家月和李文边散步边聊天儿。On the street, Bai Jiayue and Li Wen were chatting while walking.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这个星期总是阴天，今天终于晴了。",
+          "pinyin": "Zhège xīngqī zǒngshì yīntiān, jīntiān zhōngyú qíng le.",
+          "english": "It's been cloudy all week; today it has finally cleared up."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "现在天气好得很！我们去爬山怎么样？",
+          "pinyin": "Xiànzài tiānqì hǎo de hěn! Wǒmen qù pá shān zěnmeyàng?",
+          "english": "The weather is really great now! How about we go mountain climbing?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "好啊！又能锻炼身体，又能照好看的照片。",
+          "pinyin": "Hǎo a! Yòu néng duànliàn shēntǐ, yòu néng zhào hǎokàn de zhàopiàn.",
+          "english": "Great! We can both exercise and take nice photos."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "那我带点儿水和吃的，咱们现在就去？",
+          "pinyin": "Nà wǒ dài diǎnr shuǐ hé chī de, zánmen xiànzài jiù qù?",
+          "english": "Then I'll bring some water and food—shall we go right now?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我回去穿上运动鞋，拿上大衣。要不要叫一雪姐一起去？",
+          "pinyin": "Wǒ huíqù chuān shàng yùndòngxié, ná shàng dàyī. Yào bu yào jiào Yīxuě jiě yìqǐ qù?",
+          "english": "I'll go back to put on my sneakers and grab my overcoat. Should we ask Sister Yixue to go with us?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "好主意。给她打个电话吧。",
+          "pinyin": "Hǎo zhǔyi. Gěi tā dǎ ge diànhuà ba.",
+          "english": "Good idea. Let's give her a call."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在出租车上，王一雪和白家月在聊天儿。In the taxi, Wang Yixue and Bai Jiayue were chatting.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这些照片是谁给您照的？张张都非常好看。",
+          "pinyin": "Zhèxiē zhàopiàn shì shéi gěi nín zhào de? Zhāngzhāng dōu fēicháng hǎokàn.",
+          "english": "Who took these photos for you? Every single one is very pretty."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "一飞。她对拍照一直很感兴趣，经常给我照相。",
+          "pinyin": "Yīfēi. Tā duì pāizhào yìzhí hěn gǎn xìngqù, jīngcháng gěi wǒ zhàoxiàng.",
+          "english": "Yifei. She has always been very interested in taking photos and often takes pictures of me."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我喜欢您大笑的这张，看起来很漂亮。",
+          "pinyin": "Wǒ xǐhuan nín dà xiào de zhè zhāng, kàn qǐlái hěn piàoliang.",
+          "english": "I like this one where you're laughing heartily; you look very pretty."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我觉得这张有点儿难看，那时候我不知道她在给我照相。",
+          "pinyin": "Wǒ juéde zhè zhāng yǒudiǎnr nánkàn, nà shíhou wǒ bù zhīdào tā zài gěi wǒ zhàoxiàng.",
+          "english": "I think this one is a bit ugly; at that time I didn't know she was taking a picture of me."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这样的照片才好看。我也喜欢拍照，爬山的时候我给您照几张照片吧。",
+          "pinyin": "Zhèyàng de zhàopiàn cái hǎokàn. Wǒ yě xǐhuan pāizhào, pá shān de shíhou wǒ gěi nín zhào jǐ zhāng zhàopiàn ba.",
+          "english": "Photos like these are the best. I also like taking photos; let me take a few photos for you when we climb the mountain."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "好，我可以比较一下你们两个谁的水平高。",
+          "pinyin": "Hǎo, wǒ kěyǐ bǐjiào yíxià nǐmen liǎng ge shéi de shuǐpíng gāo.",
+          "english": "Okay, I can compare the two of you to see whose photography skill is higher."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在山上，王一雪和白家月边走边聊。On the hill, Wang Yixue and Bai Jiayue were chatting while walking.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "家月，这里挺漂亮的，咱们在这里拍照吧。",
+          "pinyin": "Jiāyuè, zhèlǐ tǐng piàoliang de, zánmen zài zhèlǐ pāizhào ba.",
+          "english": "Jiayue, it's pretty nice here; let's take photos here."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "这边没有太阳，咱们去那边吧。",
+          "pinyin": "Zhèbiān méiyǒu tàiyáng, zánmen qù nàbiān ba.",
+          "english": "There's no sun on this side; let's go over there."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "好。你觉得我站在这些树中间怎么样？",
+          "pinyin": "Hǎo. Nǐ juéde wǒ zhàn zài zhèxiē shù zhōngjiān zěnmeyàng?",
+          "english": "Okay. What do you think of me standing in the middle of these trees?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "挺好的。等一下，后边走过去两个人。",
+          "pinyin": "Tǐng hǎo de. Děng yíxià, hòubiān zǒu guòqù liǎng ge rén.",
+          "english": "Pretty good. Wait a second, two people are walking past behind you."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我准备好了，你照的时候告诉我。",
+          "pinyin": "Wǒ zhǔnbèi hǎo le, nǐ zhào de shíhou gàosu wǒ.",
+          "english": "I'm ready; tell me when you're taking the photo."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "你不用看着我，想干什么都可以。",
+          "pinyin": "Nǐ búyòng kàn zhe wǒ, xiǎng gàn shénme dōu kěyǐ.",
+          "english": "You don't need to look at me; you can do whatever you want."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "树上飞来了几只鸟，我就看它们吧。",
+          "pinyin": "Shù shàng fēi lái le jǐ zhī niǎo, wǒ jiù kàn tāmen ba.",
+          "english": "A few birds flew onto the tree; I'll just look at them."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "啊，手机没电了。",
+          "pinyin": "Ā, shǒujī méi diàn le.",
+          "english": "Ah, my phone is out of battery."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在咖啡厅里，王一雪给白家月发短信。In the café, Wang Yixue sent a text to Bai Jiayue.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "家月，我收到了你的那封邮件，也看到了你给我照的照片，张张都很漂亮。我已经告诉了一飞，你的拍照水平比她高，她难过得很，哈哈。不知道你对中国的音乐有没有兴趣？我送你一张明天下午音乐会的门票。音乐会七点多结束，你听完了音乐会就来我家吃饭，尝尝我做的中国菜。你觉得怎么样？",
+          "pinyin": "Jiāyuè, wǒ shōudào le nǐ de nà fēng yóujiàn, yě kàndào le nǐ gěi wǒ zhào de zhàopiàn, zhāngzhāng dōu hěn piàoliang. Wǒ yǐjīng gàosu le Yīfēi, nǐ de pāizhào shuǐpíng bǐ tā gāo, tā nánguò de hěn, hāhā. Bù zhīdào nǐ duì Zhōngguó de yīnyuè yǒu méiyǒu xìngqù? Wǒ sòng nǐ yì zhāng míngtiān xiàwǔ yīnyuèhuì de ménpiào. Yīnyuèhuì qī diǎn duō jiéshù, nǐ tīng wán le yīnyuèhuì jiù lái wǒ jiā chīfàn, chángchang wǒ zuò de Zhōngguócài. Nǐ juéde zěnmeyàng?",
+          "english": "Jiayue, I received that email from you and also saw the photos you took for me—every single one is very pretty. I already told Yifei that your photography level is higher than hers, and she's terribly sad, haha. I wonder if you're interested in Chinese music? I'm giving you a ticket to tomorrow afternoon's concert. The concert ends after seven o'clock; once you finish listening to the concert, come straight to my house for dinner and taste the Chinese food I cook. What do you think?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "程度补语（2）",
+      "title_en": "Complement of Degree (2)",
+      "explanation": "程度补语“得很”用在形容词的后面，表示程度高，一般用在口语中。The complement of degree “得很” is used after an adjective to indicate a high degree. It is commonly used in colloquial speech.",
+      "examples": [
+        {
+          "zh": "现在天气好得很。",
+          "pinyin": "Xiànzài tiānqì hǎo de hěn.",
+          "en": "The weather is really great right now."
+        },
+        {
+          "zh": "房间里面热得很。",
+          "pinyin": "Fángjiān lǐmiàn rè de hěn.",
+          "en": "It's really hot inside the room."
+        },
+        {
+          "zh": "我觉得爬山累得很。",
+          "pinyin": "Wǒ juéde pá shān lèi de hěn.",
+          "en": "I think mountain climbing is really tiring."
+        }
+      ]
+    },
+    {
+      "title_zh": "量词重叠",
+      "title_en": "Reduplication of Measure Words",
+      "explanation": "汉语中很多量词可以重叠，用来强调在某个范围内的每个成员都具有某种特征，后面一般用“都”。In Chinese, many measure words can be reduplicated to emphasize that each member within a certain scope has a certain characteristic. The word “都” is usually used after them.",
+      "examples": [
+        {
+          "zh": "这些照片张张都非常好看。（=每张照片都非常好看。）",
+          "pinyin": "Zhèxiē zhàopiàn zhāngzhāng dōu fēicháng hǎokàn.",
+          "en": "Every single one of these photos is very pretty."
+        },
+        {
+          "zh": "这些苹果个个都很大。（=每个苹果都很大。）",
+          "pinyin": "Zhèxiē píngguǒ gègè dōu hěn dà.",
+          "en": "Every single one of these apples is very big."
+        },
+        {
+          "zh": "我想出去拍照，但是天天下雨。（=每天都下雨。）",
+          "pinyin": "Wǒ xiǎng chūqù pāizhào, dànshì tiāntiān xià yǔ.",
+          "en": "I want to go out to take photos, but it rains every day."
+        }
+      ]
+    },
+    {
+      "title_zh": "存现句（3）",
+      "title_en": "Existential Sentences (3)",
+      "explanation": "汉语中，叙述某个处所有人、事物出现或消失，可以用存现句。基本结构：处所词语+动词+趋向补语/结果补语+（动态助词）+数量短语+人/物。In Chinese, existential sentences are used to describe the appearance or disappearance of people or things in a certain place. Basic structure: Locative Word/Phrase+Verb+Complement of Direction/Complement of Result+(Aspect Particle)+Numeral-Measure Word Phrase+Person/Thing.",
+      "examples": [
+        {
+          "zh": "后边走过去两个人。",
+          "pinyin": "Hòubiān zǒu guòqù liǎng ge rén.",
+          "en": "Two people walked past behind."
+        },
+        {
+          "zh": "前面开过来很多车。",
+          "pinyin": "Qiánmiàn kāi guòlái hěn duō chē.",
+          "en": "Many cars drove over from the front."
+        },
+        {
+          "zh": "楼上下来了几个人。",
+          "pinyin": "Lóushàng xiàlái le jǐ ge rén.",
+          "en": "A few people came down from upstairs."
+        }
+      ]
+    },
+    {
+      "title_zh": "紧缩复句“……了……就……”",
+      "title_en": "Contracted Complex Sentence “……了……就……”",
+      "explanation": "紧缩复句“……了……就……”表示两个动作行为紧接着发生。如果第二个动作行为也已经完成，则需要在句尾再加一个“了”。基本结构：动词₁+了……就+动词₂……。The contracted complex sentence “……了……就……” indicates that two actions occur in immediate succession. If the second action is also completed, another “了” should be added at the end of the sentence. Basic structure: Verb₁+了……就+Verb₂…….",
+      "examples": [
+        {
+          "zh": "你听完了音乐会就来我家吃饭。",
+          "pinyin": "Nǐ tīng wán le yīnyuèhuì jiù lái wǒ jiā chīfàn.",
+          "en": "Come to my house for dinner right after you finish listening to the concert."
+        },
+        {
+          "zh": "我吃了早饭就去学校了。",
+          "pinyin": "Wǒ chī le zǎofàn jiù qù xuéxiào le.",
+          "en": "I went to school right after eating breakfast."
+        },
+        {
+          "zh": "昨天我们下了课就回家了。",
+          "pinyin": "Zuótiān wǒmen xià le kè jiù huí jiā le.",
+          "en": "Yesterday we went home right after class ended."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures.",
+      "items": [
+        {
+          "num": "Picture 1 (top-left: two hikers on a mountain peak)",
+          "question": "Match picture 1 with A 太阳 / B 爬山 / C 鞋 / D 拍照 / E 音乐 / F 树",
+          "answer": "B",
+          "filled_sentence": "B 爬山 (pá shān)",
+          "note": "Shows mountain climbing."
+        },
+        {
+          "num": "Picture 2 (top-middle: pair of white sneakers)",
+          "question": "Match picture 2 with A 太阳 / B 爬山 / C 鞋 / D 拍照 / E 音乐 / F 树",
+          "answer": "C",
+          "filled_sentence": "C 鞋 (xié)",
+          "note": "Shows shoes."
+        },
+        {
+          "num": "Picture 3 (top-right: large green tree on grass)",
+          "question": "Match picture 3 with A 太阳 / B 爬山 / C 鞋 / D 拍照 / E 音乐 / F 树",
+          "answer": "F",
+          "filled_sentence": "F 树 (shù)",
+          "note": "Shows a tree."
+        },
+        {
+          "num": "Picture 4 (bottom-left: bright sun at sunset)",
+          "question": "Match picture 4 with A 太阳 / B 爬山 / C 鞋 / D 拍照 / E 音乐 / F 树",
+          "answer": "A",
+          "filled_sentence": "A 太阳 (tàiyáng)",
+          "note": "Shows the sun."
+        },
+        {
+          "num": "Picture 5 (bottom-middle: hands holding a phone taking a photo)",
+          "question": "Match picture 5 with A 太阳 / B 爬山 / C 鞋 / D 拍照 / E 音乐 / F 树",
+          "answer": "D",
+          "filled_sentence": "D 拍照 (pāizhào)",
+          "note": "Shows taking a photo with a phone."
+        },
+        {
+          "num": "Picture 6 (bottom-right: musical notes on a staff)",
+          "question": "Match picture 6 with A 太阳 / B 爬山 / C 鞋 / D 拍照 / E 音乐 / F 树",
+          "answer": "E",
+          "filled_sentence": "E 音乐 (yīnyuè)",
+          "note": "Shows music notation."
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况对话。Work in pairs and have a dialogue based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你对什么事情感兴趣？为什么？What are you interested in? Why?",
+          "answer": "我对拍照很感兴趣，因为拍照可以留下好看的照片。",
+          "filled_sentence": "我对爬山和音乐都很感兴趣。",
+          "note": "Oral pair-work prompt; sample response provided."
+        },
+        {
+          "num": "2",
+          "question": "你手机里最满意的照片是哪张？为什么？Which photo on your cell phone are you most satisfied with, and why?",
+          "answer": "我最满意的是上次爬山的时候照的那张照片，因为那天的太阳和树都很漂亮。",
+          "filled_sentence": "我手机里最满意的照片是和朋友一起大笑的那张。",
+          "note": "Oral pair-work prompt; sample response provided."
+        }
+      ]
+    },
+    {
+      "section": "课文 1 听力练习 Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "今天天气怎么样？（ ） A 阴天  B 很热  C 晴天",
+          "answer": "C",
+          "filled_sentence": "C 晴天",
+          "note": "Bai Jiayue says: 今天终于晴了。"
+        },
+        {
+          "num": "2",
+          "question": "白家月为什么要给王一雪打电话？（ ） A 找她吃饭  B 问她天气  C 找她爬山",
+          "answer": "C",
+          "filled_sentence": "C 找她爬山",
+          "note": "She says: 要不要叫一雪姐一起去？"
+        }
+      ]
+    },
+    {
+      "section": "课文 1 问答 Text 1 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月觉得爬山怎么样？",
+          "answer": "她觉得爬山很好，又能锻炼身体，又能照好看的照片。",
+          "filled_sentence": "白家月觉得爬山又能锻炼身体，又能照好看的照片。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文要带什么东西？",
+          "answer": "带点儿水和吃的。",
+          "filled_sentence": "李文要带点儿水和吃的。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "白家月要先回去做什么？",
+          "answer": "回去穿上运动鞋，拿上大衣。",
+          "filled_sentence": "白家月要先回去穿上运动鞋，拿上大衣。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习 Grammar 1 Practice",
+      "prompt": "改写句子。Rewrite the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "这里的东西很贵，我什么也不想买。",
+          "answer": "这里的东西贵得很，我什么也不想买。",
+          "filled_sentence": "这里的东西贵得很，我什么也不想买。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "超市里的水果特别多，想吃什么有什么。",
+          "answer": "超市里的水果多得很，想吃什么有什么。",
+          "filled_sentence": "超市里的水果多得很，想吃什么有什么。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我好多天没看见他了，他这个月非常忙。",
+          "answer": "我好多天没看见他了，他这个月忙得很。",
+          "filled_sentence": "我好多天没看见他了，他这个月忙得很。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文 2 听力练习 Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪和白家月在做什么？（ ） A 拍照  B 买相机  C 看照片",
+          "answer": "C",
+          "filled_sentence": "C 看照片",
+          "note": "They are looking at Wang Yixue's photos."
+        },
+        {
+          "num": "2",
+          "question": "白家月和王一飞都喜欢做什么？（ ） A 拍照  B 爬山  C 比较拍照水平",
+          "answer": "A",
+          "filled_sentence": "A 拍照",
+          "note": "Both Wang Yifei and Bai Jiayue like taking photos."
+        }
+      ]
+    },
+    {
+      "section": "课文 2 问答 Text 2 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月喜欢哪张照片？为什么？",
+          "answer": "她喜欢王一雪大笑的那张，因为看起来很漂亮。",
+          "filled_sentence": "白家月喜欢王一雪大笑的那张照片，因为看起来很漂亮。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "王一雪为什么不喜欢这张照片？",
+          "answer": "因为她觉得有点儿难看，那时候她不知道一飞在给她照相。",
+          "filled_sentence": "因为她觉得有点儿难看，而且不知道一飞在给她照相。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "爬山的时候，白家月打算做什么？",
+          "answer": "打算给王一雪照几张照片。",
+          "filled_sentence": "爬山的时候，白家月打算给王一雪照几张照片。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习 Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你喜欢哪个菜？ B：________________。（个）",
+          "answer": "这些菜个个都很好吃 / 我个个都喜欢",
+          "filled_sentence": "B：这些菜个个都很好吃。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你觉得这些衣服怎么样？ B：________________。（件）",
+          "answer": "这些衣服件件都很漂亮",
+          "filled_sentence": "B：这些衣服件件都很漂亮。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：你今年回北京过年吗？ B：________________。（年）",
+          "answer": "我年年都回北京过年",
+          "filled_sentence": "B：回，我年年都回北京过年。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文 3 听力练习 Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月和王一雪在做什么？（ ） A 拍照  B 看鸟  C 找手机",
+          "answer": "A",
+          "filled_sentence": "A 拍照",
+          "note": "They are taking photos on the hill."
+        },
+        {
+          "num": "2",
+          "question": "拍照的时候，白家月让王一雪干什么？（ ） A 看着她  B 看着鸟  C 想干什么就干什么",
+          "answer": "C",
+          "filled_sentence": "C 想干什么就干什么",
+          "note": "Bai Jiayue says: 你不用看着我，想干什么都可以。"
+        }
+      ]
+    },
+    {
+      "section": "课文 3 问答 Text 3 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪想站在哪儿拍照？",
+          "answer": "想站在那些树中间。",
+          "filled_sentence": "王一雪想站在那些树中间拍照。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "白家月为什么要等一下再照？",
+          "answer": "因为后边走过去两个人。",
+          "filled_sentence": "因为后边走过去两个人。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "白家月的手机怎么了？",
+          "answer": "手机没电了。",
+          "filled_sentence": "白家月的手机没电了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习 Grammar 3 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "教室里________________。",
+          "answer": "走进来几个学生 / 走出去一位老师",
+          "filled_sentence": "教室里走进来几个学生。",
+          "note": "Existential sentence."
+        },
+        {
+          "num": "2",
+          "question": "________________一个人。",
+          "answer": "前面走过来 / 门外站着",
+          "filled_sentence": "前面走过来一个人。",
+          "note": "Existential sentence."
+        },
+        {
+          "num": "3",
+          "question": "________________飞过来________________。",
+          "answer": "树上 / 几只小鸟",
+          "filled_sentence": "树上飞过来几只小鸟。",
+          "note": "Existential sentence."
+        }
+      ]
+    },
+    {
+      "section": "课文 4 听力练习 Text 4 Listening",
+      "prompt": "听两遍课文，选择正确答案。Listen to the text twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪觉得照片怎么样？（ ） A 她还没看到  B 每张都很漂亮  C 没有一飞照得好",
+          "answer": "B",
+          "filled_sentence": "B 每张都很漂亮",
+          "note": "Text 4 says: 张张都很漂亮。"
+        },
+        {
+          "num": "2",
+          "question": "王一雪送给白家月什么了？（ ） A 一些照片  B 一张门票  C 她做的中国菜",
+          "answer": "B",
+          "filled_sentence": "B 一张门票",
+          "note": "Text 4 says: 我送你一张明天下午音乐会的门票。"
+        }
+      ]
+    },
+    {
+      "section": "课文 4 问答 Text 4 Questions",
+      "prompt": "朗读课文，读后回答问题。Read the text and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪觉得白家月的拍照水平怎么样？",
+          "answer": "很高，比王一飞的拍照水平高。",
+          "filled_sentence": "王一雪觉得白家月的拍照水平比王一飞高。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "音乐会什么时候结束？",
+          "answer": "七点多结束。",
+          "filled_sentence": "音乐会明天下午七点多结束。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "听完音乐会，白家月可能做什么？",
+          "answer": "去王一雪家吃饭，尝尝她做的中国菜。",
+          "filled_sentence": "听完音乐会，白家月可能去王一雪家吃饭。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 4 练习 Grammar 4 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "爸爸每次上了飞机就________________。",
+          "answer": "睡觉 / 看书",
+          "filled_sentence": "爸爸每次上了飞机就睡觉。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "今天我没吃早饭，所以下了课就________________。",
+          "answer": "去吃饭了",
+          "filled_sentence": "今天我没吃早饭，所以下了课就去吃饭了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我今天有点儿不舒服，________________。",
+          "answer": "下了班就回家休息了",
+          "filled_sentence": "我今天有点儿不舒服，下了班就回家休息了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：选词填空 Comprehensive Exercises: Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "他的拍照______比我高多了。（A 照  B 干  C 水平  D 难看  E 收到）",
+          "answer": "C",
+          "filled_sentence": "他的拍照水平比我高多了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我______了一封学校的邮件。（A 照  B 干  C 水平  D 难看  E 收到）",
+          "answer": "E",
+          "filled_sentence": "我收到了一封学校的邮件。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "明天又是星期天，我不知道应该______什么。（A 照  B 干  C 水平  D 难看  E 收到）",
+          "answer": "B",
+          "filled_sentence": "明天又是星期天，我不知道应该干什么。",
+          "note": "Xiaoyu's Tip: “又” indicates the situation repeats regularly."
+        },
+        {
+          "num": "4",
+          "question": "我还没准备好呢，我看着你的时候你再______。（A 照  B 干  C 水平  D 难看  E 收到）",
+          "answer": "A",
+          "filled_sentence": "我还没准备好呢，我看着你的时候你再照。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "我觉得前两张照片好看，第三张有点儿______，你选前两张吧。（A 照  B 干  C 水平  D 难看  E 收到）",
+          "answer": "D",
+          "filled_sentence": "我觉得前两张照片好看，第三张有点儿难看，你选前两张吧。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：他们的飞机到了吗？ B：______到了，晚点了五个多小时。（A 结束  B 总是  C 终于  D 感兴趣  E 比较）",
+          "answer": "C",
+          "filled_sentence": "B：终于到了，晚点了五个多小时。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：为什么我照的照片______不好看？ B：我姐姐会拍照，我让她教教你。（A 结束  B 总是  C 终于  D 感兴趣  E 比较）",
+          "answer": "B",
+          "filled_sentence": "A：为什么我照的照片总是不好看？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：喂，你在哪儿？怎么没接电话？ B：我在看电影呢，还有十分钟就______了。（A 结束  B 总是  C 终于  D 感兴趣  E 比较）",
+          "answer": "A",
+          "filled_sentence": "B：我在看电影呢，还有十分钟就结束了。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：假期我想去北京，也想去上海，不知道怎么选。 B：我帮你______一下。（A 结束  B 总是  C 终于  D 感兴趣  E 比较）",
+          "answer": "E",
+          "filled_sentence": "B：我帮你比较一下。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：我有两张音乐会的票，咱们一起去吧。 B：我对音乐不______。家月喜欢，你问问她。（A 结束  B 总是  C 终于  D 感兴趣  E 比较）",
+          "answer": "D",
+          "filled_sentence": "B：我对音乐不感兴趣。家月喜欢，你问问她。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：看图描述 Comprehensive Exercises: Picture Description",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：我______一本书，是你买的吗？ B：对，我昨天看了一个电影，特别好看，所以我______就上网买了这本书。 A：你这么说，我也对______了。 B：你一定会喜欢的。",
+          "answer": "看到（发现） / 看完了电影 / 这本书感兴趣",
+          "filled_sentence": "A：我看到一本书，是你买的吗？ B：对，我昨天看了一个电影，特别好看，所以我看完了电影就上网买了这本书。 A：你这么说，我也对这本书感兴趣了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：这些照片______好看得很。都是你照的吗？ B：对，我喜欢______，但是经常没时间出去。 A：你的水平很高啊，下次给我照几张。 B：我今天也带着相机呢，咱们______。",
+          "answer": "张张都 / 拍照（照相） / 现在就去拍照吧",
+          "filled_sentence": "A：这些照片张张都好看得很。都是你照的吗？ B：对，我喜欢拍照，但是经常没时间出去。 B：我今天也带着相机呢，咱们现在就去拍照吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：假期______过得这么快，还有两天就要______了。 B：是啊，我真想______都休息。 A：邮箱（yōuxiāng, email address）里______一封新邮件，我看看。 B：别看了，现在是假期，不应该工作。",
+          "answer": "怎么 / 结束 / 天天 / 收到（来）了",
+          "filled_sentence": "A：假期怎么过得这么快，还有两天就要结束了。 B：是啊，我真想天天都休息。 A：邮箱里来了一封新邮件，我看看。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 Classroom Activity: Pair Work",
+      "prompt": "两人一组，互相问答，完成表格。在交流中，需要介绍自己的兴趣爱好并说明原因，同时尽量多使用本课所学的词语和语言点。Work in pairs. Ask each other questions to complete the table.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你对拍照感兴趣吗？为什么？",
+          "answer": "我对拍照感兴趣，因为能留下好看的照片。",
+          "filled_sentence": "我对拍照感兴趣，因为我觉得拍照很有意思。",
+          "note": "Oral pair-work table."
+        },
+        {
+          "num": "2",
+          "question": "天气好的时候，你会去爬山吗？为什么？",
+          "answer": "会的，因为爬山又能锻炼身体，又能看漂亮的风景。",
+          "filled_sentence": "天气好的时候我会去爬山，因为可以锻炼身体。",
+          "note": "Oral pair-work table."
+        },
+        {
+          "num": "3",
+          "question": "你喜欢听什么样的音乐？为什么？",
+          "answer": "我喜欢听安静的音乐，因为听的时候觉得很舒服。",
+          "filled_sentence": "我喜欢听中国音乐，因为很好听。",
+          "note": "Oral pair-work table."
+        },
+        {
+          "num": "4",
+          "question": "你最近（zuìjìn, recently）做的有意思的事情是什么？",
+          "answer": "我最近去爬山了，还听了一场音乐会。",
+          "filled_sentence": "我最近和朋友一起去爬山拍照了。",
+          "note": "Oral pair-work table."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: “又”在这个句子中表示这个情况规律性地重复出现。In this sentence, “又” indicates that the situation repeats regularly.",
+    "小语的彩蛋 Xiaoyu's Bonus Content 5-1: 大银幕上的中国故事 Chinese Stories on the Big Screen"
+  ]
+}

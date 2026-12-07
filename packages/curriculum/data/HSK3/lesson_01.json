@@ -1,0 +1,888 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 1,
+  "title_zh": "我们去机场接你们",
+  "title_en": "We will pick you up at the airport",
+  "objectives": [
+    {
+      "zh": "能听懂并使用多项定语描述人或事物的特征。",
+      "en": "Be able to understand and use multiple attributives to describe the characteristics of people or things."
+    },
+    {
+      "zh": "能听懂并解决物品丢失的问题。",
+      "en": "Be able to understand and handle situations involving lost items."
+    },
+    {
+      "zh": "掌握疑问代词的用法，能表达不确定的人、事物或地方等信息。",
+      "en": "Master the use of interrogative pronouns to express information about uncertain people, things, or places."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "pos": "v.",
+      "english": "think; consider",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "像",
+      "pinyin": "xiàng",
+      "pos": "v.",
+      "english": "be like",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "zhǎng",
+      "pos": "v.",
+      "english": "grow; develop",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "身高",
+      "pinyin": "shēngāo",
+      "pos": "n.",
+      "english": "height",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "pos": "m.",
+      "english": "meter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "瘦",
+      "pinyin": "shòu",
+      "pos": "adj.",
+      "english": "thin",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": "v.",
+      "english": "meet; pick up",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "行李",
+      "pinyin": "xíngli",
+      "pos": "n.",
+      "english": "luggage",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "pos": "v.",
+      "english": "lose",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "箱子",
+      "pinyin": "xiāngzi",
+      "pos": "n.",
+      "english": "case; trunk",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "pos": "n.",
+      "english": "number",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "adv.",
+      "english": "seemingly",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "pos": "adj.",
+      "english": "important",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "着急",
+      "pinyin": "zháojí",
+      "pos": "adj.",
+      "english": "worried",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "护照",
+      "pinyin": "hùzhào",
+      "pos": "n.",
+      "english": "passport",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "服务台",
+      "pinyin": "fúwùtái",
+      "pos": "n.",
+      "english": "service desk",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "pos": "mod.",
+      "english": "should",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "pos": "v.",
+      "english": "stand",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "中间",
+      "pinyin": "zhōngjiān",
+      "pos": "n.",
+      "english": "middle",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "短",
+      "pinyin": "duǎn",
+      "pos": "adj.",
+      "english": "short (in length)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "头发",
+      "pinyin": "tóufa",
+      "pos": "n.",
+      "english": "hair",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "年轻",
+      "pinyin": "niánqīng",
+      "pos": "adj.",
+      "english": "young",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "pos": "v.",
+      "english": "discover; find",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不见",
+      "pinyin": "bújiàn",
+      "pos": "v.",
+      "english": "be lost",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "pos": "v.",
+      "english": "take; bring; have",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "帮助",
+      "pinyin": "bāngzhù",
+      "pos": "v.",
+      "english": "help",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "pos": "n.",
+      "english": "photo",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在家里，刘明和王一雪在沙发上聊天儿。At home, Liu Ming and Wang Yixue were chatting on the sofa.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "这是杨同乐吗？他怎么跟白家月在一起？",
+          "pinyin": "Zhè shì Yáng Tónglè ma? Tā zěnme gēn Bái Jiāyuè zài yìqǐ?",
+          "english": "Is this Yang Tongle? Why is he with Bai Jiayue?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "他不是杨同乐，他叫李文，是白家月的好朋友。",
+          "pinyin": "Tā bú shì Yáng Tónglè, tā jiào Lǐ Wén, shì Bái Jiāyuè de hǎo péngyou.",
+          "english": "He's not Yang Tongle. His name is Li Wen, and he is Bai Jiayue's good friend."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "我还以为是同乐呢，他们看上去有点儿像。",
+          "pinyin": "Wǒ hái yǐwéi shì Tónglè ne, tāmen kàn shàngqù yǒudiǎnr xiàng.",
+          "english": "I thought it was Tongle—they look a bit alike."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "是长得有点儿像，但是他比同乐高，身高有一米八。",
+          "pinyin": "Shì zhǎng de yǒudiǎnr xiàng, dànshì tā bǐ Tónglè gāo, shēngāo yǒu yì mǐ bā.",
+          "english": "They do look a bit alike, but he is taller than Tongle—he is 1.8 meters tall."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "看起来也比同乐瘦一点儿。",
+          "pinyin": "Kàn qǐlái yě bǐ Tónglè shòu yìdiǎnr.",
+          "english": "He also looks a little thinner than Tongle."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "下个星期家月和李文要来北京，我去机场接他们。",
+          "pinyin": "Xià ge xīngqī Jiāyuè hé Lǐ Wén yào lái Běijīng, wǒ qù jīchǎng jiē tāmen.",
+          "english": "Next week Jiayue and Li Wen are coming to Beijing, and I'm going to the airport to pick them up."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "他们哪天到北京？我跟你一起去机场接他们吧。",
+          "pinyin": "Tāmen nǎ tiān dào Běijīng? Wǒ gēn nǐ yìqǐ qù jīchǎng jiē tāmen ba.",
+          "english": "Which day are they arriving in Beijing? Let me go with you to the airport to pick them up."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在机场，李文和白家月在行李领取处。At the airport, Li Wen and Bai Jiayue were at baggage claim.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我的行李怎么还没出来？是不是丢了？",
+          "pinyin": "Wǒ de xíngli zěnme hái méi chūlái? Shì bu shì diū le?",
+          "english": "Why hasn't my luggage come out yet? Could it be lost?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "你的行李箱是什么样的？",
+          "pinyin": "Nǐ de xínglixiāng shì shénmeyàng de?",
+          "english": "What does your suitcase look like?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "是一个黑色的箱子，上面写着我的名字和电话号码。",
+          "pinyin": "Shì yí ge hēisè de xiāngzi, shàngmiàn xiě zhe wǒ de míngzi hé diànhuà hàomǎ.",
+          "english": "It's a black suitcase with my name and phone number written on it."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我好像在哪儿看到过这个箱子，是不是有人拿错了？",
+          "pinyin": "Wǒ hǎoxiàng zài nǎr kàndào guo zhège xiāngzi, shì bu shì yǒurén ná cuò le?",
+          "english": "I think I saw this suitcase somewhere—could someone have taken it by mistake?"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我们快找谁问一下吧，箱子里有不少重要的东西。",
+          "pinyin": "Wǒmen kuài zhǎo shéi wèn yíxià ba, xiāngzi lǐ yǒu bùshǎo zhòngyào de dōngxi.",
+          "english": "Let's quickly find someone to ask; there are quite a few important things in the suitcase."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "别着急，我们拿着护照和机票，去服务台问问吧。",
+          "pinyin": "Bié zháojí, wǒmen ná zhe hùzhào hé jīpiào, qù fúwùtái wènwen ba.",
+          "english": "Don't worry, let's take our passports and plane tickets and go ask at the service desk."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在机场大厅，刘明和王一雪接机。In the airport arrival hall, Liu Ming and Wang Yixue were waiting to meet their friends.",
+      "lines": [
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "飞机早就到了，你看见白家月他们了吗？",
+          "pinyin": "Fēijī zǎo jiù dào le, nǐ kànjiàn Bái Jiāyuè tāmen le ma?",
+          "english": "The plane arrived a long time ago. Have you seen Bai Jiayue and Li Wen?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "没有，他们应该快出来了。",
+          "pinyin": "Méiyǒu, tāmen yīnggāi kuài chūlái le.",
+          "english": "No, they should be coming out soon."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "我们站到中间去吧，这样他们好找一些。",
+          "pinyin": "Wǒmen zhàn dào zhōngjiān qù ba, zhèyàng tāmen hǎo zhǎo yìxiē.",
+          "english": "Let's stand in the middle; that way it'll be easier for them to find us."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "你看那个高个子的人是李文吗？",
+          "pinyin": "Nǐ kàn nàge gāo gèzi de rén shì Lǐ Wén ma?",
+          "english": "Look, is that tall person Li Wen?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "你说的是哪个？那个穿着黑衣服的短头发的年轻人？",
+          "pinyin": "Nǐ shuō de shì nǎge? Nàge chuān zhe hēi yīfu de duǎn tóufa de niánqīngrén?",
+          "english": "Which one do you mean? That young person wearing black clothes with short hair?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "对，那个人就是李文！你看，家月在他后面呢。",
+          "pinyin": "Duì, nàge rén jiù shì Lǐ Wén! Nǐ kàn, Jiāyuè zài tā hòumiàn ne.",
+          "english": "Yes, that person is Li Wen! Look, Jiayue is behind him."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在宾馆房间，李文在写日记。In the hotel room, Li Wen was writing in his diary.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "昨天我到北京了。虽然路上花了十几个小时，但是跟家月坐在一起，我觉得时间过得很快。到机场的时候，家月发现行李箱不见了，我带她去服务台，帮助她找到了行李箱。走出机场的时候，已经八点多了，我们一出来就看见了王老师的姐姐，她看起来比照片上年轻。晚上，一雪姐带我们去吃了一家很好吃的中国菜。",
+          "pinyin": "Zuótiān wǒ dào Běijīng le. Suīrán lùshang huā le shí jǐ ge xiǎoshí, dànshì gēn Jiāyuè zuò zài yìqǐ, wǒ juéde shíjiān guò de hěn kuài. Dào jīchǎng de shíhou, Jiāyuè fāxiàn xínglixiāng bújiàn le, wǒ dài tā qù fúwùtái, bāngzhù tā zhǎodào le xínglixiāng. Zǒuchū jīchǎng de shíhou, yǐjīng bā diǎn duō le, wǒmen yì chūlái jiù kànjiàn le Wáng lǎoshī de jiějie, tā kàn qǐlái bǐ zhàopiàn shàng niánqīng. Wǎnshang, Yīxuě jiě dài wǒmen qù chī le yì jiā hěn hǎochī de Zhōngguócài.",
+          "english": "Yesterday I arrived in Beijing. Although the trip took over ten hours, sitting together with Jiayue made me feel like time passed very quickly. When we arrived at the airport, Jiayue discovered her suitcase was missing. I took her to the service desk and helped her find it. When we walked out of the airport, it was already past eight o'clock. As soon as we came out, we saw Teacher Wang's older sister; she looks younger than in the photos. In the evening, Sister Yixue took us to eat at a very delicious Chinese restaurant."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定短语“看上去/看起来”",
+      "title_en": "Set Phrases “看上去/看起来”",
+      "explanation": "固定短语“看上去”与“看起来”，可用来描述某人或某物的外观或状态。The set phrases “看上去” and “看起来” can be used to describe the appearance or condition of a person or an object.",
+      "examples": [
+        {
+          "zh": "他们看上去有点儿像。",
+          "pinyin": "Tāmen kàn shàngqù yǒudiǎnr xiàng.",
+          "en": "They look a bit alike."
+        },
+        {
+          "zh": "这些菜看起来都很好吃。",
+          "pinyin": "Zhèxiē cài kàn qǐlái dōu hěn hǎochī.",
+          "en": "These dishes all look very delicious."
+        },
+        {
+          "zh": "那个新来的老师看上去很年轻。",
+          "pinyin": "Nàge xīn lái de lǎoshī kàn shàngqù hěn niánqīng.",
+          "en": "That newly arrived teacher looks very young."
+        }
+      ]
+    },
+    {
+      "title_zh": "疑问代词的非疑问用法（1）",
+      "title_en": "Non-Interrogative Use of Interrogative Pronouns (1)",
+      "explanation": "疑问代词“哪儿”、“什么”、“谁”、“哪”等用在陈述句中，表示不知道或不需要指明的地点、事物或人等。Interrogative pronouns such as “哪儿”, “什么”, “谁”, and “哪” can be used in declarative sentences to indicate unspecified places, things, or people.",
+      "examples": [
+        {
+          "zh": "我好像在哪儿看到过这个箱子。",
+          "pinyin": "Wǒ hǎoxiàng zài nǎr kàndào guo zhège xiāngzi.",
+          "en": "I think I saw this suitcase somewhere."
+        },
+        {
+          "zh": "你吃点儿什么再走吧。",
+          "pinyin": "Nǐ chī diǎnr shénme zài zǒu ba.",
+          "en": "Eat something before you leave."
+        },
+        {
+          "zh": "我们哪天一起去踢足球吧。",
+          "pinyin": "Wǒmen nǎ tiān yìqǐ qù tī zúqiú ba.",
+          "en": "Let's go play soccer together someday."
+        }
+      ]
+    },
+    {
+      "title_zh": "多项定语",
+      "title_en": "Multiple Attributives",
+      "explanation": "名词性中心语的前面可以同时有多个定语，这些定语一般按照时间/处所、动作/状态、特点的顺序进行排列，数量短语或指量短语位置比较灵活，可以放在表示动作或状态的定语的前面或者后面。A nominal head can be modified by multiple attributives simultaneously. They are generally arranged in the order of time/location, action/state, and characteristic. The position of numeral-measure word phrases or demonstrative-measure word phrases is relatively flexible; they can be placed either before or after the attributive indicating an action or state.",
+      "examples": [
+        {
+          "zh": "李文是那个穿着黑衣服的短头发的年轻人吗？",
+          "pinyin": "Lǐ Wén shì nàge chuān zhe hēi yīfu de duǎn tóufa de niánqīngrén ma?",
+          "en": "Is Li Wen that young person wearing black clothes with short hair?"
+        },
+        {
+          "zh": "昨天和家月一起看电影的两个人是我的朋友。",
+          "pinyin": "Zuótiān hé Jiāyuè yìqǐ kàn diànyǐng de liǎng ge rén shì wǒ de péngyou.",
+          "en": "The two people who watched a movie with Jiayue yesterday are my friends."
+        },
+        {
+          "zh": "我那件新买的白色的衣服在哪儿？",
+          "pinyin": "Wǒ nà jiàn xīn mǎi de báisè de yīfu zài nǎr?",
+          "en": "Where is that new white shirt I bought?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words/phrases with the pictures.",
+      "items": [
+        {
+          "num": "Picture 1 (top-left: back of person with long hair)",
+          "question": "Match picture 1 with A 照片 / B 行李箱 / C 头发 / D 身高 / E 护照 / F 接人",
+          "answer": "C",
+          "filled_sentence": "C 头发 (tóufa)",
+          "note": "Shows long hair from behind."
+        },
+        {
+          "num": "Picture 2 (top-middle: wall of framed photos)",
+          "question": "Match picture 2 with A 照片 / B 行李箱 / C 头发 / D 身高 / E 护照 / F 接人",
+          "answer": "A",
+          "filled_sentence": "A 照片 (zhàopiàn)",
+          "note": "Shows a wall of photos."
+        },
+        {
+          "num": "Picture 3 (top-right: man greeting arriving traveler)",
+          "question": "Match picture 3 with A 照片 / B 行李箱 / C 头发 / D 身高 / E 护照 / F 接人",
+          "answer": "F",
+          "filled_sentence": "F 接人 (jiē rén)",
+          "note": "Shows meeting/picking someone up."
+        },
+        {
+          "num": "Picture 4 (bottom-left: two boys standing against a height chart)",
+          "question": "Match picture 4 with A 照片 / B 行李箱 / C 头发 / D 身高 / E 护照 / F 接人",
+          "answer": "D",
+          "filled_sentence": "D 身高 (shēngāo)",
+          "note": "Shows measuring height."
+        },
+        {
+          "num": "Picture 5 (bottom-middle: red and green suitcases)",
+          "question": "Match picture 5 with A 照片 / B 行李箱 / C 头发 / D 身高 / E 护照 / F 接人",
+          "answer": "B",
+          "filled_sentence": "B 行李箱 (xínglixiāng)",
+          "note": "Shows two rolling suitcases."
+        },
+        {
+          "num": "Picture 6 (bottom-right: hand holding a passport and tickets)",
+          "question": "Match picture 6 with A 照片 / B 行李箱 / C 头发 / D 身高 / E 护照 / F 接人",
+          "answer": "E",
+          "filled_sentence": "E 护照 (hùzhào)",
+          "note": "Shows a passport with boarding passes."
+        }
+      ]
+    },
+    {
+      "section": "热身 Warm-Up 2",
+      "prompt": "两人一组，根据实际情况对话。Work in pairs and have a dialogue based on real-life situations.",
+      "items": [
+        {
+          "num": "1",
+          "question": "在机场，你的护照/机票/行李丢了，你会怎么做？If you lost your passport, plane ticket, or luggage at the airport, what would you do?",
+          "answer": "我会拿着护照和机票去服务台问问，请工作人员帮助我找。",
+          "filled_sentence": "我会先去服务台问问，看看有没有人看到我的行李/护照。",
+          "note": "Oral pair-work prompt; sample response provided."
+        },
+        {
+          "num": "2",
+          "question": "公司让你去机场接人，你没见过这个人，你会怎么做？If your company sent you to pick someone up at the airport and you'd never met this person before, what would you do?",
+          "answer": "我会先问他/她长什么样、穿什么颜色的衣服，或者拿一张照片。",
+          "filled_sentence": "我会先看他的照片，或者问清楚他穿什么衣服、有多高。",
+          "note": "Oral pair-work prompt; sample response provided."
+        }
+      ]
+    },
+    {
+      "section": "课文 1 听力练习 Text 1 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明和王一雪在做什么？（ ） A 看电视  B 看手机  C 去机场",
+          "answer": "B",
+          "filled_sentence": "B 看手机",
+          "note": "They are looking at a photo on a phone on the sofa."
+        },
+        {
+          "num": "2",
+          "question": "刘明跟王一雪一起去机场做什么？（ ） A 坐飞机  B 找朋友  C 接白家月",
+          "answer": "C",
+          "filled_sentence": "C 接白家月",
+          "note": "They are going to the airport to pick up Bai Jiayue (and Li Wen)."
+        }
+      ]
+    },
+    {
+      "section": "课文 1 问答 Text 1 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明为什么以为李文是杨同乐？",
+          "answer": "因为他们看上去有点儿像。",
+          "filled_sentence": "因为刘明觉得李文和杨同乐看上去有点儿像。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文长什么样？",
+          "answer": "他长得有点儿像杨同乐，但是比同乐高，身高有一米八，看起来也比同乐瘦一点儿。",
+          "filled_sentence": "李文身高有一米八，比杨同乐高，也比杨同乐瘦一点儿。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "白家月什么时候来中国？",
+          "answer": "下个星期。",
+          "filled_sentence": "白家月下个星期来北京（中国）。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 1 练习 Grammar 1 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "你________________长得更像你妈妈。",
+          "answer": "看上去 / 看起来",
+          "filled_sentence": "你看上去/看起来长得更像你妈妈。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "你________________，好好休息一下吧。",
+          "answer": "看上去很累 / 看起来很累",
+          "filled_sentence": "你看上去/看起来很累，好好休息一下吧。",
+          "note": "Sample answer."
+        },
+        {
+          "num": "3",
+          "question": "你怎么了？今天________________。",
+          "answer": "看起来不太高兴 / 看上去有点儿着急",
+          "filled_sentence": "你怎么了？今天看起来不太高兴。",
+          "note": "Sample answer."
+        }
+      ]
+    },
+    {
+      "section": "课文 2 听力练习 Text 2 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文和白家月在机场做什么？（ ） A 等箱子  B 等同学  C 等王一雪",
+          "answer": "A",
+          "filled_sentence": "A 等箱子",
+          "note": "They are at baggage claim waiting for Bai Jiayue's suitcase."
+        },
+        {
+          "num": "2",
+          "question": "白家月为什么很着急？（ ） A 护照丢了  B 行李箱丢了  C 拿错行李箱了",
+          "answer": "B",
+          "filled_sentence": "B 行李箱丢了",
+          "note": "Her suitcase hasn't come out and has important things in it."
+        }
+      ]
+    },
+    {
+      "section": "课文 2 问答 Text 2 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月的箱子是什么样的？",
+          "answer": "是一个黑色的箱子，上面写着她的名字和电话号码。",
+          "filled_sentence": "白家月的箱子是一个黑色的箱子，上面写着她的名字和电话号码。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "李文看到过白家月的箱子吗？",
+          "answer": "他好像在哪儿看到过这个箱子。",
+          "filled_sentence": "李文好像在哪儿看到过这个箱子。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他们现在要做什么？",
+          "answer": "他们拿着护照和机票，去服务台问问。",
+          "filled_sentence": "他们拿着护照和机票去服务台问问。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 2 练习 Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：我们是不是走错了？ B：我也不知道，我去________________。（谁）",
+          "answer": "找谁问一下 / 问问谁",
+          "filled_sentence": "B：我也不知道，我去问问谁。",
+          "note": "Uses non-interrogative pronoun 谁."
+        },
+        {
+          "num": "2",
+          "question": "A：你有时间了来我家，我________________给你吃。（什么） B：好的，谢谢你。",
+          "answer": "做点儿什么",
+          "filled_sentence": "A：你有时间了来我家，我做点儿什么给你吃。",
+          "note": "Uses non-interrogative pronoun 什么."
+        },
+        {
+          "num": "3",
+          "question": "A：这几天太累了，我想________________。（哪儿） B：那你去西安吧。",
+          "answer": "去哪儿旅游 / 去哪儿玩儿玩儿 / 去哪儿休息一下",
+          "filled_sentence": "A：这几天太累了，我想去哪儿旅游。",
+          "note": "Uses non-interrogative pronoun 哪儿."
+        }
+      ]
+    },
+    {
+      "section": "课文 3 听力练习 Text 3 Listening",
+      "prompt": "听两遍对话，选择正确答案。Listen to the dialogue twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "刘明和王一雪在机场做什么？（ ） A 接人  B 坐飞机  C 找行李箱",
+          "answer": "A",
+          "filled_sentence": "A 接人",
+          "note": "They are waiting at the arrival hall to pick up Bai Jiayue and Li Wen."
+        },
+        {
+          "num": "2",
+          "question": "刘明为什么要站到中间？（ ） A 旁边人太多了  B 他看见白家月了  C 白家月好找他们",
+          "answer": "C",
+          "filled_sentence": "C 白家月好找他们",
+          "note": "He says: 我们站到中间去吧，这样他们好找一些。"
+        }
+      ]
+    },
+    {
+      "section": "课文 3 问答 Text 3 Questions",
+      "prompt": "分角色朗读对话，读后回答问题。Role-play the dialogue and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪为什么说白家月他们应该快出来了？",
+          "answer": "因为飞机早就到了。",
+          "filled_sentence": "因为飞机早就到了，所以王一雪说他们应该快出来了。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "刘明看见的年轻人长什么样？",
+          "answer": "高个子、穿着黑衣服、短头发。",
+          "filled_sentence": "刘明看见的年轻人是个高个子、穿着黑衣服的短头发的年轻人。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "王一雪怎么知道那个年轻人就是李文？",
+          "answer": "因为白家月在他的后面。",
+          "filled_sentence": "王一雪看见白家月在那个年轻人后面，所以知道他就是李文。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂 3 练习 Grammar 3 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "那本________________的书是我最喜欢的。",
+          "answer": "桌子上放着的新买的中文",
+          "filled_sentence": "那本桌子上放着的新买的中文的书是我最喜欢的。",
+          "note": "Sample answer using multiple attributives (location + state + characteristic)."
+        },
+        {
+          "num": "2",
+          "question": "A：哪个人是你男朋友？ B：________________。",
+          "answer": "那个穿着白衣服的高个子的年轻人",
+          "filled_sentence": "B：那个穿着白衣服的高个子的年轻人。",
+          "note": "Sample answer using multiple attributives."
+        },
+        {
+          "num": "3",
+          "question": "A：你们上课的楼在哪儿？ B：在________________的楼后面。",
+          "answer": "前面那个最高的白色",
+          "filled_sentence": "B：在前面那个最高的白色的楼后面。",
+          "note": "Sample answer using multiple attributives."
+        }
+      ]
+    },
+    {
+      "section": "课文 4 听力练习 Text 4 Listening",
+      "prompt": "听两遍课文，选择正确答案。Listen to the text twice and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文回北京的路上花了多长时间？（ ） A 几个小时  B 十几个小时  C 几十个小时",
+          "answer": "B",
+          "filled_sentence": "B 十几个小时",
+          "note": "Text 4 says: 虽然路上花了十几个小时..."
+        },
+        {
+          "num": "2",
+          "question": "李文觉得王老师的姐姐看起来怎么样？（ ） A 很累  B 很年轻  C 很像王老师",
+          "answer": "B",
+          "filled_sentence": "B 很年轻",
+          "note": "Text 4 says: 她看起来比照片上年轻。"
+        }
+      ]
+    },
+    {
+      "section": "课文 4 问答 Text 4 Questions",
+      "prompt": "朗读课文，读后回答问题。Read the text and then answer the questions.",
+      "items": [
+        {
+          "num": "1",
+          "question": "李文为什么觉得时间过得很快？",
+          "answer": "因为跟家月坐在一起。",
+          "filled_sentence": "因为跟家月坐在一起，所以李文觉得时间过得很快。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "到机场的时候，白家月发现了什么问题？",
+          "answer": "她发现行李箱不见了。",
+          "filled_sentence": "到机场的时候，白家月发现行李箱不见了。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "王一雪带他们去做什么了？",
+          "answer": "晚上，一雪姐带他们去吃了一家很好吃的中国菜。",
+          "filled_sentence": "晚上，王一雪带他们去吃了一家很好吃的中国菜。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：选词填空 Comprehensive Exercises: Fill in the Blanks",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "服务台______在前面，我们过去问问吧。（A 带  B 接  C 丢  D 重要  E 应该）",
+          "answer": "E",
+          "filled_sentence": "服务台应该在前面，我们过去问问吧。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他已经到了，我们快出去______他吧。（A 带  B 接  C 丢  D 重要  E 应该）",
+          "answer": "B",
+          "filled_sentence": "他已经到了，我们快出去接他吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我的护照不见了，是不是在机场______了？（A 带  B 接  C 丢  D 重要  E 应该）",
+          "answer": "C",
+          "filled_sentence": "我的护照不见了，是不是在机场丢了？",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "行李票很______，你们出机场的时候有人看。（A 带  B 接  C 丢  D 重要  E 应该）",
+          "answer": "D",
+          "filled_sentence": "行李票很重要，你们出机场的时候有人看。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "我______了两个行李箱和一个大包，所以走得非常慢。（A 带  B 接  C 丢  D 重要  E 应该）",
+          "answer": "A",
+          "filled_sentence": "我带了两个行李箱和一个大包，所以走得非常慢。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：这个头发很短的男孩儿是我弟弟。 B：我______这个是你，你们长得太像了。（A 发现  B 以为  C 好像  D 年轻  E 帮助）",
+          "answer": "B",
+          "filled_sentence": "B：我以为这个是你，你们长得太像了。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：我______坐飞机来北京的人非常多。 B：对，很多人这个时候来北京旅游。（A 发现  B 以为  C 好像  D 年轻  E 帮助）",
+          "answer": "A",
+          "filled_sentence": "A：我发现坐飞机来北京的人非常多。",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：这是我和哥哥的照片，你看我们像吗？ B：你们很像，你哥哥看起来也很______。（A 发现  B 以为  C 好像  D 年轻  E 帮助）",
+          "answer": "D",
+          "filled_sentence": "B：你们很像，你哥哥看起来也很年轻。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：你的行李箱找到了，你看看是不是这个？ B：对，太好了！谢谢您的______。（A 发现  B 以为  C 好像  D 年轻  E 帮助）",
+          "answer": "E",
+          "filled_sentence": "B：对，太好了！谢谢您的帮助。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：那个穿着黑衣服的高个子的人是王老师吗？ B：______是吧，我也不知道。（A 发现  B 以为  C 好像  D 年轻  E 帮助）",
+          "answer": "C",
+          "filled_sentence": "B：好像是吧，我也不知道。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习：看图描述 Comprehensive Exercises: Picture Description",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：照片上的这个人是你男朋友吗？ B：不是，他是我同学。 A：我______他是你男朋友。我好像______。 B：你应该没见过。他今天来北京，下午我去机场______。",
+          "answer": "以为 / 在哪儿见过他 / 接他",
+          "filled_sentence": "A：我以为他是你男朋友。我好像在哪儿见过他。 B：你应该没见过。他今天来北京，下午我去机场接他。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：我的行李箱______，里面有很多重要的东西。 B：你______问一问。 A：请问，我的行李丢了，可以帮我找找吗？ C：好的，给我看一下您的______。",
+          "answer": "不见了 / 去服务台 / 护照和机票",
+          "filled_sentence": "A：我的行李箱不见了，里面有很多重要的东西。 B：你去服务台问一问。 C：好的，给我看一下您的护照和机票。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：______的那个人是小文吗？ B：前面站着好几个人，你说的是哪个？ A：那个______。 B：不是，小文比她高，头发也______。",
+          "answer": "前面走着 / 穿着黑衣服的长头发的女孩儿 / 比她短",
+          "filled_sentence": "A：前面走着的那个人是小文吗？ A：那个穿着黑衣服的长头发的女孩儿。 B：不是，小文比她高，头发也比她短。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课堂活动 Classroom Activity: Pair Work",
+      "prompt": "两人一组，完成下面两个场景的对话。回答时，使用本课所学的词语和语言点。Work in pairs to complete the dialogues for the following two scenes.",
+      "items": [
+        {
+          "num": "1",
+          "question": "场景一：在机场接人。A到机场接B，但不知道B长什么样；B刚下飞机，拿着行李箱，打电话告诉A自己在哪儿。",
+          "answer": "A：你到了吗？我站到出口中间了。你长什么样？穿什么衣服？ B：我是一个短头发的年轻人，穿着白色衣服，带着一个黑色的行李箱。",
+          "filled_sentence": "A：我现在在机场大厅中间等你，你看见我了吗？ B：还没有，我拿着一个黑色的行李箱，穿着黑衣服，正往外走呢。",
+          "note": "Oral pair-work role play."
+        },
+        {
+          "num": "2",
+          "question": "场景二：护照丢了。A刚到机场，发现护照不见了，感到很着急；B是A的朋友，帮忙找护照。",
+          "answer": "A：糟了，我的护照不见了！是不是在出租车上丢了？我很着急！ B：别着急，我们再去包里找找，或者去服务台问问看谁捡到了。",
+          "filled_sentence": "A：怎么办，我发现我的护照丢了！ B：别着急，我们先去服务台问一下，看看是不是掉在哪儿了。",
+          "note": "Oral pair-work role play."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": []
+}

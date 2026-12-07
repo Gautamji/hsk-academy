@@ -1,0 +1,833 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 13,
+  "title_zh": "我的新邻居来自英国",
+  "title_en": "My new neighbors come from the UK",
+  "objectives": [
+    {
+      "zh": "能听懂并谈论不同地区生活习惯的差异。",
+      "en": "Be able to understand and discuss differences in living habits across different regions."
+    },
+    {
+      "zh": "能听懂并使用感谢、祝福和夸赞等礼貌用语。",
+      "en": "Be able to understand and use polite expressions of gratitude, good wishes, and compliments."
+    },
+    {
+      "zh": "掌握“一边……，一边……”的用法，能描述同时进行的动作。",
+      "en": "Master the use of “一边……，一边……” to describe actions that take place simultaneously."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "请客",
+      "pinyin": "qǐngkè",
+      "pos": "v.",
+      "english": "stand treat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "南方",
+      "pinyin": "nánfāng",
+      "pos": "n.",
+      "english": "south",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "北方",
+      "pinyin": "běifāng",
+      "pos": "n.",
+      "english": "north",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "做法",
+      "pinyin": "zuòfǎ",
+      "pos": "n.",
+      "english": "way of doing or making a thing",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "不同",
+      "pinyin": "bù tóng",
+      "pos": "",
+      "english": "different",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "pos": "v.",
+      "english": "add",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "的话",
+      "pinyin": "dehuà",
+      "pos": "part.",
+      "english": "used at the end of a conditional clause",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "做客",
+      "pinyin": "zuòkè",
+      "pos": "v.",
+      "english": "be a guest",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "pos": "n.",
+      "english": "neighbor",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "放心",
+      "pinyin": "fàngxīn",
+      "pos": "v.",
+      "english": "feel at ease",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "酒",
+      "pinyin": "jiǔ",
+      "pos": "n.",
+      "english": "alcoholic drink; wine",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "pos": "v.",
+      "english": "put",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "客人",
+      "pinyin": "kèrén",
+      "pos": "n.",
+      "english": "guest",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "晚会",
+      "pinyin": "wǎnhuì",
+      "pos": "n.",
+      "english": "evening party",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "pos": "n.",
+      "english": "gift; present",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "画家",
+      "pinyin": "huàjiā",
+      "pos": "n.",
+      "english": "painter",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "盘子",
+      "pinyin": "pánzi",
+      "pos": "n.",
+      "english": "plate",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "一边",
+      "pinyin": "yìbiān",
+      "pos": "adv.",
+      "english": "at the same time",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "聊天儿",
+      "pinyin": "liáotiānr",
+      "pos": "v.",
+      "english": "chat",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "来自",
+      "pinyin": "láizì",
+      "pos": "v.",
+      "english": "come from",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "夫妻",
+      "pinyin": "fūqī",
+      "pos": "n.",
+      "english": "husband and wife",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "直到",
+      "pinyin": "zhídào",
+      "pos": "v.",
+      "english": "until",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "地图",
+      "pinyin": "dìtú",
+      "pos": "n.",
+      "english": "map",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "n.",
+      "english": "dot; spot",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "感到",
+      "pinyin": "gǎndào",
+      "pos": "v.",
+      "english": "feel",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "东方",
+      "pinyin": "dōngfāng",
+      "pos": "n.",
+      "english": "East",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "pos": "n.",
+      "english": "culture",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "英国",
+      "pinyin": "Yīngguó",
+      "pos": "",
+      "english": "the United Kingdom (the UK)",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在饭馆，杨同乐请同事吃饭。At the restaurant, Yang Tongle treated his colleagues to dinner.",
+      "lines": [
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "今天我请客，你们想吃什么就点什么！",
+          "pinyin": "Jīntiān wǒ qǐngkè, nǐmen xiǎng chī shénme jiù diǎn shénme!",
+          "english": "It's my treat today. Order whatever you want to eat!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "那我就不客气了。听说这家饭馆的鱼做得很特别？",
+          "pinyin": "Nà wǒ jiù bú kèqi le. Tīngshuō zhè jiā fànguǎn de yú zuò de hěn tèbié?",
+          "english": "Then I won't stand on ceremony. I heard the fish at this restaurant is cooked in a very special way?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "对，南方菜跟你们北方菜的做法不同。除了鱼，你们还想吃什么？",
+          "pinyin": "Duì, nánfāng cài gēn nǐmen běifāng cài de zuòfǎ bù tóng. Chúle yú, nǐmen hái xiǎng chī shénme?",
+          "english": "Yes, southern dishes are cooked differently from your northern dishes. Besides fish, what else do you want to eat?"
+        },
+        {
+          "speaker": "同事 (Colleague)",
+          "hanzi": "我不常吃南方菜，还是你决定吧。",
+          "pinyin": "Wǒ bù cháng chī nánfāng cài, háishi nǐ juédìng ba.",
+          "english": "I don't often eat southern food; you'd better decide."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "好，那再加一个鸡肉，一个……",
+          "pinyin": "Hǎo, nà zài jiā yí gè jīròu, yí gè……",
+          "english": "Okay, then let's add a chicken dish, a..."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "咱们就三个人，别点那么多。",
+          "pinyin": "Zánmen jiù sān gè rén, bié diǎn nàme duō.",
+          "english": "There are only three of us; don't order that much."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "好，那先来这几个菜。",
+          "pinyin": "Hǎo, nà xiān lái zhè jǐ gè cài.",
+          "english": "Okay, let's start with these dishes first."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "对了，下周我儿子过生日，你们有时间的话，就来我家做客，我给你们做北京菜。",
+          "pinyin": "Duìle, xià zhōu wǒ érzi guò shēngrì, nǐmen yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè, wǒ gěi nǐmen zuò Běijīng cài.",
+          "english": "By the way, next week is my son's birthday. If you have time, come visit my home as guests, and I'll cook Beijing dishes for you."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在家里，王一雪和刘明为生日会做准备。At home, Wang Yixue and Liu Ming were getting ready for the birthday party.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "第一次请新邻居来做客，总是担心有什么没准备好。",
+          "pinyin": "Dì-yī cì qǐng xīn línjū lái zuòkè, zǒngshì dānxīn yǒu shénme méi zhǔnbèi hǎo.",
+          "english": "Inviting new neighbors over for the first time, I'm always worried something isn't ready."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "放心吧，我帮你看了，都已经准备好了。",
+          "pinyin": "Fàngxīn ba, wǒ bāng nǐ kàn le, dōu yǐjīng zhǔnbèi hǎo le.",
+          "english": "Don't worry, I checked for you; everything is already prepared."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我记得刚才已经把饮料拿出来了，怎么不见了？",
+          "pinyin": "Wǒ jìde gāngcái yǐjīng bǎ yǐnliào ná chūlái le, zěnme bújiàn le?",
+          "english": "I remember I already took the drinks out just now; how come they're gone?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "我把饮料和酒都放进冰箱里了，客人来了再拿出来。",
+          "pinyin": "Wǒ bǎ yǐnliào hé jiǔ dōu fàng jìn bīngxiāng lǐ le, kèrén lái le zài ná chūlái.",
+          "english": "I put both the drinks and the wine into the fridge; I'll take them out when the guests arrive."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "音乐的声音合适吗？",
+          "pinyin": "Yīnyuè de shēngyīn héshì ma?",
+          "english": "Is the volume of the music okay?"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "你把声音开得太大了，我去关小一点儿。",
+          "pinyin": "Nǐ bǎ shēngyīn kāi de tài dà le, wǒ qù guān xiǎo yìdiǎnr.",
+          "english": "You turned the volume up too loud; I'll go turn it down a bit."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "好，那我们就等客人来吧。",
+          "pinyin": "Hǎo, nà wǒmen jiù děng kèrén lái ba.",
+          "english": "Okay, then let's wait for the guests to arrive."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在家里，王一雪和刘明办生日会。At home, Wang Yixue and Liu Ming were holding a birthday party.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "谢谢你们来参加我儿子的生日晚会，希望大家今晚玩得开心。",
+          "pinyin": "Xièxie nǐmen lái cānjiā wǒ érzi de shēngrì wǎnhuì, xīwàng dàjiā jīnwǎn wán de kāixīn.",
+          "english": "Thank you all for coming to my son's birthday party. I hope everyone has a great time tonight."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "小明，生日快乐！我准备了一个小礼物，希望你喜欢！",
+          "pinyin": "Xiǎomíng, shēngrì kuàilè! Wǒ zhǔnbèi le yí gè xiǎo lǐwù, xīwàng nǐ xǐhuan!",
+          "english": "Xiaoming, happy birthday! I prepared a small gift, I hope you like it!"
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "谢谢您，我可以打开吗？",
+          "pinyin": "Xièxie nín, wǒ kěyǐ dǎkāi ma?",
+          "english": "Thank you, may I open it?"
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "当然可以，你妈妈说你跟姐姐一样，都喜欢画画，对吗？",
+          "pinyin": "Dāngrán kěyǐ, nǐ māma shuō nǐ gēn jiějie yíyàng, dōu xǐhuan huàhuà, duì ma?",
+          "english": "Of course, your mom said you're just like your older sister and both like drawing, right?"
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "对，我想做一名画家。啊！画板和画笔，这正是我需要的。我太喜欢了。",
+          "pinyin": "Duì, wǒ xiǎng zuò yì míng huàjiā. Ā! Huàbǎn hé huàbǐ, zhè zhèngshì wǒ xūyào de. Wǒ tài xǐhuan le.",
+          "english": "Yes, I want to be a painter. Ah! A drawing board and paintbrushes—this is just what I needed. I love it so much."
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我去把盘子拿过来，咱们一边吃蛋糕，一边聊天儿吧。",
+          "pinyin": "Wǒ qù bǎ pánzi ná guòlái, zánmen yìbiān chī dàngāo, yìbiān liáotiānr ba.",
+          "english": "I'll go bring the plates over. Let's eat cake and chat at the same time."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，王一雪在写日记。At home, Wang Yixue was writing in her diary.",
+      "lines": [
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "我的新邻居是来自英国的夫妻。上周我去他们家做客了。他们做了很多好吃的，还准备了英国的红茶。那天我跟他们一边喝红茶，一边聊天儿，直到十二点多才回家。他们年轻的时候喜欢旅游，他家有一张世界地图，上面每一个红点都是他们去过的地方。后来，他们感到东方的文化很特别，就开始学习中文。今天是小明的生日，我请他们到我家玩，来看看中国人的家，也尝尝中国菜。",
+          "pinyin": "Wǒ de xīn línjū shì láizì Yīngguó de fūqī. Shàng zhōu wǒ qù tāmen jiā zuòkè le. Tāmen zuò le hěn duō hǎochī de, hái zhǔnbèi le Yīngguó de hóngchá. Nà tiān wǒ gēn tāmen yìbiān hē hóngchá, yìbiān liáotiānr, zhídào shí'èr diǎn duō cái huí jiā. Tāmen niánqīng de shíhou xǐhuan lǚyóu, tā jiā yǒu yì zhāng shìjiè dìtú, shàngmian měi yí gè hóngdiǎn dōu shì tāmen qùguo de dìfang. Hòulái, tāmen gǎndào dōngfāng de wénhuà hěn tèbié, jiù kāishǐ xuéxí Zhōngwén. Jīntiān shì Xiǎomíng de shēngrì, wǒ qǐng tāmen dào wǒ jiā wán, lái kànkan Zhōngguórén de jiā, yě chángchang Zhōngguó cài.",
+          "english": "My new neighbors are a husband and wife from the UK. Last week I went to their house as a guest. They made a lot of delicious food and also prepared British black tea. That day I drank black tea and chatted with them until past twelve o'clock before going home. When they were young, they liked traveling; they have a world map at home, and every red dot on it is a place they have been to. Later, they felt that Eastern culture was very special, so they started learning Chinese. Today is Xiaoming's birthday; I invited them to come over to my home to see a Chinese family's home and also taste Chinese food."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "point": "1. 假设复句“……的话，就……” Hypothetical Complex Sentence “……的话，就……”",
+      "explanation": "假设复句“……的话，就……”中，前一分句表示假设的情况，后一分句表示产生的结果或得出的结论，多用于口语。In the hypothetical complex sentence “……的话，就……”, the first clause presents a hypothetical situation, while the second clause expresses the result or conclusion. It is mainly used in colloquial speech.",
+      "examples": [
+        {
+          "zh": "你们有时间的话，就来我家做客。",
+          "en": "If you have time, come visit my home."
+        },
+        {
+          "zh": "你觉得满意的话，咱们就买。",
+          "en": "If you are satisfied with it, let's buy it."
+        },
+        {
+          "zh": "明天天气好的话，我就去爬山。",
+          "en": "If the weather is good tomorrow, I'll go mountain climbing."
+        }
+      ]
+    },
+    {
+      "point": "2. 把字句（4）“把” Sentence (4)",
+      "explanation": "“把”字句的动词后使用趋向补语或状态补语，表示动作对确定的人或事物产生位置或者状态变化的影响。基本结构：主语+把+宾语+动词+趋向补语/状态补语。In a “把” sentence, a complement of direction or a complement of state is used after the verb to indicate that the action causes a change in the position or state of a definite person or thing. Basic structure: Subject + 把 + Object + Verb + Complement of Direction / Complement of State.",
+      "examples": [
+        {
+          "zh": "你把声音开得太大了。",
+          "en": "You turned the volume up too loud."
+        },
+        {
+          "zh": "他把球踢进去了吗？",
+          "en": "Did he kick the ball in?"
+        },
+        {
+          "zh": "你把字写得太小了，我看不清楚。",
+          "en": "You wrote the characters too small; I can't see them clearly."
+        }
+      ]
+    },
+    {
+      "point": "3. 并列复句“一边……，一边……” Coordinate Complex Sentence “一边……，一边……”",
+      "explanation": "并列复句“一边……，一边……”表示两个动作同时进行，可以紧缩为“边……边……”。The coordinate complex sentence “一边……，一边……” indicates that two actions take place simultaneously. It can be shortened to “边……边……”.",
+      "examples": [
+        {
+          "zh": "咱们一边吃蛋糕，一边聊天儿吧。",
+          "en": "Let's eat cake and chat at the same time."
+        },
+        {
+          "zh": "我喜欢一边跑步，一边听音乐。",
+          "en": "I like listening to music while jogging."
+        },
+        {
+          "zh": "你不应该边开车边打电话。",
+          "en": "You shouldn't make phone calls while driving."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left: tea cup and teapot)",
+          "question": "A 夫妻  B 红茶  C 盘子  D 礼物  E 邻居  F 画家",
+          "answer": "B 红茶",
+          "filled_sentence": "B 红茶 (hóngchá)",
+          "note": "Picture shows a cup of black tea and a teapot."
+        },
+        {
+          "num": "2 (top-middle: two neighbors talking at doorway)",
+          "question": "A 夫妻  B 红茶  C 盘子  D 礼物  E 邻居  F 画家",
+          "answer": "E 邻居",
+          "filled_sentence": "E 邻居 (línjū)",
+          "note": "Picture shows neighbors chatting."
+        },
+        {
+          "num": "3 (top-right: decorative plate)",
+          "question": "A 夫妻  B 红茶  C 盘子  D 礼物  E 邻居  F 画家",
+          "answer": "C 盘子",
+          "filled_sentence": "C 盘子 (pánzi)",
+          "note": "Picture shows a plate."
+        },
+        {
+          "num": "4 (bottom-left: woman painting on canvas)",
+          "question": "A 夫妻  B 红茶  C 盘子  D 礼物  E 邻居  F 画家",
+          "answer": "F 画家",
+          "filled_sentence": "F 画家 (huàjiā)",
+          "note": "Picture shows a painter."
+        },
+        {
+          "num": "5 (bottom-middle: husband and wife)",
+          "question": "A 夫妻  B 红茶  C 盘子  D 礼物  E 邻居  F 画家",
+          "answer": "A 夫妻",
+          "filled_sentence": "A 夫妻 (fūqī)",
+          "note": "Picture shows a married couple."
+        },
+        {
+          "num": "6 (bottom-right: woman holding red gift box)",
+          "question": "A 夫妻  B 红茶  C 盘子  D 礼物  E 邻居  F 画家",
+          "answer": "D 礼物",
+          "filled_sentence": "D 礼物 (lǐwù)",
+          "note": "Picture shows a gift."
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力及问答 Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "关于这家饭馆，可以知道什么？ A 是一家面馆  B 鱼做得不好吃  C 是南方菜饭馆",
+          "answer": "C",
+          "filled_sentence": "C 是南方菜饭馆",
+          "note": "Yang Tongle says 南方菜跟你们北方菜的做法不同."
+        },
+        {
+          "num": "L2",
+          "question": "南方菜和北方菜有什么不一样？ A 做法不同  B 用的肉不同  C 吃的鱼不同",
+          "answer": "A",
+          "filled_sentence": "A 做法不同",
+          "note": "南方菜跟你们北方菜的做法不同。"
+        },
+        {
+          "num": "Q1",
+          "question": "这家饭馆什么菜做得很特别？",
+          "answer": "鱼。",
+          "filled_sentence": "这家饭馆的鱼做得很特别。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "王一雪为什么要请同事去她家？",
+          "answer": "下周她儿子过生日。",
+          "filled_sentence": "因为下周王一雪的儿子过生日，所以她请同事去她家做客。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "王一雪打算给大家做什么菜？",
+          "answer": "北京菜。",
+          "filled_sentence": "王一雪打算给大家做北京菜。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 练习 Grammar 1 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：明天你没事的话，______。 B：好啊，早就听说你做的北京菜特别好吃。",
+          "answer": "来我家吃晚饭吧 / 就来我家做客吧",
+          "filled_sentence": "A：明天你没事的话，就来我家吃晚饭吧。 B：好啊，早就听说你做的北京菜特别好吃。",
+          "note": "Sample answer using “……的话，就……”."
+        },
+        {
+          "num": "2",
+          "question": "A：______，______？ B：今天不行，明天中午我们一起去吧。",
+          "answer": "你下午有时间的话，咱们今天去那家新饭馆吧",
+          "filled_sentence": "A：你今天有时间的话，我们就去看看电影吧？ B：今天不行，明天中午我们一起去吧。",
+          "note": "Sample answer using “……的话，就……”."
+        },
+        {
+          "num": "3",
+          "question": "A：______，______。 B：行，我不常点外卖，你点吧。",
+          "answer": "你不想做饭的话，我们就点外卖吧",
+          "filled_sentence": "A：你今天不想做饭的话，我们就点外卖吧。 B：行，我不常点外卖，你点吧。",
+          "note": "Sample answer using “……的话，就……”."
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力及问答 Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "王一雪和刘明在做什么？ A 找东西  B 打扫房子  C 准备请客",
+          "answer": "C",
+          "filled_sentence": "C 准备请客",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "王一雪为什么很担心？ A 东西都没准备好  B 饮料和酒找不到了  C 第一次请新邻居来做客",
+          "answer": "C",
+          "filled_sentence": "C 第一次请新邻居来做客",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "王一雪刚才把什么拿出来了？",
+          "answer": "饮料。",
+          "filled_sentence": "王一雪刚才把饮料拿出来了。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "刘明把饮料和酒放在哪儿了？",
+          "answer": "冰箱里。",
+          "filled_sentence": "刘明把饮料和酒都放进冰箱里了。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "刘明觉得音乐的声音合适吗？",
+          "answer": "不合适，他觉得声音开得太大了。",
+          "filled_sentence": "不合适，刘明觉得王一雪把声音开得太大了。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 练习 Grammar 2 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "妈妈把房间______。",
+          "answer": "打扫得很干净",
+          "filled_sentence": "妈妈把房间打扫得很干净。",
+          "note": "Sample answer using 把 + Object + Verb + Complement."
+        },
+        {
+          "num": "2",
+          "question": "现在天气太热了，你应该把这些东西______。",
+          "answer": "放进冰箱里",
+          "filled_sentence": "现在天气太热了，你应该把这些东西放进冰箱里。",
+          "note": "Sample answer using 把 + Object + Verb + Complement of direction."
+        },
+        {
+          "num": "3",
+          "question": "天气太冷了，你去把大衣______。",
+          "answer": "拿出来穿上 / 穿上",
+          "filled_sentence": "天气太冷了，你去把大衣拿出来。",
+          "note": "Sample answer using 把 + Object + Verb + Complement of direction."
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力及问答 Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "朋友们为什么来王一雪家？ A 她过生日  B 她喜欢请客  C 她儿子过生日",
+          "answer": "C",
+          "filled_sentence": "C 她儿子过生日",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "王一雪和朋友现在准备做什么？ A 吃蛋糕  B 一起画画  C 吃北京菜",
+          "answer": "A",
+          "filled_sentence": "A 吃蛋糕",
+          "note": "咱们一边吃蛋糕，一边聊天儿吧。"
+        },
+        {
+          "num": "Q1",
+          "question": "杨同乐送给刘小明什么礼物？",
+          "answer": "画板和画笔。",
+          "filled_sentence": "杨同乐送给刘小明画板和画笔。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "刘小明收到礼物后说什么了？",
+          "answer": "他说：“谢谢您，我可以打开吗？”打开后说：“啊！画板和画笔，这正是我需要的。我太喜欢了。”",
+          "filled_sentence": "刘小明先说“谢谢您，我可以打开吗？”，看到礼物后说“这正是我需要的。我太喜欢了。”",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "刘小明以后想做什么？",
+          "answer": "他想做一名画家。",
+          "filled_sentence": "刘小明以后想做一名画家。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 练习 Grammar 3 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：昨天你跟家月去哪儿了？ B：去饭馆了，我们______，开心极了。",
+          "answer": "一边吃菜，一边聊天儿",
+          "filled_sentence": "B：去饭馆了，我们一边吃饭，一边聊天儿，开心极了。",
+          "note": "Sample answer using 一边……，一边……."
+        },
+        {
+          "num": "2",
+          "question": "A：你们昨天爬山爬得很累吧？ B：我们______，一点儿也不累。",
+          "answer": "一边爬山，一边照相 / 聊天儿",
+          "filled_sentence": "B：我们一边爬山，一边聊天儿，一点儿也不累。",
+          "note": "Sample answer using 一边……，一边……."
+        },
+        {
+          "num": "3",
+          "question": "A：休息的时候你喜欢做什么？ B：我常常______。",
+          "answer": "一边喝茶，一边看书",
+          "filled_sentence": "B：我常常一边喝茶，一边看书。",
+          "note": "Sample answer using 一边……，一边……."
+        }
+      ]
+    },
+    {
+      "section": "课文4 听力及问答 Text 4 Listening & Comprehension",
+      "prompt": "听两遍课文，选择正确答案。/ 朗读课文，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "王一雪家的新邻居是什么人？ A 中国人  B 英国夫妻  C 不会说中文的人",
+          "answer": "B",
+          "filled_sentence": "B 英国夫妻",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "王一雪请邻居来家里做什么？ A 教他们说中文  B 请他们吃中国菜  C 给他们讲旅游的事",
+          "answer": "B",
+          "filled_sentence": "B 请他们吃中国菜",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "上周王一雪去邻居家做什么了？",
+          "answer": "上周王一雪去邻居家做客了，跟他们一边喝红茶，一边聊天儿，直到十二点多才回家。",
+          "filled_sentence": "上周王一雪去邻居家做客了。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "邻居家的世界地图有什么特别的？",
+          "answer": "地图上每一个红点都是他们去过的地方。",
+          "filled_sentence": "邻居家的世界地图上每一个红点都是他们去过的地方。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "她的邻居为什么学习中文？",
+          "answer": "因为他们感到东方的文化很特别。",
+          "filled_sentence": "因为他们感到东方的文化很特别，所以就开始学习中文。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 选词填空 Comprehensive Exercises - Fill in the blanks",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "我们一边吃饭一边______，时间过得很快。（A 加  B 放  C 请客  D 做客  E 聊天儿）",
+          "answer": "E",
+          "filled_sentence": "我们一边吃饭一边聊天儿，时间过得很快。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "咱们只点了一个鸡肉，再______几个肉菜吧。（A 加  B 放  C 请客  D 做客  E 聊天儿）",
+          "answer": "A",
+          "filled_sentence": "咱们只点了一个鸡肉，再加几个肉菜吧。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "谢谢小王今天______，下周你们都去我家，我给大家做饭吃。（A 加  B 放  C 请客  D 做客  E 聊天儿）",
+          "answer": "C",
+          "filled_sentence": "谢谢小王今天请客，下周你们都去我家，我给大家做饭吃。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "在南方的一些城市，你去别人家______的时候会先喝茶。（A 加  B 放  C 请客  D 做客  E 聊天儿）",
+          "answer": "D",
+          "filled_sentence": "在南方的一些城市，你去别人家做客的时候会先喝茶。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "桌子上______着一些饮料，你们想喝什么就拿，跟在自己家一样。（A 加  B 放  C 请客  D 做客  E 聊天儿）",
+          "answer": "B",
+          "filled_sentence": "桌子上放着一些饮料，你们想喝什么就拿，跟在自己家一样。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：昨天的生日晚会玩得怎么样？ B：玩得太开心了，______十一点我才回家。（A 不同  B 直到  C 来自  D 感到  E 放心）",
+          "answer": "B",
+          "filled_sentence": "B：玩得太开心了，直到十一点我才回家。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：你去外国人家做客，会不会______不太习惯？ B：第一次是有一点儿，但是慢慢就习惯了。（A 不同  B 直到  C 来自  D 感到  E 放心）",
+          "answer": "D",
+          "filled_sentence": "A：你去外国人家做客，会不会感到不太习惯？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你的同学们是哪国人？ B：他们都______不同的地方，大家的文化也不一样。（A 不同  B 直到  C 来自  D 感到  E 放心）",
+          "answer": "C",
+          "filled_sentence": "B：他们都来自不同的地方，大家的文化也不一样。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：现在你可以______了，吃的喝的都准备好了。 B：我怕他们吃不习惯我做的菜。（A 不同  B 直到  C 来自  D 感到  E 放心）",
+          "answer": "E",
+          "filled_sentence": "A：现在你可以放心了，吃的喝的都准备好了。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：你们国家过生日和这里过生日有什么______？ B：差不多。我们也是先吃饭，再一起吃蛋糕。（A 不同  B 直到  C 来自  D 感到  E 放心）",
+          "answer": "A",
+          "filled_sentence": "A：你们国家过生日和这里过生日有什么不同？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 描述图片 Comprehensive Exercises - Describe the pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你去______，一般会带什么礼物？ B：我们会带水果、蛋糕，也可以带自己做的菜。 A：在中国，______不会带自己做的菜，主人会准备吃的东西。 B：你们的文化跟我们的______。",
+          "answer": "朋友家做客的时候 / 客人 / 不同",
+          "filled_sentence": "A：你去朋友家做客的时候，一般会带什么礼物？ B：我们会带水果、蛋糕，也可以带自己做的菜。 A：在中国，客人不会带自己做的菜，主人会准备吃的东西。 B：你们的文化跟我们的不同。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：今天我看见你和新同学聊天儿了。 B：她告诉我她来自______，对中国文化很感兴趣。 A：______，让她尝尝中国菜，我还可以教她做中国菜。 B：那太好了！她可以______。",
+          "answer": "英国 / 她有时间的话，就请她来我家做客 / 一边吃中国菜，一边学做中国菜",
+          "filled_sentence": "A：今天我看见你和新同学聊天儿了。 B：她告诉我她来自英国，对中国文化很感兴趣。 A：她有时间的话，就请她来我家做客，让她尝尝中国菜，我还可以教她做中国菜。 B：那太好了！她可以一边吃中国菜，一边学做中国菜。",
+          "note": "Sample completion using 来自, ……的话，就……, and 一边……，一边……."
+        },
+        {
+          "num": "3",
+          "question": "A：上个周末，我在你家玩得很开心。你妈妈做的中国菜也特别好吃。 B：别客气，你有时间的话，就______。 A：我已经把喜欢吃的菜买______，下午我也试着做一做。 B：你可以一边______，一边______。",
+          "answer": "再来我家做客吧 / 回来了 / 听音乐 / 做菜",
+          "filled_sentence": "A：上个周末，我在你家玩得很开心。你妈妈做的中国菜也特别好吃。 B：别客气，你有时间的话，就常来我家做客吧。 A：我已经把喜欢吃的菜买回来了，下午我也试着做一做。 B：你可以一边看做法（听音乐），一边做菜。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语助力 Xiaoyu's Tip: 前缀、后缀 Prefixes and Suffixes — 在汉语里，有一些语素可以作为“前缀”或“后缀”来组成新词，这些新词的意思和原来的语素有关系。1. 前缀“老”（lǎo）放在人的前面，表示这个人年龄大或很有经验：老张、老师。2. 后缀“员”表示从事某种工作或有某种身份的人：球员、服务员、运动员。3. 后缀“家”表示在某一领域有专长或成就的人：画家、音乐家。"
+  ]
+}

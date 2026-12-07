@@ -1,0 +1,1101 @@
+{
+  "course": "HSK 4B",
+  "lesson_num": 13,
+  "title_zh": "美好的日子",
+  "title_en": "Wonderful days",
+  "objectives": [
+    {
+      "zh": "能够听懂并交流节日生活方面的话题。",
+      "en": "Be able to understand and discuss topics related to holiday life."
+    },
+    {
+      "zh": "能够口头或书面表达节日特点、节日活动等内容。",
+      "en": "Be able to describe the characteristics of festivals and related activities orally or in writing."
+    },
+    {
+      "zh": "了解中国人特别重视传统节日背后的文化内涵。",
+      "en": "Understand the cultural significance of traditional Chinese festivals and why they are so highly valued."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "熊",
+      "pinyin": "xióng",
+      "pos": "n.",
+      "english": "bear",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "老虎",
+      "pinyin": "lǎohǔ",
+      "pos": "n.",
+      "english": "tiger",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "喊",
+      "pinyin": "hǎn",
+      "pos": "v.",
+      "english": "yell; call (a person)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "级",
+      "pinyin": "jí",
+      "pos": "m.",
+      "english": "for grades, ranks, etc.",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "树林",
+      "pinyin": "shùlín",
+      "pos": "n.",
+      "english": "woods",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "景区",
+      "pinyin": "jǐngqū",
+      "pos": "n.",
+      "english": "scenic spot",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "区",
+      "pinyin": "qū",
+      "pos": "n.",
+      "english": "area",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "美",
+      "pinyin": "měi",
+      "pos": "adj.",
+      "english": "beautiful",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "节假日",
+      "pinyin": "jiéjiàrì",
+      "pos": "n.",
+      "english": "festivals and holidays",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "千万",
+      "pinyin": "qiānwàn",
+      "pos": "adv.",
+      "english": "must",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "开玩笑",
+      "pinyin": "kāi wánxiào",
+      "pos": "",
+      "english": "treat casually; joke",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "东北虎",
+      "pinyin": "Dōngběihǔ",
+      "pos": "",
+      "english": "Siberian tiger",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "北京野生动物园",
+      "pinyin": "Běijīng Yěshēng Dòngwùyuán",
+      "pos": "",
+      "english": "Beijing Wildlife Park",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "月饼",
+      "pinyin": "yuèbǐng",
+      "pos": "n.",
+      "english": "moon cake",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "葡萄",
+      "pinyin": "pútao",
+      "pos": "n.",
+      "english": "grape",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "香",
+      "pinyin": "xiāng",
+      "pos": "adj.",
+      "english": "fragrant",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "街道",
+      "pinyin": "jiēdào",
+      "pos": "n.",
+      "english": "street",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "剧院",
+      "pinyin": "jùyuàn",
+      "pos": "n.",
+      "english": "theater",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "演出",
+      "pinyin": "yǎnchū",
+      "pos": "v.",
+      "english": "perform",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "赶",
+      "pinyin": "gǎn",
+      "pos": "v.",
+      "english": "happen to",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "巧",
+      "pinyin": "qiǎo",
+      "pos": "adj.",
+      "english": "opportune",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "中秋节",
+      "pinyin": "Zhōngqiūjié",
+      "pos": "",
+      "english": "Mid-Autumn Festival",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "加拿大",
+      "pinyin": "Jiānádà",
+      "pos": "",
+      "english": "Canada",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "之中",
+      "pinyin": "zhīzhōng",
+      "pos": "n.",
+      "english": "among",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "铁路",
+      "pinyin": "tiělù",
+      "pos": "n.",
+      "english": "railway",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "人员",
+      "pinyin": "rényuán",
+      "pos": "n.",
+      "english": "personnel",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "反向",
+      "pinyin": "fǎnxiàng",
+      "pos": "v.",
+      "english": "opposite direction",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "团圆",
+      "pinyin": "tuányuán",
+      "pos": "v.",
+      "english": "reunion",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "左右",
+      "pinyin": "zuǒyòu",
+      "pos": "n.",
+      "english": "about",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "大约",
+      "pinyin": "dàyuē",
+      "pos": "adv.",
+      "english": "approximately",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "烤",
+      "pinyin": "kǎo",
+      "pos": "v.",
+      "english": "roast",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "西红柿",
+      "pinyin": "xīhóngshì",
+      "pos": "n.",
+      "english": "tomato",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "出现",
+      "pinyin": "chūxiàn",
+      "pos": "v.",
+      "english": "appear",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "作为",
+      "pinyin": "zuòwéi",
+      "pos": "prep./v.",
+      "english": "as; regard as",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "传统",
+      "pinyin": "chuántǒng",
+      "pos": "adj./n.",
+      "english": "traditional; tradition",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有着",
+      "pinyin": "yǒuzhe",
+      "pos": "v.",
+      "english": "have",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "意义",
+      "pinyin": "yìyì",
+      "pos": "n.",
+      "english": "significance",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "到来",
+      "pinyin": "dàolái",
+      "pos": "v.",
+      "english": "arrive",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "美食",
+      "pinyin": "měishí",
+      "pos": "n.",
+      "english": "delicacy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "年夜饭",
+      "pinyin": "niányèfàn",
+      "pos": "n.",
+      "english": "Chinese New Year's Eve dinner",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "回忆",
+      "pinyin": "huíyì",
+      "pos": "v.",
+      "english": "call to mind",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "童年",
+      "pinyin": "tóngnián",
+      "pos": "n.",
+      "english": "childhood",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "记忆",
+      "pinyin": "jìyì",
+      "pos": "n.",
+      "english": "memory",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "已",
+      "pinyin": "yǐ",
+      "pos": "adv.",
+      "english": "already",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "中年",
+      "pinyin": "zhōngnián",
+      "pos": "n.",
+      "english": "middle age",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "仍然",
+      "pinyin": "réngrán",
+      "pos": "adv.",
+      "english": "still",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "兄弟",
+      "pinyin": "xiōngdì",
+      "pos": "n.",
+      "english": "brother(s)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "元宵节",
+      "pinyin": "Yuánxiāojié",
+      "pos": "",
+      "english": "Lantern Festival",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "端午节",
+      "pinyin": "Duānwǔjié",
+      "pos": "",
+      "english": "Dragon Boat Festival",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "除夕",
+      "pinyin": "Chúxī",
+      "pos": "",
+      "english": "Spring Festival's Eve",
+      "proper_noun": true
+    },
+    {
+      "hanzi": "春晚",
+      "pinyin": "Chūnwǎn",
+      "pos": "",
+      "english": "Spring Festival Gala",
+      "proper_noun": true
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "六一儿童节，刘明、王一雪带刘小明到北京野生动物园看动物，他们先坐车进入猛兽区。On Children's Day, Liu Ming and Wang Yixue took Liu Xiaoming to Beijing Wildlife Park to see the animals. They first took the safari vehicle into the predator area.",
+      "lines": [
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "爸爸、妈妈，快看，熊和老虎都在这儿呢！",
+          "pinyin": "Bàba, māma, kuài kàn, xióng hé lǎohǔ dōu zài zhèr ne!",
+          "english": "Dad, Mom, look quick—the bears and tigers are all right here!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "小明，注意安全，不要一直大喊！",
+          "pinyin": "Xiǎomíng, zhùyì ānquán, búyào yìzhí dàhǎn!",
+          "english": "Xiaoming, pay attention to safety, don't keep yelling loudly!"
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "你们看，那个叫东北虎，是国家一级保护动物。那边树林里还有很多动物呢。",
+          "pinyin": "Nǐmen kàn, nàge jiào Dōngběihǔ, shì guójiā yī jí bǎohù dòngwù. Nàbiān shùlín lǐ hái yǒu hěn duō dòngwù ne.",
+          "english": "Look, that one is called a Siberian tiger; it's a national first-class protected animal. There are many more animals in the woods over there too."
+        },
+        {
+          "speaker": "刘小明 (Liu Xiaoming)",
+          "hanzi": "咱们都能看到吧？",
+          "pinyin": "Zánmen dōu néng kàndào ba?",
+          "english": "Will we be able to see them all?"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "对。景区的车每到一个动物区都会停一会儿，让人们能近距离看看这些动物。",
+          "pinyin": "Duì. Jǐngqū de chē měi dào yí ge dòngwù qū dōu huì tíng yíhuìr, ràng rénmen néng jìn jùlí kànkan zhèxiē dòngwù.",
+          "english": "Yes. The park's vehicle stops for a while at each animal zone so people can see these animals up close."
+        },
+        {
+          "speaker": "刘明 (Liu Ming)",
+          "hanzi": "真不错，这景区真大、真美！我知道北京野生动物园很大，可怎么也没想到这么大！",
+          "pinyin": "Zhēn búcuò, zhè jǐngqū zhēn dà, zhēn měi! Wǒ zhīdào Běijīng Yěshēng Dòngwùyuán hěn dà, kě zěnme yě méi xiǎngdào zhème dà!",
+          "english": "How nice—this scenic area is so big and beautiful! I knew Beijing Wildlife Park was huge, but I never imagined it would be this huge!"
+        },
+        {
+          "speaker": "王一雪 (Wang Yixue)",
+          "hanzi": "这里有几千只动物呢，能不大吗？现在是节假日，人多。小明，一会儿千万别跑丢了，我可不是开玩笑呢。",
+          "pinyin": "Zhèlǐ yǒu jǐ qiān zhī dòngwù ne, néng bú dà ma? Xiànzài shì jiéjiàrì, rén duō. Xiǎomíng, yíhuìr qiānwàn bié pǎodiū le, wǒ kě bú shì kāi wánxiào ne.",
+          "english": "There are thousands of animals here—how could it not be big? Today is a holiday, so it's crowded. Xiaoming, in a moment make sure you don't wander off and get lost; I'm not joking."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在王一飞家，王一飞夫妇邀请白家月、安妮和陈天中过中秋节。At Wang Yifei's home, she and her husband were hosting Bai Jiayue, Annie, and Chen Tianzhong for the Mid-Autumn Festival.",
+      "lines": [
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "来，大家快吃月饼，这儿还有葡萄、西瓜。",
+          "pinyin": "Lái, dàjiā kuài chī yuèbǐng, zhèr hái yǒu pútao, xīguā.",
+          "english": "Come on, everyone eat mooncakes—there are also grapes and watermelon here."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "这是今年的新茶，你们也尝尝。",
+          "pinyin": "Zhè shì jīnnián de xīn chá, nǐmen yě chángchang.",
+          "english": "This is this year's new tea; you all try some too."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "好的。这茶闻着真香！",
+          "pinyin": "Hǎo de. Zhè chá wénzhe zhēn xiāng!",
+          "english": "Okay. This tea smells so fragrant!"
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "我还是第一次在中国过中秋节呢。",
+          "pinyin": "Wǒ háishi dì-yī cì zài Zhōngguó guò Zhōngqiūjié ne.",
+          "english": "This is actually my first time celebrating the Mid-Autumn Festival in China."
+        },
+        {
+          "speaker": "安妮 (Annie)",
+          "hanzi": "我在加拿大时和中国朋友一起过过中秋节。我记得那天，外面的街道、剧院有很多演出活动。",
+          "pinyin": "Wǒ zài Jiānádà shí hé Zhōngguó péngyou yìqǐ guòguo Zhōngqiūjié. Wǒ jìde nà tiān, wàimiàn de jiēdào, jùyuàn yǒu hěn duō yǎnchū huódòng.",
+          "english": "When I was in Canada, I celebrated the Mid-Autumn Festival with Chinese friends. I remember that day, there were many performances on the streets and in theaters outside."
+        },
+        {
+          "speaker": "王一飞 (Wang Yifei)",
+          "hanzi": "在中国，每年中秋节都会举办很多活动，而且这几年一年比一年热闹。对了，家月，今天是李文爷爷的生日，李文来不了了，你就多吃一块月饼吧。",
+          "pinyin": "Zài Zhōngguó, měi nián Zhōngqiūjié dōu huì jǔbàn hěn duō huódòng, érqiě zhè jǐ nián yì nián bǐ yì nián rènao. Duì le, Jiāyuè, jīntiān shì Lǐ Wén yéye de shēngrì, Lǐ Wén láibuliǎo le, nǐ jiù duō chī yí kuài yuèbǐng ba.",
+          "english": "In China, many activities are held every Mid-Autumn Festival, and in recent years it has become livelier year by year. By the way, Jiayue, today is Li Wen's grandpa's birthday, so Li Wen can't make it—you should eat an extra piece of mooncake."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "谢谢，那我就不客气了。",
+          "pinyin": "Xièxie, nà wǒ jiù bú kèqi le.",
+          "english": "Thanks, then I won't stand on ceremony."
+        },
+        {
+          "speaker": "杨同乐 (Yang Tongle)",
+          "hanzi": "中秋节和生日赶在了一块儿，真巧、真好！中秋节多陪陪家人也是应该的。",
+          "pinyin": "Zhōngqiūjié hé shēngrì gǎn zài le yíkuàir, zhēn qiǎo, zhēn hǎo! Zhōngqiūjié duō péipei jiārén yě shì yīnggāi de.",
+          "english": "Mid-Autumn Festival and his birthday falling on the same day—what a coincidence, how wonderful! Spending more time with family on Mid-Autumn Festival is only right."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "中秋节的“反向团圆” The Mid-Autumn “Reverse Reunion”",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "中秋节时中国人一般都会回家过节。但是有些人由于工作需要，不能回家，只能一个人留在工作的地方过节。周力就是这些人中的一位。他是一名铁路工作人员，今年中秋假期，要负责铁路安全检查。",
+          "pinyin": "Zhōngqiūjié shí Zhōngguórén yìbān dōu huì huíjiā guòjié. Dànshì yǒuxiē rén yóuyú gōngzuò xūyào, bù néng huíjiā, zhǐ néng yí ge rén liú zài gōngzuò de dìfang guòjié. Zhōu Lì jiùshì zhèxiē rén zhīzhōng de yí wèi. Tā shì yì míng tiělù gōngzuò rényuán, jīnnián Zhōngqiū jiàqī, yào fùzé tiělù ānquán jiǎnchá.",
+          "english": "During the Mid-Autumn Festival, Chinese people generally go home to celebrate. However, due to work demands, some people cannot go home and have to stay alone where they work to spend the holiday. Zhou Li is one of these people. He is a railway worker, and during this year's Mid-Autumn holiday, he is responsible for railway safety inspections."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "周力的父母知道儿子这次不能回家后，就决定来一次“反向团圆”。早上五点左右他们就坐上了高铁，大约七点就来到了儿子工作的城市。在儿子家，他们做了一桌儿子爱吃的饭菜，有烤肉、烤鱼、饺子等等，还有西红柿鸡蛋汤。周力下班回家，看到一桌子饭菜和突然出现的父母，他感觉特别幸福。",
+          "pinyin": "Zhōu Lì de fùmǔ zhīdào érzi zhè cì bù néng huíjiā hòu, jiù juédìng lái yí cì “fǎnxiàng tuányuán”. Zǎoshang wǔ diǎn zuǒyòu tāmen jiù zuòshàng le gāotiě, dàyuē qī diǎn jiù láidào le érzi gōngzuò de chéngshì. Zài érzi jiā, tāmen zuò le yì zhuō érzi ài chī de fàncài, yǒu kǎoròu, kǎoyú, jiǎozi děngděng, hái yǒu xīhóngshì jīdàn tāng. Zhōu Lì xiàbān huíjiā, kàndào yì zhuōzi fàncài hé tūrán chūxiàn de fùmǔ, tā gǎnjué tèbié xìngfú.",
+          "english": "After Zhou Li's parents learned that their son couldn't come home this time, they decided to have a 'reverse reunion.' Around 5 a.m. they boarded the high-speed train, and at about 7 a.m. they arrived in the city where their son works. At his home, they cooked a whole table of his favorite dishes—roast meat, grilled fish, dumplings, and more, plus tomato and egg soup. When Zhou Li came home from work and saw the table full of food and his parents suddenly appearing, he felt especially happy."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "这个中秋节，地点变了，但爱没变。",
+          "pinyin": "Zhè ge Zhōngqiūjié, dìdiǎn biàn le, dàn ài méi biàn.",
+          "english": "This Mid-Autumn Festival, the location changed, but the love did not."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "节日的美好记忆 Wonderful Memories of Festivals",
+      "lines": [
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "中国有很多节日，比如春节、元宵节、端午节、中秋节等。",
+          "pinyin": "Zhōngguó yǒu hěn duō jiérì, bǐrú Chūnjié, Yuánxiāojié, Duānwǔjié, Zhōngqiūjié děng.",
+          "english": "China has many festivals, such as the Spring Festival, Lantern Festival, Dragon Boat Festival, Mid-Autumn Festival, and so on."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "作为一年里最重要的传统节日，春节对中国人来说有着特别的意义。春节到来时，人们不管在哪里，都想回家过年。春节前也最忙，既要收拾房子、打扫卫生，又要准备各种美食。除夕这天晚上，一家人一边吃年夜饭，一边看春晚。零点一到，大家互相祝新年快乐，到处都是幸福的笑声。",
+          "pinyin": "Zuòwéi yì nián lǐ zuì zhòngyào de chuántǒng jiérì, Chūnjié duì Zhōngguórén lái shuō yǒuzhe tèbié de yìyì. Chūnjié dàolái shí, rénmen bùguǎn zài nǎlǐ, dōu xiǎng huíjiā guònián. Chūnjié qián yě zuì máng, jì yào shōushi fángzi, dǎsǎo wèishēng, yòu yào zhǔnbèi gèzhǒng měishí. Chúxī zhè tiān wǎnshang, yì jiā rén yìbiān chī niányèfàn, yìbiān kàn Chūnwǎn. Língdiǎn yí dào, dàjiā hùxiāng zhù xīnnián kuàilè, dàochù dōu shì xìngfú de xiàoshēng.",
+          "english": "As the most important traditional festival of the year, the Spring Festival holds special significance for Chinese people. When the Spring Festival arrives, no matter where people are, they all want to go home to celebrate the New Year. It is also the busiest time before the festival—people both tidy up the house and clean, and prepare all kinds of delicious food. On New Year's Eve, the whole family eats the New Year's Eve dinner while watching the Spring Festival Gala. As soon as midnight strikes, everyone wishes each other a Happy New Year, and happy laughter fills the air everywhere."
+        },
+        {
+          "speaker": "旁白 (Narrator)",
+          "hanzi": "每当回忆起童年，我最美好的记忆很多也发生在过年时。虽然现在已人到中年，离开了家，但是春节仍然是我最喜欢的节日，过年时也更想父母、兄弟姐妹。",
+          "pinyin": "Měidāng huíyìqǐ tóngnián, wǒ zuì měihǎo de jìyì hěn duō yě fāshēng zài guònián shí. Suīrán xiànzài yǐ rén dào zhōngnián, líkāi le jiā, dànshì Chūnjié réngrán shì wǒ zuì xǐhuan de jiérì, guònián shí yě gèng xiǎng fùmǔ, xiōngdì jiěmèi.",
+          "english": "Whenever I recall my childhood, many of my fondest memories also happened during the New Year. Although I have now reached middle age and left home, the Spring Festival is still my favorite holiday, and during the New Year I miss my parents and brothers and sisters even more."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "固定格式“怎么都/也+不/没……”",
+      "title_en": "Fixed Pattern “怎么都/也+不/没……”",
+      "explanation": "固定格式“怎么都/也+不/没……”表示想尽办法也达不到某个结果，有时也用来表示吃惊、没想到。The fixed pattern “怎么都/也+不/没……” indicates that one cannot achieve a certain result no matter how hard one tries. Sometimes it is also used to express surprise and disbelief.",
+      "examples": [
+        {
+          "hanzi": "我知道北京野生动物园很大，可怎么也没想到这么大！",
+          "pinyin": "Wǒ zhīdào Běijīng Yěshēng Dòngwùyuán hěn dà, kě zěnme yě méi xiǎngdào zhème dà!",
+          "english": "I knew Beijing Wildlife Park was huge, but I never imagined it would be this huge!"
+        },
+        {
+          "hanzi": "她在包里找了半天，怎么都没找到，真奇怪。",
+          "pinyin": "Tā zài bāolǐ zhǎole bàntiān, zěnme dōu méi zhǎodào, zhēn qíguài.",
+          "english": "She searched in her bag for a long time and couldn't find it at all—how strange."
+        },
+        {
+          "hanzi": "我们想看那只熊猫，在动物园等了两个多小时，可是它怎么都不出来。",
+          "pinyin": "Wǒmen xiǎng kàn nà zhī xióngmāo, zài dòngwùyuán děngle liǎng ge duō xiǎoshí, kěshì tā zěnme dōu bù chūlái.",
+          "english": "We wanted to see that panda and waited at the zoo for over two hours, but it just wouldn't come out."
+        }
+      ]
+    },
+    {
+      "title_zh": "固定格式“一+量词+比+一+量词”",
+      "title_en": "Fixed Pattern “一+Measure Word+比+一+Measure Word”",
+      "explanation": "固定格式“一+量词+比+一+量词”表示比较。两个或多个事物进行比较，强调后一个比前一个程度更深。常和形容词搭配，构成“一+量词+比+一+量词+形容词”结构。The fixed pattern “一+Measure Word+比+一+Measure Word” is used for comparison. It compares two or more things, emphasizing that each subsequent one displays a higher degree of a quality than the previous one. It often collocates with adjectives to form the structure “一+Measure Word+比+一+Measure Word+Adjective”.",
+      "examples": [
+        {
+          "hanzi": "在中国，每年中秋节都会举办很多活动，而且这几年一年比一年热闹。",
+          "pinyin": "Zài Zhōngguó, měi nián Zhōngqiūjié dōu huì jǔbàn hěn duō huódòng, érqiě zhè jǐ nián yì nián bǐ yì nián rènao.",
+          "english": "In China, many activities are held every Mid-Autumn Festival, and in recent years it has become livelier year by year."
+        },
+        {
+          "hanzi": "夏天快到了，天气也一天比一天热。",
+          "pinyin": "Xiàtiān kuài dào le, tiānqì yě yì tiān bǐ yì tiān rè.",
+          "english": "Summer is almost here, and the weather is getting hotter day by day."
+        },
+        {
+          "hanzi": "这家店里的杯子一个比一个漂亮，我都不知道选哪个了。",
+          "pinyin": "Zhè jiā diànlǐ de bēizi yí ge bǐ yí ge piàoliang, wǒ dōu bù zhīdào xuǎn nǎge le.",
+          "english": "The cups in this shop are prettier one than the next—I don't even know which one to choose."
+        }
+      ]
+    },
+    {
+      "title_zh": "用“大约”“左右”表示概数",
+      "title_en": "Expressing Approximations Using “大约” and “左右”",
+      "explanation": "“大约”“左右”表示大概、不确定，有多种用法，本课用在时间词语前边或后边，表示时间上的概数。“大约”用在时间词语前边，“左右”用在时间词语后边。The words “大约” and “左右” indicate approximation or uncertainty and have multiple usages. In this lesson, they are used before or after time words to indicate an approximate time. “大约” is placed before the time word, while “左右” is placed after it.",
+      "examples": [
+        {
+          "hanzi": "早上五点左右他们就坐上了高铁，大约七点就来到了儿子工作的城市。",
+          "pinyin": "Zǎoshang wǔ diǎn zuǒyòu tāmen jiù zuòshàng le gāotiě, dàyuē qī diǎn jiù láidào le érzi gōngzuò de chéngshì.",
+          "english": "Around 5 a.m. they boarded the high-speed train, and at about 7 a.m. they arrived in the city where their son works."
+        },
+        {
+          "hanzi": "我中午十二点左右到你们学校，和大家一起去食堂吃饭。",
+          "pinyin": "Wǒ zhōngwǔ shí'èr diǎn zuǒyòu dào nǐmen xuéxiào, hé dàjiā yìqǐ qù shítáng chīfàn.",
+          "english": "I'll arrive at your school around noon at 12 and eat with everyone at the cafeteria."
+        },
+        {
+          "hanzi": "昨天飞机晚点，我晚上大约十点半才到家。",
+          "pinyin": "Zuótiān fēijī wǎndiǎn, wǒ wǎnshang dàyuē shí diǎn bàn cái dàojiā.",
+          "english": "Yesterday the flight was delayed, so I didn't get home until about 10:30 p.m."
+        }
+      ]
+    },
+    {
+      "title_zh": "介词“作为”",
+      "title_en": "Preposition “作为”",
+      "explanation": "介词“作为”表明人的某种身份或事物的某种性质，它不能单独做句子成分，必须和后边的词组合。The preposition “作为” indicates a person's identity or the nature of something. It cannot stand alone as a sentence element and must be combined with the words that follow it.",
+      "examples": [
+        {
+          "hanzi": "作为一年里最重要的传统节日，春节对中国人来说有着特别的意义。",
+          "pinyin": "Zuòwéi yì nián lǐ zuì zhòngyào de chuántǒng jiérì, Chūnjié duì Zhōngguórén lái shuō yǒuzhe tèbié de yìyì.",
+          "english": "As the most important traditional festival of the year, the Spring Festival holds special significance for Chinese people."
+        },
+        {
+          "hanzi": "作为新产品，这个手机不仅样子好看，价格也不高。",
+          "pinyin": "Zuòwéi xīn chǎnpǐn, zhège shǒujī bùjǐn yàngzi hǎokàn, jiàgé yě bù gāo.",
+          "english": "As a new product, this phone not only looks good, its price isn't high either."
+        },
+        {
+          "hanzi": "作为好朋友，我们一直互相关心、互相帮助。",
+          "pinyin": "Zuòwéi hǎo péngyou, wǒmen yìzhí hùxiāng guānxīn, hùxiāng bāngzhù.",
+          "english": "As good friends, we have always cared for and helped each other."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1",
+          "question": "Picture 1 (top-left: man cupping his hands to shout)",
+          "answer": "F 喊",
+          "filled_sentence": "F 喊 (hǎn - yell; call)",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "Picture 2 (top-middle: two young brothers laughing)",
+          "answer": "A 兄弟",
+          "filled_sentence": "A 兄弟 (xiōngdì - brothers)",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "Picture 3 (top-right: woods/forest)",
+          "answer": "C 树林",
+          "filled_sentence": "C 树林 (shùlín - woods)",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "Picture 4 (bottom-left: grapes on a vine)",
+          "answer": "D 葡萄",
+          "filled_sentence": "D 葡萄 (pútao - grape)",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "Picture 5 (bottom-middle: mooncakes)",
+          "answer": "E 月饼",
+          "filled_sentence": "E 月饼 (yuèbǐng - moon cake)",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "Picture 6 (bottom-right: tiger)",
+          "answer": "B 老虎",
+          "filled_sentence": "B 老虎 (lǎohǔ - tiger)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一雪提醒小明：（ ） A 别害怕 B 不要吃东西 C 看看熊和老虎 D 不要总是大喊",
+          "answer": "D",
+          "filled_sentence": "王一雪提醒小明：不要一直大喊。",
+          "note": "Based on Text 1: 小明，注意安全，不要一直大喊！"
+        },
+        {
+          "num": "2",
+          "question": "刘明觉得景区怎么样？（ ） A 游客很多 B 门票便宜 C 又大又美 D 饭馆很多",
+          "answer": "C",
+          "filled_sentence": "刘明觉得这景区真大、真美！",
+          "note": "Based on Text 1."
+        }
+      ]
+    },
+    {
+      "section": "Text 1 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "小明在北京野生动物园里先看到了什么动物？",
+          "answer": "熊和老虎（东北虎）。",
+          "filled_sentence": "小明在北京野生动物园里先看到了熊和老虎。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "北京野生动物园有多少只动物？",
+          "answer": "有几千只动物。",
+          "filled_sentence": "北京野生动物园有几千只动物。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 1 (怎么都/也+不/没……)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：我一直想买这种茶，去店里买了几次，______。 B：最近天热，买这种茶的人太多了。",
+          "answer": "怎么都没买到 / 怎么也买不到",
+          "filled_sentence": "A：我一直想买这种茶，去店里买了几次，怎么都没买到。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：我想了半天，______。 B：你们好长时间没见了，突然想不起来他叫什么也能理解。",
+          "answer": "怎么也想不起来他叫什么名字",
+          "filled_sentence": "A：我想了半天，怎么也想不起来他叫什么。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：这道题太难了，我做了好久，______。 B：是吗？我来试试，看能不能做出来。",
+          "answer": "怎么都做不出来",
+          "filled_sentence": "A：这道题太难了，我做了好久，怎么都做不出来。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Listening & Comprehension",
+      "prompt": "听对话，选择正确答案。Listen to the dialogue and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "王一飞和杨同乐准备了什么？（ ） A 月饼、葡萄和苹果 B 葡萄、西瓜和苹果 C 月饼、苹果、西瓜和茶 D 月饼、葡萄、西瓜和茶",
+          "answer": "D",
+          "filled_sentence": "王一飞和杨同乐准备了月饼、葡萄、西瓜和今年的新茶。",
+          "note": "Based on Text 2."
+        },
+        {
+          "num": "2",
+          "question": "李文为什么没来？（ ） A 在学校学习 B 去买水果了 C 要给爷爷过生日 D 和同事一起过节",
+          "answer": "C",
+          "filled_sentence": "今天是李文爷爷的生日，所以李文来不了了。",
+          "note": "Based on Text 2."
+        }
+      ]
+    },
+    {
+      "section": "Text 2 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "白家月以前在中国过过中秋节吗？",
+          "answer": "没有，这是她第一次在中国过中秋节。",
+          "filled_sentence": "没有，白家月还是第一次在中国过中秋节。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "在加拿大，安妮和中国朋友过中秋节时那里有什么活动？",
+          "answer": "外面的街道、剧院有很多演出活动。",
+          "filled_sentence": "那天，外面的街道、剧院有很多演出活动。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 2 (一+量词+比+一+量词)",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：这儿的衣服怎么样？ B：很不错，可以说，______漂亮。",
+          "answer": "一件比一件",
+          "filled_sentence": "B：很不错，可以说，一件比一件漂亮。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你那里的天气怎么样？ B：现在进入冬天了，______。",
+          "answer": "天气一天比一天冷",
+          "filled_sentence": "B：现在进入冬天了，天气一天比一天冷。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：他们中文学得怎么样？ B：不错，感觉______。",
+          "answer": "一次比一次好 / 一天比一天流利",
+          "filled_sentence": "B：不错，感觉一次比一次说得好。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Listening & Comprehension",
+      "prompt": "听课文，选择正确答案。Listen to the text and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "周力不能回家过中秋节，是因为：（ ） A 不想回家 B 工作需要 C 没买到车票 D 想去外地过节",
+          "answer": "B",
+          "filled_sentence": "周力不能回家过中秋节，是因为工作需要，他要负责铁路安全检查。",
+          "note": "Based on Text 3."
+        },
+        {
+          "num": "2",
+          "question": "中秋节这天，周力的父母为儿子做了什么？（ ） A 买月饼 B 打扫卫生 C 买了一件上衣 D 做了一桌饭菜",
+          "answer": "D",
+          "filled_sentence": "在儿子家，他们做了一桌儿子爱吃的饭菜。",
+          "note": "Based on Text 3."
+        }
+      ]
+    },
+    {
+      "section": "Text 3 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "“反向团圆”是什么意思？",
+          "answer": "原本是孩子回家和父母团圆，这里指因为孩子工作不能回家，父母反过来去孩子工作的城市团圆。",
+          "filled_sentence": "“反向团圆”是指子女因为工作不能回家时，父母去子女工作的城市和他们一起过节团圆。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "周力为什么感觉特别幸福？",
+          "answer": "因为他下班回家，看到了一桌子自己爱吃的饭菜和突然出现的父母。",
+          "filled_sentence": "因为周力下班回家，看到一桌子饭菜和突然出现的父母，所以感觉特别幸福。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 3 (大约 / 左右)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "咱们______门口见吧，然后一起进去看演出。（剧院）",
+          "answer": "七点左右在剧院 / 大约七点在剧院",
+          "filled_sentence": "咱们晚上七点左右在剧院门口见吧，然后一起进去看演出。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "这只老虎______。（出现）",
+          "answer": "大约五分钟前出现了 / 十点左右又出现在树林里了",
+          "filled_sentence": "这只老虎每天大约下午四点左右出现。",
+          "note": "Sample sentence using 大约/左右 and 出现."
+        },
+        {
+          "num": "3",
+          "question": "我们明天晚上______，______。（千万）",
+          "answer": "大约七点出发，你千万别迟到",
+          "filled_sentence": "我们明天晚上七点左右开会，你千万别忘了。",
+          "note": "Sample sentence using 大约/左右 and 千万."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Reading Comprehension",
+      "prompt": "快速阅读短文，选择正确答案。Read the passage quickly and choose the correct answer.",
+      "items": [
+        {
+          "num": "1",
+          "question": "下列哪个节日没有提到？（ ） A 春节 B 元宵节 C 端午节 D 六一儿童节",
+          "answer": "D",
+          "filled_sentence": "文中提到了春节、元宵节、端午节、中秋节，没有提到六一儿童节。",
+          "note": "Based on Text 4."
+        },
+        {
+          "num": "2",
+          "question": "根据课文，春节到来时，人们会做什么？（ ） A 准备美食 B 外出看花 C 出去旅游 D 照顾孩子",
+          "answer": "A",
+          "filled_sentence": "春节前人们既要收拾房子、打扫卫生，又要准备各种美食。",
+          "note": "Based on Text 4."
+        }
+      ]
+    },
+    {
+      "section": "Text 4 Questions",
+      "prompt": "根据课文内容回答问题。Answer the questions according to the text.",
+      "items": [
+        {
+          "num": "1",
+          "question": "为什么说春节对中国人来说有着特别的意义？",
+          "answer": "因为春节是一年里最重要的传统节日，春节到来时人们都想回家和家人团聚过年。",
+          "filled_sentence": "因为春节是一年里最重要的传统节日，象征着家人团聚和幸福。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "春节为什么一直是他最喜欢的节日？",
+          "answer": "因为每当回忆起童年，他最美好的记忆很多都发生在过年时，而且过年时可以和父母、兄弟姐妹团聚。",
+          "filled_sentence": "因为他童年最美好的记忆很多发生在过年时，过年能让人感到家的温暖与亲情。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂练习 4 (作为)",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "作为父母，______。",
+          "answer": "我们应该多关心孩子 / 总是希望孩子健康快乐",
+          "filled_sentence": "作为父母，我们都希望孩子能养成好习惯。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "______，我必须请你尝尝北京烤鸭。",
+          "answer": "作为你的北京朋友 / 作为东道主",
+          "filled_sentence": "作为你的老朋友，我必须请你尝尝北京烤鸭。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "______，我支持你的决定。",
+          "answer": "作为你的好朋友 / 作为你的同事",
+          "filled_sentence": "作为你的好朋友，我支持你的决定。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 (选词填空)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Part 1: A 仍然 B 已 C 香 D 之中 E 有着 F 出现)",
+      "items": [
+        {
+          "num": "1",
+          "question": "西安也是一座______三千多年历史的城市，欢迎您参观游玩。",
+          "answer": "E 有着",
+          "filled_sentence": "西安也是一座有着三千多年历史的城市，欢迎您参观游玩。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "他______在中国生活二十年了，生活习惯和我们没什么不同。",
+          "answer": "B 已",
+          "filled_sentence": "他已在中国生活二十年了，生活习惯和我们没什么不同。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "有妈妈细心照顾，孩子们每天都生活在幸福______。",
+          "answer": "D 之中",
+          "filled_sentence": "有妈妈细心照顾，孩子们每天都生活在幸福之中。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "妈妈终于______在车站出口，孩子们开心极了。",
+          "answer": "F 出现",
+          "filled_sentence": "妈妈终于出现在车站出口，孩子们开心极了。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "虽然遇到了很大困难，他______坚持下来了。",
+          "answer": "A 仍然",
+          "filled_sentence": "虽然遇到了很大困难，他仍然坚持下来了。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "这是什么咖啡？闻起来真______！",
+          "answer": "C 香",
+          "filled_sentence": "这是什么咖啡？闻起来真香！",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 (选词填空)",
+      "prompt": "选词填空。Choose the proper words to fill in the blanks. (Part 2: A 到来 B 老虎 C 喊 D 回忆 E 千万 F 巧)",
+      "items": [
+        {
+          "num": "7",
+          "question": "A：你去的那家动物园有______吗？ B：有，还有熊、大熊猫等好多种动物呢。",
+          "answer": "B 老虎",
+          "filled_sentence": "A：你去的那家动物园有老虎吗？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：虽然离开家已四十年，但我还会经常______起小时候在家时的生活。 B：我也是，年龄越大越想家。",
+          "answer": "D 回忆",
+          "filled_sentence": "A：虽然离开家已四十年，但我还会经常回忆起小时候在家时的生活。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：明天的活动你们一定要来，______别忘了。 B：好的，放心吧，我们会来的。",
+          "answer": "E 千万",
+          "filled_sentence": "A：明天的活动你们一定要来，千万别忘了。",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：我刚才______了你几遍，你都没看我。 B：对不起，我戴着耳机呢，没听见。",
+          "answer": "C 喊",
+          "filled_sentence": "A：我刚才喊了你几遍，你都没看我。",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "question": "A：没想到咱们在机场遇见了，真是太______了。我去北京，你呢？ B：是啊，我也去北京出差。",
+          "answer": "F 巧",
+          "filled_sentence": "A：没想到咱们在机场遇见了，真是太巧了。",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "question": "A：小雨，你的生日快到了。生日______时，你想要什么礼物？ B：我想要一个大蛋糕。",
+          "answer": "A 到来",
+          "filled_sentence": "A：生日到来时，你想要什么礼物？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 3 (完成短文)",
+      "prompt": "选择合适的内容完成短文。Choose the appropriate options to complete the passage. (A 兄弟姐妹都离开了家 B 很难见面 C 小时候喜欢过节 D 一家人聚在一起)",
+      "items": [
+        {
+          "num": "1",
+          "question": "冬冬从小到大都喜欢过节，特别是春节和元宵节。______，是因为可以吃到很多好吃的。",
+          "answer": "C 小时候喜欢过节",
+          "filled_sentence": "小时候喜欢过节，是因为可以吃到很多好吃的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "长大后，______，去外地上大学、工作。",
+          "answer": "A 兄弟姐妹都离开了家",
+          "filled_sentence": "长大后，兄弟姐妹都离开了家，去外地上大学、工作。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "平时大家很忙，______，但一到重要节日，在外地的兄弟姐妹就都回来了，和父母一起过节。",
+          "answer": "B 很难见面",
+          "filled_sentence": "平时大家很忙，很难见面，但一到重要节日，在外地的兄弟姐妹就都回来了，和父母一起过节。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "______，特别热闹，也特别开心。",
+          "answer": "D 一家人聚在一起",
+          "filled_sentence": "一家人聚在一起，特别热闹，也特别开心。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 4 (看图造句)",
+      "prompt": "看图，用词语造句。Look at the pictures and write sentences using the given words.",
+      "items": [
+        {
+          "num": "1",
+          "question": "(1) 剧院 (Picture of an orchestra performing inside a grand theater)",
+          "answer": "今晚我们在国家大剧院看了一场精彩的演出。",
+          "filled_sentence": "周末我和朋友一起去剧院看演出。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "2",
+          "question": "(2) 景区 (Picture of the Great Wall winding through green mountains)",
+          "answer": "这个景区的风景非常美。",
+          "filled_sentence": "长城是一个非常著名的景区。",
+          "note": "Sample sentence."
+        },
+        {
+          "num": "3",
+          "question": "(3) 节假日 (Picture of a family walking along a festive street decorated with red lanterns)",
+          "answer": "节假日的时候，街上到处都很热闹。",
+          "filled_sentence": "节假日里，一家人常常一起出门逛街。",
+          "note": "Sample sentence."
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": [
+    "小语讲堂 Xiaoyu's Classroom: 固定格式“怎么都/也+不/没……”；固定格式“一+量词+比+一+量词”；用“大约”“左右”表示概数；介词“作为”。",
+    "任务活动 Task-Based Activities (Group Discussion): 三至四人一组，每人介绍一个最喜欢的节日，说说为什么喜欢以及过节时的活动。",
+    "写作 Writing: 在你的国家，你最喜欢过什么节？请写一篇短文，说说过节时发生的故事，不少于140字。"
+  ]
+}

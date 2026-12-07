@@ -1,0 +1,869 @@
+{
+  "course": "HSK 3",
+  "lesson_num": 17,
+  "title_zh": "我要多向认真的人学习",
+  "title_en": "I will learn from people who are careful",
+  "objectives": [
+    {
+      "zh": "能听懂并表达内心难过、困惑、不满等情绪。",
+      "en": "Be able to understand and express emotions such as sadness, confusion, and dissatisfaction."
+    },
+    {
+      "zh": "能听懂并使用反问句“不是……吗？”表达情感和语气。",
+      "en": "Be able to understand and use the rhetorical question “不是……吗？” to convey emotions and tone."
+    },
+    {
+      "zh": "掌握“只有”的用法，能表达唯一条件和结果。",
+      "en": "Master the use of “只有” to express the sole condition and its result."
+    }
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "向",
+      "pinyin": "xiàng",
+      "pos": "prep.",
+      "english": "to; toward",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "楼梯",
+      "pinyin": "lóutī",
+      "pos": "n.",
+      "english": "stairs",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "pos": "v.",
+      "english": "fear; be afraid",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "pos": "v.",
+      "english": "get angry",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "常见",
+      "pinyin": "chángjiàn",
+      "pos": "",
+      "english": "common",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "聪明",
+      "pinyin": "cōngmíng",
+      "pos": "adj.",
+      "english": "smart; clever",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "pos": "n.",
+      "english": "mistake",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "认为",
+      "pinyin": "rènwéi",
+      "pos": "v.",
+      "english": "think; consider",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "到处",
+      "pinyin": "dàochù",
+      "pos": "adv.",
+      "english": "everywhere",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "继续",
+      "pinyin": "jìxù",
+      "pos": "v.",
+      "english": "go on; continue",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "pos": "v.",
+      "english": "agree (with/to)",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "可",
+      "pinyin": "kě",
+      "pos": "conj.",
+      "english": "but",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "屋子",
+      "pinyin": "wūzi",
+      "pos": "n.",
+      "english": "room",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "pos": "v./prep.",
+      "english": "have something to do with; about",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "关机",
+      "pinyin": "guānjī",
+      "pos": "v.",
+      "english": "turn off a mobile phone",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "前天",
+      "pinyin": "qiántiān",
+      "pos": "n.",
+      "english": "the day before yesterday",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "留学",
+      "pinyin": "liúxué",
+      "pos": "v.",
+      "english": "study abroad",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "国家",
+      "pinyin": "guójiā",
+      "pos": "n.",
+      "english": "country",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "比如",
+      "pinyin": "bǐrú",
+      "pos": "v.",
+      "english": "for example; such as",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "查",
+      "pinyin": "chá",
+      "pos": "v.",
+      "english": "look up; consult",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "有用",
+      "pinyin": "yǒuyòng",
+      "pos": "adj.",
+      "english": "useful",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "pos": "adj.",
+      "english": "easy",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "回答",
+      "pinyin": "huídá",
+      "pos": "v.",
+      "english": "answer",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "方向",
+      "pinyin": "fāngxiàng",
+      "pos": "n.",
+      "english": "direction",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "pos": "conj.",
+      "english": "only",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēnzhèng",
+      "pos": "adv.",
+      "english": "really; indeed",
+      "proper_noun": false
+    },
+    {
+      "hanzi": "难题",
+      "pinyin": "nántí",
+      "pos": "n.",
+      "english": "difficult problem",
+      "proper_noun": false
+    }
+  ],
+  "texts": [
+    {
+      "section": "Text 1",
+      "setting": "在教学楼里，刘小雪和同学边走边聊。In the teaching building, Liu Xiaoxue and her classmate were chatting while walking.",
+      "lines": [
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "别再向前走了，李老师的办公室已经到了。",
+          "pinyin": "Bié zài xiàng qián zǒu le, Lǐ lǎoshī de bàngōngshì yǐjīng dào le.",
+          "english": "Don't walk forward anymore; we're already at Teacher Li's office."
+        },
+        {
+          "speaker": "同学 (Classmate)",
+          "hanzi": "你进去吧，我在楼梯那儿等你。我害怕见李老师。",
+          "pinyin": "Nǐ jìnqù ba, wǒ zài lóutī nàr děng nǐ. Wǒ hàipà jiàn Lǐ lǎoshī.",
+          "english": "You go in; I'll wait for you by the stairs. I'm afraid to see Teacher Li."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "怎么回事？",
+          "pinyin": "Zěnme huí shì?",
+          "english": "What's the matter?"
+        },
+        {
+          "speaker": "同学 (Classmate)",
+          "hanzi": "最近我做错了好几件事，我怕李老师生气。",
+          "pinyin": "Zuìjìn wǒ zuòcuò le hǎo jǐ jiàn shì, wǒ pà Lǐ lǎoshī shēngqì.",
+          "english": "Recently I've done several things wrong, and I'm afraid Teacher Li will get angry."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "你想多了，做错事情是很常见的。",
+          "pinyin": "Nǐ xiǎng duō le, zuòcuò shìqing shì hěn chángjiàn de.",
+          "english": "You're overthinking; making mistakes is very common."
+        },
+        {
+          "speaker": "同学 (Classmate)",
+          "hanzi": "我把简单的事情做错了，李老师一定觉得我不认真。",
+          "pinyin": "Wǒ bǎ jiǎndān de shìqing zuòcuò le, Lǐ lǎoshī yídìng juéde wǒ bú rènzhēn.",
+          "english": "I made mistakes on simple things; Teacher Li must think I'm not careful."
+        },
+        {
+          "speaker": "刘小雪 (Liu Xiaoxue)",
+          "hanzi": "有的人虽然很聪明，但是会在简单的事情中出错，因为他们认为事情简单，就不会认真去做了。",
+          "pinyin": "Yǒude rén suīrán hěn cōngmíng, dànshì huì zài jiǎndān de shìqing zhōng chū cuò, yīnwèi tāmen rènwéi shìqing jiǎndān, jiù bú huì rènzhēn qù zuò le.",
+          "english": "Some people, although very smart, make mistakes on simple things because they think the things are simple and don't do them carefully."
+        },
+        {
+          "speaker": "同学 (Classmate)",
+          "hanzi": "你说的就是我，以后我要多向认真的人学习。",
+          "pinyin": "Nǐ shuō de jiùshì wǒ, yǐhòu wǒ yào duō xiàng rènzhēn de rén xuéxí.",
+          "english": "You're talking about me; in the future I will learn more from people who are careful."
+        }
+      ]
+    },
+    {
+      "section": "Text 2",
+      "setting": "在阅览室门口，白家月碰到了陈天中。At the entrance of the reading room, Bai Jiayue ran into Chen Tianzhong.",
+      "lines": [
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "太阳从西边出来了？这几天怎么总是在图书馆看见你？",
+          "pinyin": "Tàiyáng cóng xībiān chūlái le? Zhè jǐ tiān zěnme zǒngshì zài túshūguǎn kànjiàn nǐ?",
+          "english": "Did the sun rise in the west? Why do I always see you in the library these days?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "这有什么奇怪的？我是来学习的。",
+          "pinyin": "Zhè yǒu shénme qíguài de? Wǒ shì lái xuéxí de.",
+          "english": "What's strange about that? I came to study."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "你怎么还来图书馆学习？同学们都在到处找工作呢。",
+          "pinyin": "Nǐ zěnme hái lái túshūguǎn xuéxí? Tóngxuémen dōu zài dàochù zhǎo gōngzuò ne.",
+          "english": "Why are you still coming to the library to study? Our classmates are all looking for jobs everywhere."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我不想现在就工作，还想继续学习，我爸妈也同意。可我还没想好学什么，所以来图书馆看看。",
+          "pinyin": "Wǒ bù xiǎng xiànzài jiù gōngzuò, hái xiǎng jìxù xuéxí, wǒ bàmā yě tóngyì. Kě wǒ hái méi xiǎnghǎo xué shénme, suǒyǐ lái túshūguǎn kànkan.",
+          "english": "I don't want to work right now; I still want to continue studying, and my parents agree too. But I haven't decided what to study yet, so I came to the library to look around."
+        },
+        {
+          "speaker": "白家月 (Bai Jiayue)",
+          "hanzi": "你不是喜欢玩电脑吗？你可以去看看跟电脑有关系的书。",
+          "pinyin": "Nǐ bú shì xǐhuan wán diànnǎo ma? Nǐ kěyǐ qù kànkan gēn diànnǎo yǒu guānxi de shū.",
+          "english": "Don't you like playing on the computer? You can go look at books related to computers."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "你说得对，我记得那个屋子里有些跟电脑有关的书，我去找找。",
+          "pinyin": "Nǐ shuō de duì, wǒ jìde nàge wūzi lǐ yǒuxiē gēn diànnǎo yǒuguān de shū, wǒ qù zhǎozhao.",
+          "english": "You're right. I remember there are some computer-related books in that room; I'll go look for them."
+        }
+      ]
+    },
+    {
+      "section": "Text 3",
+      "setting": "在校园里，李文和陈天中在聊天儿。On campus, Li Wen and Chen Tianzhong were chatting.",
+      "lines": [
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "天中，你的手机怎么关机了？",
+          "pinyin": "Tiānzhōng, nǐ de shǒujī zěnme guānjī le?",
+          "english": "Tianzhong, why is your phone turned off?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "我的手机没电了。你找我有事吗？",
+          "pinyin": "Wǒ de shǒujī méi diàn le. Nǐ zhǎo wǒ yǒu shì ma?",
+          "english": "My phone ran out of battery. Did you need me for something?"
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "前天我看见家月了，她告诉我你打算继续留学？",
+          "pinyin": "Qiántiān wǒ kànjiàn Jiāyuè le, tā gàosu wǒ nǐ dǎsuàn jìxù liúxué?",
+          "english": "The day before yesterday I saw Jiayue, and she told me you plan to continue studying abroad?"
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "是，可是我还没想好学什么，更没想好去哪个国家。",
+          "pinyin": "Shì, kěshì wǒ hái méi xiǎnghǎo xué shénme, gèng méi xiǎnghǎo qù nǎge guójiā.",
+          "english": "Yes, but I haven't decided what to study yet, and even less which country to go to."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "你可以去中国学中文啊。比如可以去北京、上海这样的大城市，那里有很多好大学，也有很多留学生。",
+          "pinyin": "Nǐ kěyǐ qù Zhōngguó xué Zhōngwén a. Bǐrú kěyǐ qù Běijīng, Shànghǎi zhèyàng de dà chéngshì, nàlǐ yǒu hěn duō hǎo dàxué, yě yǒu hěn duō liúxuéshēng.",
+          "english": "You could go to China to study Chinese. For example, you could go to big cities like Beijing or Shanghai; there are many good universities and many international students there."
+        },
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "好，那我上网查一查。",
+          "pinyin": "Hǎo, nà wǒ shàng wǎng chá yì chá.",
+          "english": "Okay, then I'll look it up online."
+        },
+        {
+          "speaker": "李文 (Li Wen)",
+          "hanzi": "我给你介绍几个有用的网站。",
+          "pinyin": "Wǒ gěi nǐ jièshào jǐ gè yǒuyòng de wǎngzhàn.",
+          "english": "I'll recommend a few useful websites to you."
+        }
+      ]
+    },
+    {
+      "section": "Text 4",
+      "setting": "在家里，陈天中在写日记。At home, Chen Tianzhong was writing in his diary.",
+      "lines": [
+        {
+          "speaker": "陈天中 (Chen Tianzhong)",
+          "hanzi": "大学生活马上就要结束了，我最近经常被问到一个问题——“你以后想做什么”，这个问题真不容易回答。我也问了几个同学，大家选择的方向都不同。有的想继续在学校学习，有的打算出国留学，还有的决定先找工作。我认为只有想清楚自己真正喜欢什么，才能做出最合适的选择。对我来说，想清楚“真正喜欢什么”是个难题。",
+          "pinyin": "Dàxué shēnghuó mǎshàng jiùyào jiéshù le, wǒ zuìjìn jīngcháng bèi wèndào yí gè wèntí——“Nǐ yǐhòu xiǎng zuò shénme”, zhège wèntí zhēn bù róngyì huídá. Wǒ yě wèn le jǐ gè tóngxué, dàjiā xuǎnzé de fāngxiàng dōu bù tóng. Yǒude xiǎng jìxù zài xuéxiào xuéxí, yǒude dǎsuàn chū guó liúxué, háiyǒude juédìng xiān zhǎo gōngzuò. Wǒ rènwéi zhǐyǒu xiǎng qīngchu zìjǐ zhēnzhèng xǐhuan shénme, cái néng zuòchū zuì héshì de xuǎnzé. Duì wǒ láishuō, xiǎng qīngchu “zhēnzhèng xǐhuan shénme” shì gè nántí.",
+          "english": "University life is about to end, and recently I've often been asked a question—'What do you want to do in the future?'—this question is really not easy to answer. I also asked several classmates, and the directions everyone chose are all different. Some want to continue studying at school, some plan to study abroad, and others have decided to look for a job first. I think only by figuring out clearly what you truly like can you make the most suitable choice. For me, figuring out 'what I truly like' is a difficult problem."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "point": "1. 介词“向” Preposition “向”",
+      "explanation": "介词“向”后加代词、名词或名词性短语，表示动作的方向或对象。The preposition “向” is followed by a pronoun, noun, or nominal phrase to indicate the direction or target of an action.",
+      "examples": [
+        {
+          "zh": "别再向前走了。",
+          "en": "Don't walk forward anymore."
+        },
+        {
+          "zh": "以后我要多向认真的人学习。",
+          "en": "In the future I will learn more from people who are careful."
+        },
+        {
+          "zh": "孩子一看见妈妈，就向她跑过去了。",
+          "en": "As soon as the child saw Mom, he ran toward her."
+        }
+      ]
+    },
+    {
+      "point": "2. 反问句“不是……吗？” Rhetorical Question “不是……吗？”",
+      "explanation": "反问句“不是……吗？”一般用来表达说话人的不理解或者不满，有时候也表示提醒或确认等。否定形式表达肯定的意思。The rhetorical question “不是……吗？” is generally used to express the speaker's confusion or dissatisfaction, and sometimes to remind or confirm. It is negative in form but expresses an affirmative meaning.",
+      "examples": [
+        {
+          "zh": "你不是喜欢玩电脑吗？你可以去看看跟电脑有关系的书。",
+          "en": "Don't you like playing on the computer? You can go look at books related to computers."
+        },
+        {
+          "zh": "你不是说今天有事吗？为什么来了？",
+          "en": "Didn't you say you were busy today? Why did you come?"
+        },
+        {
+          "zh": "考试不是下个月吗？你怎么今天就开始复习了？",
+          "en": "Isn't the exam next month? Why are you starting to review today?"
+        }
+      ]
+    },
+    {
+      "point": "3. 递进复句“……，更……” Progressive Complex Sentence “……，更……”",
+      "explanation": "递进复句“……，更……”中，第二个分句表示程度上更深一层。In a progressive complex sentence “……，更……”, the second clause expresses a deeper degree of meaning.",
+      "examples": [
+        {
+          "zh": "我还没想好学什么，更没想好去哪个国家。",
+          "en": "I haven't decided what to study yet, let alone which country to go to."
+        },
+        {
+          "zh": "想提高中文水平要多听多看，更要多说多练。",
+          "en": "To improve your Chinese proficiency, you need to listen and read more, and even more importantly, speak and practice more."
+        },
+        {
+          "zh": "来中国学习，我学会了中文，更了解了中国文化。",
+          "en": "Coming to China to study, I learned Chinese and even more so came to understand Chinese culture."
+        }
+      ]
+    },
+    {
+      "point": "4. 条件复句“只有……，才……” Conditional Complex Sentence “只有……，才……”",
+      "explanation": "条件复句“只有……，才……”中，“只有”后面是实现结果的唯一条件，没有这个条件就不会产生“才”后面的结果。In a conditional complex sentence “只有……，才……”, the clause following “只有” presents the sole condition for the result. Without this condition, the result after “才” cannot occur.",
+      "examples": [
+        {
+          "zh": "只有想清楚自己真正喜欢什么，才能做出最合适的选择。",
+          "en": "Only by figuring out what you truly like can you make the most suitable choice."
+        },
+        {
+          "zh": "只有每天锻炼身体，才会越来越健康。",
+          "en": "Only by exercising every day will you become healthier and healthier."
+        },
+        {
+          "zh": "只有多听、多说、多看，你的中文水平才能提高。",
+          "en": "Only by listening, speaking, and reading more can your Chinese proficiency improve."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "section": "热身 Warm-Up 1",
+      "prompt": "给下面的词语选择对应的图片。Match the words with the pictures.",
+      "items": [
+        {
+          "num": "1 (top-left: person looking up at big shadow)",
+          "question": "A 生气  B 害怕  C 开心  D 紧张  E 容易  F 选择",
+          "answer": "B 害怕",
+          "filled_sentence": "B 害怕 (hàipà)",
+          "note": ""
+        },
+        {
+          "num": "2 (top-middle: man sweating at microphones)",
+          "question": "A 生气  B 害怕  C 开心  D 紧张  E 容易  F 选择",
+          "answer": "D 紧张",
+          "filled_sentence": "D 紧张 (jǐnzhāng)",
+          "note": ""
+        },
+        {
+          "num": "3 (top-right: two women hugging and laughing)",
+          "question": "A 生气  B 害怕  C 开心  D 紧张  E 容易  F 选择",
+          "answer": "C 开心",
+          "filled_sentence": "C 开心 (kāixīn)",
+          "note": ""
+        },
+        {
+          "num": "4 (bottom-left: person facing diverging arrows)",
+          "question": "A 生气  B 害怕  C 开心  D 紧张  E 容易  F 选择",
+          "answer": "F 选择",
+          "filled_sentence": "F 选择 (xuǎnzé)",
+          "note": ""
+        },
+        {
+          "num": "5 (bottom-middle: woman)",
+          "question": "A 生气  B 害怕  C 开心  D 紧张  E 容易  F 选择",
+          "answer": "E 容易",
+          "filled_sentence": "E 容易 (róngyì)",
+          "note": ""
+        },
+        {
+          "num": "6 (bottom-right: girl with crossed arms pouting)",
+          "question": "A 生气  B 害怕  C 开心  D 紧张  E 容易  F 选择",
+          "answer": "A 生气",
+          "filled_sentence": "A 生气 (shēngqì)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文1 听力及问答 Text 1 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "小雪的同学为什么到了李老师办公室后还向前走？ A 走错了  B 想去楼梯那儿  C 害怕见李老师",
+          "answer": "C",
+          "filled_sentence": "C 害怕见李老师",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "小雪的同学认为自己是一个什么样的人？ A 简单的  B 不认真的  C 不聪明的",
+          "answer": "B",
+          "filled_sentence": "B 不认真的",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "小雪的同学为什么害怕见李老师？",
+          "answer": "因为最近他做错了好几件事，怕李老师生气，觉得他不认真。",
+          "filled_sentence": "因为最近他做错了好几件事，怕李老师生气。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "小雪认为她的同学为什么做错事？",
+          "answer": "因为他们认为事情简单，就不会认真去做了。",
+          "filled_sentence": "因为他们认为事情简单，就不会认真去做了。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "小雪的同学打算以后怎么做？",
+          "answer": "以后要多向认真的人学习。",
+          "filled_sentence": "以后要多向认真的人学习。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂1 练习 Grammar 1 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "如果有事不能上课，你就应该______。",
+          "answer": "向老师请假",
+          "filled_sentence": "如果有事不能上课，你就应该向老师请假。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "突然下雨了，他一下车就______。",
+          "answer": "向家里跑去 / 向大楼跑去",
+          "filled_sentence": "突然下雨了，他一下车就向教学楼跑去。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "我是新来的，不懂的东西我会多______。",
+          "answer": "向大家请教 / 向同事们学习",
+          "filled_sentence": "我是新来的，不懂的东西我会多向大家学习。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文2 听力及问答 Text 2 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "同学们最近都在做什么？ A 玩电脑  B 找工作  C 去图书馆学习",
+          "answer": "B",
+          "filled_sentence": "B 找工作",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "陈天中的爸妈希望他做什么？ A 工作  B 继续学习  C 多去图书馆",
+          "answer": "B",
+          "filled_sentence": "B 继续学习",
+          "note": "Text: 我不想现在就工作，还想继续学习，我爸妈也同意。"
+        },
+        {
+          "num": "Q1",
+          "question": "白家月为什么说“太阳从西边出来了”？",
+          "answer": "因为这几天总是在图书馆看见陈天中。",
+          "filled_sentence": "因为这几天她总是在图书馆看见平时不太来学习的陈天中。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "陈天中为什么不去找工作？",
+          "answer": "因为他不想现在就工作，还想继续学习。",
+          "filled_sentence": "因为他不想现在就工作，还想继续学习，他爸妈也同意。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "白家月觉得陈天中可以学什么？",
+          "answer": "跟电脑有关的。",
+          "filled_sentence": "白家月觉得他喜欢玩电脑，可以去看看跟电脑有关系的书。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂2 练习 Grammar 2 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：今年放假我还想去南京。 B：______？",
+          "answer": "你去年不是刚去过南京吗",
+          "filled_sentence": "B：你去年不是刚去过吗？",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：______？ B：对不起，我没带。我把作业放在家里了。",
+          "answer": "你不是做好作业了吗",
+          "filled_sentence": "A：你不是做好作业了吗？",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：我下午上班，这件事明天再说吧。 B：今天是星期天，______？",
+          "answer": "你今天不是休息吗",
+          "filled_sentence": "B：今天是星期天，你不是休息吗？",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文3 听力及问答 Text 3 Listening & Comprehension",
+      "prompt": "听两遍对话，选择正确答案。/ 分角色朗读对话，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "李文找陈天中有什么事？ A 给他出一些主意  B 告诉他手机没电了  C 告诉他家月也要留学",
+          "answer": "A",
+          "filled_sentence": "A 给他出一些主意",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "陈天中想好学什么了吗？ A 他想学中文  B 他想学历史  C 他还没想好",
+          "answer": "C",
+          "filled_sentence": "C 他还没想好",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "陈天中打算做什么？",
+          "answer": "打算继续留学。",
+          "filled_sentence": "陈天中打算继续留学。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "李文给他出了什么主意？",
+          "answer": "建议他去中国学中文，比如去北京、上海这样的大城市。",
+          "filled_sentence": "李文建议他去中国学中文，比如去北京、上海这样的大城市。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "李文为什么给陈天中介绍几个网站？",
+          "answer": "因为陈天中说要上网查一查，李文介绍几个有用的网站帮他了解。",
+          "filled_sentence": "为了帮陈天中上网查一查留学的资料。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂3 练习 Grammar 3 Practice",
+      "prompt": "完成句子。Complete the sentences.",
+      "items": [
+        {
+          "num": "1",
+          "question": "找工作的时候需要别人的帮助，更需要______。",
+          "answer": "自己的努力",
+          "filled_sentence": "找工作的时候需要别人的帮助，更需要自己的努力。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "要想身体健康，应该______。",
+          "answer": "多吃水果和蔬菜，更要每天锻炼",
+          "filled_sentence": "要想身体健康，应该注意饮食，更要坚持运动。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "明天参加重要的比赛，今天要______。",
+          "answer": "多练习，更要早点儿休息",
+          "filled_sentence": "明天参加重要的比赛，今天要认真准备，更要好好休息。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "课文4 听力及问答 Text 4 Listening & Comprehension",
+      "prompt": "听两遍课文，选择正确答案。/ 朗读课文，读后回答问题。",
+      "items": [
+        {
+          "num": "L1",
+          "question": "陈天中最近在想什么？ A 怎么找工作  B 真正喜欢的同学  C 大学结束后做什么",
+          "answer": "C",
+          "filled_sentence": "C 大学结束后做什么",
+          "note": ""
+        },
+        {
+          "num": "L2",
+          "question": "陈天中觉得怎么才能做出最合适的选择？ A 听老师的话  B 看别人怎么做  C 想清楚自己真正喜欢什么",
+          "answer": "C",
+          "filled_sentence": "C 想清楚自己真正喜欢什么",
+          "note": ""
+        },
+        {
+          "num": "Q1",
+          "question": "陈天中最近经常被问到什么问题？",
+          "answer": "“你以后想做什么”。",
+          "filled_sentence": "陈天中最近经常被问到“你以后想做什么”。",
+          "note": ""
+        },
+        {
+          "num": "Q2",
+          "question": "同学们有哪些不同的选择？",
+          "answer": "有的想继续在学校学习，有的打算出国留学，还有的决定先找工作。",
+          "filled_sentence": "有的想继续在学校学习，有的打算出国留学，还有的决定先找工作。",
+          "note": ""
+        },
+        {
+          "num": "Q3",
+          "question": "陈天中知道自己真正喜欢什么吗？",
+          "answer": "还不知道，对他来说，想清楚“真正喜欢什么”是个难题。",
+          "filled_sentence": "还不知道，对他来说这是个难题。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "小语讲堂4 练习 Grammar 4 Practice",
+      "prompt": "完成对话。Complete the dialogues.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：你每天都去球场练习吗？ B：对，只有每天练习，______。",
+          "answer": "才能打得更好",
+          "filled_sentence": "B：对，只有每天练习，水平才能提高。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你觉得怎么才能找到满意的工作？ B：______。",
+          "answer": "只有认真准备，才能找到满意的工作",
+          "filled_sentence": "B：只有平时多学习，才能找到满意的工作。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：听说你妈妈最近不让你玩手机了？ B：______。",
+          "answer": "是的，她说只有做完作业，才能玩手机",
+          "filled_sentence": "B：是的，她说只有考完试以后，才能玩手机。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 1 选词填空 Comprehensive Exercises - Fill in the blanks",
+      "prompt": "选词填空。Choose the proper words/phrases to fill in the blanks.",
+      "items": [
+        {
+          "num": "1",
+          "question": "在生活中，因为不认真做错事情是很______的。（A 常见  B 方向  C 回答  D 难题  E 同意）",
+          "answer": "A",
+          "filled_sentence": "在生活中，因为不认真做错事情是很常见的。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "我认为大学的时候就应该选好以后工作的______。（A 常见  B 方向  C 回答  D 难题  E 同意）",
+          "answer": "B",
+          "filled_sentence": "我认为大学的时候就应该选好以后工作的方向。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "他说的话我一句也不______，你也不要受他的影响。（A 常见  B 方向  C 回答  D 难题  E 同意）",
+          "answer": "E",
+          "filled_sentence": "他说的话我一句也不同意，你也不要受他的影响。",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "question": "这个问题我还没想清楚怎么______他。（A 常见  B 方向  C 回答  D 难题  E 同意）",
+          "answer": "C",
+          "filled_sentence": "这个问题我还没想清楚怎么回答他。",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "question": "对我来说，怎么让父母同意我的选择是一个______。（A 常见  B 方向  C 回答  D 难题  E 同意）",
+          "answer": "D",
+          "filled_sentence": "对我来说，怎么让父母同意我的选择是一个难题。",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "question": "A：已经下课了，同学们都走了吗？ B：没有，还有几个人在______问李老师问题。（A 到处  B 比如  C 继续  D 有关  E 认为）",
+          "answer": "C",
+          "filled_sentence": "B：没有，还有几个人在继续问李老师问题。",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "question": "A：你为什么______找我？有什么急事？ B：我要告诉你一件很重要的事。（A 到处  B 比如  C 继续  D 有关  E 认为）",
+          "answer": "A",
+          "filled_sentence": "A：你为什么到处找我？有什么急事？",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "question": "A：你觉得中文难学吗？ B：我______汉字有点儿难，但是也非常有意思。（A 到处  B 比如  C 继续  D 有关  E 认为）",
+          "answer": "E",
+          "filled_sentence": "B：我认为汉字有点儿难，但是也非常有意思。",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "question": "A：今天下午的会议跟留学生______吗？ B：没有，留学生都不用参加。（A 到处  B 比如  C 继续  D 有关  E 认为）",
+          "answer": "D",
+          "filled_sentence": "A：今天下午的会议跟留学生有关吗？",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "question": "A：中国的很多城市历史都很长，______北京、南京、西安。 B：谢谢，我打算夏天先去西安看一看。（A 到处  B 比如  C 继续  D 有关  E 认为）",
+          "answer": "B",
+          "filled_sentence": "A：中国的很多城市历史都很长，比如北京、南京、西安。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "section": "综合练习 2 描述图片 Comprehensive Exercises - Describe the pictures",
+      "prompt": "用本课新学的词语和语言点描述图片。Describe the pictures using the newly-learned words and language points in this lesson.",
+      "items": [
+        {
+          "num": "1",
+          "question": "A：学校的网站上说昨天有一个关于留学的会议。你参加了吗？ B：我参加了，昨天没开完，所以今天下午______。 A：你觉得他们的______吗？ B：有些______，有些没用。可是只有______，才______。",
+          "answer": "继续开 / 介绍有用 / 有用 / 上网查一查 / 能知道更多情况",
+          "filled_sentence": "A：学校的网站上说昨天有一个关于留学的会议。你参加了吗？ B：我参加了，昨天没开完，所以今天下午继续开。 A：你觉得他们的介绍有用吗？ B：有些有用，有些没用。可是只有多了解，才能做出好选择。",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "question": "A：你知道她要去留学吗？ B：她不是______吗？我们大家都知道。 A：我刚听说。你跟我说说她为什么要去中国。 B：在她看来，______，更______。",
+          "answer": "早就要去留学了 / 在中国可以学好中文 / 可以了解中国文化",
+          "filled_sentence": "A：你知道她要去留学吗？ B：她不是早就打算去中国了吗？我们大家都知道。 A：我刚听说。你跟我说说她为什么要去中国。 B：在她看来，去中国可以学好中文，更可以了解中国文化。",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "question": "A：我下午给小王打了几次电话，她的手机______。 B：我中午看见她一个人向______。 A：你知道她去哪儿了吗？ B：不知道，______，才能______。",
+          "answer": "关机了 / 图书馆走去了 / 只有等她开机了 / 问她",
+          "filled_sentence": "A：我下午给小王打了几次电话，她的手机关机了。 B：我中午看见她一个人向图书馆走去了。 A：你知道她去哪儿了吗？ B：不知道，只有等她开机了，才能知道她去哪儿了。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tips_and_culture": []
+}
