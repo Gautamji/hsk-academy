@@ -2,13 +2,13 @@
 	"$schema": "https://emdashcms.com/seed.schema.json",
 	"version": "1",
 	"meta": {
-		"name": "Marketing Starter",
-		"description": "A photo-led marketing site for a product or service, built from modular blocks",
-		"author": "EmDash"
+		"name": "HSK Academy",
+		"description": "Mandarin Chinese learning platform with HSK 1 & 2 MOOCs, interactive practice, and live coaching",
+		"author": "HSK Academy"
 	},
 	"settings": {
-		"title": "Halden",
-		"tagline": "Energy intelligence for commercial buildings",
+		"title": "HSK Academy",
+		"tagline": "Learn Mandarin Chinese with structured MOOCs, interactive practice & live coaching",
 		"seo": { "titleSeparator": "—" }
 	},
 	"blockTypes": [
@@ -604,18 +604,18 @@
 			"items": [
 				{
 					"type": "custom",
-					"label": "Platform",
-					"url": "/#platform"
+					"label": "Courses",
+					"url": "/#courses"
 				},
 				{
 					"type": "custom",
-					"label": "Monitoring",
-					"url": "/#monitoring"
+					"label": "Practice App",
+					"url": "/#practice"
 				},
 				{
 					"type": "custom",
-					"label": "Customers",
-					"url": "/#customers"
+					"label": "Live & 1-on-1",
+					"url": "/#coaching"
 				},
 				{
 					"type": "custom",
@@ -629,38 +629,38 @@
 				},
 				{
 					"type": "custom",
-					"label": "Book a demo",
-					"url": "/contact",
+					"label": "Start Learning",
+					"url": "https://hsk-academy-web.jain-gautam-s.workers.dev",
 					"cssClasses": "button"
 				}
 			]
 		},
 		{
 			"name": "footer_product",
-			"label": "Product",
+			"label": "Learning",
 			"items": [
-				{ "type": "custom", "label": "Platform", "url": "/#platform" },
-				{ "type": "custom", "label": "Monitoring", "url": "/#monitoring" },
-				{ "type": "custom", "label": "Planning", "url": "/#planning" },
+				{ "type": "custom", "label": "HSK 1 & 2 MOOCs", "url": "/#courses" },
+				{ "type": "custom", "label": "Interactive Practice", "url": "/#practice" },
+				{ "type": "custom", "label": "Live Classes & 1-on-1", "url": "/#coaching" },
 				{ "type": "custom", "label": "Pricing", "url": "/pricing" }
 			]
 		},
 		{
 			"name": "footer_company",
-			"label": "Company",
+			"label": "Academy",
 			"items": [
-				{ "type": "custom", "label": "Customers", "url": "/#customers" },
+				{ "type": "custom", "label": "Student Stories", "url": "/#students" },
 				{ "type": "custom", "label": "FAQ", "url": "/#faq" },
-				{ "type": "custom", "label": "Contact", "url": "/contact" }
+				{ "type": "custom", "label": "Open Learning App", "url": "https://hsk-academy-web.jain-gautam-s.workers.dev" }
 			]
 		},
 		{
 			"name": "footer_support",
 			"label": "Support",
 			"items": [
-				{ "type": "custom", "label": "Talk to sales", "url": "mailto:sales@halden.example" },
-				{ "type": "custom", "label": "Support", "url": "mailto:support@halden.example" },
-				{ "type": "custom", "label": "Email us", "url": "mailto:hello@halden.example" }
+				{ "type": "custom", "label": "Contact Us", "url": "/contact" },
+				{ "type": "custom", "label": "Student Sign In", "url": "https://hsk-academy-web.jain-gautam-s.workers.dev/login" },
+				{ "type": "custom", "label": "Book 1-on-1 Coaching", "url": "https://hsk-academy-web.jain-gautam-s.workers.dev/classes" }
 			]
 		}
 	],
@@ -677,156 +677,132 @@
 							"_type": "marketing_hero",
 							"_version": 1,
 							"_key": "hero",
-							"eyebrow": "New: automated CSRD and GRESB reporting",
-							"eyebrow_url": "/#planning",
-							"headline": "Every building, running at its best.",
-							"subheadline": "Halden connects to the meters and systems you already have, finds the waste, and fixes it automatically, across one building or ten thousand.",
-							"primary_cta_label": "Book a demo",
-							"primary_cta_url": "/contact",
-							"secondary_cta_label": "See how it works",
-							"secondary_cta_url": "/#platform",
-							"image": {
-								"$media": {
-									"url": "https://images.unsplash.com/photo-1476889833843-503f40e367a0?w=2400&h=1350&fit=crop&q=80&fm=jpg",
-									"alt": "Concrete atrium with round skylights, seen from below",
-									"filename": "halden-atrium.jpg"
-								}
-							},
-							"image_caption": "Riverside Tower · 18% below its 2024 energy baseline"
+							"eyebrow": "HSK 1 & HSK 2 MOOCs now live — try free preview lessons",
+							"eyebrow_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/courses",
+							"headline": "Master Mandarin, one character at a time.",
+							"subheadline": "HSK Academy combines structured HSK 1 & 2 video courses, Duolingo-style interactive drills, spaced-repetition flashcards, and live teacher-led classes in one unified platform.",
+							"primary_cta_label": "Start Learning Free",
+							"primary_cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev",
+							"secondary_cta_label": "Explore the Curriculum",
+							"secondary_cta_url": "/#courses"
 						},
 						{
 							"_type": "marketing_logos",
 							"_version": 1,
 							"_key": "logos",
-							"headline": "Trusted by property, hospitality and campus teams",
+							"headline": "Everything you need for Mandarin fluency",
 							"logos": [
-								{ "name": "Oakline" },
-								{ "name": "Arden Hotels" },
-								{ "name": "Calder" },
-								{ "name": "Westmere" },
-								{ "name": "Kestrel" },
-								{ "name": "Northfield" }
+								{ "name": "HSK 1 Foundations" },
+								{ "name": "HSK 2 Elementary" },
+								{ "name": "Pinyin & Tones" },
+								{ "name": "Interactive Drills" },
+								{ "name": "Live Webinars" },
+								{ "name": "1-on-1 Coaching" }
 							]
 						},
 						{
 							"_type": "marketing_features",
 							"_version": 1,
-							"_key": "platform",
-							"anchor_id": "platform",
-							"eyebrow": "Platform",
-							"headline": "One platform for every building.",
-							"subheadline": "Meters, controls and reports, finally in one place.",
+							"_key": "courses",
+							"anchor_id": "courses",
+							"eyebrow": "Curriculum & App",
+							"headline": "One academy for every stage of HSK.",
+							"subheadline": "Self-paced MOOCs, interactive drills, and teacher feedback in one place.",
 							"features": [
 								{
-									"icon": "gauge",
-									"title": "Every meter, one view",
-									"description": "Electricity, gas, water and heat from every site, normalised and live."
+									"icon": "globe",
+									"title": "Structured HSK 1 & 2 MOOCs",
+									"description": "15 lessons per level with authentic dialogues, vocabulary breakdowns, and teacher explanation videos."
 								},
 								{
 									"icon": "zap",
-									"title": "Fixes that run themselves",
-									"description": "When a building drifts, Halden adjusts schedules and setpoints, then shows what it saved."
+									"title": "Duolingo-style Interactive Drills",
+									"description": "Fill-in-the-blanks, word-order builders, listen-and-choose, and character recognition exercises."
 								},
 								{
-									"icon": "file",
-									"title": "Reports in minutes",
-									"description": "CSRD, GRESB and ENERGY STAR submissions from the same data, ready for your auditor."
+									"icon": "star",
+									"title": "Smart Flashcards & Audio",
+									"description": "Native Mandarin pronunciation, pinyin, English & Bengali meanings, and spaced repetition."
+								},
+								{
+									"icon": "check",
+									"title": "Placement & HSK Assessments",
+									"description": "Take a quick diagnostic assessment to find your starting level and track exam readiness."
+								},
+								{
+									"icon": "users",
+									"title": "Live Cohorts & Webinars",
+									"description": "Join scheduled live group classes and interactive webinars—or watch recorded sessions anytime."
 								},
 								{
 									"icon": "chart",
-									"title": "Benchmarks that mean something",
-									"description": "Compare buildings by type, climate and occupancy, not just floor area."
-								},
-								{
-									"icon": "plug",
-									"title": "Works with what you have",
-									"description": "Connects to your existing BMS, meters and utility accounts. No rip and replace."
-								},
-								{
-									"icon": "trend",
-									"title": "Budgets you can trust",
-									"description": "Forecast spend and carbon a year ahead, with weather and tariffs built in."
+									"title": "Homework & Progress Tracking",
+									"description": "Your teacher sees every completed lesson, quiz score, and streak—and assigns targeted homework."
 								}
 							]
 						},
 						{
 							"_type": "marketing_split",
 							"_version": 1,
-							"_key": "monitoring",
-							"anchor_id": "monitoring",
-							"eyebrow": "Monitoring",
-							"headline": "See every kilowatt, room by room.",
-							"body": "Halden reads your meters every fifteen minutes and learns how each building should behave. When a chiller runs overnight or a floor heats an empty office, you know before the bill does.",
-							"points": "Live data from 400+ meter and BMS integrations\nAlerts ranked by cost, not by noise\nEvery fix logged with the saving it made",
-							"cta_label": "Book a walkthrough",
-							"cta_url": "/contact",
-							"image": {
-								"$media": {
-									"url": "https://images.unsplash.com/photo-1504297050568-910d24c426d3?w=1200&h=1500&fit=crop&q=80&fm=jpg",
-									"alt": "Office corridor with glass walls and concrete columns",
-									"filename": "halden-corridor.jpg"
-								}
-							},
-							"image_caption": "Floor 3 · 21.4 °C · CO₂ 612 ppm"
+							"_key": "practice",
+							"anchor_id": "practice",
+							"eyebrow": "Practice App",
+							"headline": "Practice that actually sticks between classes.",
+							"body": "Most students forget vocabulary between weekly classes. HSK Academy gives you daily 5-minute drills—fill-in-the-blanks, sentence ordering, tone listening, and flashcard reviews—so every class builds on what you already mastered.",
+							"points": "Free preview lessons before you subscribe\nInstant feedback on tones, pinyin, and sentence order\nWorks on desktop and mobile as an installable PWA",
+							"cta_label": "Try a Free Preview Lesson",
+							"cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/courses"
 						},
 						{
 							"_type": "marketing_split",
 							"_version": 1,
-							"_key": "planning",
-							"anchor_id": "planning",
-							"eyebrow": "Planning",
-							"headline": "Plan the path to net zero.",
-							"body": "Model retrofits, solar and electrification against how your buildings really run, then track every project against the plan.",
-							"points": "Scenario plans for every building\nPayback and carbon side by side\nBoard-ready progress reports",
-							"cta_label": "See pricing",
+							"_key": "coaching",
+							"anchor_id": "coaching",
+							"eyebrow": "Live & 1-on-1",
+							"headline": "Learn with your teacher, live or 1-on-1.",
+							"body": "Choose self-paced software access or learn directly with your teacher. Book live group cohorts, themed webinars, or private 1-on-1 coaching sessions—and get full access to the learning app included or discounted with your classes.",
+							"points": "Group cohorts with weekly live speaking practice\nPrivate 1-on-1 coaching tailored to your pace\nSoftware access included free with 1-on-1 & cohort bundles",
+							"cta_label": "View Plans & Classes",
 							"cta_url": "/pricing",
-							"image": {
-								"$media": {
-									"url": "https://images.unsplash.com/photo-1694327671725-e2a81cda3436?w=1200&h=1500&fit=crop&q=80&fm=jpg",
-									"alt": "Rows of solar panels on a roof in warm light",
-									"filename": "halden-solar.jpg"
-								}
-							},
-							"image_caption": "Rooftop solar · 312 MWh generated this year",
 							"image_first": true
 						},
 						{
 							"_type": "marketing_stats",
 							"_version": 1,
 							"_key": "results",
-							"headline": "What customers see in their first year.",
-							"subheadline": "Measured across 4,800 connected buildings.",
+							"headline": "Built for real exam & speaking results.",
+							"subheadline": "Complete HSK 1 & 2 preparation from your first tone to full conversations.",
 							"stats": [
-								{ "value": "23%", "label": "Lower energy spend, on average" },
-								{ "value": "4,800", "label": "Buildings connected across 14 countries" },
-								{ "value": "9 mo", "label": "Average payback period" },
-								{ "value": "99.98%", "label": "Data uptime over the last 12 months" }
+								{ "value": "30", "label": "Structured lessons across HSK 1 & HSK 2" },
+								{ "value": "300+", "label": "Core HSK vocabulary words with audio & pinyin" },
+								{ "value": "4", "label": "Interactive exercise types per lesson" },
+								{ "value": "1-on-1", "label": "Private coaching & live cohort options" }
 							]
 						},
 						{
 							"_type": "marketing_testimonials",
 							"_version": 1,
-							"_key": "customers",
-							"anchor_id": "customers",
-							"headline": "Customers",
+							"_key": "students",
+							"anchor_id": "students",
+							"headline": "What students say",
 							"testimonials": [
 								{
-									"quote": "We found more savings in the first month than in five years of energy audits. Halden paid for itself before the first invoice was due.",
-									"author": "Maya Okafor",
-									"role": "Director of Facilities",
-									"company": "Calder University"
+									"quote": "The word-order and listen-and-choose drills made Mandarin sentence structure click for me in two weeks. Passing HSK 1 felt effortless.",
+									"author": "Ananya Roy",
+									"role": "HSK 1 Graduate",
+									"company": "Cohort Student"
 								},
 								{
-									"quote": "Our GRESB submission used to take a quarter. Now it is a week of review, and the numbers hold up.",
-									"author": "Daniel Reyes",
-									"role": "Head of Sustainability",
-									"company": "Oakline"
+									"quote": "Having my teacher assign homework right inside the app kept me accountable every single day between our live classes.",
+									"author": "Rohan Mehta",
+									"role": "HSK 2 Learner",
+									"company": "1-on-1 Coaching"
 								},
 								{
-									"quote": "Guests never notice, which is the point. Our hotels use 19% less energy and nobody had to change how they work.",
-									"author": "Priya Nair",
-									"role": "VP Operations",
-									"company": "Arden Hotels"
+									"quote": "English and Bengali translations alongside pinyin and native audio made it so easy to practice on my commute.",
+									"author": "Tasnim Rahman",
+									"role": "HSK 1 & 2 Student",
+									"company": "Software Member"
 								}
 							]
 						},
@@ -836,27 +812,27 @@
 							"_key": "faq",
 							"anchor_id": "faq",
 							"headline": "Questions, answered.",
-							"subheadline": "Something else on your mind? Our building engineers reply within one working day.",
+							"subheadline": "Everything you need to know about HSK Academy, subscriptions, and live classes.",
 							"items": [
 								{
-									"question": "Do we need new hardware?",
-									"answer": "Usually not. Halden connects to the meters, building management systems and utility accounts you already have. Where a site has no metering, we ship clip-on sensors that take an hour to fit."
+									"question": "Can I try lessons before paying?",
+									"answer": "Yes. Sign in with Google for free to preview starter lessons in both HSK 1 and HSK 2, try the interactive exercises, and take the placement assessment."
 								},
 								{
-									"question": "How quickly will we see savings?",
-									"answer": "Most teams act on their first findings within two weeks of connecting a building. The early fixes are usually schedule and setpoint changes, such as plant that runs overnight or heating in empty rooms. The savings report at day 30 measures each change against the building's own baseline."
+									"question": "Can I buy just the practice software without live classes?",
+									"answer": "Yes! Our Software Only plan gives you full access to all HSK 1 & 2 MOOCs, interactive drills, flashcards, and assessments at an affordable monthly rate."
 								},
 								{
-									"question": "Which reporting frameworks do you support?",
-									"answer": "Halden prepares CSRD, GRESB, ENERGY STAR, SECR and NABERS reports from the same metered data, so the figures agree across every submission. Your auditor can have read-only access to the readings behind each number."
+									"question": "Do live classes include the software?",
+									"answer": "Yes. When you book a Live Cohort or 1-on-1 Coaching plan, full access to the HSK Academy software is included at no extra cost (or heavily discounted)."
 								},
 								{
-									"question": "Is our data secure?",
-									"answer": "Halden is audited every year against SOC 2 Type II and certified to ISO 27001. You choose EU or US hosting, and your meter data is encrypted in transit and at rest."
+									"question": "How do I sign in?",
+									"answer": "We use one-click Google Sign-In so you never have to remember another password. Your progress, streaks, and homework sync automatically across devices."
 								},
 								{
-									"question": "Can Halden change settings on its own?",
-									"answer": "Only inside limits you set, such as comfort bands, occupancy hours and equipment you mark as off limits. Every change is logged with the reason it was made, and anyone on your team can roll it back."
+									"question": "Are webinars and class recordings available?",
+									"answer": "Yes. Registered students can join scheduled live webinars and replay prerecorded teacher explanation videos inside each lesson."
 								}
 							]
 						},
@@ -864,19 +840,12 @@
 							"_type": "marketing_cta",
 							"_version": 1,
 							"_key": "cta",
-							"headline": "See what your buildings could save.",
-							"body": "Book a 30-minute walkthrough with a building engineer. Bring a utility bill and we will bring the numbers.",
-							"primary_cta_label": "Book a demo",
-							"primary_cta_url": "/contact",
-							"secondary_cta_label": "Talk to sales",
-							"secondary_cta_url": "mailto:sales@halden.example",
-							"image": {
-								"$media": {
-									"url": "https://images.unsplash.com/photo-1674763973434-75e1930d4959?w=2400&h=1350&fit=crop&q=80&fm=jpg",
-									"alt": "Timber-lined atrium opening to the sky",
-									"filename": "halden-timber-atrium.jpg"
-								}
-							}
+							"headline": "Ready to start speaking Mandarin?",
+							"body": "Sign in with Google in seconds, try our free preview lessons, and unlock the full HSK 1 & 2 curriculum.",
+							"primary_cta_label": "Open HSK Academy App",
+							"primary_cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev",
+							"secondary_cta_label": "See Pricing",
+							"secondary_cta_url": "/pricing"
 						}
 					]
 				}
@@ -892,8 +861,8 @@
 							"_type": "marketing_hero",
 							"_version": 1,
 							"_key": "pricing-hero",
-							"headline": "Pricing that pays for itself.",
-							"subheadline": "Start with one building for free. Every plan includes onboarding, live metering and support from energy engineers.",
+							"headline": "Simple plans for self-study or live coaching.",
+							"subheadline": "Start with free preview lessons. Upgrade anytime to unlock full HSK 1 & 2 MOOCs, live cohorts, or 1-on-1 coaching.",
 							"centered": true
 						},
 						{
@@ -902,32 +871,33 @@
 							"_key": "pricing-plans",
 							"plans": [
 								{
-									"name": "Pilot",
-									"price": "Free",
-									"period": "for 30 days",
-									"description": "Prove the savings on one building before you commit.",
-									"features": "1 building\nLive metering and fault detection\nSavings report at day 30\nEmail support",
-									"cta_label": "Start a pilot",
-									"cta_url": "/contact"
+									"name": "Software Only",
+									"price": "₹499",
+									"period": "/month",
+									"description": "Self-paced access to all MOOCs, drills, flashcards, and assessments.",
+									"features": "Full HSK 1 & HSK 2 MOOCs\nDuolingo-style interactive drills\nSpaced-repetition flashcards with audio\nTeacher explanation videos\nDiagnostic & progress assessments",
+									"cta_label": "Get Software Access",
+									"cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/pricing"
 								},
 								{
-									"name": "Portfolio",
-									"price": "$149",
-									"period": "/building/month",
-									"description": "For owners and operators running 5 to 500 buildings.",
-									"features": "Unlimited buildings and users\nAutomated BMS control\nCSRD, GRESB and ENERGY STAR reporting\nPortfolio benchmarking\nA dedicated energy engineer",
-									"cta_label": "Book a demo",
-									"cta_url": "/contact",
+									"name": "Live Cohort + App",
+									"price": "₹1,999",
+									"period": "/month",
+									"description": "Weekly live group classes with the full learning software included free.",
+									"features": "Everything in Software Only (Free!)\nWeekly live group speaking classes\nInteractive webinars & Q&A\nTeacher-assigned homework & tracking\nSmall cohort sizes",
+									"cta_label": "Join a Live Cohort",
+									"cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/pricing",
 									"highlighted": true,
 									"badge": "Most popular"
 								},
 								{
-									"name": "Enterprise",
-									"price": "Custom",
-									"description": "For global portfolios with custom integration and security needs.",
-									"features": "Everything in Portfolio\nSSO, SCIM and audit logs\nEU or US data residency\nCustom integrations and API access\n99.9% uptime SLA",
-									"cta_label": "Talk to sales",
-									"cta_url": "mailto:sales@halden.example"
+									"name": "1-on-1 Coaching + App",
+									"price": "₹4,999",
+									"period": "/month",
+									"description": "Private 1-on-1 lessons tailored to your schedule and exam goals.",
+									"features": "Everything in Live Cohort + App\nPrivate 1-on-1 scheduled sessions\nCustom weekly study & homework plan\nPronunciation & tone coaching\nPriority HSK exam prep",
+									"cta_label": "Book 1-on-1 Coaching",
+									"cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/classes"
 								}
 							]
 						},
@@ -936,23 +906,23 @@
 							"_version": 1,
 							"_key": "pricing-faq",
 							"headline": "Pricing questions.",
-							"subheadline": "Still deciding? Talk to an energy engineer before you start a pilot.",
+							"subheadline": "Everything you need to know before choosing a plan.",
 							"items": [
 								{
-									"question": "What counts as a building?",
-									"answer": "Any site with its own utility meter or building management system, from a 40-storey office tower to a single retail unit. Several buildings on one shared meter count as one until you add sub-meters to measure them separately."
+									"question": "Is there a free preview?",
+									"answer": "Yes! You can sign in with Google for free and try starter lessons from HSK 1 and HSK 2 before choosing a paid plan."
 								},
 								{
-									"question": "Are there setup fees?",
-									"answer": "No. Every plan, including the pilot, covers onboarding, connecting your meters and building systems, and training for your team. Clip-on sensors for unmetered sites are supplied at cost."
+									"question": "If I book live classes, do I pay extra for the app?",
+									"answer": "No. Full software access is included free with both Live Cohort and 1-on-1 Coaching plans."
 								},
 								{
-									"question": "Is there a discount for annual billing?",
-									"answer": "Yes. Annual billing takes 15% off the Portfolio price and is invoiced on NET 30 terms. You can move from monthly to annual billing at any time."
+									"question": "How do payments work?",
+									"answer": "Payments are processed securely via Razorpay inside the HSK Academy app using UPI, cards, or net banking."
 								},
 								{
-									"question": "What happens after the pilot?",
-									"answer": "On day 30 you receive a savings report for the pilot building. Move to the Portfolio plan to keep its data, alerts and automations running, or stop there and we delete the data within 30 days."
+									"question": "Can I switch plans later?",
+									"answer": "Yes, you can start with Software Only and upgrade to Live Cohort or 1-on-1 Coaching anytime."
 								}
 							]
 						},
@@ -960,12 +930,12 @@
 							"_type": "marketing_cta",
 							"_version": 1,
 							"_key": "pricing-cta",
-							"headline": "Start with one building.",
-							"body": "Connect a site in an afternoon and see your first savings report in 30 days.",
-							"primary_cta_label": "Start a pilot",
-							"primary_cta_url": "/contact",
-							"secondary_cta_label": "Talk to sales",
-							"secondary_cta_url": "mailto:sales@halden.example"
+							"headline": "Start with a free preview lesson today.",
+							"body": "Sign in with Google and explore HSK 1 & HSK 2 in under a minute.",
+							"primary_cta_label": "Open HSK Academy App",
+							"primary_cta_url": "https://hsk-academy-web.jain-gautam-s.workers.dev",
+							"secondary_cta_label": "Contact Us",
+							"secondary_cta_url": "/contact"
 						}
 					]
 				}
@@ -981,8 +951,8 @@
 							"_type": "marketing_hero",
 							"_version": 1,
 							"_key": "contact-hero",
-							"headline": "Talk to the Halden team",
-							"subheadline": "Questions, a demo, or a building you want us to look at? Email the team that can help and include any useful context. We reply within one working day.",
+							"headline": "Get in touch with HSK Academy",
+							"subheadline": "Ready to start learning Mandarin, join a live cohort, or book 1-on-1 coaching? Jump straight into the app or reach out below.",
 							"centered": true
 						},
 						{
@@ -992,24 +962,24 @@
 							"options": [
 								{
 									"icon": "email",
-									"title": "General questions",
-									"description": "Ask about Halden, partnerships, press, or a building you’d like us to look at.",
-									"link_label": "hello@halden.example",
-									"link_url": "mailto:hello@halden.example"
+									"title": "Start Learning Online",
+									"description": "Sign in with Google to access free preview lessons, flashcards, and your placement assessment.",
+									"link_label": "Open HSK Academy App",
+									"link_url": "https://hsk-academy-web.jain-gautam-s.workers.dev"
 								},
 								{
 									"icon": "support",
-									"title": "Customer support",
-									"description": "Get help with your account, a meter integration, or a building that’s already connected.",
-									"link_label": "support@halden.example",
-									"link_url": "mailto:support@halden.example"
+									"title": "Live Classes & 1-on-1",
+									"description": "View upcoming live cohort schedules, webinars, and book a private 1-on-1 coaching slot.",
+									"link_label": "View Class Schedule",
+									"link_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/classes"
 								},
 								{
 									"icon": "sales",
-									"title": "Sales",
-									"description": "Talk through pricing, a pilot, procurement or a security review for your portfolio.",
-									"link_label": "sales@halden.example",
-									"link_url": "mailto:sales@halden.example"
+									"title": "Plans & Subscriptions",
+									"description": "Compare Software Only, Live Cohort, and 1-on-1 Coaching packages.",
+									"link_label": "See Pricing Plans",
+									"link_url": "https://hsk-academy-web.jain-gautam-s.workers.dev/pricing"
 								}
 							]
 						}
