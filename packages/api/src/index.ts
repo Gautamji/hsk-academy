@@ -2,6 +2,7 @@ import { z } from "zod";
 import { ALL_LESSONS, HSK1_LESSONS, HSK2_LESSONS, getLesson } from "@hsk/curriculum";
 import {
   and,
+  assessmentAttempts,
   assignments,
   classMembers,
   classes,
@@ -12,6 +13,8 @@ import {
   isNotNull,
   lessonProgress,
   liveSessions,
+  moocModules,
+  moocs,
   or,
   payments,
   sessionBookings,
@@ -759,6 +762,116 @@ export const appRouter = router({
           .where(and(eq(videoLessons.course, input.course), eq(videoLessons.lessonNum, input.lessonNum)))
           .orderBy(desc(videoLessons.createdAt));
       }),
+
+    createMooc: teacherProcedure
+      .input(
+        z.object({
+          title: z.string().min(2),
+          subtitle: z.string().optional(),
+          level: z.string().default("Beginner"),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        const slugBase = input.title
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/(^-|-$)/g, "");
+        const slug = `${slugBase || "course"}-${Math.random().toString(36).slice(2, 6)}`;
+        const id = crypto.randomUUID();
+        await ctx.db.insert(moocs).values({
+          id,
+          teacherId: ctx.user.id,
+          slug,
+          title: input.title,
+          subtitle: input.subtitle ?? null,
+          level: input.level,
+          isPublished: true,
+          createdAt: new Date(),
+        });
+        return { id, slug };
+      }),
+
+    addMoocModule: teacherProcedure
+      .input(
+        z.object({
+          moocId: z.string(),
+          orderIndex: z.number().int().min(1).default(1),
+          title: z.string().min(2),
+          instructions: z.string().optional(),
+          externalUrl: z.string().optional(),
+          r2ObjectKey: z.string().optional(),
+          isFreePreview: z.boolean().default(false),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        const id = crypto.randomUUID();
+        await ctx.db.insert(moocModules).values({
+          id,
+          moocId: input.moocId,
+          orderIndex: input.orderIndex,
+          title: input.title,
+          instructions: input.instructions ?? null,
+          externalUrl: input.externalUrl ?? null,
+          r2ObjectKey: input.r2ObjectKey ?? null,
+          isFreePreview: input.isFreePreview,
+          createdAt: new Date(),
+        });
+        return { id };
+      }),
+
+    listMoocs: publicProcedure.query(async ({ ctx }) => {
+      if (!ctx.db) return [];
+      return ctx.db.select().from(moocs).where(eq(moocs.isPublished, true)).orderBy(desc(moocs.createdAt));
+    }),
+
+    getMoocBySlug: publicProcedure
+      .input(z.object({ slug: z.string() }))
+      .query(async ({ ctx, input }) => {
+        if (!ctx.db) return null;
+        const [course] = await ctx.db.select().from(moocs).where(eq(moocs.slug, input.slug)).limit(1);
+        if (!course) return null;
+        const modules = await ctx.db
+          .select()
+          .from(moocModules)
+          .where(eq(moocModules.moocId, course.id));
+        modules.sort((a, b) => a.orderIndex - b.orderIndex);
+        return { course, modules };
+      }),
+  }),
+
+  assessment: router({
+    submitAttempt: protectedProcedure
+      .input(
+        z.object({
+          moocSlug: z.string().default("placement"),
+          scorePercent: z.number().int().min(0).max(100),
+          totalQuestions: z.number().int().min(1),
+          correctAnswers: z.number().int().min(0),
+          recommendedLevel: z.string(),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        const id = crypto.randomUUID();
+        await ctx.db.insert(assessmentAttempts).values({
+          id,
+          userId: ctx.user.id,
+          moocSlug: input.moocSlug,
+          scorePercent: input.scorePercent,
+          totalQuestions: input.totalQuestions,
+          correctAnswers: input.correctAnswers,
+          recommendedLevel: input.recommendedLevel,
+          createdAt: new Date(),
+        });
+        return { id };
+      }),
+
+    myAttempts: protectedProcedure.query(async ({ ctx }) => {
+      return ctx.db
+        .select()
+        .from(assessmentAttempts)
+        .where(eq(assessmentAttempts.userId, ctx.user.id))
+        .orderBy(desc(assessmentAttempts.createdAt));
+    }),
   }),
 
   sessions: router({
@@ -773,6 +886,8 @@ export const appRouter = router({
           priceInRupees: z.number().min(0).default(0),
           maxSeats: z.number().int().min(1).max(500).default(30),
           meetingUrl: z.string().optional(),
+          prerecordedUrl: z.string().optional(),
+          includesSoftware: z.boolean().default(true),
         })
       )
       .mutation(async ({ ctx, input }) => {
@@ -788,6 +903,8 @@ export const appRouter = router({
           priceInPaise: Math.round(input.priceInRupees * 100),
           maxSeats: input.sessionType === "one_on_one" ? 1 : input.maxSeats,
           meetingUrl: input.meetingUrl ?? null,
+          prerecordedUrl: input.prerecordedUrl ?? null,
+          includesSoftware: input.includesSoftware,
           status: "open",
           createdAt: new Date(),
         });
@@ -806,6 +923,8 @@ export const appRouter = router({
           durationMin: liveSessions.durationMin,
           priceInPaise: liveSessions.priceInPaise,
           maxSeats: liveSessions.maxSeats,
+          prerecordedUrl: liveSessions.prerecordedUrl,
+          includesSoftware: liveSessions.includesSoftware,
           status: liveSessions.status,
           teacherName: user.name,
         })
@@ -924,6 +1043,31 @@ export const appRouter = router({
             createdAt: new Date(),
           })
           .onConflictDoNothing();
+
+        // Automatically grant free software access when booking includes software
+        const [sess] = await ctx.db
+          .select()
+          .from(liveSessions)
+          .where(eq(liveSessions.id, input.sessionId))
+          .limit(1);
+        if (sess?.includesSoftware) {
+          await ctx.db
+            .insert(studentAccessGrants)
+            .values({
+              id: crypto.randomUUID(),
+              teacherId: sess.teacherId,
+              studentEmail: ctx.user.email.toLowerCase(),
+              studentId: ctx.user.id,
+              courseScope: "ALL",
+              status: "active",
+              note: `Included with ${sess.title}`,
+              createdAt: new Date(),
+            })
+            .onConflictDoUpdate({
+              target: [studentAccessGrants.teacherId, studentAccessGrants.studentEmail],
+              set: { status: "active", studentId: ctx.user.id, courseScope: "ALL" },
+            });
+        }
 
         return { ok: true };
       }),

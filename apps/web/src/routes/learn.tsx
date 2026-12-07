@@ -27,8 +27,37 @@ function LearnPathPage() {
     }>
   >([]);
 
+  const [hasFullAccess, setHasFullAccess] = useState(false);
+  const [customMoocs, setCustomMoocs] = useState<
+    Array<{ id: string; slug: string; title: string; subtitle: string | null; level: string }>
+  >([]);
+
   useEffect(() => {
-    if (!session?.user) return;
+    fetch("/api/trpc/mooc.listMoocs")
+      .then((r) => (r.ok ? r.json() : null))
+      .then(
+        (
+          json: {
+            result?: { data?: Array<{ id: string; slug: string; title: string; subtitle: string | null; level: string }> };
+          } | null
+        ) => {
+          if (json?.result?.data) setCustomMoocs(json.result.data);
+        }
+      )
+      .catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    if (!session?.user) {
+      setHasFullAccess(false);
+      return;
+    }
+    fetch("/api/trpc/access.checkMyAccess")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((json: { result?: { data?: { hasFullAccess: boolean } } } | null) => {
+        if (json?.result?.data?.hasFullAccess) setHasFullAccess(true);
+      })
+      .catch(() => {});
     fetch("/api/trpc/classroom.myTeachers")
       .then((r) => (r.ok ? r.json() : null))
       .then((json: { result?: { data?: Array<{ className: string; teacherName: string; teacherEmail: string }> } } | null) => {
@@ -85,12 +114,20 @@ function LearnPathPage() {
             Pick any lesson below to study vocabulary, practice dialogues, trace character strokes, and take quizzes.
           </p>
         </div>
-        <Link
-          to="/flashcards"
-          className="rounded-xl bg-red-600 px-4 py-2 text-sm font-bold text-white hover:bg-red-700"
-        >
-          Review Flashcards
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Link
+            to="/assessment"
+            className="rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50"
+          >
+            Take Level Assessment
+          </Link>
+          <Link
+            to="/flashcards"
+            className="rounded-xl bg-red-600 px-4 py-2 text-sm font-bold text-white hover:bg-red-700"
+          >
+            Review Flashcards
+          </Link>
+        </div>
       </div>
 
       {/* Add a Teacher (Khan Academy Coaches style) */}
@@ -216,7 +253,7 @@ function LearnPathPage() {
                       Lesson {String(lesson.lesson_num).padStart(2, "0")}
                     </span>
                     <span className="text-xs font-medium text-slate-400 group-hover:text-red-600">
-                      Open Lesson →
+                      {lesson.lesson_num === 1 ? "Free Preview →" : hasFullAccess ? "Open →" : "🔒 Locked"}
                     </span>
                   </div>
                   <h3 className="mt-3 text-lg font-bold text-slate-900">{lesson.title_zh}</h3>
@@ -232,6 +269,28 @@ function LearnPathPage() {
           </div>
         </section>
       ))}
+      {customMoocs.length > 0 && (
+        <section className="space-y-4">
+          <div className="border-b border-slate-200 pb-2">
+            <h2 className="text-xl font-bold text-slate-900">Additional Courses &amp; Workshops</h2>
+            <p className="text-sm text-slate-500">Special courses created by your instructor.</p>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {customMoocs.map((m) => (
+              <Link
+                key={m.id}
+                to="/mooc/$slug"
+                params={{ slug: m.slug }}
+                className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs transition hover:-translate-y-0.5 hover:border-red-300 hover:shadow-md"
+              >
+                <span className="rounded bg-amber-50 px-2.5 py-0.5 text-xs font-bold text-amber-800">{m.level}</span>
+                <h3 className="mt-3 text-lg font-bold text-slate-900">{m.title}</h3>
+                {m.subtitle && <p className="mt-1 text-sm text-slate-600">{m.subtitle}</p>}
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

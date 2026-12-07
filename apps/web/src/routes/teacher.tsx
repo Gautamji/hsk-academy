@@ -33,7 +33,20 @@ function TeacherDashboardPage() {
   const [sessPrice, setSessPrice] = useState("0");
   const [sessDate, setSessDate] = useState("");
   const [sessDesc, setSessDesc] = useState("");
+  const [sessPrerecorded, setSessPrerecorded] = useState("");
+  const [sessIncludesSoftware, setSessIncludesSoftware] = useState(true);
   const [sessStatus, setSessStatus] = useState<string | null>(null);
+
+  // Custom MOOC Builder state
+  const [moocTitle, setMoocTitle] = useState("");
+  const [moocSubtitle, setMoocSubtitle] = useState("");
+  const [moocLevel, setMoocLevel] = useState("Beginner");
+  const [createdMoocId, setCreatedMoocId] = useState<string | null>(null);
+  const [modTitle, setModTitle] = useState("");
+  const [modUrl, setModUrl] = useState("");
+  const [modInstructions, setModInstructions] = useState("");
+  const [modFreePreview, setModFreePreview] = useState(true);
+  const [moocStatus, setMoocStatus] = useState<string | null>(null);
 
   // Live D1 Classroom Data (Students, Progress, Homework)
   const [classesList, setClassesList] = useState<Array<{ id: string; name: string; joinCode: string }>>([]);
@@ -414,6 +427,22 @@ function TeacherDashboardPage() {
               placeholder="What will students learn in this live session?"
               className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
             />
+            <input
+              type="url"
+              value={sessPrerecorded}
+              onChange={(e) => setSessPrerecorded(e.target.value)}
+              placeholder="Prerecorded webinar video URL (optional)"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <label className="flex items-center gap-2 text-xs text-slate-600">
+              <input
+                type="checkbox"
+                checked={sessIncludesSoftware}
+                onChange={(e) => setSessIncludesSoftware(e.target.checked)}
+                className="rounded border-slate-300"
+              />
+              Includes full software access free upon booking
+            </label>
             <button
               type="button"
               onClick={async () => {
@@ -427,6 +456,8 @@ function TeacherDashboardPage() {
                     description: sessDesc.trim() || undefined,
                     scheduledAtIso: new Date(sessDate).toISOString(),
                     priceInRupees: Number(sessPrice) || 0,
+                    prerecordedUrl: sessPrerecorded.trim() || undefined,
+                    includesSoftware: sessIncludesSoftware,
                   }),
                 });
                 setSessStatus(res.ok ? "Session published to Live Classes!" : "Failed to create session.");
@@ -439,6 +470,125 @@ function TeacherDashboardPage() {
           </div>
         </section>
       </div>
+
+      {/* Create Custom MOOCs */}
+      <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+        <h2 className="text-base font-bold text-slate-900">Create Your Own MOOC</h2>
+        <p className="mt-1 text-xs text-slate-500">
+          Launch new courses beyond HSK 1 &amp; 2 (e.g. Tone Bootcamp, Travel Chinese, HSK 3) and add video modules.
+        </p>
+        <div className="mt-4 grid gap-6 md:grid-cols-2">
+          <div className="space-y-2.5">
+            <input
+              type="text"
+              value={moocTitle}
+              onChange={(e) => setMoocTitle(e.target.value)}
+              placeholder="Course title (e.g. Bengali Speaker's Tone Bootcamp)"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <input
+              type="text"
+              value={moocSubtitle}
+              onChange={(e) => setMoocSubtitle(e.target.value)}
+              placeholder="Short subtitle"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <select
+              value={moocLevel}
+              onChange={(e) => setMoocLevel(e.target.value)}
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            >
+              <option value="Beginner">Beginner</option>
+              <option value="HSK 3">HSK 3</option>
+              <option value="Conversational">Conversational</option>
+            </select>
+            <button
+              type="button"
+              onClick={async () => {
+                if (!moocTitle.trim()) return;
+                const res = await fetch("/api/trpc/mooc.createMooc", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    title: moocTitle.trim(),
+                    subtitle: moocSubtitle.trim() || undefined,
+                    level: moocLevel,
+                  }),
+                });
+                const json = (await res.json()) as { result?: { data?: { id: string; slug: string } } };
+                if (res.ok && json?.result?.data) {
+                  setCreatedMoocId(json.result.data.id);
+                  setMoocStatus(`Created course! URL: /mooc/${json.result.data.slug}`);
+                }
+              }}
+              className="w-full rounded-lg bg-slate-900 py-2 text-xs font-bold text-white hover:bg-slate-800"
+            >
+              Create Course
+            </button>
+          </div>
+
+          <div className="space-y-2.5">
+            <input
+              type="text"
+              value={modTitle}
+              onChange={(e) => setModTitle(e.target.value)}
+              placeholder="Module title (e.g. Module 1: 4 Mandarin Tones)"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <input
+              type="url"
+              value={modUrl}
+              onChange={(e) => setModUrl(e.target.value)}
+              placeholder="YouTube video URL"
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <textarea
+              rows={2}
+              value={modInstructions}
+              onChange={(e) => setModInstructions(e.target.value)}
+              placeholder="Guided instructions for this module..."
+              className="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+            />
+            <label className="flex items-center gap-2 text-xs text-slate-600">
+              <input
+                type="checkbox"
+                checked={modFreePreview}
+                onChange={(e) => setModFreePreview(e.target.checked)}
+                className="rounded border-slate-300"
+              />
+              Free preview module
+            </label>
+            <button
+              type="button"
+              disabled={!createdMoocId || !modTitle.trim()}
+              onClick={async () => {
+                if (!createdMoocId || !modTitle.trim()) return;
+                const res = await fetch("/api/trpc/mooc.addMoocModule", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    moocId: createdMoocId,
+                    title: modTitle.trim(),
+                    externalUrl: modUrl.trim() || undefined,
+                    instructions: modInstructions.trim() || undefined,
+                    isFreePreview: modFreePreview,
+                  }),
+                });
+                if (res.ok) {
+                  setModTitle("");
+                  setModUrl("");
+                  setModInstructions("");
+                  setMoocStatus("Module added to course!");
+                }
+              }}
+              className="w-full rounded-lg bg-red-600 py-2 text-xs font-bold text-white hover:bg-red-700 disabled:opacity-40"
+            >
+              Add Module to Course
+            </button>
+          </div>
+        </div>
+        {moocStatus && <p className="mt-3 text-xs font-semibold text-emerald-700">{moocStatus}</p>}
+      </section>
 
       {/* Assign Homework & Accountability Tracker (Who Did What) */}
       <div className="grid gap-6 md:grid-cols-2">

@@ -5,7 +5,12 @@ import { createDb, schema } from "@hsk/db";
 
 export function createAuth(
   d1: Parameters<typeof createDb>[0],
-  env?: { BETTER_AUTH_SECRET?: string; BETTER_AUTH_URL?: string }
+  env?: {
+    BETTER_AUTH_SECRET?: string;
+    BETTER_AUTH_URL?: string;
+    GOOGLE_CLIENT_ID?: string;
+    GOOGLE_CLIENT_SECRET?: string;
+  }
 ) {
   const db = createDb(d1);
 
@@ -23,7 +28,13 @@ export function createAuth(
     secret: env?.BETTER_AUTH_SECRET ?? "",
     baseURL: env?.BETTER_AUTH_URL ?? "http://localhost:3000",
     emailAndPassword: {
-      enabled: true,
+      enabled: false,
+    },
+    socialProviders: {
+      google: {
+        clientId: env?.GOOGLE_CLIENT_ID ?? "",
+        clientSecret: env?.GOOGLE_CLIENT_SECRET ?? "",
+      },
     },
     user: {
       additionalFields: {

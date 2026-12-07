@@ -16,6 +16,8 @@ interface LiveSessionItem {
   durationMin: number;
   priceInPaise: number;
   maxSeats: number;
+  prerecordedUrl?: string | null;
+  includesSoftware?: boolean;
   teacherName: string;
 }
 
@@ -162,8 +164,20 @@ function LiveSessionsPage() {
                   </div>
                   <h2 className="mt-3 text-lg font-bold text-slate-900">{s.title}</h2>
                   <p className="mt-1 text-xs text-slate-500">
-                    Hosted by <strong>{s.teacherName}</strong> · {s.durationMin} min
+                    Hosted by <strong>{s.teacherName}</strong> ·{" "}
+                    {new Date(s.scheduledAt).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })} ·{" "}
+                    {s.durationMin} min
                   </p>
+                  {s.includesSoftware && s.priceInPaise > 0 && (
+                    <span className="mt-2 inline-block rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700">
+                      ✓ Includes Full Software Access Free
+                    </span>
+                  )}
+                  {s.prerecordedUrl && (
+                    <span className="mt-2 ml-1 inline-block rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-700">
+                      ▶ Prerecorded Lesson Included
+                    </span>
+                  )}
                   {s.description && <p className="mt-3 text-sm text-slate-600">{s.description}</p>}
                 </div>
 

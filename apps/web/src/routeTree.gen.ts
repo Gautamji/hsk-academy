@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as AssessmentRouteImport } from './routes/assessment'
 import { Route as FlashcardsRouteImport } from './routes/flashcards'
 import { Route as JoinRouteImport } from './routes/join'
 import { Route as LearnRouteImport } from './routes/learn'
@@ -18,6 +19,7 @@ import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as SessionsRouteImport } from './routes/sessions'
 import { Route as SigninRouteImport } from './routes/signin'
 import { Route as TeacherRouteImport } from './routes/teacher'
+import { Route as MoocSlugRouteImport } from './routes/mooc.$slug'
 import { Route as ApiAuthSplatRouteImport } from './routes/api.auth.$'
 import { Route as ApiMediaSplatRouteImport } from './routes/api.media.$'
 import { Route as ApiTrpcSplatRouteImport } from './routes/api.trpc.$'
@@ -32,6 +34,11 @@ const IndexRoute = IndexRouteImport.update({
 const AdminRoute = AdminRouteImport.update({
   id: '/admin',
   path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AssessmentRoute = AssessmentRouteImport.update({
+  id: '/assessment',
+  path: '/assessment',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FlashcardsRoute = FlashcardsRouteImport.update({
@@ -69,6 +76,11 @@ const TeacherRoute = TeacherRouteImport.update({
   path: '/teacher',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MoocSlugRoute = MoocSlugRouteImport.update({
+  id: '/mooc/$slug',
+  path: '/mooc/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   id: '/api/auth/$',
   path: '/api/auth/$',
@@ -98,6 +110,7 @@ const LessonCourseNumRoute = LessonCourseNumRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/assessment': typeof AssessmentRoute
   '/flashcards': typeof FlashcardsRoute
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
@@ -105,6 +118,7 @@ export interface FileRoutesByFullPath {
   '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
   '/teacher': typeof TeacherRoute
+  '/mooc/$slug': typeof MoocSlugRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/media/$': typeof ApiMediaSplatRoute
   '/api/trpc/$': typeof ApiTrpcSplatRoute
@@ -114,6 +128,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/assessment': typeof AssessmentRoute
   '/flashcards': typeof FlashcardsRoute
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
@@ -121,6 +136,7 @@ export interface FileRoutesByTo {
   '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
   '/teacher': typeof TeacherRoute
+  '/mooc/$slug': typeof MoocSlugRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/media/$': typeof ApiMediaSplatRoute
   '/api/trpc/$': typeof ApiTrpcSplatRoute
@@ -131,6 +147,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/admin': typeof AdminRoute
+  '/assessment': typeof AssessmentRoute
   '/flashcards': typeof FlashcardsRoute
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
@@ -138,6 +155,7 @@ export interface FileRoutesById {
   '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
   '/teacher': typeof TeacherRoute
+  '/mooc/$slug': typeof MoocSlugRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/media/$': typeof ApiMediaSplatRoute
   '/api/trpc/$': typeof ApiTrpcSplatRoute
@@ -149,6 +167,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/admin'
+    | '/assessment'
     | '/flashcards'
     | '/join'
     | '/learn'
@@ -156,6 +175,7 @@ export interface FileRouteTypes {
     | '/sessions'
     | '/signin'
     | '/teacher'
+    | '/mooc/$slug'
     | '/api/auth/$'
     | '/api/media/$'
     | '/api/trpc/$'
@@ -165,6 +185,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/admin'
+    | '/assessment'
     | '/flashcards'
     | '/join'
     | '/learn'
@@ -172,6 +193,7 @@ export interface FileRouteTypes {
     | '/sessions'
     | '/signin'
     | '/teacher'
+    | '/mooc/$slug'
     | '/api/auth/$'
     | '/api/media/$'
     | '/api/trpc/$'
@@ -181,6 +203,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/admin'
+    | '/assessment'
     | '/flashcards'
     | '/join'
     | '/learn'
@@ -188,6 +211,7 @@ export interface FileRouteTypes {
     | '/sessions'
     | '/signin'
     | '/teacher'
+    | '/mooc/$slug'
     | '/api/auth/$'
     | '/api/media/$'
     | '/api/trpc/$'
@@ -198,6 +222,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdminRoute: typeof AdminRoute
+  AssessmentRoute: typeof AssessmentRoute
   FlashcardsRoute: typeof FlashcardsRoute
   JoinRoute: typeof JoinRoute
   LearnRoute: typeof LearnRoute
@@ -205,6 +230,7 @@ export interface RootRouteChildren {
   SessionsRoute: typeof SessionsRoute
   SigninRoute: typeof SigninRoute
   TeacherRoute: typeof TeacherRoute
+  MoocSlugRoute: typeof MoocSlugRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiMediaSplatRoute: typeof ApiMediaSplatRoute
   ApiTrpcSplatRoute: typeof ApiTrpcSplatRoute
@@ -226,6 +252,13 @@ declare module '@tanstack/react-router' {
       path: '/admin'
       fullPath: '/admin'
       preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/assessment': {
+      id: '/assessment'
+      path: '/assessment'
+      fullPath: '/assessment'
+      preLoaderRoute: typeof AssessmentRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/flashcards': {
@@ -277,6 +310,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TeacherRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mooc/$slug': {
+      id: '/mooc/$slug'
+      path: '/mooc/$slug'
+      fullPath: '/mooc/$slug'
+      preLoaderRoute: typeof MoocSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/auth/$': {
       id: '/api/auth/$'
       path: '/api/auth/$'
@@ -318,6 +358,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRoute: AdminRoute,
+  AssessmentRoute: AssessmentRoute,
   FlashcardsRoute: FlashcardsRoute,
   JoinRoute: JoinRoute,
   LearnRoute: LearnRoute,
@@ -325,6 +366,7 @@ const rootRouteChildren: RootRouteChildren = {
   SessionsRoute: SessionsRoute,
   SigninRoute: SigninRoute,
   TeacherRoute: TeacherRoute,
+  MoocSlugRoute: MoocSlugRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiMediaSplatRoute: ApiMediaSplatRoute,
   ApiTrpcSplatRoute: ApiTrpcSplatRoute,

@@ -189,9 +189,55 @@ export const liveSessions = sqliteTable("live_sessions", {
   priceInPaise: integer("price_in_paise").notNull().default(0),
   maxSeats: integer("max_seats").notNull().default(30),
   meetingUrl: text("meeting_url"),
+  prerecordedUrl: text("prerecorded_url"), // YouTube or R2 URL for prerecorded webinars
+  includesSoftware: integer("includes_software", { mode: "boolean" }).notNull().default(true),
   status: text("status", { enum: ["open", "full", "completed", "cancelled"] })
     .notNull()
     .default("open"),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
+// ---------------------------------------------------------------------------
+// Custom Teacher-Created MOOCs & Modules + Student Assessments
+// ---------------------------------------------------------------------------
+
+export const moocs = sqliteTable("moocs", {
+  id: text("id").primaryKey(),
+  teacherId: text("teacher_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  slug: text("slug").notNull().unique(),
+  title: text("title").notNull(),
+  subtitle: text("subtitle"),
+  level: text("level").notNull().default("Beginner"),
+  isPublished: integer("is_published", { mode: "boolean" }).notNull().default(true),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
+export const moocModules = sqliteTable("mooc_modules", {
+  id: text("id").primaryKey(),
+  moocId: text("mooc_id")
+    .notNull()
+    .references(() => moocs.id, { onDelete: "cascade" }),
+  orderIndex: integer("order_index").notNull().default(1),
+  title: text("title").notNull(),
+  instructions: text("instructions"),
+  externalUrl: text("external_url"),
+  r2ObjectKey: text("r2_object_key"),
+  isFreePreview: integer("is_free_preview", { mode: "boolean" }).notNull().default(false),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
+export const assessmentAttempts = sqliteTable("assessment_attempts", {
+  id: text("id").primaryKey(),
+  userId: text("user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  moocSlug: text("mooc_slug").notNull().default("placement"),
+  scorePercent: integer("score_percent").notNull(),
+  totalQuestions: integer("total_questions").notNull(),
+  correctAnswers: integer("correct_answers").notNull(),
+  recommendedLevel: text("recommended_level").notNull(),
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
 

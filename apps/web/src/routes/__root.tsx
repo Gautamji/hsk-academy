@@ -53,6 +53,9 @@ function RootShell() {
               <Link to="/learn" className="text-slate-700 hover:text-red-600">
                 {t.navLessons}
               </Link>
+              <Link to="/assessment" className="text-slate-700 hover:text-red-600">
+                Assessment
+              </Link>
               <Link to="/flashcards" className="text-slate-700 hover:text-red-600">
                 {t.navFlashcards}
               </Link>

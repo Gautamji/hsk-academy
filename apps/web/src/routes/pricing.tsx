@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useSession } from "@hsk/auth/client";
 import { openRazorpayCheckout } from "../lib/razorpay-checkout";
 
@@ -86,8 +86,11 @@ function PricingPage() {
       <div>
         <h1 className="text-2xl font-bold text-slate-900">Choose Your Learning Plan</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Start learning for free, or upgrade for full access. Students invited by a teacher receive full access
-          automatically at no extra cost.
+          Purchase software-only access below, or{" "}
+          <Link to="/sessions" className="font-bold text-red-600 hover:underline">
+            book live classes
+          </Link>{" "}
+          to get full software access included for free.
         </p>
       </div>
 
