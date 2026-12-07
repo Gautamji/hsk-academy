@@ -26,6 +26,8 @@ function LiveSessionsPage() {
   const [items, setItems] = useState<LiveSessionItem[]>([]);
   const [filter, setFilter] = useState<"all" | "webinar" | "group_tuition" | "one_on_one">("all");
   const [bookedIds, setBookedIds] = useState<Record<string, boolean>>({});
+  const [couponInput, setCouponInput] = useState("");
+  const [appliedDiscount, setAppliedDiscount] = useState<{ code: string; percent: number } | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
 
   useEffect(() => {
@@ -49,7 +51,7 @@ function LiveSessionsPage() {
     const res = await fetch("/api/trpc/sessions.createBookingOrder", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ sessionId: s.id }),
+      body: JSON.stringify({ sessionId: s.id, couponCode: appliedDiscount?.code }),
     });
     const json = (await res.json()) as {
       result?: {
@@ -135,6 +137,46 @@ function LiveSessionsPage() {
       {statusMsg && (
         <div className="rounded-xl border border-rose-200 bg-rose-50 p-3 text-sm text-rose-800">{statusMsg}</div>
       )}
+
+      {/* Promo Coupon Bar */}
+      <div className="flex flex-wrap items-center gap-2 rounded-xl border border-slate-200 bg-white p-3">
+        <input
+          type="text"
+          value={couponInput}
+          onChange={(e) => setCouponInput(e.target.value.toUpperCase())}
+          placeholder="Have a promo code? (e.g. REEL20)"
+          className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm uppercase"
+        />
+        <button
+          type="button"
+          onClick={async () => {
+            if (!couponInput.trim()) return;
+            const inputJson = encodeURIComponent(JSON.stringify({ code: couponInput.trim() }));
+            const res = await fetch(`/api/trpc/coupons.validate?input=${inputJson}`);
+            const json = (await res.json()) as {
+              result?: { data?: { code: string; discountPercent: number } | null };
+            };
+            if (json?.result?.data) {
+              setAppliedDiscount({
+                code: json.result.data.code,
+                percent: json.result.data.discountPercent,
+              });
+              setStatusMsg(null);
+            } else {
+              setAppliedDiscount(null);
+              setStatusMsg("Coupon code not found or inactive.");
+            }
+          }}
+          className="rounded-lg bg-slate-900 px-4 py-1.5 text-xs font-bold text-white hover:bg-slate-800"
+        >
+          Apply Code
+        </button>
+        {appliedDiscount && (
+          <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700">
+            ✓ {appliedDiscount.code} ({appliedDiscount.percent}% off applied)
+          </span>
+        )}
+      </div>
 
       {visible.length === 0 ? (
         <div className="rounded-2xl border border-slate-200 bg-white p-8 text-center">

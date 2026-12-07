@@ -48,6 +48,11 @@ function TeacherDashboardPage() {
   const [modFreePreview, setModFreePreview] = useState(true);
   const [moocStatus, setMoocStatus] = useState<string | null>(null);
 
+  // Promo Coupon state
+  const [couponCode, setCouponCode] = useState("");
+  const [couponDiscount, setCouponDiscount] = useState(20);
+  const [couponList, setCouponList] = useState<Array<{ id: string; code: string; discountPercent: number; usesCount: number }>>([]);
+
   // Live D1 Classroom Data (Students, Progress, Homework)
   const [classesList, setClassesList] = useState<Array<{ id: string; name: string; joinCode: string }>>([]);
   const [liveStudents, setLiveStudents] = useState<
@@ -125,6 +130,18 @@ function TeacherDashboardPage() {
   useEffect(() => {
     if (userRole === "teacher" || userRole === "admin" || userRole === "super_admin") {
       loadDashboard();
+      fetch("/api/trpc/coupons.listMine")
+        .then((r) => (r.ok ? r.json() : null))
+        .then(
+          (
+            json: {
+              result?: { data?: Array<{ id: string; code: string; discountPercent: number; usesCount: number }> };
+            } | null
+          ) => {
+            if (json?.result?.data) setCouponList(json.result.data);
+          }
+        )
+        .catch(() => {});
     }
   }, [userRole]);
 
@@ -716,11 +733,24 @@ function TeacherDashboardPage() {
                         ✓ {name}
                       </span>
                     ))}
-                    {a.missingBy.map((name) => (
-                      <span key={name} className="rounded bg-rose-100 px-2 py-0.5 font-semibold text-rose-800">
-                        ! {name}
-                      </span>
-                    ))}
+                    {a.missingBy.map((name) => {
+                      const appOrigin = typeof window !== "undefined" ? window.location.origin : "";
+                      const waText = encodeURIComponent(
+                        `Hi ${name}! Reminder to complete "${a.title}" (${a.course} Lesson ${a.lessonNum}) before class: ${appOrigin}/lesson/${a.course}/${a.lessonNum}`
+                      );
+                      return (
+                        <a
+                          key={name}
+                          href={`https://wa.me/?text=${waText}`}
+                          target="_blank"
+                          rel="noreferrer"
+                          title="Send WhatsApp reminder"
+                          className="rounded bg-rose-100 px-2 py-0.5 font-semibold text-rose-800 hover:bg-rose-200"
+                        >
+                          ! {name} · 💬 Remind
+                        </a>
+                      );
+                    })}
                   </div>
                 </div>
               ))}
@@ -728,6 +758,64 @@ function TeacherDashboardPage() {
           )}
         </section>
       </div>
+
+      {/* Promo Coupons for Instagram Reels & Referrals */}
+      <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+        <h2 className="text-base font-bold text-slate-900">Promo &amp; Instagram Reel Coupon Codes</h2>
+        <p className="mt-1 text-xs text-slate-500">
+          Create discount codes (e.g. REEL20) for your Instagram Reels or group batches.
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <input
+            type="text"
+            value={couponCode}
+            onChange={(e) => setCouponCode(e.target.value.toUpperCase())}
+            placeholder="Code (e.g. REEL20)"
+            className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm uppercase"
+          />
+          <input
+            type="number"
+            min={5}
+            max={90}
+            value={couponDiscount}
+            onChange={(e) => setCouponDiscount(Number(e.target.value) || 10)}
+            className="w-24 rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
+          />
+          <span className="self-center text-xs font-semibold text-slate-500">% off</span>
+          <button
+            type="button"
+            onClick={async () => {
+              if (!couponCode.trim()) return;
+              const res = await fetch("/api/trpc/coupons.create", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ code: couponCode.trim(), discountPercent: couponDiscount }),
+              });
+              if (res.ok) {
+                const json = (await res.json()) as {
+                  result?: { data?: { id: string; code: string; discountPercent: number } };
+                };
+                if (json?.result?.data) {
+                  setCouponList((prev) => [{ ...json.result!.data!, usesCount: 0 }, ...prev]);
+                  setCouponCode("");
+                }
+              }
+            }}
+            className="rounded-lg bg-slate-900 px-4 py-1.5 text-xs font-bold text-white hover:bg-slate-800"
+          >
+            Create Code
+          </button>
+        </div>
+        {couponList.length > 0 && (
+          <div className="mt-3 flex flex-wrap gap-2">
+            {couponList.map((c) => (
+              <span key={c.id} className="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800">
+                {c.code} · {c.discountPercent}% off ({c.usesCount} uses)
+              </span>
+            ))}
+          </div>
+        )}
+      </section>
 
       {/* Mastery Matrix */}
       <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">

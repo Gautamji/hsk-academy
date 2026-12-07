@@ -241,6 +241,18 @@ export const assessmentAttempts = sqliteTable("assessment_attempts", {
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
 
+export const coupons = sqliteTable("coupons", {
+  id: text("id").primaryKey(),
+  teacherId: text("teacher_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  code: text("code").notNull().unique(),
+  discountPercent: integer("discount_percent").notNull().default(20),
+  usesCount: integer("uses_count").notNull().default(0),
+  isActive: integer("is_active", { mode: "boolean" }).notNull().default(true),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
 export const sessionBookings = sqliteTable(
   "session_bookings",
   {

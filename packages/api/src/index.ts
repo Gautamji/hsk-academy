@@ -7,6 +7,7 @@ import {
   classMembers,
   classes,
   count,
+  coupons,
   desc,
   eq,
   flashcardReviews,
@@ -422,6 +423,20 @@ export const appRouter = router({
         students,
         assignments: assignmentList,
       };
+    }),
+
+    leaderboard: protectedProcedure.query(async ({ ctx }) => {
+      return ctx.db
+        .select({
+          id: user.id,
+          name: user.name,
+          xp: user.xp,
+          streakDays: user.streakDays,
+        })
+        .from(user)
+        .where(eq(user.role, "student"))
+        .orderBy(desc(user.xp))
+        .limit(10);
     }),
 
     assignHomework: teacherProcedure
@@ -874,6 +889,40 @@ export const appRouter = router({
     }),
   }),
 
+  coupons: router({
+    create: teacherProcedure
+      .input(z.object({ code: z.string().min(3).max(24), discountPercent: z.number().int().min(5).max(90) }))
+      .mutation(async ({ ctx, input }) => {
+        const cleanCode = input.code.trim().toUpperCase();
+        const id = crypto.randomUUID();
+        await ctx.db.insert(coupons).values({
+          id,
+          teacherId: ctx.user.id,
+          code: cleanCode,
+          discountPercent: input.discountPercent,
+          isActive: true,
+          createdAt: new Date(),
+        });
+        return { id, code: cleanCode, discountPercent: input.discountPercent };
+      }),
+
+    listMine: teacherProcedure.query(async ({ ctx }) => {
+      return ctx.db.select().from(coupons).where(eq(coupons.teacherId, ctx.user.id)).orderBy(desc(coupons.createdAt));
+    }),
+
+    validate: publicProcedure
+      .input(z.object({ code: z.string().min(2) }))
+      .query(async ({ ctx, input }) => {
+        if (!ctx.db) return null;
+        const [c] = await ctx.db
+          .select()
+          .from(coupons)
+          .where(and(eq(coupons.code, input.code.trim().toUpperCase()), eq(coupons.isActive, true)))
+          .limit(1);
+        return c ? { code: c.code, discountPercent: c.discountPercent } : null;
+      }),
+  }),
+
   sessions: router({
     createSession: teacherProcedure
       .input(
@@ -952,7 +1001,7 @@ export const appRouter = router({
       }),
 
     createBookingOrder: protectedProcedure
-      .input(z.object({ sessionId: z.string() }))
+      .input(z.object({ sessionId: z.string(), couponCode: z.string().optional() }))
       .mutation(async ({ ctx, input }) => {
         const [sess] = await ctx.db
           .select()
@@ -961,7 +1010,25 @@ export const appRouter = router({
           .limit(1);
         if (!sess) throw new Error("Live session not found.");
 
-        if (sess.priceInPaise <= 0) {
+        let finalAmountPaise = sess.priceInPaise;
+        let appliedCoupon: string | undefined;
+        if (finalAmountPaise > 0 && input.couponCode?.trim()) {
+          const [cpn] = await ctx.db
+            .select()
+            .from(coupons)
+            .where(and(eq(coupons.code, input.couponCode.trim().toUpperCase()), eq(coupons.isActive, true)))
+            .limit(1);
+          if (cpn) {
+            finalAmountPaise = Math.max(100, Math.round((finalAmountPaise * (100 - cpn.discountPercent)) / 100));
+            appliedCoupon = cpn.code;
+            await ctx.db
+              .update(coupons)
+              .set({ usesCount: cpn.usesCount + 1 })
+              .where(eq(coupons.id, cpn.id));
+          }
+        }
+
+        if (finalAmountPaise <= 0) {
           await ctx.db
             .insert(sessionBookings)
             .values({
@@ -980,9 +1047,9 @@ export const appRouter = router({
         }
 
         const order = await createRazorpayOrder(ctx.razorpay, {
-          amountInPaise: sess.priceInPaise,
+          amountInPaise: finalAmountPaise,
           receipt: `sess_${sess.id.slice(0, 8)}_${Date.now()}`,
-          notes: { sessionId: sess.id, userId: ctx.user.id },
+          notes: { sessionId: sess.id, userId: ctx.user.id, ...(appliedCoupon ? { coupon: appliedCoupon } : {}) },
         });
 
         return {
@@ -992,6 +1059,7 @@ export const appRouter = router({
           currency: order.currency,
           keyId: ctx.razorpay.keyId,
           title: sess.title,
+          appliedCoupon,
         };
       }),
 

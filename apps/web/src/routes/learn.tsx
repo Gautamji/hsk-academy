@@ -28,6 +28,7 @@ function LearnPathPage() {
   >([]);
 
   const [hasFullAccess, setHasFullAccess] = useState(false);
+  const [leaderboard, setLeaderboard] = useState<Array<{ id: string; name: string; xp: number; streakDays: number }>>([]);
   const [customMoocs, setCustomMoocs] = useState<
     Array<{ id: string; slug: string; title: string; subtitle: string | null; level: string }>
   >([]);
@@ -57,6 +58,19 @@ function LearnPathPage() {
       .then((json: { result?: { data?: { hasFullAccess: boolean } } } | null) => {
         if (json?.result?.data?.hasFullAccess) setHasFullAccess(true);
       })
+      .catch(() => {});
+
+    fetch("/api/trpc/classroom.leaderboard")
+      .then((r) => (r.ok ? r.json() : null))
+      .then(
+        (
+          json: {
+            result?: { data?: Array<{ id: string; name: string; xp: number; streakDays: number }> };
+          } | null
+        ) => {
+          if (json?.result?.data) setLeaderboard(json.result.data);
+        }
+      )
       .catch(() => {});
     fetch("/api/trpc/classroom.myTeachers")
       .then((r) => (r.ok ? r.json() : null))
@@ -231,6 +245,22 @@ function LearnPathPage() {
         </section>
       )}
 
+      {leaderboard.length > 0 && (
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <h2 className="text-base font-bold text-slate-900">Weekly Class Leaderboard 🏆</h2>
+          <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+            {leaderboard.slice(0, 5).map((st, idx) => (
+              <div key={st.id} className="flex items-center justify-between rounded-xl bg-slate-50 px-3 py-2 text-xs">
+                <span className="font-bold text-slate-800">
+                  #{idx + 1} {st.name}
+                </span>
+                <span className="font-extrabold text-amber-600">⚡ {st.xp}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {courses.map((course) => (
         <section key={course.id} className="space-y-4">
           <div className="border-b border-slate-200 pb-2">
@@ -287,6 +317,22 @@ function LearnPathPage() {
                 <h3 className="mt-3 text-lg font-bold text-slate-900">{m.title}</h3>
                 {m.subtitle && <p className="mt-1 text-sm text-slate-600">{m.subtitle}</p>}
               </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {leaderboard.length > 0 && (
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <h2 className="text-base font-bold text-slate-900">Weekly Class Leaderboard 🏆</h2>
+          <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+            {leaderboard.slice(0, 5).map((st, idx) => (
+              <div key={st.id} className="flex items-center justify-between rounded-xl bg-slate-50 px-3 py-2 text-xs">
+                <span className="font-bold text-slate-800">
+                  #{idx + 1} {st.name}
+                </span>
+                <span className="font-extrabold text-amber-600">⚡ {st.xp}</span>
+              </div>
             ))}
           </div>
         </section>

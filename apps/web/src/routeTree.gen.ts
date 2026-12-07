@@ -15,6 +15,7 @@ import { Route as AssessmentRouteImport } from './routes/assessment'
 import { Route as FlashcardsRouteImport } from './routes/flashcards'
 import { Route as JoinRouteImport } from './routes/join'
 import { Route as LearnRouteImport } from './routes/learn'
+import { Route as MockExamRouteImport } from './routes/mock-exam'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as SessionsRouteImport } from './routes/sessions'
 import { Route as SigninRouteImport } from './routes/signin'
@@ -54,6 +55,11 @@ const JoinRoute = JoinRouteImport.update({
 const LearnRoute = LearnRouteImport.update({
   id: '/learn',
   path: '/learn',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MockExamRoute = MockExamRouteImport.update({
+  id: '/mock-exam',
+  path: '/mock-exam',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PricingRoute = PricingRouteImport.update({
@@ -114,6 +120,7 @@ export interface FileRoutesByFullPath {
   '/flashcards': typeof FlashcardsRoute
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
+  '/mock-exam': typeof MockExamRoute
   '/pricing': typeof PricingRoute
   '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
@@ -132,6 +139,7 @@ export interface FileRoutesByTo {
   '/flashcards': typeof FlashcardsRoute
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
+  '/mock-exam': typeof MockExamRoute
   '/pricing': typeof PricingRoute
   '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
@@ -151,6 +159,7 @@ export interface FileRoutesById {
   '/flashcards': typeof FlashcardsRoute
   '/join': typeof JoinRoute
   '/learn': typeof LearnRoute
+  '/mock-exam': typeof MockExamRoute
   '/pricing': typeof PricingRoute
   '/sessions': typeof SessionsRoute
   '/signin': typeof SigninRoute
@@ -171,6 +180,7 @@ export interface FileRouteTypes {
     | '/flashcards'
     | '/join'
     | '/learn'
+    | '/mock-exam'
     | '/pricing'
     | '/sessions'
     | '/signin'
@@ -189,6 +199,7 @@ export interface FileRouteTypes {
     | '/flashcards'
     | '/join'
     | '/learn'
+    | '/mock-exam'
     | '/pricing'
     | '/sessions'
     | '/signin'
@@ -207,6 +218,7 @@ export interface FileRouteTypes {
     | '/flashcards'
     | '/join'
     | '/learn'
+    | '/mock-exam'
     | '/pricing'
     | '/sessions'
     | '/signin'
@@ -226,6 +238,7 @@ export interface RootRouteChildren {
   FlashcardsRoute: typeof FlashcardsRoute
   JoinRoute: typeof JoinRoute
   LearnRoute: typeof LearnRoute
+  MockExamRoute: typeof MockExamRoute
   PricingRoute: typeof PricingRoute
   SessionsRoute: typeof SessionsRoute
   SigninRoute: typeof SigninRoute
@@ -280,6 +293,13 @@ declare module '@tanstack/react-router' {
       path: '/learn'
       fullPath: '/learn'
       preLoaderRoute: typeof LearnRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mock-exam': {
+      id: '/mock-exam'
+      path: '/mock-exam'
+      fullPath: '/mock-exam'
+      preLoaderRoute: typeof MockExamRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pricing': {
@@ -362,6 +382,7 @@ const rootRouteChildren: RootRouteChildren = {
   FlashcardsRoute: FlashcardsRoute,
   JoinRoute: JoinRoute,
   LearnRoute: LearnRoute,
+  MockExamRoute: MockExamRoute,
   PricingRoute: PricingRoute,
   SessionsRoute: SessionsRoute,
   SigninRoute: SigninRoute,
